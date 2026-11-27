@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "baselineVersion": "1.13.5.0",
+  "targetVersion": "1.15.33.2",
+  "versions": {
+    "old": {
+      "version": "1.13.5.0",
+      "contentRoot": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old",
+      "commit": "5332d91fe05e051db61360136b317389b5f5e3f3"
+    },
+    "new": {
+      "version": "1.15.33.2",
+      "contentRoot": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New",
+      "commit": "f3a7e789eda4d6ad3e338e68af66b3814732591a"
+    }
+  },
+  "installedExecutable": "F:/Game/Steam/steamapps/common/Barotrauma/Barotrauma.exe",
+  "installedBuild": 26920098,
+  "hashAlgorithm": "SHA-256",
+  "installContentMatchesNewSnapshot": true,
+  "resourceChangeCount": 416,
+  "codeIndexFileCount": 958,
+  "changelogEntryCount": 223,
+  "collections": {
+    "resources": {
+      "path": "resources.json",
+      "groupBy": "relative content file path"
+    },
+    "itemParameters": {
+      "path": "items-and-equipment.json",
+      "groupBy": "file"
+    },
+    "characterAndCampaignParameters": {
+      "path": "characters-and-campaign.json",
+      "groupBy": "file"
+    },
+    "worldAndUiParameters": {
+      "path": "world-and-ui.json",
+      "groupBy": "file"
+    },
+    "localizedResources": {
+      "path": "localization.json",
+      "groupBy": "file"
+    },
+    "playerVessels": {
+      "path": "ships-player.json",
+      "groupBy": "vessel"
+    },
+    "outpostVessels": {
+      "path": "ships-outpost.json",
+      "groupBy": "vessel"
+    },
+    "otherVessels": {
+      "path": "ships-other.json",
+      "groupBy": "vessel"
+    },
+    "code": {
+      "path": "code-files.json",
+      "groupBy": "repository file and hunk"
+    },
+    "changelog": {
+      "path": "changelog.json",
+      "groupBy": "changelog line"
+    },
+    "gameplayValues": {
+      "path": "gameplay-values.json",
+      "groupBy": "gameplay topic and parameter"
+    }
+  },
+  "semantics": {
+    "old": "baseline_version",
+    "new": "target_version",
+    "nullSide": "file or node absent",
+    "missingAttribute": "XML element present, attribute absent; effective default is resolved by game logic",
+    "lineNumbers": "one-based; vessel records use decompressed XML",
+    "numericFields": "scalar numbers and booleans are converted lexically; signal strings and compound notation are retained",
+    "previewImages": "embedded image payloads are represented by digests",
+    "files": "format-only changes are excluded; definition moves are tracked separately",
+    "wiki": "discovery and categorization only"
+  }
+}

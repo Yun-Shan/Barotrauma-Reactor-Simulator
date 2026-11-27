@@ -1,0 +1,5561 @@
+{
+  "schemaVersion": 1,
+  "baselineVersion": "1.13.5.0",
+  "targetVersion": "1.15.33.2",
+  "counts": {
+    "added": 76,
+    "removed": 15,
+    "modified": 325
+  },
+  "ignoredFormatOnlyCount": 7,
+  "paths": [
+    {
+      "path": "Afflictions.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 136028,
+        "sha256": "dc6ba01b4c3d620ee89cf4b3c43977cf9683daadddcb25623013f96867f4d111"
+      },
+      "new": {
+        "bytes": 147269,
+        "sha256": "70633542fa757f2765eee4a0b570b01e31d104149627ba19ba411bf8aaf1d04a"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Ancient/Ancient.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4135,
+        "sha256": "8bc0203c6a708719c19dba0cd911099b112ecfca1457ce1664ca84ab00275f6a"
+      },
+      "new": {
+        "bytes": 4119,
+        "sha256": "fc4af143b6663a131fa53764ee56d939e0365a7317644f045c3a4c74cfd087d8"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Balloon/Balloon.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4077,
+        "sha256": "b847917cc97d4bfa59121b239be18763b088803d480b1da58dd9ada1c069f4d2"
+      },
+      "new": {
+        "bytes": 4099,
+        "sha256": "4428846eeeaef8fbf99b41b1ef61cd016deb700c8bf842c6d22c321a230c7e9e"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Bonethresher/Ragdolls/BonethresherDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 25754,
+        "sha256": "ca0bdf01e771e29c5ee8ac1aa82e3e9c0f471cac914ba64966f1550f83522e10"
+      },
+      "new": {
+        "bytes": 25884,
+        "sha256": "2312993d8e43bf07d7a9d643a3ffeabdd597c59af375df44776cbab1dafb5795"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Crawler/Crawler.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6913,
+        "sha256": "55b56fc9059566232b493d4067d038278686d8be534654a4f0f4d450736d33b4"
+      },
+      "new": {
+        "bytes": 7282,
+        "sha256": "155da7d7ac24205d9733479dc5d2f2a88dfcd05c873ee25bf739a6982073a085"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Crawler/Ragdolls/CrawlerDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 34051,
+        "sha256": "a05b4b90f3c167a4a582351f64fdff4e9b039438fe0cb8218f13156f9895753b"
+      },
+      "new": {
+        "bytes": 34285,
+        "sha256": "f7083db181ebc48692e0730d2e8fe929476d1dbbaf566380d9b8c29d5de1bea3"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Crawlerbroodmother/Crawlerbroodmother.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 12821,
+        "sha256": "eeafd7b9e9f951a43a66fa613a5fcef768cd8f03d61f1b5fd6d176c90e10f419"
+      },
+      "new": {
+        "bytes": 12805,
+        "sha256": "242c8f12c81a29085c862318d9e23d2b8dd34dab4047472177db642d29c5d270"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Crawlerhusk/Crawlerhusk.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6762,
+        "sha256": "6597405ce92be7bd3d235e547d62cf75865c79e5479385ede744bb97b5cc210c"
+      },
+      "new": {
+        "bytes": 6763,
+        "sha256": "05a11f360c6cbd501eb5a551aa019f59a5a737d26af1325e8e7a70562a19c49b"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Crawlerhusk/Ragdolls/CrawlerhuskDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 54204,
+        "sha256": "9f8a2b440738957fc90984debbd873fbac250856f534defa6f757d868c495d7e"
+      },
+      "new": {
+        "bytes": 54438,
+        "sha256": "791eb8ac0569fda3f30c35e78d4300e53572d155888e0e22fcf06952160bd7cf"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Cyborgworm/Ragdolls/CyborgwormDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 214476,
+        "sha256": "7e9ae2abe95088e9895ee885c38833c09a2dab820a184b293aa258fc5e2e8df1"
+      },
+      "new": {
+        "bytes": 214346,
+        "sha256": "d46f36aa44dd1f1932e303f37cd66d33835c6cae3a7df6bbe22fd0b789564360"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Defensebot/Ragdolls/DefensebotDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 18724,
+        "sha256": "153ec183a3dce6dedcb648e4e8b8cc13d381e1b4b30636b88063b1d7163cc86f"
+      },
+      "new": {
+        "bytes": 18646,
+        "sha256": "be64122edce5fa3388b89950a00d1c89623b83d2c7b4d536868418af97a6a68b"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Endworm/Endworm.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 7664,
+        "sha256": "1c1e044dee34e06d0a6428daf7ce100ab4f4bab3a47085242eb5617aefb41877"
+      },
+      "new": {
+        "bytes": 7849,
+        "sha256": "8283d35da905b73faddffa28efacd809eeeaa92023c700f9e5366098e774827a"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Fractalguardian2/Ragdolls/Fractalguardian2DefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 25294,
+        "sha256": "3ea6a4d39649866f30c05ff750f1a460b921dd2db2553d897faf7655690e44f0"
+      },
+      "new": {
+        "bytes": 25365,
+        "sha256": "2df57ce0c2dbe04e033a245645a2408dc7ba99273022f11dd70005052c1fc3d9"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Fractalguardian_emp/Fractalguardian_emp.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 11066,
+        "sha256": "2f02428e3411e1008cd4606bbd9c23979a10465ecd383baa9d63b0e7b08f227f"
+      },
+      "new": {
+        "bytes": 11100,
+        "sha256": "8a400c2f63f6ddb4f2813585b111f40c5e3c27435abfd899e66593a313fc68e1"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Fractalguardian_emp/Ragdolls/Fractalguardian_empDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 32599,
+        "sha256": "4fda8fd8c0c4a103c32110eb2e96cd8632f5f9f2dddb9607e5506018df5ad27c"
+      },
+      "new": {
+        "bytes": 32573,
+        "sha256": "381f1df3920eea4ae05759f4028ed7c56f90c5639f5ad68a40498b68797664c9"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Hammerhead/Hammerhead.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 5328,
+        "sha256": "719ea8a0aeb6bc39ff3efafdfa9db0b975a240dfef3ab5ebbb6a89e2458559d8"
+      },
+      "new": {
+        "bytes": 5348,
+        "sha256": "f4b80c9bbc4857147b8a0003699ccda9ca777a87267929b0963275dd207a4bb9"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 35707,
+        "sha256": "c72eed739e78cbae68a3cdc5b6167dc37275a9723cd3c3080daf6ff02ea87b5e"
+      },
+      "new": {
+        "bytes": 35778,
+        "sha256": "87a2d545423ca42d7cd224cc81adf20413be7550add98ab1228b31fc8856f001"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Hammerheadgold/Hammerheadgold.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 5422,
+        "sha256": "d305fb62080b52405729c7fed5031461f723765a4e40fbdd76facd61966480e3"
+      },
+      "new": {
+        "bytes": 5422,
+        "sha256": "38b52de04b2a9ea96c506f0f962f6ee71d76a6e4e7ebc131a80bff4a1ae52785"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 28699,
+        "sha256": "d063729ef09af4fcfe878a5960ee4cf6cedd9c3972a19e05655ad61425c8f536"
+      },
+      "new": {
+        "bytes": 28769,
+        "sha256": "c1b28917edc4b0e75b4e9a5f2efeeb8858363d7e8f65ecaeb75736a7c3623d90"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Hammerheadspawn/Hammerheadspawn.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 2630,
+        "sha256": "368598a0929e9c9cd89377f0255614753e16426e70451d93909fd8589c88a86c"
+      },
+      "new": {
+        "bytes": 2925,
+        "sha256": "a0bfbfbb50c7b6713586d0317152db53853a206be6cbced49fd6d41caa76fa12"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Human/Human.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 21970,
+        "sha256": "c46d04beae3ffb8f04d8acb8af41d081d1fd26fc09bb4a5cf77cd02a29722406"
+      },
+      "new": {
+        "bytes": 22213,
+        "sha256": "efd298a1e9b0d93499990b674bc8b42f8f2d6c161ae3bcf1875ae53b0a1e9778"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Human/names.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 27700,
+        "sha256": "dff1774526f644f871c43015d5ccdc5b829080906775943569346b74c62bc4de"
+      },
+      "new": {
+        "bytes": 27808,
+        "sha256": "b8854cd31270318ea59bb377f7509892f074fb0c2f50c49560876c674305d181"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Human/Ragdolls/HumanDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 30490,
+        "sha256": "046ccc74fba6aa5068cc03f6083d511a36db338fe6b508956f2f4016a165324b"
+      },
+      "new": {
+        "bytes": 31565,
+        "sha256": "ac624aaff005f6547f286202d46591a3c9bcecbeae5d57e9080e44bf59caa637"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Humanhusk/Humanhusk.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 10045,
+        "sha256": "580bfa96bc7fd34c221420fa9188f9dd0d433fb5f9e4caa2985c7ab4d93c8566"
+      },
+      "new": {
+        "bytes": 10212,
+        "sha256": "61f1b7e12bd19347c8e8d82c89f2806509bf72791b67451edf0753095b5ac7af"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Humanhusk/Spinelingspine.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 9967,
+        "sha256": "09197bab75e09655b6be9a5c8b73214dfdc643200ac96a016ddbb35b7f40c880"
+      },
+      "new": {
+        "bytes": 9966,
+        "sha256": "3a58d7c1a10231359c753fa505f9cfd40f165003ca03f046b0c04b26e857974b"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Husk/Husk.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 8650,
+        "sha256": "2bfa5c06c67e3d1bb7f37c648d22c74a255271a20c867e5e3e7ce11b46f0e3e5"
+      },
+      "new": {
+        "bytes": 8725,
+        "sha256": "17702fc7cbd22ecc37b9e11690f7faa9cb7ba29318dd48ee4921a11c5be1f17f"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Husk_chimera/Husk_chimera.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 13309,
+        "sha256": "db21e2823826fcf6db3f849002aecfd3afb1003d98038f00332744813a8ba970"
+      },
+      "new": {
+        "bytes": 13310,
+        "sha256": "614728c2f08c3419c13354b66f8f522c616681ca4a2bb818e1d057f795a7b416"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Husk_chimera/Ragdolls/Husk_chimeraDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 79134,
+        "sha256": "06bdd2626b103608516346f7d5cfdd210b8195d80409e21a5ed2cd1b0dce549a"
+      },
+      "new": {
+        "bytes": 79446,
+        "sha256": "5a11ebab39100d98e8bdf6ff8f192db371e84328f9c9295f85906ba4de6e950d"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Husk_prowler/Husk_prowler.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 14571,
+        "sha256": "4911a4d17de8140cf669c2671d4ed1d058171bed3cdd635500a88f3ce9a0d389"
+      },
+      "new": {
+        "bytes": 14571,
+        "sha256": "2d60e11a136fe418e3d00beb82231715d1e082a3ac190709c7e91c4009ff8be5"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Huskcontainer/Huskcontainer.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 7606,
+        "sha256": "f7e7fa0584ea78f377415bf896ac9797ae9fd46f6d972817c42a624732fff7ce"
+      },
+      "new": {
+        "bytes": 7590,
+        "sha256": "90ee6edd6d8b5150727c16854bb9acdc57e7e9e8dcd2a6037f68c9a83af56320"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Leucocyte/Leucocyte.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 3881,
+        "sha256": "84c06c15a72e1519944638b2882f1328895953ddb2fead178dd449bd2727ceb7"
+      },
+      "new": {
+        "bytes": 3899,
+        "sha256": "e7a0354209aec71efa96cda1349209417c1c981e5e006f733dc7f201554cd601"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Mantis/Mantis.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 11364,
+        "sha256": "20264eb356a362e4aee8f31a00952f58b9250459128e42d6e7bd75785515af75"
+      },
+      "new": {
+        "bytes": 11541,
+        "sha256": "9731d6de29678310190ef9a831c9c100e579fc1b69d9d428661f3f7084a7a07e"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Moloch/Moloch.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6121,
+        "sha256": "59bdeb6551214bd56967013f7f3b002b31bfb4dcf4d417010a5bc2093b13c4de"
+      },
+      "new": {
+        "bytes": 6405,
+        "sha256": "2a0ccd758260f9adb164467cd2e6f529c77091fe2f24de96e86459bc3b92c20d"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Molochbaby/Ragdolls/MolochbabyDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4196,
+        "sha256": "be97d1f68e96656f0d71ed3ea93aef4e60ec7abc59bd823dda065340afddc820"
+      },
+      "new": {
+        "bytes": 4182,
+        "sha256": "2af9d428b9252b090acbd4ea838a22ed85cce640335abec7a0352ae756d09ead"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Molochblack/Molochblack.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6213,
+        "sha256": "c31c4f756f76df9e4d71a7c175d79cf61d8d1dadbafdc570cb8d05742b8b78e0"
+      },
+      "new": {
+        "bytes": 6499,
+        "sha256": "1b4371ca9c96380124a4c448c3afc7ffd95164a36807efdd2dcb1b41d1d0a894"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Mudraptor/Mudraptor.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6607,
+        "sha256": "7b6a2960a2f8dc20b2d9f0e4e392a675b47565f5a73e68f5d19b9c54c9f8b404"
+      },
+      "new": {
+        "bytes": 6902,
+        "sha256": "246eacf091fe73c41e70ee74cd98f9e11b5abc189ccba7fa0a4aef811a71563f"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Mudraptor/Ragdolls/MudraptorDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 58815,
+        "sha256": "f9c817c526f167dd2d87a001eb846fcd839272b81527eb057d74e0c953e26b2f"
+      },
+      "new": {
+        "bytes": 58817,
+        "sha256": "20908a2a84e48ab8512896d3fe815544534640ca99bcb80691373bd998984caf"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Mudraptor_unarmored/Mudraptor_unarmored.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6330,
+        "sha256": "35ae3756b532aba14fb000c0956a2a6ac9177916cc4adbecf6471931e12f303a"
+      },
+      "new": {
+        "bytes": 6335,
+        "sha256": "6905caeda072a08746421eec31c5a0830a64e68272c78b75830a22a9895e6dc7"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Orangeboy/Orangeboy.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4970,
+        "sha256": "8048dd96b4455abbbeba019e01ab487bd4a96766bb97a4ebf0796bf0839e9930"
+      },
+      "new": {
+        "bytes": 4995,
+        "sha256": "4c546ca53d738ffbb2f3981b98f5c6222614bc2cddde003e5741e6aa0aea4a88"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Peanut/Animations/PeanutRun.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 805,
+        "sha256": "f73bc41c8811e9b8559d86a3316ae3ff525bd7ac5f2a861fbcc872f71cc26669"
+      },
+      "new": {
+        "bytes": 865,
+        "sha256": "854a029fffca1161dad68fdc9bfb0e9a336624e48dd75ee5867e992ceeb36da4"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Peanut/Animations/PeanutWalk.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 799,
+        "sha256": "c54631370b6100336f9d485b2294fa94961274f6fb1d27553071eb3a48d0f6ef"
+      },
+      "new": {
+        "bytes": 800,
+        "sha256": "619fea91af8f343b54314213a50f06c9fb028a8ad7fa8475717ea5ccd4fab9d2"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Peanut/Peanut.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4574,
+        "sha256": "c9940d9751a24e28840714e25144cd616cec27c7a744c5ef61e3b7581e79a092"
+      },
+      "new": {
+        "bytes": 4599,
+        "sha256": "556371259b9759440cd4a02fc77ba11bacb12877466c2a3119ec0b7f75465c74"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Peanut/Ragdolls/PeanutDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 15031,
+        "sha256": "16f1af9a95b2be41cc2d0f992e321542a92a8289e722979b08126a2dc08a4522"
+      },
+      "new": {
+        "bytes": 15236,
+        "sha256": "d9274811a1478cd5dd49a1f118487b58bc5ac6ecbf8ab2d5a1153ef8478b79f8"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/PetEggs.xml",
+      "state": "removed",
+      "type": "xml",
+      "old": {
+        "bytes": 13007,
+        "sha256": "31a86202c7a009e56ce29c5ba38fc3de49a1aa6c4a8899d146d30137b1657045"
+      },
+      "new": null,
+      "dataFile": "characters-and-campaign.json",
+      "registrationNote": "unregistered_duplicate",
+      "activeDefinitionFile": "Items/Pets/PetEggs.xml"
+    },
+    {
+      "path": "Characters/Portalguardian/Portalguardian.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 12055,
+        "sha256": "02b37c5cd04e7bf6d625c6b32c7c781b05d0acc44419c90b0609653e538c5f66"
+      },
+      "new": {
+        "bytes": 12191,
+        "sha256": "a0ef1e914ab355e835278bda0303db3e0e28bcb1c10bcd4dfd83da3a1a31b621"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Portalguardian/Ragdolls/PortalguardianDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 33348,
+        "sha256": "4432215994f47ba02a615411f61a89124e5b85a56e1655fb87e38f49fb718e8c"
+      },
+      "new": {
+        "bytes": 33296,
+        "sha256": "904692313d51768b4c46a86e5bb3bf6c7eec99d9486d0037cde88a268e3d9f2c"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Psilotoad/Psilotoad.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4870,
+        "sha256": "9fb758c5f4f500910e486b6c5c2c7e362142316abbebce6a735d0a0c70b40ff6"
+      },
+      "new": {
+        "bytes": 4895,
+        "sha256": "446f4c019a7870af019a798ea45e7b5eb0acd245f79676e44414386c6a615cb2"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Spineling/Spineling.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 8089,
+        "sha256": "cb69df6bff4bbb9aaee5a49721f5f2ffc163a315fd0ec20dcf491af384bac546"
+      },
+      "new": {
+        "bytes": 8126,
+        "sha256": "710c102ab53571fbc7b2748cf6b796dd74133a31a4ad2b532e3e50c4aab28b96"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Swarmfeeder/Swarmfeeder.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 8397,
+        "sha256": "7bb44fcef20246219a8c025f22325e2bc83834c190e2bd7a283599b44b934f20"
+      },
+      "new": {
+        "bytes": 8412,
+        "sha256": "60e201e41246ad33dfa76edaee30cd3be6cb962d75e96ee5564a4bedd1ea77e9"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 25307,
+        "sha256": "982ba67c2ac36dcee3f8b27316045a294866026f2f5f375452bd4045b3cd0ae7"
+      },
+      "new": {
+        "bytes": 25642,
+        "sha256": "cf9894e6e2736ad5522b70f4ecc0252f7e6e81e81a59c2cf8ade6bf12acf522e"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Tigerthresher/Tigerthresher.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6646,
+        "sha256": "69c1390d9632b76faae77e9dc478581de9d95a714134761573b32cf72ed6f639"
+      },
+      "new": {
+        "bytes": 6960,
+        "sha256": "c5924df185723331be714e085f6973c3561c16dfb14798b9ea25087b215c359b"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Variants/Crawler_hatchling/Crawler_hatchling.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1183,
+        "sha256": "d6390388c00a31a6a742529c24fd5f1c0a4da5eb25de543478db49c0b7caa857"
+      },
+      "new": {
+        "bytes": 1223,
+        "sha256": "fdfca04247950f25ed00045b98512e9930c16963d6085124a44b8523958c0853"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Variants/Mudraptor_hatchling/Mudraptor_hatchling.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 842,
+        "sha256": "6f5c9f823093c5382e45fa0b665d383acab1a43473e0cad6c5ca3fd2c321fdba"
+      },
+      "new": {
+        "bytes": 850,
+        "sha256": "6406a357391344b6dc61d724feb8220bcf3e1d08a6c4230a046b20e21d1a087b"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Characters/Variants/Mudraptor_pet/Mudraptor_pet.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4409,
+        "sha256": "a33653b675d083e4ec60c457e02a9bcf2ed9ed4b7137638642dd2ff08cf3a7c6"
+      },
+      "new": {
+        "bytes": 4670,
+        "sha256": "b1a30387a406fc7a727831cd249c969f9cec141b2c8bf1b1e0358787e7bb3935"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "ContainerTags.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 8241,
+        "sha256": "ff8e0c627f765cc3359208aaf7581121d2b620c134ff02745a97a244fcd4c48b"
+      },
+      "new": {
+        "bytes": 10214,
+        "sha256": "d5a894ab310419c0381340174b619434a315bd057048225475324101cff25740"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "ContentPackages/Vanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 38735,
+        "sha256": "9bff44d20433850af7d6d63dcb11836ea87431e1236ae87f9b237f58415ccd82"
+      },
+      "new": {
+        "bytes": 42406,
+        "sha256": "3f944e48baaa5ef74bf5bb0ad68f6dcaa3dd5afad80b4af44e06699dd11cb1b2"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Effects/monochromeshader.xnb",
+      "state": "added",
+      "type": "xnb",
+      "old": null,
+      "new": {
+        "bytes": 873,
+        "sha256": "6301df98e1db1bc35d5f7182a9c95cedf96c7d1492fe6af49828838728633595"
+      }
+    },
+    {
+      "path": "Effects/monochromeshader_opengl.xnb",
+      "state": "added",
+      "type": "xnb",
+      "old": null,
+      "new": {
+        "bytes": 750,
+        "sha256": "7684a8b3667be793bd51f33f58dc6d899456c2fe1e617a9812fee76d8d014332"
+      }
+    },
+    {
+      "path": "Effects/postprocess.xnb",
+      "state": "modified",
+      "type": "xnb",
+      "old": {
+        "bytes": 13222,
+        "sha256": "1de927e6cc5fe3c13427acce03d0f72e86b23b9244ce1f194ef90e4d97bd0873"
+      },
+      "new": {
+        "bytes": 14853,
+        "sha256": "164142fce9e4fbe12383a2b16fefd15981df37f321e391a5d3095ff609de2f5c"
+      }
+    },
+    {
+      "path": "Effects/postprocess_opengl.xnb",
+      "state": "modified",
+      "type": "xnb",
+      "old": {
+        "bytes": 10634,
+        "sha256": "a8b32aaf0de89a44ffd5af92643675e25426d7035ac3d274eb3217613fe1ce95"
+      },
+      "new": {
+        "bytes": 12155,
+        "sha256": "e60b9a0965b90d6c59cb554fb979d49be3e3970f20fa5d772894d92b0bdfc9f6"
+      }
+    },
+    {
+      "path": "Events/ChainingEvents.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 64792,
+        "sha256": "23ed0d2ccd1550e953feec47556bc9544da51e41afc9bd974e39e5f46f3ad5f4"
+      },
+      "new": {
+        "bytes": 65617,
+        "sha256": "03d68a34d5cbb6ca92d44aa7f15b3c61cbee8f017a196fa2ca6c31b819482f1c"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Events/EventSets.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 41240,
+        "sha256": "a486c1a74baca25e1dc37fa6922236337e286e93084f6236d459a4e0f1bcc2da"
+      },
+      "new": {
+        "bytes": 42498,
+        "sha256": "07fce132e69bffaa7b281e63a4a401ffa91629f0cd3d3bbec3a8038360bc3f18"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Events/FactionEvents.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 184989,
+        "sha256": "4d63fca4aa2c1b7306bcf45c325b27f186c51e04b74e6633d6b7904063815275"
+      },
+      "new": {
+        "bytes": 188362,
+        "sha256": "21478c07a3d46bab9b2ac413e2ebf90c4f5198a0518b8c6307d95afe1c3ff368"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Events/MainStoryEvents.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 44590,
+        "sha256": "2f7c73204decbb0400209ea805dd89f5ee1b8a077931761030ef8cc9df1b74d6"
+      },
+      "new": {
+        "bytes": 119569,
+        "sha256": "27eb6c75e98388bfc119bc899dbc87d7edd7f98d58c8495ef70bb8993f58ebe5"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Events/MissionEvents.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 19177,
+        "sha256": "8308840d783ad2f145d3d2c5b8fcd3c98c64b0533b0331710390520742c866a7"
+      },
+      "new": {
+        "bytes": 20537,
+        "sha256": "05d3114c69d8bd80915db8b6a4d7a384dd5b05f70d105b2d3ff90b8a42b5f806"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Events/OutpostEvents.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 157149,
+        "sha256": "0351dce2239b466675bbb6dbd06fa0877220585564c2f36a09c74b69e914c3ec"
+      },
+      "new": {
+        "bytes": 160273,
+        "sha256": "9a73fb7b0dca690bdb9ce261d935df43388a6491ad006012f349534158502dbe"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Events/TraitorEvents.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 176383,
+        "sha256": "0ca20d41c9aa66c3c546f5a364b19dc160f528776de0cab69b7ad391c595b395"
+      },
+      "new": {
+        "bytes": 176383,
+        "sha256": "3f2bc1cc8acdb4a0456307ffd1bfc8ef1276c37da4552d8a51674bff9ec89b2b"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Items/Alien/alienitems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 239503,
+        "sha256": "2aefacfa32252bd5613e125b34efa91e13b4c8a6953cfd11b6a804173e669ee7"
+      },
+      "new": {
+        "bytes": 232932,
+        "sha256": "a8b9016b9681e8404ea4a45b160b66203ebd5a6a0934d8231ddd10850c3827ab"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Assemblies/WeakPipeHorizontal.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 7025,
+        "sha256": "d1247d407065d743dbad08e757936b8f3c151b9366e7f3aaf7ead2a501c02bdc"
+      },
+      "new": {
+        "bytes": 7026,
+        "sha256": "ca9fb10c828fbbe86494e5b7388efaae887e13091989ff0692aa48163f3c4296"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Items/Assemblies/WeakPipeVertical.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 7078,
+        "sha256": "0d580c58589244c7f698eb50e99c7ed2eb9430f6d03787822596e8d765624aed"
+      },
+      "new": {
+        "bytes": 7079,
+        "sha256": "cdba3e9ca4070c54dee8df47b2ceede5d2798ffcd0c68eeffbd45f0eeab566ec"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Items/Button/button.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 13751,
+        "sha256": "e9755d9a8599401e4fa8a8227b00c9eb3f59f1646cb8150ac28be625c39223a8"
+      },
+      "new": {
+        "bytes": 13218,
+        "sha256": "e0b67481a266fbd5ee94b7236da0e6a2f64ba593d837fc570737d5ff089912d1"
+      }
+    },
+    {
+      "path": "Items/Button/button.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 11470,
+        "sha256": "e89c177f9feec12d697c5375ffce91b109f83b838d42e4a7d9c5ab4a369c9454"
+      },
+      "new": {
+        "bytes": 12231,
+        "sha256": "9d96ba5f554bf8ffb2ef01868f3780fb4608d81ca2ff853fd858b02b82b020c7"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Command/command.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 36480,
+        "sha256": "1768bf7aaa928458cbd05956091119468e4e70989afd7c468213516b4bd1eaee"
+      },
+      "new": {
+        "bytes": 36605,
+        "sha256": "75bd3b15acc3247b0b60a20901c39279346389bf217a5129a6334ca3613e17f6"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Command/navigatorLights.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 127825,
+        "sha256": "306460eba43b24378302d051e0e31b4757a2a62e4032058a5c4f0aeccd03b9ff"
+      },
+      "new": {
+        "bytes": 295760,
+        "sha256": "8482c8928bb4406dfa9f65abe579508751085f983e72172ade44a52d61283a9e"
+      }
+    },
+    {
+      "path": "Items/Containers/containers.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 40687,
+        "sha256": "269f6c95b3e157f8db3af45b6303648f2fc75c6c03e995bdb9a771614c0afcf3"
+      },
+      "new": {
+        "bytes": 41726,
+        "sha256": "d17c84de9b47aef51fec0fe75dd026f03190056d399a184583539b4e8738232a"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Containers/containers2.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 106463,
+        "sha256": "4a61e7cdd9bd01e80c3d3a85cb1ef2894b8f4b651bbb506efa4c742b98a02818"
+      },
+      "new": {
+        "bytes": 123765,
+        "sha256": "8279c2e6aa2e6843ef0a29f597ff619b38ce8e1bc1033411f841d2386b0a88ae"
+      }
+    },
+    {
+      "path": "Items/CreatureLoot/creatureloot.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 50591,
+        "sha256": "260d3ac616ad419036d96c71b76aed662830046060f9d4900bee0a2a0483de8f"
+      },
+      "new": {
+        "bytes": 71232,
+        "sha256": "08c5af6792a5a2a5c7e02a8c2c49d5a260be6e9e72011bf7a94934acc37a96a5"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/CreatureLoot/monsterloot_edible.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 134224,
+        "sha256": "5532000595116882484120963237a45caa4e98bf2c46bf6bd1542474c7e3f7d8"
+      }
+    },
+    {
+      "path": "Items/Diving/divinggear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 62757,
+        "sha256": "eb889ace7b6252c994ee70de653e70842e9434e4a237c7d576326ceb9d4183ef"
+      },
+      "new": {
+        "bytes": 63517,
+        "sha256": "3274cf054d693928d273cb7f99503a83f6ddd0b4292ceb32df895784c4ab30be"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Door/doors.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 34893,
+        "sha256": "848ac6504b15b09f6095c754b276a4513768797e51829f9c10e686f1561ddf85"
+      },
+      "new": {
+        "bytes": 38138,
+        "sha256": "7c60e9718ec5cfb5d1dbf11f67a4db4f92039a52a82d7c53bb59925848a783bb"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Electricity/EthanolPowerGenerator.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 249230,
+        "sha256": "e0bf29884bc56ccbddad66c529f971e770a4cef0c3d09f1f23dbe8bcff2e0ef5"
+      }
+    },
+    {
+      "path": "Items/Electricity/lights.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 44510,
+        "sha256": "2133ba13bd7c8d772dc017d762eeed94c5b5f811c6ec81268b95fc47375ba459"
+      },
+      "new": {
+        "bytes": 44702,
+        "sha256": "b2a88cfd694081ffd5ab97f0586125efafff1e850b41cecd36ba9524ddef6ea6"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_ethanolPowerGeneratorLoop.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 110096,
+        "sha256": "96e2b3fa23c763487aa9f9813dd15ed321bd8417d0c2d229a30a862f3d6b2fe2"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap1.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 7463,
+        "sha256": "00770ea6b74f8a33d3cd1bb7ee1632b94da3c605b81396d235b55e91a2a61a25"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap10.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6277,
+        "sha256": "314ad7e154e1cb84558c83d5e57423f14c57024a97dcddb38e84fccd30caae6b"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap11.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 8733,
+        "sha256": "edb7eec09d25eef4ef89503218fa28186122299161e4ef10f3b06be9733bc274"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap12.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 7231,
+        "sha256": "13e0d44bcfcc91dfed82a0e37a71da27a617f4d4221384ee07fa30b884a4d5ed"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap13.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6200,
+        "sha256": "859706320cba853492cf64db6ad42ee7f10e53bde2c201383898df317ffd88c3"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap2.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6907,
+        "sha256": "ba4804f693126a81345abc82418cf09221f79a0a16be603632622ef828043822"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap3.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 11238,
+        "sha256": "663f30202f8c4c4c6907c61b57e80c8f3014a849c8557e055eda4d654b40f67a"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap4.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 7919,
+        "sha256": "210b10d2ce28346b91b2f80d00441ebaf817a3f1f66d37f966452da561e7a494"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap5.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6398,
+        "sha256": "611b25a2dd82dda3a3e95f0042fbd674495f99bbea24f4158e6d1a7abea9c7d7"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap6.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 11091,
+        "sha256": "211b5334275449196c1a7d051ad317ac32403e8924853ef549abb79fb3b3d1ea"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap7.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 7436,
+        "sha256": "7ee1d3dfdfefce369d7b7aa1f783219b04411d8eb0ea66101d4a573738991510"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap8.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 8246,
+        "sha256": "e91e5df87a93935fddf1d40f5c1c7e6ab7a6f6754467e9a358897000e816eb0b"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap9.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6347,
+        "sha256": "d2c0a2ba018c3c1874c75260fe9f99649b62ad08f05d747f14ab011577bde291"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap_EMP_1.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6730,
+        "sha256": "7016b07ceb8eaaf2c143d22d2d0d77559dead72636c4db5d57b1ff1ab67b6e21"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap_EMP_2.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 11244,
+        "sha256": "4762577ebe5a4ff40f9481c96eefd6e1f367c047c8b318365958f5d22e92899e"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap_EMP_3.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 16082,
+        "sha256": "675b7877f7720d67ed39845e5bc6ab8033a891e44513dea92bf983a70a1fd5e5"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap_EMP_4.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6950,
+        "sha256": "f5f145a0645eaf2ca9e3e6d22a7db71ca6ee3cfc97902d3c655b1f45f0db5351"
+      }
+    },
+    {
+      "path": "Items/Electricity/MACHINERY_zap_EMP_5.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 6863,
+        "sha256": "cfec08b2d08cfd5b02a41d8294075f3aab4410bf973520e54adcb1ddaa67a8d0"
+      }
+    },
+    {
+      "path": "Items/Electricity/PowerDistributor.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 112120,
+        "sha256": "2684765260ba3a02eb382ffec7a373c9d468eff2c62d2271a0e17ac751786f0b"
+      },
+      "new": {
+        "bytes": 104967,
+        "sha256": "d4e33ccc87bbc96503a9a008f962dc204766af5190acf6a4630e3b6fe0ab85ba"
+      }
+    },
+    {
+      "path": "Items/Electricity/poweritems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 41656,
+        "sha256": "bc5b675f33bfc4f0572faa1f7e254ed36e5bffbedc619fdee28f74e14f5d8acd"
+      },
+      "new": {
+        "bytes": 49401,
+        "sha256": "bb0b33c6d41cd68bf3ee1089065160d1f9768d6578fc35e2a9aa860c56fbad20"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Electricity/signalitems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 136316,
+        "sha256": "5015eb9447e670f6f9d0af902c3a85f983e6f757389a4221c786aac7d58a843d"
+      },
+      "new": {
+        "bytes": 140323,
+        "sha256": "95b06a67f8a5182683793f806283b3a1fa0a6bfe0565426312b167bc7fdf1b7f"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Engine/engine.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 17693,
+        "sha256": "30e658358748c745a3f591dd9721014a751e1ea75c0df416af191093bb0b5aa3"
+      },
+      "new": {
+        "bytes": 17693,
+        "sha256": "c031ddcd6c3bf11369db89271327eb2d82a43a5ca9699e0c112ad4989b1c0739"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Fabricators/fabricators.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 19837,
+        "sha256": "8f9ebb483a4b1e2aaa0fdc6b07de48bcdbf7cbd46bc91f2f8f1b90cd9a8a5e95"
+      },
+      "new": {
+        "bytes": 20997,
+        "sha256": "640c9fa4e2232d9a3cb89a9d6daa1ad348b01cbe9344002ff8e811327fb0def3"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Gardening/gardeningtools.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 7984,
+        "sha256": "9f49974f198b506716a55f989d76dd00cda08c12defe23695e8f6e276600e752"
+      },
+      "new": {
+        "bytes": 21115,
+        "sha256": "d6b6c4d45ff1eaf5991161f03eb136a9e9c8a2acb55bf261626a1f145a1fca9c"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Gardening/growableplants.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 20320,
+        "sha256": "7781a42f3bfbca4247d93d148ac41599b7ce0c7d35b3729d2ae4b14de680d771"
+      },
+      "new": {
+        "bytes": 23189,
+        "sha256": "ae667fd077809c6f555e5ec763e91447103cde58c20039e0650bd70f62e5a7f4"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Gardening/GrowablePlants_Temp.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 185442,
+        "sha256": "079e88b9eec47ff013a2db393b4a2d9307774943fc7a6f1fdcca3e183d027546"
+      },
+      "new": {
+        "bytes": 575270,
+        "sha256": "efada1663e284cbe76bea54de59241ac21378b62fa967f1d8c8244e3ad771233"
+      }
+    },
+    {
+      "path": "Items/Gardening/plantproducts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 15026,
+        "sha256": "3a5805671509680a108e749e8e822645aa359d5f0b590ed747462019b34ab367"
+      },
+      "new": {
+        "bytes": 15292,
+        "sha256": "b6db10a60f06edf785a6c081dacdb1b0a3fd5daca3616d34520e969130e837ed"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Gardening/PlantsItems.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 105671,
+        "sha256": "4805f1604ccaf57fcfa6e435c35ec4a51ecf6468c3b98c30dff1cbe1433f887a"
+      }
+    },
+    {
+      "path": "Items/Gardening/PlantsItems2.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 153562,
+        "sha256": "ae014b71ca3e1afa855af397c0ffaab6cca0a788f6dbae1b6ef1f830d0c94bc5"
+      }
+    },
+    {
+      "path": "Items/Genetic/genetic.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 30169,
+        "sha256": "3836612051fcff0b35d7310ac79626c52e7587e26dbc1d128e71ce80cc0d1df3"
+      },
+      "new": {
+        "bytes": 30493,
+        "sha256": "57a2e4aacde52a0327223ce03d2834556a53ecdebaabc0d0f13b9875ef18bafd"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Genetic/MACHINERY_researchStationLoop.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 811790,
+        "sha256": "3a62e34220409846f8f302fcbcdd98d9afd8134af6935b8c2511d793825c6606"
+      }
+    },
+    {
+      "path": "Items/idcard.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1457,
+        "sha256": "9ed8342d7fc942a9d003ca7964bb7f51c961f6628455d5b5534220d753c0d6ee"
+      },
+      "new": {
+        "bytes": 1569,
+        "sha256": "55d5783850506a1517a28b06d25f18faa78cd310be3b5c130770ca92064b3e4f"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/InventoryIconAtlas2.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 537637,
+        "sha256": "810d5f2907a3a6f2f5cdc60376f29e038b187216404584cb9c224c8f1e9051d6"
+      },
+      "new": {
+        "bytes": 590249,
+        "sha256": "be7c369ba7dd4ae3273a30a678298d00e38d9a77eca4e923f949f824d8a4f308"
+      }
+    },
+    {
+      "path": "Items/Jobgear/Assistant/assistant_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4442,
+        "sha256": "b733f84e0a32990d5278fd23989b9da2ece8a6e0586fa5619a55a323f1959cb4"
+      },
+      "new": {
+        "bytes": 4499,
+        "sha256": "1d83b99eb5ff7463a4f1080292c8a074109ec8082541eb47186432b077970939"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Assistant/assistant_talent_items.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 15149,
+        "sha256": "d18171b1e80ae4d39efce5100d7e3af9545dadc6d192da890e29d0f57cc1569c"
+      },
+      "new": {
+        "bytes": 15425,
+        "sha256": "f7fa3599efcadd2f0bffbcb303e40cdea86621c5723b6f8b84a3cdf13b7f360f"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Captain/captain_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 32820,
+        "sha256": "2cb30f23912ec54b834757f90488b65bc8b329313860e48a91552cbb0c97ee54"
+      },
+      "new": {
+        "bytes": 33446,
+        "sha256": "5c202e241ced5848fbbef2fe794649d39bce57ce0f0e16d6dde493aee0bff4b0"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Captain/captain_talent_items.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 17395,
+        "sha256": "8d1b60f4f28ffd01ae282c4f605914635785ae9093fae831f68d1f3970c036bf"
+      },
+      "new": {
+        "bytes": 17907,
+        "sha256": "90a97db612333e658bd79fbdb2672d6b4d68caac83f0ec32b075cea72a402416"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Clown/clown.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 44603,
+        "sha256": "b06fa49688b4c658ac442fd7cb2ac63dd5d3ef921dbcc934384b111148b345d5"
+      },
+      "new": {
+        "bytes": 45044,
+        "sha256": "6d5db9521ad4f5880544da7dd66f05a74d7d16d57560371031f88a87d328b7c9"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Commoner/commoner_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 72542,
+        "sha256": "b298752949aff64bb33b1bed855123870465da0a424d59d04f56630febafcf83"
+      },
+      "new": {
+        "bytes": 73602,
+        "sha256": "a1d5af63f7e1b57302541b5e01d2ffdb464ddf108df1d61addce727e34aed703"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Cultist/cultist_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 14071,
+        "sha256": "ea5ac29681ef6d391b5f4207fd4261f4525c1e643f39cb30dadecaf888ad1068"
+      },
+      "new": {
+        "bytes": 14299,
+        "sha256": "f534071b9874a539a8b5ca52eee0253c77109a65222f5917297fb43fc8063f67"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Engineer/engineer_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 17105,
+        "sha256": "902fe704a2038058c0803114cd90845a2a788d1bfb6918e87f37a2f4f184ef48"
+      },
+      "new": {
+        "bytes": 17393,
+        "sha256": "80c27ac98c0fa4e600060467b4602f0f7069bee249b7ff87b956b22519cd1ee1"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Engineer/engineer_talent_items.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 57649,
+        "sha256": "8920126730ad80f0cafe06172b41409351f67416b037bf8447392884f695d58d"
+      },
+      "new": {
+        "bytes": 57938,
+        "sha256": "161f017147dc8ccea8b3c9e77286efc2fe374fa1e7fe484b96a1f3c3f1e6e541"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Mechanic/mechanic_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 18963,
+        "sha256": "af0c0a9765953b947896ea355fb58dde2bad44e93722250ebc26de854c93246f"
+      },
+      "new": {
+        "bytes": 19378,
+        "sha256": "92931b4f8713a91dd57eae3c55d6054c3a913f2593f6b1b92870314d5e60279d"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Mechanic/mechanic_talent_items.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 57835,
+        "sha256": "719459f09a3877b4b6e5d2adb6c9b21e22cc573324cac3b8864837e2076f6aba"
+      },
+      "new": {
+        "bytes": 58797,
+        "sha256": "d3b67454413f1f8ee33ceacef5e5156857b6d1cb270f0e3f2e1e0a8a03a2acc3"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Medic/medic_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 18567,
+        "sha256": "0f89cd1da1e28d1804fd1b5b1c7f31ce94182217fffdbb6161979a3446c91460"
+      },
+      "new": {
+        "bytes": 18843,
+        "sha256": "2a10a97215229f194817bada2a4287b369be191000e8db28361da53f67e790a7"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Medic/medic_talent_items.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 34567,
+        "sha256": "2cb260c0de9e12e8025880d41c64be03e3d3c7f71af9db73764584ce6e862040"
+      },
+      "new": {
+        "bytes": 34706,
+        "sha256": "56ac63344a156d3079c527dcd54e62edd147570b87534ab106bf80a2a53c0a5d"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/misc.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4241,
+        "sha256": "ecad9124a7122d99601e4306b469dfcedb434dc4c340cf97803619c3e261c15f"
+      },
+      "new": {
+        "bytes": 4372,
+        "sha256": "a50050726e3d2f41987bcd19ba30df478a5dd6f0f20e6335f79692a6d2695fa6"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/MiscJobGear.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 514961,
+        "sha256": "689afb6ec9d493065660fdc7b2acadac62e661707fb695f3d8d2efbbd316737e"
+      },
+      "new": {
+        "bytes": 516831,
+        "sha256": "5dfe96758d68dbbec66268c60d5ca7978af30182e2135033b3c89b548ec76e62"
+      }
+    },
+    {
+      "path": "Items/Jobgear/OTHER_prostheticsInstall.ogg",
+      "state": "added",
+      "type": "ogg",
+      "old": null,
+      "new": {
+        "bytes": 25659,
+        "sha256": "9ac77c66403b6ab35e9ee97827ec139f896665907faeb1c54ef320fe78803215"
+      }
+    },
+    {
+      "path": "Items/Jobgear/prosthetics.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 18907,
+        "sha256": "81ea9fba6c91163eb94690943f5f646e709599243b4c11a8d4fb9642675611a9"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Security/securityofficer_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 40604,
+        "sha256": "9dc57ecad4d5b6aafba3490b08410df594089d4bf77c513fe1befc959c69222a"
+      },
+      "new": {
+        "bytes": 41213,
+        "sha256": "09bcef0faf70556d7f0dc2847626b2259b80e57b0511bb0ff0300c6222359cb2"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Security/securityofficer_talent_items.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 40670,
+        "sha256": "793b78f4d0f1f097307d22c8522f5783e845af2fe8c0c1a9a9b9784a476bc3b5"
+      },
+      "new": {
+        "bytes": 41364,
+        "sha256": "11c696cef092b5a726efef66874d1b25700fc2851a8968ae4a24113a5d7364cb"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Jobgear/Watchman/watchman_gear.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 3453,
+        "sha256": "ae83e08d7a8f697c37260d5b7a1f79fee53bc2534861aa8fd4d3326f0b39636a"
+      },
+      "new": {
+        "bytes": 3510,
+        "sha256": "c01d5fc32abcf2040435416c1e269cc36a63ec44cbbab053776acfc96e29997c"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Labels/labels.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 3098,
+        "sha256": "872596079bf9faaf10e6f9c540e8cbad58bff0a21732b7137ef32d9ee6f89b2a"
+      },
+      "new": {
+        "bytes": 3803,
+        "sha256": "2f0996a9ef4c05d0377e7d968fba66a06329b53403e61d20306ea4f81ff66e7f"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Legacy/legacycommand.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 10043,
+        "sha256": "3016be5dce63d864bfee01b6a0352790f1f38e9833f3d03a87552a85c1776c37"
+      },
+      "new": {
+        "bytes": 10016,
+        "sha256": "e61f898436fbb802701be2769512add9425d21205ea7d10d6acad89a17e7a9e5"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Legacy/legacyrailgun.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 16987,
+        "sha256": "deb314ecacccf1e2a4f87acedaa3ab3ef3090841f89e7d749bd9e55ca160c9ad"
+      },
+      "new": {
+        "bytes": 16948,
+        "sha256": "3c375f4a144c35ef1eac7bde979f86fe90cc3c562827ad3aa6065d9ccfbe1e57"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Materials/materials.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 62855,
+        "sha256": "2a241f0710ceb883396e1b9827fe2a6e9f1f7d519c781b8d88fdb7337defc00e"
+      },
+      "new": {
+        "bytes": 64187,
+        "sha256": "9cad50d32b09285f01de68f62f7367cbb30d484e1681309edbfb0d436a7c7c8b"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Materials/medmaterials.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 21479,
+        "sha256": "05a86dd1698a88350e25c89757768c6895370f519568b3f061129b8b49304a52"
+      },
+      "new": {
+        "bytes": 32536,
+        "sha256": "93e347a92abdf97048bebab529bfd282683119d929d82a024ee9be76c730fc1a"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Materials/Minerals.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 907556,
+        "sha256": "24f1a2adaae5627183fb586acc2aec3136ff568f872f3ae7bc0f8f7ab35308b4"
+      },
+      "new": {
+        "bytes": 955841,
+        "sha256": "45505b5060bcb1428742c4c80afe33c25dbe3e808f140d0a96c2f63f9b76e472"
+      }
+    },
+    {
+      "path": "Items/Materials/minerals.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 113708,
+        "sha256": "ed68f04b4bcc006bbd46b2f93a0ebaa0596e6d8aa27559eb372865c69391f7de"
+      },
+      "new": {
+        "bytes": 115932,
+        "sha256": "d59c775d4e24291598040b2db11094236b4d1e55069293bab7b021eb9ca1d39e"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Medical/buffs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 35311,
+        "sha256": "f07e3db252687cdc962b7ad860159becdb2461a63057095e5e9165246a717e53"
+      },
+      "new": {
+        "bytes": 36091,
+        "sha256": "5c100e3c0a26c7e0d225b5fee57562cecec02186c3791b3a5b13529606d87ee3"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Medical/medical.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 108814,
+        "sha256": "2f347af155ab89d3ceb4bc0b82d7c7b804b8c86c3cc3ff81a958213c542c8aec"
+      },
+      "new": {
+        "bytes": 109524,
+        "sha256": "fcf133a52bad1ffc55c23c6a6ced67b90f5718ccce4c8fb9a2c00207bf421062"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Medical/poisons.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 37463,
+        "sha256": "06b818688c095dc453b80a419b884263aa653149f72ea744e20a7a4498983f3b"
+      },
+      "new": {
+        "bytes": 37537,
+        "sha256": "7fc3f9fc0d9183869d418d2f0d59a00e274da603023f1746e20b14b6ce82cb38"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Misc/blueprints.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 21721,
+        "sha256": "f593a42a761ccb74f2db674ee6527ca35427be642733a7e85c2bcc8fa07368a2"
+      },
+      "new": {
+        "bytes": 24530,
+        "sha256": "fc225b9fcef042b89a006480d870549175d37b0ab7381c2ed24495696909e23a"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Misc/misc.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 13195,
+        "sha256": "a943b0e361bbdd9f6a9d3557bc55673ce5b259503eff419ed34c1110c7725d99"
+      },
+      "new": {
+        "bytes": 13581,
+        "sha256": "5fc2bf5779d80a7c9fd2f54454ae6159d83b3a5f7df8c25b074ffe1906a62faf"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Misc/traitor_items.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 32470,
+        "sha256": "9074f6574694d7281a413236845a1cd01089e2070e7469992b01356fbe23d669"
+      },
+      "new": {
+        "bytes": 32752,
+        "sha256": "b3f8b4f5dee85686f4654d10a79387aa35e05edde815a45a801f7fb2f632226e"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/OxygenGenerator/oxygengenerator.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 795165,
+        "sha256": "576e18295ed9689bbaa5f8f726c268bd861751e511b9fcfe5a2bf75bb4eebd38"
+      },
+      "new": {
+        "bytes": 292021,
+        "sha256": "ab4623dc0f58ac8faf722c029945b89e60b70af72dbed7cde1dda970298ea014"
+      }
+    },
+    {
+      "path": "Items/OxygenGenerator/oxygengenerator.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 17100,
+        "sha256": "c2efda1da33b795d7e615a508a17cc3291632e21088e4698de0a4159303737a1"
+      },
+      "new": {
+        "bytes": 19769,
+        "sha256": "f2ac6fcd659ee0ca8d0ac1af3801cdc446eeb8108eaf6ebbf294c186d33d61af"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Pets/PetEggs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 10369,
+        "sha256": "43c4bbefb2c48c9d1b7ac296f4efb930bfc82be833503a6f1cd67edc7ca775f9"
+      },
+      "new": {
+        "bytes": 10601,
+        "sha256": "ded48489c578d63de92d1b214067e8fe25cf3d16aa10422f0cfc1ebce6759ac7"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Pets/PetItems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 7574,
+        "sha256": "713f977fc0745475f4ac825c27aee27296b3047f1503aa919839fbe87f269dee"
+      },
+      "new": {
+        "bytes": 7590,
+        "sha256": "09e3354ae00bec361004a60b145cff2632daa87adac166ddba30bd0c1a597207"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Reactor/device_schematics.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 595604,
+        "sha256": "da09f3508e58e2058532e815fe619170d2154934167aa90de334e110e7e5fefc"
+      }
+    },
+    {
+      "path": "Items/Reactor/reactor.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 13054,
+        "sha256": "37eded912e5681da477401b1160a5ce998de29329ebb5de059cfa53c0861296c"
+      },
+      "new": {
+        "bytes": 15950,
+        "sha256": "53e5e674bc028f5acf2c8d6b55a91894acadedbacc5a335da9f0244b01e13bdb"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/SearchLight/searchlight.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 2060,
+        "sha256": "1b020361ec691d2ed2077834d0223319fad44fef19cd2a99983fa620f54d199c"
+      },
+      "new": {
+        "bytes": 2144,
+        "sha256": "cc4339103b12da9e9ebaaccab8457c195e8931b2b8f8850997ef6e3c089eb7d4"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Shipwrecks/wreckeditems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 65682,
+        "sha256": "b6ccc064aaaee3d39c02912f67c0100957cf7f8badc084d99584d4108c2a4eaa"
+      },
+      "new": {
+        "bytes": 65824,
+        "sha256": "34c87a58415340750e3adf93e74aaf42feecc680f4093b95aa1575097c080db3"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Tools/tools.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 148669,
+        "sha256": "89411960b48f29613d42ca71a88f1482c04a272ef5f6ab251660bbd0752eec11"
+      },
+      "new": {
+        "bytes": 175904,
+        "sha256": "f636d2a22c94987b15cb5f3383b62e17d912e1ef5a237418118de22a8b6cb90f"
+      }
+    },
+    {
+      "path": "Items/Tools/tools.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 116482,
+        "sha256": "9957f19db717e1a65a48e5389cd1d52993b7ef9d2c91601448223822f88f0fb4"
+      },
+      "new": {
+        "bytes": 118540,
+        "sha256": "0917794a72875d0ac41318cdf2fe85c95873ed1b1c63ad84bc8b1907a3f8b952"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/chaingun.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 28623,
+        "sha256": "c20af6e2b5e0417654b4e7056b6452bbb33e88930ceff268337c35dc15281656"
+      },
+      "new": {
+        "bytes": 28699,
+        "sha256": "48c301a03660d10da27fac7b4a0850925a90ff6a36187e305b9d3f7384544749"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/coilgun.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 44207,
+        "sha256": "dd088d5e348f9831391705c6616434fc0c18be40956e0935a5185d0405068237"
+      },
+      "new": {
+        "bytes": 45605,
+        "sha256": "8befabf74aa7f4901b09dbd7c0c3aa9dc508967b87823ec215641b2334e3dfed"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/depthcharge.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 30889,
+        "sha256": "5b7aba9e301c6754fc8f17f871a4c1d611f55a2889ad01b25c4755a31442544d"
+      },
+      "new": {
+        "bytes": 31020,
+        "sha256": "bdbe1484d13b15a939932b6b0f2655aa43073067c4473c934b95e2d08d31c60d"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/explosives.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 30548,
+        "sha256": "828ac85ead15d05fbad84e414ca35047b0eb43d1db35b8e6f95365d854aaa8ff"
+      },
+      "new": {
+        "bytes": 31335,
+        "sha256": "dbc9c3f100c9463b5aee06dd3796e00ca21622d9768ae7a17b9bb06913c640c0"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/flakcannon.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 54171,
+        "sha256": "6e6e213438b09526404aaa32695343a9e942ee24f59971eba420a3ad3a940d2c"
+      },
+      "new": {
+        "bytes": 54266,
+        "sha256": "90dce6ecbc57b497aa503cd33492bb1e9d07e81da287f9688a9c3cb43ee3a144"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/pulselaser.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 23271,
+        "sha256": "8564b7a7e0596fe4bda970443ff040c2c3dfd3cb8e167aa4ca62966c05f22b74"
+      },
+      "new": {
+        "bytes": 35667,
+        "sha256": "f0c261eb8b0a77aaf5e3d616d992e7c17b5ebfddc759f5f26b188df478b43001"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/railgun.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 51556,
+        "sha256": "0400b15bd8e87f667d0aa791ea4008df019b79a4e4ca39f8f10e2d5a1c0d8c35"
+      },
+      "new": {
+        "bytes": 51686,
+        "sha256": "b4184167ccedece63a2ac8fa4f6f64d11be10986c051f60d6e928ee793bc02ce"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/turrethardpoint.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6299,
+        "sha256": "6e97b3342a77eeda81004731ce240e8d77ff136cc919d05157ee6fe1b81e7ff1"
+      },
+      "new": {
+        "bytes": 6503,
+        "sha256": "06a3b9a895d762cb219a0a166dc0a84944a4415a879b5a6cff1bcca6463e7b49"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Weapons/weapons.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 146754,
+        "sha256": "5fc2a18e229ea04a1e3301dbd468cc1beaf9fa595d2cabee288e08f12c343b01"
+      },
+      "new": {
+        "bytes": 148353,
+        "sha256": "833938259a56fbe8c32161ee437f65f6b5adf111ca5ca59099ca900c48810984"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Items/Workstations/workstations.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 2594491,
+        "sha256": "d43723184dcd4b3cf25469a4dbf8dcedd1bd386cdd8df20e7909272f36acf76e"
+      }
+    },
+    {
+      "path": "Items/Workstations/Workstations.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 6659,
+        "sha256": "77d4c2e8082d95d22a58266c1718d54bc27a8eaabb4f6b0b6815b4eaf75e7f4a"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Jobs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 27949,
+        "sha256": "bb513fe7de83fc3b4b7895b71a385285de3ccb403d537337d90cc5aca0ec4291"
+      },
+      "new": {
+        "bytes": 30093,
+        "sha256": "5ad676ecaf1f2e4e9811ab2511eae46890a20fb9ade0d5140275572851907c85"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Lights/Electricity.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 68581,
+        "sha256": "b5fdeb27c75c054095a0961d3d30b2f22afe0fed0e315413e925e83cc828c11a"
+      },
+      "new": {
+        "bytes": 81794,
+        "sha256": "afa04d0caf84be1ccbd867491f1e1d7732798f7e45170adf4edd67a2bde8b0e8"
+      }
+    },
+    {
+      "path": "Map/alienNames.txt",
+      "state": "modified",
+      "type": "txt",
+      "old": {
+        "bytes": 522,
+        "sha256": "fc2f918025879bba98a9a806d5d82c1a14d5de5d554e3e2d7b0f41fb90a934ef"
+      },
+      "new": {
+        "bytes": 574,
+        "sha256": "2b5a12e6905f70e92dbf0944f0b0aac9ea6b9a49013084c6457fdecedffaed51"
+      },
+      "lineChanges": [
+        {
+          "kind": "replace",
+          "old": {
+            "line": 43,
+            "lines": [
+              "Sierpinsk"
+            ]
+          },
+          "new": {
+            "line": 43,
+            "lines": [
+              "Manannan"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Map/BeaconStations/BeaconStation_Hissihiss.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 36442,
+        "sha256": "bdec191713ed475b77da3ad2ab0d9d56b8560a97a396763e6c69530647d517c1"
+      },
+      "new": {
+        "bytes": 38883,
+        "sha256": "e267887cf2c22799b3134b48366140fe3ef284b2c4f456a2b5c44460047d889b"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Map/Biomes/AphoticPlateau/AphoticPlateau.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 19602,
+        "sha256": "1531ffd81fca01c486117ff3feaff86b7944e5ca964a77da859a9b0392080e57"
+      },
+      "new": {
+        "bytes": 19604,
+        "sha256": "f1e2addc74c03de5057b8dd5508cac5ce515f9fb137156374dd2ad28da1ee0c5"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Biomes/ColdCaverns/ColdCaverns.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 20548,
+        "sha256": "4f1288ddabeeb9e01b34c1bd26a641549352529a0dd64fc30128e152c0ae6110"
+      },
+      "new": {
+        "bytes": 20552,
+        "sha256": "68dfad0c60848387a7f2c117dcfaf8aa318c70bc15530dd864a2db94e2adb4c4"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Biomes/Common/CommonLevelObjects.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 42824,
+        "sha256": "96727dcdbfaf6737192e521807d366e4dd5cfbae42333fabc751620e990e39b2"
+      },
+      "new": {
+        "bytes": 43144,
+        "sha256": "fdf2c2e740efc9dd275baa59c423bb3f2976089cb55da1f0d849431d8d6836fb"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Biomes/EndBiome/EndBiome.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 6431,
+        "sha256": "802c9a85b5a71d89232363f8fa4df357aa97e765236ec55f559d18f9f93d2a28"
+      },
+      "new": {
+        "bytes": 6431,
+        "sha256": "318866de930cb99c8ba3d6d0198a5774ebfadac8ddc9814c5c4c1454b1deecdd"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Biomes/EuropanRidge/EuropanRidge.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 16738,
+        "sha256": "ef39d0fcf819b69a770031b9121a583d5e88069afcd637d1b15c21351f0229b5"
+      },
+      "new": {
+        "bytes": 16740,
+        "sha256": "4b9ca2c182d68bbc32810508c98a48aff87ec95ed6915e5c8fd43db758b481e7"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Biomes/HydrothermalWastes/HydrothermalWastes.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 15948,
+        "sha256": "af7e58df202de5178a1c5d9747a63a90bd7df87cc3a41763e17de79ff331e807"
+      },
+      "new": {
+        "bytes": 15944,
+        "sha256": "9f6d4371db572ba899c52b068732ae7d0316712e4fe46472c03ec3768ed0d293"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Biomes/TheGreatSea/TheGreatSea.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 18045,
+        "sha256": "f42f813f9593086baa61be3080aa8a1fd1e59a6e2fad981624d8a7c67f074b6b"
+      },
+      "new": {
+        "bytes": 18047,
+        "sha256": "df13cc9b41afea8502c5d6cc060d882a9fe5bd8a7110cd7ad650e92a90c22437"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/cityNames.txt",
+      "state": "modified",
+      "type": "txt",
+      "old": {
+        "bytes": 536,
+        "sha256": "c655cfae25da16a7fcd8595e959a3922b26729aa5c47e8069e12ebb6704a169f"
+      },
+      "new": {
+        "bytes": 594,
+        "sha256": "b4d711128c71fc21e3c7dbb8a9bdf829ef4644ed816110b1b0141d9e8289eb2d"
+      },
+      "lineChanges": [
+        {
+          "kind": "replace",
+          "old": {
+            "line": 14,
+            "lines": [
+              "Couwola"
+            ]
+          },
+          "new": {
+            "line": 14,
+            "lines": [
+              "Raicio"
+            ]
+          }
+        },
+        {
+          "kind": "replace",
+          "old": {
+            "line": 55,
+            "lines": [
+              "Uusi-Turcu"
+            ]
+          },
+          "new": {
+            "line": 55,
+            "lines": [
+              "Pwyll"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Map/EnemySubmarines/Dugong_NPC.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 51414,
+        "sha256": "799fa88fe606235d2f5d14e7e1183e58d23bdfd41f78f9d9b8c279e6464550a9"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Map/EnemySubmarines/DugongPirate.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 47620,
+        "sha256": "1ed2fdac2121662ddf97695a03f2f70010df9278545ae5c518d9039d5874d7dc"
+      },
+      "new": {
+        "bytes": 57058,
+        "sha256": "d8692788b3dddad4458f433b6f664860082eb5b03c622b4e79d827524f7c08f7"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Map/EnemySubmarines/Humpback_NPC.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 47382,
+        "sha256": "5fb7379722ed7150d3b1977257d4327a5be8e1b97b30a252d41a09c6f6eea993"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Map/EnemySubmarines/HumpbackPirate.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 51581,
+        "sha256": "56b425410e60629bdd2fb88c8c55445df6c98e9714bd90cbb6c0a417439156aa"
+      },
+      "new": {
+        "bytes": 61385,
+        "sha256": "a0773502e3433709a39978648fe9c16052d6652f5ba6cf1d3dea1ce4a4f99702"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Map/EnemySubmarines/Orca_NPC.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 61091,
+        "sha256": "b9306e055c984c738713f007d6b4a89c6295d4c72e66e032bbed5a505c7ab54d"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Map/EnemySubmarines/Typhon2Pirate.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 78887,
+        "sha256": "7605bcdd6b0fa9f1772e52860dd6439a896c985a3b9fb0eae0adeb5fea698b43"
+      },
+      "new": {
+        "bytes": 91461,
+        "sha256": "6cbceb5824c1d981b0b7d280a552d2a501a473e41792263b9813783c2c7f91d8"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Map/factions.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 4867,
+        "sha256": "13827c614ec0d54d0c6f0e6dcc83b1cde0a0aaf51c2c35a27d5257ba0799c5ad"
+      },
+      "new": {
+        "bytes": 6739,
+        "sha256": "291520e77642f1cf54fc20cc3594aec86e50f0ac4efe370a026e8e3970825dcd"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/locationNames.txt",
+      "state": "modified",
+      "type": "txt",
+      "old": {
+        "bytes": 1144,
+        "sha256": "4a50aaa420c891fe038a2c5a584a55ebec4821bec4256a7a72af6063a3630126"
+      },
+      "new": {
+        "bytes": 1250,
+        "sha256": "c9ca404501ef1a2ba8c42039e23cb82c07be2ebbd3a0a5c150a56d46b428ae61"
+      },
+      "lineChanges": [
+        {
+          "kind": "replace",
+          "old": {
+            "line": 66,
+            "lines": [
+              "New Iapetus"
+            ]
+          },
+          "new": {
+            "line": 66,
+            "lines": [
+              "Clipper Valley"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Map/LocationPortraits/AlienRuins4.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1618308,
+        "sha256": "ebf9c7e051deabf8c42c2fa198782599423562d321f6cbc008585cf8e879481b"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/Colony3.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1414997,
+        "sha256": "ac064602b0b6f635f839e497a61e19e9c378e52b2592dfa39e43c511459583bd"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/Colony4.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1528861,
+        "sha256": "03851d592e2a6dfd506657c0ea8b3001dc22807402339b27ebc619c8c4b74f2e"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/HabitationOutpost3.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1483900,
+        "sha256": "6c0ea5672f46cb2b65d639ae89d35b217e623912ec0ea9edf710d5c289afbda9"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/HabitationOutpost4.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1447471,
+        "sha256": "5f3a00c8b4de849956d10af944fc4995744cb58ebbf6bfbd6d6d58a529fc59ca"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/MainMenu1.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 2809282,
+        "sha256": "4316b61a87396b386f6ce9dd689c741ea8d494b92667640deaf6c6735f6b73c7"
+      },
+      "new": {
+        "bytes": 2903468,
+        "sha256": "4e6d82d06510f9e43e4732ccc9511c4c55a76957d484cb8176275be7617ae16c"
+      }
+    },
+    {
+      "path": "Map/LocationPortraits/NaturalFormations4.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1583879,
+        "sha256": "0377a753efb24005be162902ad78894fe999d42d6b13da117c6b54538531e225"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampMilitary3.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1479185,
+        "sha256": "0a7de1f32f28ef5e2db995a2493d1e7a84baf93338e54795c55e44b4c7fdfe2c"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampMilitary4.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1623520,
+        "sha256": "2bf0e3311aebb737118dda5828b4917605ca832414d080b187da0df08ee91439"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampMining2.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1368227,
+        "sha256": "7c74e80f805a7adb7f0e25f3a4a440b7ce19ab7d9cec481541c8cf30541289df"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampMining3.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1414378,
+        "sha256": "c25168e652e9a89d4308c55b9db537aba732606f83930403a08f8d75a4a1b902"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampMining4.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1405479,
+        "sha256": "fcc8e98f19d0f1b57b36482b7e5fbae861ebbd94fef874975361a17621daf292"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampResearchFacility2.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1414150,
+        "sha256": "0cee6916167b9abac2ab662b52efae7a9bbe751b8309cfbb853fda3f35f52f6a"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampResearchFacility3.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1257639,
+        "sha256": "af3bfd5f3d9174f950af8816f3eed67b6e08dd0334e20694e5881fb23d4d9e16"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/LocationPortraits/WorkCampResearchFacility4.png",
+      "state": "removed",
+      "type": "png",
+      "old": {
+        "bytes": 1601615,
+        "sha256": "25b227418734e0803199cee0c649b027cd40896cc5a121c8d285969afc9ae6b5"
+      },
+      "new": null
+    },
+    {
+      "path": "Map/locationTypes.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 24149,
+        "sha256": "bbd296d7a4ef3b8d0eff9331d043c1f8452e229c088f6eb6d4e6aa0eae1c1911"
+      },
+      "new": {
+        "bytes": 30681,
+        "sha256": "57f2c1c14cc289469f5d3267d7e66d3ad420f71d04d71cc752d781215a38d5d8"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/MapAtlas.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 444758,
+        "sha256": "2432066ca248b4c2a0cd306cca6060a6b605dfc8476bee9228ed66a583131671"
+      },
+      "new": {
+        "bytes": 494253,
+        "sha256": "327abb184d83e788d3a3ca9da6be441538b6062091ce8230a07185cc169f0589"
+      }
+    },
+    {
+      "path": "Map/MapGenerationParameters.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 5614,
+        "sha256": "a90791f66f6dfe5d8cfe0a8851b8b2571c966d3c7aebc20bcf1986d5fdcba09d"
+      },
+      "new": {
+        "bytes": 5680,
+        "sha256": "2580110a62f3dcb4724b175ac4188600c1b7a279600ce4f8fb96af1431ab1702"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/OutpostExterior01.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 393055,
+        "sha256": "ae2af09792af7a838f22fc498c34c54a8ff2c035ad7bdd1288dca9282ed239cd"
+      }
+    },
+    {
+      "path": "Map/Outposts/Admin_A1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17795,
+        "sha256": "04b3ead759db86548b60494635b82dcb174d9f431fc8e5637a52e953e4bedfc9"
+      },
+      "new": {
+        "bytes": 19973,
+        "sha256": "b698093e4720721d185bd692c222e9dea1cfb1f1034ea8dcd27dd80b9df5865c"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_A2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16466,
+        "sha256": "ce68189c950f82164e6dfa5b770d35ccabc85a081bcbcbf80aab0d9f57680437"
+      },
+      "new": {
+        "bytes": 19039,
+        "sha256": "1733f406e611df7ca5950030d173d4928a3e73cd76f71c08cd69b477eb1f43e8"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_A3.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10480,
+        "sha256": "9428913cb07c64be334f1781caad2bac4f58b2b971941ff4c7e0d7724366cf35"
+      },
+      "new": {
+        "bytes": 11404,
+        "sha256": "3feaebcb896fbb702b41e8f4c7554e00a51864678a9bda89ca7260b901271167"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_G1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 7336,
+        "sha256": "41c6d1402dfcda83c1adee9601c00d4883c87ffb88783158402dd2c470f97f05"
+      },
+      "new": {
+        "bytes": 10794,
+        "sha256": "e9fed30a143c7de2370ac58a25df805aca5ef9b6ddf6087258d02c591d2d1974"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_G2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 6188,
+        "sha256": "9e3a455d85d86a80c83153052e7398546c40c3c834677ed7dceae672fdb687b9"
+      },
+      "new": {
+        "bytes": 12729,
+        "sha256": "b144f860114d2e6dbe1ae4246a4538cc1f7b02b2657879779bd3936e33132e2e"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_G3.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10373,
+        "sha256": "6044b0b2f440822da0679bbac6cedddccfd12ecbff98c2d4b3c6aba8c6c73a46"
+      },
+      "new": {
+        "bytes": 14456,
+        "sha256": "3d310b3b368f52f48a6320fcf4b50fca61d36af05fbfc9cd7c40bd49b1cc3a4a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_G4.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9691,
+        "sha256": "20b3fb4d70c934f4db008b520ed48a5e2a7fbe83645ac8933ee487b10828125f"
+      },
+      "new": {
+        "bytes": 13666,
+        "sha256": "cdcce9cc7044794137340d64b5756d6d2dc405a626f1263ee958174b76aea4ca"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_G5.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9967,
+        "sha256": "9f45b369784c961226ed97e95ca10070fe9931b88aea4aeca804cdc55f77ae62"
+      },
+      "new": {
+        "bytes": 15060,
+        "sha256": "c6abb2a74883ebc99aae6f7efb42ab9ca08d30263be3df6f19560bdf8aa0770a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Admin_G6.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10305,
+        "sha256": "ccb497e2be4740e815e6f807f8da8d4301dfeda819ffb5a51d37816beb56616f"
+      },
+      "new": {
+        "bytes": 14932,
+        "sha256": "804d16936a6042181b8556885afd6b3a11991b3a9fb9d276b7c65bb56b771635"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/AdminModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 18950,
+        "sha256": "4d5ff6a0bbcbff969e9475daecad442f9955d98a5a4cd20dc26d08d7060db71e"
+      },
+      "new": {
+        "bytes": 22092,
+        "sha256": "e9d374881cc1e54a491c3a3bce8dc5505fe40dacd5352e8ab4b2b243a1eb4c90"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/AdminModule_01L.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 8748,
+        "sha256": "54014f78b57d419fbd06cfd59f9e1af2e5c82c5484a15687603a7117ad8e0829"
+      },
+      "new": {
+        "bytes": 12175,
+        "sha256": "b3139920d95433239271d595d0372131fd138bcb700f289798b09be73d311be8"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/AdminModule_01R.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9129,
+        "sha256": "9632493d4eef31fc7c376b273a29a9557a9a02c0ee57832c8edfb7319a676074"
+      },
+      "new": {
+        "bytes": 12315,
+        "sha256": "ccaa459ce17bb49e49005e6aca68bdafa6e7a18ae185b8fb836df8533330aee1"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/AdminModule_02_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 15269,
+        "sha256": "320a7c3a633fd3f2557c11fb403c223751bb91721e4a15d5547e836419ca7a26"
+      },
+      "new": {
+        "bytes": 17315,
+        "sha256": "2e04f4f0c589913a481423e934fc450e8ae6ac90580730368943620bc1b8b008"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/AdminModule_02L.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 8967,
+        "sha256": "113cac706d10560ba98f6ac977b211816c19447688c9b9bd5f6ee450e6a3bb7b"
+      },
+      "new": {
+        "bytes": 12413,
+        "sha256": "667ae055d72eea88c55701013459f2d6950aa00e2b7a3fb8df22ee0a8ee49f3f"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/AdminModule_02R.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 7420,
+        "sha256": "67d3efaf234d5ac146684bcd6c895a2afa9cfea2e241f833e267f24af4fbca8b"
+      },
+      "new": {
+        "bytes": 13201,
+        "sha256": "7a9409dd973959cb82f2673647f243846075f908804520a83cc104628a6bf1cb"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ArmoryModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10408,
+        "sha256": "d866d87ae8f6ae9b83ebad57f5d9b4f2e37baf872cca659325888c2e382717c8"
+      },
+      "new": {
+        "bytes": 14920,
+        "sha256": "c8cb091de14824ec014d541e99d45058e7244cce5297a23daca3d2631cebf8b2"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Art/Event_pic4.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 2001964,
+        "sha256": "aced20bde167ba4b740555670bd8d11d1f41e54a838e077964f3c3bd39b6e80b"
+      },
+      "new": {
+        "bytes": 2149832,
+        "sha256": "a70da250aed5561a7f3535150392d108f578a1d86ade78249ff8ea2aee34d8c4"
+      }
+    },
+    {
+      "path": "Map/Outposts/Art/IapetusStatue.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 897847,
+        "sha256": "a9d80b6cdc18f13b68b53e458f62ec5427824d102ca5fe5238331253ff1bc2de"
+      }
+    },
+    {
+      "path": "Map/Outposts/Art/Storage.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 1094297,
+        "sha256": "6bf7c9afdfbb18228ce5324a2c7815c96104353f26ce5e9ac5437a639903647e"
+      },
+      "new": {
+        "bytes": 2677921,
+        "sha256": "d2fa8061daf815b6d3fd6d36004d79584655d11dfdbca10f851334bd207f16c8"
+      }
+    },
+    {
+      "path": "Map/Outposts/Checkpoint_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 9809,
+        "sha256": "805f36ef21b2a4c3e5d783312acfc736d78a5743ae3eb6b8520412b2692ec6a7"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CivBunksModule_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 11870,
+        "sha256": "1f35ff0ceac6e3a7c8acba00caf87df819c777de382a9645ec939a6d9345b7a5"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CivBunksModule_02.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 11045,
+        "sha256": "8cb47460e3a86559a8846e45a95979f305e865e16de3a743d2b08539db9a2aa5"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ClownDistrict_Colony_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 15557,
+        "sha256": "f26720b8cc70f2003d10005f1c6d8ce4d192255e967276cf66345f25560af55c"
+      },
+      "new": {
+        "bytes": 17849,
+        "sha256": "8f805e8af0ee295316ef53a3e813c40ed1bbe63e65e47aeb95f5990860d92eb5"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ClownDistrict_Module_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17023,
+        "sha256": "b58c2c26c2561824363f959f0763a8f341cb37a04a9e504c6ad60b2a53fb9ea2"
+      },
+      "new": {
+        "bytes": 13613,
+        "sha256": "b5974b2da229137c3546b1f1a61f685ec22ed40ac3f76240926d0131fa25e217"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Crew_A1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16045,
+        "sha256": "e59e31b82a679b55dbaed45d74e5d99a93fe6f56b574770a1eed776548c8b589"
+      },
+      "new": {
+        "bytes": 18616,
+        "sha256": "e0148dd250b37745132cffd7ec9ec029138e0aeecd7ab690cb80331eb03d3940"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Crew_A2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 11335,
+        "sha256": "f58e5c1ff73a801969284ff1fe467d1f52f44013260b80be33482231b60220d1"
+      },
+      "new": {
+        "bytes": 13412,
+        "sha256": "4bb0058e03c67a41007ae03455e355a28c5e72f8f355bce442a92e9e87425e5e"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Crew_A3.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 11553,
+        "sha256": "8c54312746d3fff18850569cfaadb97da187a570a5635831e43a9dd1d3bab568"
+      },
+      "new": {
+        "bytes": 13780,
+        "sha256": "47bb04d2bb731e8cc1603bf2b6edd529e5ee3ba0400f3e07c36749777b861e80"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CrewModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10494,
+        "sha256": "41ca93a63eff8cd1c15485349e59a774c197377add0bf00c8d86e7ece506ec23"
+      },
+      "new": {
+        "bytes": 14614,
+        "sha256": "46420fd0a5aac3d70d75f0e40d0f901f27aac3daa10f41906b639f13ae1f7e4b"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CrewModule_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13956,
+        "sha256": "13e00fcab3209054b50c8d8e41af02e27dece00a5d21b69a065ec1fcdefd2fb1"
+      },
+      "new": {
+        "bytes": 16707,
+        "sha256": "032289bb4631848194fed50fee71ab37d9eb4d16f0f4e0a4f1f908fcc961a8b7"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CrewModule_03.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16459,
+        "sha256": "7265c477ff5d2c6e15283d5582a64b5658c409dd01d311ed81a75057ca7cf392"
+      },
+      "new": {
+        "bytes": 18260,
+        "sha256": "dbfe81fd3d051165dc606dfaf05f1829bd93b7c0ac0620b1b6deadafdd2f67be"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CrewModule_G1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 11037,
+        "sha256": "e5c25aaca3cecb6fe8a9fca12c423f95d5ad8ea1930393c80fb09e3b3caa3c59"
+      },
+      "new": {
+        "bytes": 17253,
+        "sha256": "ffd29dc25010974f465cfc3204016011e93d35e207726669d817cd7dcc215abe"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CrewModule_G2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13682,
+        "sha256": "ffe5dd158842a677fe166aed9f08e500d7ea58db660dcf7b5240c820b73d5169"
+      },
+      "new": {
+        "bytes": 17587,
+        "sha256": "f5817efdb19426ef88df94306d7fa8f8f2d4c193273462729c7f9509ccb3944a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CrewModule_G3.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13108,
+        "sha256": "c4e491b82ad833a7a555950be7a5bc2182818eb12e634da0ed33a4cc3048e351"
+      },
+      "new": {
+        "bytes": 15422,
+        "sha256": "16feb34e6232b6591bf40f509ebc8a3523ebb4df6360171e488a433783cfa95e"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/CrewModule_G4.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13050,
+        "sha256": "f618b35d6a34f53be26ad0c3a3f2a1d9586f5f1e0764bd4e5c186a7f00a06fe7"
+      },
+      "new": {
+        "bytes": 18002,
+        "sha256": "204491048538aeb200aac8096746c5a2a0dfa65574e36dfb0fd8855c8a96dcb4"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Docking_A1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 21074,
+        "sha256": "6c2ff092a73c68b3010f5fbae2e9e29b8c7ce4aa2b0479631f223d2af6d259b0"
+      },
+      "new": {
+        "bytes": 24237,
+        "sha256": "55f1accbc314ee00be214ea4941847a92f1984fd931a4c4088fe608ad565d02f"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Docking_A2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16968,
+        "sha256": "f9e2075f3799b7292444eb5322773394e130cb92ef77871cee2060ae8740e47d"
+      },
+      "new": {
+        "bytes": 18920,
+        "sha256": "bd4250e9deda80830a3810ef359642bfba2e3f4b0705ad9d36b1598f01ece97a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Docking_C1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 28977,
+        "sha256": "80674940712620be873cfdda4855ee662402eea5781c70d7513d7fdc012cdabd"
+      },
+      "new": {
+        "bytes": 48957,
+        "sha256": "af5656a45a453ae5546335527aefdcdca7accbd3c4db4fa196689059a4cf187d"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Docking_G1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 14057,
+        "sha256": "e29857a70236848e4564ca2b97cbe7e39fa1425e81b498f35a5556c9063f1578"
+      },
+      "new": {
+        "bytes": 23983,
+        "sha256": "d6f5b47537e1bc7f989674e1b6dbb2417884f395c6734423933b502b2587f6b6"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Docking_G2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 14369,
+        "sha256": "e082b88bfe1823cde8e38a7da079e888ee02ad31358695c4b8b320e10b6c1e7e"
+      },
+      "new": {
+        "bytes": 23759,
+        "sha256": "c2d050937eac7e8427760d532f85825b551f6968114882e73bb0640b110af2b5"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17548,
+        "sha256": "8ddeca8c35ea834d7f47b62f295366ea4f7473983b7c3acfbe0ba7b2d8eb8e5f"
+      },
+      "new": {
+        "bytes": 24929,
+        "sha256": "ea0c3aef8bb57a3d665d2c258a0706956787620a42a74b1df8130fa92f446809"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 28836,
+        "sha256": "86fb612230d469dd82be4d0aba8911eda014fe828185e68f54577ea1bba7655d"
+      },
+      "new": {
+        "bytes": 44764,
+        "sha256": "aad6dc9cf6c1af8330b37e354fb73f4d99ef74249208468036fdc6163f3720f5"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 21186,
+        "sha256": "2e6814da0af630bccc86578ab16758c0b9edcf8bc3cae06adc7d574fe353a287"
+      },
+      "new": {
+        "bytes": 27337,
+        "sha256": "3fba07ec200674affbc73f28545b8df3ffda2faa68bcf0abf9f26eac292d79be"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_02_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 27780,
+        "sha256": "6ec645849fe8e8f11cec1f5f0cfb0b218e0340ff3795ad27057e07b4b3eb0125"
+      },
+      "new": {
+        "bytes": 44915,
+        "sha256": "6d416625f106be492fee2fa2897447a5a6cd388ee3f816f65c5ba1f0bb6a4298"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_03.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 15905,
+        "sha256": "9b87a8929a997cdc31d03e28e0dd01fe2d22ec4aa7b6d68e567e0a60b9d27038"
+      },
+      "new": {
+        "bytes": 23647,
+        "sha256": "8acbb913a22b19d6ab4af995091eb8575a82f287d76227c8f2b5d662307046d9"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/DockingPort_extension.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 4075,
+        "sha256": "4956e2e2d13d4b178c9560f71b18062e50f9c500048a24b528c623a151218703"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/DockingPort_extension_large.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 4338,
+        "sha256": "8b3855f6fb9a6e8c217e76c50e6e7c348da942bc6e44332cbc777552a2e3da2f"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_A1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 20337,
+        "sha256": "1abdca503b9d15d31bd838a0527525aedf17c8ed6ce309b80eb73251c6c334c2"
+      },
+      "new": {
+        "bytes": 22891,
+        "sha256": "529455ae586a01ece1ad5ae9cd60f3c79466f2c40bdc47749d5d8d873d6dd0ec"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_A2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 20279,
+        "sha256": "f15d75b8dad6feb4ef2f2ce2f46ef32b6548769949ce360cee90af4de20522c3"
+      },
+      "new": {
+        "bytes": 23965,
+        "sha256": "f7c4684c7727b296f3fac5df87a895e726e42b22eafa35adbfea18620b990378"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_A3.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17045,
+        "sha256": "baeaa0c6aca784df30e30c2cd4fffae5aa5ad8b2c3088ae37d7cbdd72a9c864f"
+      },
+      "new": {
+        "bytes": 19910,
+        "sha256": "66c60feb7d3550cb177bbf79079a76a5d2e4daf9d29c9ffefd3b9a67199fffb9"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_A4.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 21633,
+        "sha256": "842f955fdc829c9e21186cb42b7835d61b6e0858e9ae562947255578c3e7a543"
+      },
+      "new": {
+        "bytes": 23597,
+        "sha256": "715580f47942c7776ef0348a9805e541dcd55fa95d39160a14b4ce448dbfe099"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_G1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 15732,
+        "sha256": "82617f36fdc1446406c8eb47f722115d2348ff7766e854c6cabde9b8c97e34da"
+      },
+      "new": {
+        "bytes": 16040,
+        "sha256": "9b221b2d6846d051d3110f930911188a066107f624502a3222a1021ef262e295"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_G2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 11812,
+        "sha256": "689694bf28be21818fd3c6485ed8f4cfdbeb9e5198eeb7f4db7de3d369ed2c7c"
+      },
+      "new": {
+        "bytes": 18071,
+        "sha256": "dd5c2a5ac4a45bfeb8afb1778ee3ce2ba3d5858791b6addb65604c2dbaa7e587"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_G3.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17689,
+        "sha256": "9ec9ad123f3ac8f6cfda3f98ad378509934ce5dd2855e90ab1f2df3e71a32336"
+      },
+      "new": {
+        "bytes": 17144,
+        "sha256": "ac4b3c7e4bc1468b4f18ca2a9061444def74751f54aee245028c5ecf8d3ac47e"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Engineering_G4.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13478,
+        "sha256": "a1e0c1967681ad11ffdc7a60e5a5f42959957a8566c89fe0741297262e52983b"
+      },
+      "new": {
+        "bytes": 15171,
+        "sha256": "00cbaa98da8e82f81b40f0b67786b5f3d95d732a2eb28f91d3525d2f37e70693"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/EngineeringModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16663,
+        "sha256": "183c5360ae17751f62008698da055071de0fbb31dcc584ee7abfff074f57e981"
+      },
+      "new": {
+        "bytes": 17493,
+        "sha256": "ccd6720bee2f87d8871fd5315841df01e9cc20804db56ffeb66a5f43ddb6ec76"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/EngineeringModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 19817,
+        "sha256": "d5a2d9e1e311f4f783571af9e8ae48ca022d4d7d6998872625d2326ae3941b6d"
+      },
+      "new": {
+        "bytes": 25307,
+        "sha256": "6c6c60c9dfa4119f3fd8233318f02eacd61a92c2cba6a7fba79045d3dcfd0377"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/EngineeringModule_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13151,
+        "sha256": "eeef62658b7acd3712cb06135377a8713e1576dbf78bf94811c65063d0ea566c"
+      },
+      "new": {
+        "bytes": 13304,
+        "sha256": "d67ba425c77c8106899748a8c655aa2c478c6f4fd3022cc64e82b4c2000de14f"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/EngineeringModule_02_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 21896,
+        "sha256": "352c55aeafbf686457cf7549ba11cb6ebcc25591d293a6bbc63b36d99a3199af"
+      },
+      "new": {
+        "bytes": 32095,
+        "sha256": "67d7471df2991f499751007768e80737b7f76bd59a5fae9abed73005d8cec5c7"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/FallbackOutpost.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 52959,
+        "sha256": "cb6c9a15a09af2b05032d913aaa17f8bcdca30c61ea2ffe7901e04400a5799f9"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/FarmingModule_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 21021,
+        "sha256": "5f3a32b0da7d6d5c22a78998a4ae4f420a9467e70d786d86adba0a48ee4ba944"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/FarmingModule_01_Colony.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 34509,
+        "sha256": "5dc3e5d8445d643cc956211394f5d742d8797f3e30b5c48b2d9b783086fe4f67"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/FarmingModule_02.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 16985,
+        "sha256": "e1246108e8f4f6b0d2d517fa529c5766daf7f7600844c8bb53c93af406350771"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/FarmingModule_02_Colony.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 28498,
+        "sha256": "28820b1d42211ff5778e46c42f1d44f24d486e32aa4304e171da9f03dc621c30"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/FarmingModule_03.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 17208,
+        "sha256": "e3c867ab6fff88b722c8fcb9414e6fb2814a38c862e7ca5b8a70aa0ec5c3180a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/FarmingModule_04.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 18467,
+        "sha256": "6ea6a7a3bdadc0970aefe2cd787add1e3b7a50c176842597aa79daceae8f9ddf"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Husk_G1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10910,
+        "sha256": "7189d4bd029d2594f020b6e64349aec83d48ae5cc2e907833108ee5e56936d06"
+      },
+      "new": {
+        "bytes": 11783,
+        "sha256": "f2e46e61e3a8ef699af33ff51694d0fdc404b5bac7b12bbbaa0660527a7c7a59"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Husk_G2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 8438,
+        "sha256": "f104f0cd962031a58af930d766889ad1e53d59a6433361747393fe3a4aa4a3ff"
+      },
+      "new": {
+        "bytes": 11214,
+        "sha256": "87ad69a66515efbff6d7ad9dd0d2f1ba04bf7c7a93bd17910ee2655569abac21"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/HuskDistrict_Colony_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17256,
+        "sha256": "c71cbd05386699332be8cac851461ac787932d3464f52349dd018aa03d98c9ad"
+      },
+      "new": {
+        "bytes": 19000,
+        "sha256": "bbdd6cd96dfc17a400b277fd4a8100b313d640af33d45ffed88e0687a9db5fe4"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/HuskDistrict_Module_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10980,
+        "sha256": "dc48379216b63c737b0be31131a118cd07b192af04ea7bc543903fec88e66111"
+      },
+      "new": {
+        "bytes": 11277,
+        "sha256": "2389d2b298bae045b9ea3f48bfcb191998305ceac4c0dd2726a5c202475bfdb6"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/HuskDistrict_Module_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13587,
+        "sha256": "f137cc30d1b4399390b54abedc528f526f062b563233decac2abb5a6b14e5462"
+      },
+      "new": {
+        "bytes": 12188,
+        "sha256": "bb2cb05acc6b2c7a39e86dfa34dab17439cfebe6b81a77df15f217148c3e14bd"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MedicalModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9572,
+        "sha256": "860fc9109667b08f10ca7ba628c76d99123b7afbf80af35357bd8def20d1896d"
+      },
+      "new": {
+        "bytes": 11671,
+        "sha256": "e7564e0370a90042baf27fa7dbea5393fdbf278aaacb0ea1c7c36247a8dd040c"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MedicalModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17657,
+        "sha256": "7df4784c622d6f74c4e0f9f7c261c3479873e5279609ed36dab5361e9ec94955"
+      },
+      "new": {
+        "bytes": 20746,
+        "sha256": "f925c99c131065212c736c01ed2ceb072f8506c575e39bcf2e0c092ebdafacd2"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MedicalModule_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 11322,
+        "sha256": "f1363d014ff8af9cd95958b4e8bd17b6d34759bc696d523f0543bf4daff642d3"
+      },
+      "new": {
+        "bytes": 13142,
+        "sha256": "152e5cdfefa92be3afeea66b7327bb6119549a84f1a250823eef053163093221"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MedicalModule_02_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 18802,
+        "sha256": "dc245581b6c8eed5b7ad05e7d10034a817a2bfa1fbfdb3b5ca63cbc7cec9cdd0"
+      },
+      "new": {
+        "bytes": 21930,
+        "sha256": "0602982b8fc8f469fb254a699756e8aa08bf07bcc801ac4cf43a2f515b6037ec"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MedicalModule_G1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 12600,
+        "sha256": "dd6ffddde322722d5489fb09e38da12d8edf0dcf5e3d99ab19ae0271cd93c25c"
+      },
+      "new": {
+        "bytes": 14766,
+        "sha256": "14fadb182cda372f8f987d84a9d1315cfd6c1d90e436f23111ee964582142ab3"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MedicalModule_G2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9813,
+        "sha256": "4b218d16601223090307e303fe631bdec1b19509d109b766ff0caa451d62aeba"
+      },
+      "new": {
+        "bytes": 12286,
+        "sha256": "573695762d701a7bfdf6d95a258acf614bdc1d2f0c8175a1c7661712fa7c4e41"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MilCrewModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16438,
+        "sha256": "0ab07022cc52133b3ad0db02fc3fa154c7aaa81d5ae316091d8103c4016e31d2"
+      },
+      "new": {
+        "bytes": 18774,
+        "sha256": "66f358908978c0578a60e12b0304ac125226c0a2552771f7acd1cc6a500f85e1"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MineModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9785,
+        "sha256": "b4540d2dd8471392719b81ee7b4a2284c728e6eee061a326d4e64d0a0a9e504c"
+      },
+      "new": {
+        "bytes": 11812,
+        "sha256": "f066051af57682140d03e0a69e0ea950ebd5e8997994c2830d5d089fa0907155"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MineModule_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 8007,
+        "sha256": "8c7917e1bef029684737fe8b7c15e525cf3e1f361eca4bb08cee8d0dbe19da27"
+      },
+      "new": {
+        "bytes": 9059,
+        "sha256": "315d21b58d52b0d09ca7b7da523e4c9892ef1d68046e6bec47e1fc1a9e1f857d"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MineModule_03.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 8053,
+        "sha256": "0be6069a4f931bc0d95297be5c5e8c93c36d6592125fba02e9c82e8b1275d335"
+      },
+      "new": {
+        "bytes": 8954,
+        "sha256": "dd36a6f994f1cd90ff7e705364afb1893e36ea25aa7b8e1086afb8d458488326"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/MineModule_04.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9446,
+        "sha256": "4549b3ed33b25cf46862362285243c1435f15b65a7e6117bf31974b780ee893f"
+      },
+      "new": {
+        "bytes": 10342,
+        "sha256": "37378e123bf90eab12108a3854b1d9e538ad65455babc24878df344e29570732"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/NewIapetus.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 188020,
+        "sha256": "660d50b4deee7a49c8547665a73577c002644c422af626722581ca7127163a55"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/NewIapetus_Shuttle.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 192812,
+        "sha256": "7d49eab1b0bee1666bdd5a82a98039b6c024f60b43e2460062b4c11fb5a2d24a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/NightclubModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 18837,
+        "sha256": "4c5688f479db9c8185dc7817f7d2873db607d6719b782497264211b7ad3b91c9"
+      },
+      "new": {
+        "bytes": 23337,
+        "sha256": "8e2f98c5e448a48481e803627fe83793a5d2b797b5310c0765d62da60ed23e39"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/OutpostGenerationParameters.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 18720,
+        "sha256": "622f338510b4d94fdbe2e1880e32b840c0188fbd94defb65fb0cb8b16d80c732"
+      },
+      "new": {
+        "bytes": 29549,
+        "sha256": "2289996973a929e39e461e5c2110026de7d027cbd0aecd1f5dd1b63f9750f0f3"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Outposts/OutpostItems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 124387,
+        "sha256": "c67f88ce30f93e0f8a29eb0d72b28e42d8b6ca5fe2dde24de4c31903f12e5af0"
+      },
+      "new": {
+        "bytes": 129556,
+        "sha256": "d9e4ce44475be82486d72bb7eff0a1559b4784602c5578927fe6a9780096ca2e"
+      },
+      "dataFile": "items-and-equipment.json"
+    },
+    {
+      "path": "Map/Outposts/OutpostStructurePrefabs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 129650,
+        "sha256": "be6dd5577bbaaa0fbb5ce9ac85170bb8b64ef3dbd4a2a001505ab220f55b4ee9"
+      },
+      "new": {
+        "bytes": 136400,
+        "sha256": "c3a1b9c363159d14b8c5dd099fbde21daf4368846e289116d1fe0e212727c999"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Outposts/Research_R1.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 13623,
+        "sha256": "1669c3d941fbadb00748c76ac9107602d40677a717b85c283028c658ea12e1a7"
+      },
+      "new": {
+        "bytes": 15514,
+        "sha256": "8a7df0fa8a1d6ef6a110c630823d34189250439b41d62777f8b25927cfc83267"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Research_R2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 12079,
+        "sha256": "0089b49705aaa332d8082878a4abef5619058ed1ea955b449100d2ee3e9dc5fc"
+      },
+      "new": {
+        "bytes": 13028,
+        "sha256": "9e2d5b3b6feeb1e3906bbf21d7b6def4a5cebb88d1d68c7af4a4a467b96b746e"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ResearchModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16708,
+        "sha256": "13b629d99ba11ecefaa4f0abdc5700a732dfa2afda3322412108a702d3edfb98"
+      },
+      "new": {
+        "bytes": 22525,
+        "sha256": "a094e67a6d1043bd357b62870fa4fb565a485b10b01f546356ca18751890295a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ResearchModule_02_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 16120,
+        "sha256": "06353accd980f7e75f73cd22ab8bc94c72737855511fb1798b847753c7b949c1"
+      },
+      "new": {
+        "bytes": 20421,
+        "sha256": "e7a5cfea98adf2dc758bda69bc9752dae7ca4f2d27b9fa41914aa090898fe6c2"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ResidentialModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 26680,
+        "sha256": "a9c2752d5fcefbe0fb1672cd0fd9d4cda03d016d29c1b9dbc2e72f7684791047"
+      },
+      "new": {
+        "bytes": 29292,
+        "sha256": "871d1f704b52d9c2581658d693608f7480295c471d7b3a425f3eb1060e73ceb2"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Security_MIL2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 10935,
+        "sha256": "2718a9bb8434dd4303c912ef03dd3264da4327fb2387aa71a1ce1e744338a5e5"
+      },
+      "new": {
+        "bytes": 11521,
+        "sha256": "7616cbaeb8dc61107f1505b75b096c81fe7a5e8f0b078189087ef82961baff82"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/SecurityModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 9159,
+        "sha256": "af4ce322c6402ea5a5d3f0c7b832aa6581c451f655b995c8fc0cbeb505807d38"
+      },
+      "new": {
+        "bytes": 9915,
+        "sha256": "35efde1966ebb2f95454c2f293e4617048611441305ad39d868a84c9684ca129"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/SecurityModule_01_Colony.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 17925,
+        "sha256": "39e269558f2532a62ac71ff8d95aa11d2b840c9c866939d5cf76e8b9d5a766e3"
+      },
+      "new": {
+        "bytes": 18675,
+        "sha256": "bbc34ff1b4e9879e3c7bb31bb38088154967ad2a800fa4cc2e63359a9d54c597"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/SecurityModule_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 12242,
+        "sha256": "ad37d87ca377e7196227357b59c54c12f1af6027b49211fa640655f1cf642d61"
+      },
+      "new": {
+        "bytes": 12939,
+        "sha256": "e3dcb0a4b8a8cba9560b9ce76e6e86f8992d6ee979cde0eeb087c866d26a6460"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ShipyardModule_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 11535,
+        "sha256": "55f770f0c263df20197bf1b33d3c8539efe223e0d9b047cf35d47a54ca17e404"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/ShipyardModule_02.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 10395,
+        "sha256": "6964c6595858e06152c4b347db32a8711cb5b4b9875214a20b98316f116e8d24"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/StorageModule_01.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 4680,
+        "sha256": "8e6e5a6ffd3302ab8c5d5e1456b94435d4b34d71a7048e3b3090b8b5c79ac0c6"
+      },
+      "new": {
+        "bytes": 7878,
+        "sha256": "725c5c900346902a16c4d32abacae24833df7252566862868c50cf57bfbfd18e"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/StorageModule_02.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 4858,
+        "sha256": "934cfaa8d159d0af10df7c7ff699c30b304581a1c2d334f88483a750f446e4c7"
+      },
+      "new": {
+        "bytes": 7116,
+        "sha256": "fd5987955da0a4296ce626378b5c93af5706681db365eb139db0fe54cc44c60a"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/StorageModule_03.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 3414,
+        "sha256": "d69cf74bcec121457292c475a85fea4d4958735817d9f58c3f62f22a6bec6faa"
+      },
+      "new": {
+        "bytes": 6993,
+        "sha256": "2cfd3fdd602b6234c65651342bd5be83fc0fb454653c7d204ee52c32795a3e66"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/StorageModule_04.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 6997,
+        "sha256": "5eb8ab3376a251e007110510e370c8ec321788936c31e3a714cd0462dc4feb68"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/test_HallwayModuleHorizontal.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 1036,
+        "sha256": "f00459634dcd4d3f3db8fb24a0c67af147d1912605d5136d4fa1dfc9e130c80a"
+      },
+      "new": {
+        "bytes": 1749,
+        "sha256": "4da51304082410ba61fa2da3b91f9d669b09f383ad7d6eb2a7393b67df722d8c"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/test_HallwayModuleVertical.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 970,
+        "sha256": "770d54dbcb90e32e1f9da088ab858fa01333fd6da9fdd0ee2f24d05da4b65a67"
+      },
+      "new": {
+        "bytes": 1554,
+        "sha256": "a162ffd781e02004d1a5b83557561ee918205a12d21ad5f66f31bf342e7199ca"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/TurretModuleBottom_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 7552,
+        "sha256": "28449308ca9ad69bfffa00d331a50b38f22d2ea0f7916f0cdacdaceb5999072c"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/TurretModuleBottom_02.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 7753,
+        "sha256": "fe90db47658cb68d6d241676f0cf38bdba71df1964de917efd8f2c032f7c1caa"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/TurretModuleBottom_Large_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 10876,
+        "sha256": "9b65be53e859089c36bd6b00f05c7c3ca0f86df23f1eb88d0b7f64240ca7cce7"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/TurretModuleLeft_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 7767,
+        "sha256": "d920159ec997b97b19cde786b2f628f264d7c82468dd457d32d5fd58b0835500"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/TurretModuleLeft_02.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 7940,
+        "sha256": "b91aefc463bf10e9f89524e16d7b2b5e40d926967a7fdd08dc5088ed3b7263ea"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/TurretModuleRight_01.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 8225,
+        "sha256": "dad2f9542e3ae59319ad4773872e495d01d1e085bc83776ed51bd1cf90c2061e"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/TurretModuleRight_02.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 7756,
+        "sha256": "a0ac5d57cd7f077ddbb9d298693fa71bbbacd275868f33b7c8af8f95d9ffa954"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Outposts/Uusi-Turcu.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 107962,
+        "sha256": "bc793c6d1454d9a3cbd7a95d2d90f26d05ba90ecf97e375abc366ea6fec8e876"
+      },
+      "dataFile": "ships-outpost.json"
+    },
+    {
+      "path": "Map/Pirates/PirateItems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 37382,
+        "sha256": "31f36d1bdc6045bbd156aa3ef65f9d9622fd0b8bb1fade3eb5ad5c60d0205d3f"
+      },
+      "new": {
+        "bytes": 37439,
+        "sha256": "e390b9998e938a6767134957b2bd0fb4cf1508f8ad4a4e90442ecfe6d7b1a6cf"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/RuinConfig.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 9648,
+        "sha256": "ab423879ed570490aefa1a2b604404c8d87cb6cb257fbf87f9c216c3784cec3f"
+      },
+      "new": {
+        "bytes": 7753,
+        "sha256": "b5ab1d5136bd6184e4a9ee56629073b260ba57bf41264bc4e921bb9f08ee57b0"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/StructurePrefabs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 237947,
+        "sha256": "51830e181832fdb7ec3ce3a082feb2ec9a00587fea981c9c721996959336bc1c"
+      },
+      "new": {
+        "bytes": 237946,
+        "sha256": "4d087f2a610b6b0be61af5f88211428a486109359d9fd9f36d2f253855f244e4"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Thalamus/thalamusitems.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 28333,
+        "sha256": "84ea31c902ad27bd51a653f1a97bc0d1e2a06cfebfee550c1e68fece16123c90"
+      },
+      "new": {
+        "bytes": 28320,
+        "sha256": "8bc9ee19a7744b1f101e5c9965536740856a519cfe37342a1fc4bf49289325bf"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Map/Wrecks/R-29_Wrecked.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 63935,
+        "sha256": "f14ec4e3e9996f02d0513690bbd9ca64d258950282b2ce2bcb11c8ed1eba923f"
+      },
+      "new": {
+        "bytes": 69448,
+        "sha256": "b02fd5d5b8744dbf29a6b210add99c3e5801014c5410c0b13067459e87c843a2"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Missions.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 160701,
+        "sha256": "b48676a2495232f14dd6819fe8a818bf7cf668492a4e0a104cd340902673b4d4"
+      },
+      "new": {
+        "bytes": 196125,
+        "sha256": "2b93020d4e1c1d107030c72c191d877b6d33fa1f85f30cc1f4f8f3464b18bd8e"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "NPCConversations/English/NpcConversations_English.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 68297,
+        "sha256": "7feed9ea6f2f49511be90039b654f218a5d751255901083d4087d89ba39f6d89"
+      },
+      "new": {
+        "bytes": 69224,
+        "sha256": "558cee75ca04fbfd041168cc32d332f3f381fe21f2b64312faef2428fbddf303"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "NPCPrefabs/CombatMissionNpcs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 23610,
+        "sha256": "10ac294962d07b03af44484d71069bf50d7f201bfa627eca6a446e575c85cc3c"
+      },
+      "new": {
+        "bytes": 39009,
+        "sha256": "a008f6f80eebee5a67b7a38e1bd8e8d44049065398a49252bd173587ce9d7d36"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "NPCPrefabs/OutpostNpcs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 70462,
+        "sha256": "e789fa3b409a70c061e1b7398bfdd8f5d97fc6d31c056b88713c9b1c082740fa"
+      },
+      "new": {
+        "bytes": 79929,
+        "sha256": "e80ff045f80c7a2ca07c4d27a852509d021e7744564ebf3f57314814b0471577"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "NPCPrefabs/SpecialNpcs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 46125,
+        "sha256": "1a1de34c5515674539e3ec63ad7812ca3443baef36d96d60d1a5599f8a26fef1"
+      },
+      "new": {
+        "bytes": 52854,
+        "sha256": "67a323f446fdc71f6aec41c42532166f3fa31427887635f79866ea5593a1a5c5"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Orders.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 14582,
+        "sha256": "1eb3f335aa99931ad0e9ff6940de8927d8d2b4e37c1d4d4a8564f2d321e2dc0c"
+      },
+      "new": {
+        "bytes": 16381,
+        "sha256": "dbc737fd3146191d3c3287711a9b247a9c811b232dcd4454d96c979a741ac000"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Particles/DecalPrefabs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 5351,
+        "sha256": "08163e81ea62ae5d84135213b12b648e1c62841eb02c68b0629140386eb47c38"
+      },
+      "new": {
+        "bytes": 5814,
+        "sha256": "fc8da2ef84483cd9706686f67b1ccd9a15292009b3d6ec7b47a7591bb309160f"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Particles/ParticleAtlas.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 96149,
+        "sha256": "e1cda32bca0e445e6f399093ac1e7c6d7effdc62e0fdd9c73e4986cb908f8174"
+      },
+      "new": {
+        "bytes": 156608,
+        "sha256": "3a3e8e8299511faf972adad94522dc9a513bf328ca8bffe43668f4fe2170e90e"
+      }
+    },
+    {
+      "path": "Particles/ParticlePrefabs.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 171926,
+        "sha256": "c87b62f9aa6c02c5575cb74f7c7145a3109a459dbd8c6e9679c2b7f2d4bfe33c"
+      },
+      "new": {
+        "bytes": 181288,
+        "sha256": "5a374e060afb23b47acff63eeda5a1d2a72b59d16709bbd9de840eec6b63173a"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "randomevents_campaign.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 234880,
+        "sha256": "3ce2f8592090a73f997edf407705129c0e10255a1d262884f3b727e562bcb062"
+      },
+      "new": {
+        "bytes": 235764,
+        "sha256": "1998bb137af1b434898972682c3c80cba71f5b66021b7e5b80e966cfaf49e261"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "SkillSettings.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 3333,
+        "sha256": "423ef573a93446cc598ef394157bc6666eca16aad9a881eb0a2d59fad1450ced"
+      },
+      "new": {
+        "bytes": 3372,
+        "sha256": "ee296e0cd6b3105a1dac70c952b1f05b4833982d1fb72681cbf8364a031c8cbd"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Sounds/sounds.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 26276,
+        "sha256": "e355a25c800a31b359f3501a5178ccecd84fe34cabc7204ce8436bb7eccc2074"
+      },
+      "new": {
+        "bytes": 27584,
+        "sha256": "4416fa69034de3d0e1b8518daace235e24295a00bc2b892462938fcdd0450403"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "Submarines/Azimuth.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 236137,
+        "sha256": "930456b1d9cfaef2c3362a0afd0afdae06c3b0953934fcd54a402e5ce72ceb37"
+      },
+      "new": {
+        "bytes": 232077,
+        "sha256": "1e6ffe0a6c720249a3d5b88e34c22b2fa38cd658af1abcc2c2dfe00f64983f0a"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Barsuk.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 256562,
+        "sha256": "e133eaa903cd59ca7ea511adf03a23dde7d03f932b3ba1de81dba6c14cab6498"
+      },
+      "new": {
+        "bytes": 254003,
+        "sha256": "b26dbbf751edac55e3ac9a4f20c9b191ce5f05b95dc79c0fe35af105f31e9a5a"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Berilia.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 358357,
+        "sha256": "26429509411001c4ccce63cc544fddc8e79d825b1308b7b7269aa9691746ec69"
+      },
+      "new": {
+        "bytes": 345484,
+        "sha256": "f4e6d9b4375a36c29afcf0cf8d159689edf6ec5c9b41beecdf04b3636367b7fc"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Camel.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 341383,
+        "sha256": "edda2fa85006f15cfacfca2df9eabe4ba6d7806c3e3483045cd10d45eadb6af6"
+      },
+      "new": {
+        "bytes": 343712,
+        "sha256": "3416d60c6b5a039fab108e6d735ccc004d08c0c245402c2d2551c88708b71dae"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Dugong.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 228362,
+        "sha256": "c11dc80cba5afef9343a3d1a96c57f3eda90027c8d49facb272b06f45d1e22c0"
+      },
+      "new": {
+        "bytes": 223259,
+        "sha256": "229a78085645500a6f3621ddcd0e11cb078b581ef1ac2f06c6fc0e05f93e16b0"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Herja.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 252563,
+        "sha256": "c07da9fa560487cca0cfbe72854eeb7890a4a7b98140c960466009eaf1ee3289"
+      },
+      "new": {
+        "bytes": 274848,
+        "sha256": "c144ccf292e16ab3f5d09deb9e3c999f29175a40e2c3e1ef6f47270bf95401f6"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Humpback.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 222213,
+        "sha256": "10624562b773fbf973753e095d3d76ec643f32bdaeac1e6d41264accbf119e05"
+      },
+      "new": {
+        "bytes": 220013,
+        "sha256": "1bbda54a2a2c62fec56a43e92e38b662f31b1004c3a97afbf10174ca07239169"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Kastrull.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 290898,
+        "sha256": "26af6d0c01172edcffd2385f4eabd5149db971359b961b442d1bfe065741983e"
+      },
+      "new": {
+        "bytes": 281471,
+        "sha256": "8a7b3cb728258991283805577881fd5290fbfb2e449509dc53087dbc68875483"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Mule.sub",
+      "state": "added",
+      "type": "sub",
+      "old": null,
+      "new": {
+        "bytes": 266370,
+        "sha256": "d3ab6c06dcccf5a7d9e053b829e60def2980e3fc52e6c6e4063da6446bc5262a"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Orca.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 248322,
+        "sha256": "75ca5846fd3fea6c0290b018070eb7fe0cb2916352e303ea39fe9269bd7a6640"
+      },
+      "new": {
+        "bytes": 244127,
+        "sha256": "72990b0b3c1df8308baab1919632a91d6f90a392f6ce1e7226ec04005894f05e"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Orca2.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 261894,
+        "sha256": "8da7cefd31fe38205197c1bddace852649dcc7f920175d8e85d4cd9949a37a6b"
+      },
+      "new": {
+        "bytes": 255362,
+        "sha256": "373c97e0a7d387a4c3eb2d4549ca77f0faad3330ade909e68a35e1371a421aeb"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/R-29.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 241932,
+        "sha256": "afe757fdc215982ea7f513993f63ba12a94fc96cda65b24229209a1099b6d9ea"
+      },
+      "new": {
+        "bytes": 254543,
+        "sha256": "34dae8386d6cad7de8ac41851813788ae7713b06b8ba9ade63471c4af7872f1c"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Remora.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 304243,
+        "sha256": "8f4c3391b4d6bd7b0be731e11a7cdd0a9e3c43b866e38f771ac17916a89ad446"
+      },
+      "new": {
+        "bytes": 296937,
+        "sha256": "2a9b950742f0bdeb16dea852fdfae2351c2e3c1ae8f8da69de6a659fa9f062a4"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Typhon.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 291180,
+        "sha256": "f4eb5812014b9731820651acafe4523fce1833082a2c64b6c05ccc84dcc1cf53"
+      },
+      "new": {
+        "bytes": 314536,
+        "sha256": "807a3294be0624df30af241f83e290daa23350cf9f910bc2f7335ee8ce8b7fab"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Wallaby.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 308079,
+        "sha256": "d959f3b479ee36b3821335d7270ec9553f4c73496da6e7ee9d214cad8b56a176"
+      },
+      "new": {
+        "bytes": 303535,
+        "sha256": "e9a1787227dda208b8083843a346d62a6e03267adac2482ec95e8d52222f9ec5"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Submarines/Winterhalter.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 279260,
+        "sha256": "6e2cecd72348bb842e00fa566d005851130ba52452a2d3ab7b24bc91debbce41"
+      },
+      "new": {
+        "bytes": 271447,
+        "sha256": "79c400b91cbe3aa61c249ea5010d13e4d2a2ccf403c84d16ab3ec3236475489d"
+      },
+      "dataFile": "ships-player.json"
+    },
+    {
+      "path": "Talents/Captain/AfflictionsCaptain.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 11917,
+        "sha256": "d955af17cd9b1f8b18ad117e9fe8b0c62544d78985325883b3d698953aa4f9f7"
+      },
+      "new": {
+        "bytes": 11917,
+        "sha256": "c7f9e16061fd491c66e4f07b7aa3fe3ef898ee75455cb496090549ee3e12c43c"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Talents/Captain/TalentsCaptain.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 32611,
+        "sha256": "2e1d16f8727b0e861c57542856c3fed1713642ee06ed0b1602f09ead1ef6a1f9"
+      },
+      "new": {
+        "bytes": 33167,
+        "sha256": "961dc568d12621e79823f4b101709cbeff1cd271fe3600e378fd52dc8d865175"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Talents/Doctor/AfflictionsDoctor.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 7832,
+        "sha256": "cf1e35702f4232ec2d024e6a04b06d11aa743c29f2473a84a2b9b001b32ce70d"
+      },
+      "new": {
+        "bytes": 7834,
+        "sha256": "781f10035e5e30e55de0b2f6efb7dfb6c5dbf9cedb0c9a5b200b506568dc0751"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Talents/Mechanic/TalentsMechanic.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 29567,
+        "sha256": "6b740222a7ad479b49e62676fea55dc91bcdf21ec5bdd0edbccda489cf12cd80"
+      },
+      "new": {
+        "bytes": 29604,
+        "sha256": "08e44f706ac7b7070fbd8a37a20057de3aebf3f97c0c151c4bd71f21843f35a2"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Talents/Security/TalentsSecurity.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 27219,
+        "sha256": "61dc99995af9c197a6b36c7dd668705d001ac7105a1641b92a7492605a13aada"
+      },
+      "new": {
+        "bytes": 27254,
+        "sha256": "e9e8dbb4939a6cb4089a3f8bffc322fa7256dd9acb2efea9d2813312cf502658"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "Texts/BrazilianPortuguese/BrazilianPortugueseDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 111880,
+        "sha256": "6d7259ed993b29fb90a50508cce347f085cecf9755b9f2f107e1da38ffd57d30"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/BrazilianPortuguese/BrazilianPortugueseVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1130179,
+        "sha256": "8011d7ea1b9e684c42b536f0a95ebbc6b747cc23c12697659fd49db37cf3b2d2"
+      },
+      "new": {
+        "bytes": 1127204,
+        "sha256": "4b75e57c63c424e879d402b8b50b84cb560b0429486d7d31b210cff01d0180a7"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/BrazilianPortuguese/BrazilianPortugueseVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 144065,
+        "sha256": "19fe7f3afbaa54edd08dc0fff43b8841d061f7b37a5724121984cc540a2bd582"
+      },
+      "new": {
+        "bytes": 144947,
+        "sha256": "04bb5bec5b086c4fa1dde78f80c98dc456ceb06d1353996601f7532fd4e3e9a9"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/BrazilianPortuguese/BrazilianPortugueseVanillaFactions.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 124299,
+        "sha256": "57046b8201f7244af2f135be4209e17ed9d46459b51b2bcedcb8666f469956d5"
+      },
+      "new": {
+        "bytes": 124295,
+        "sha256": "ea8860dc5e5abf66d9611a7340404d290f7968b2519f7688d74229f1d1cee9bd"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/CastilianSpanish/CastilianSpanishDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 113963,
+        "sha256": "b4f2ad05f4555f2212cbaec07d907634997f494908feb50054b6b91a12bec4fe"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/CastilianSpanish/CastilianSpanishVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1132736,
+        "sha256": "bed72da961fe19d1786986b627e0ebb39798aefae5124a2e196eb6a1ad6f151a"
+      },
+      "new": {
+        "bytes": 1129684,
+        "sha256": "2dc564e1f81423684a3a7b606d44983224017d6ba17cf82f00d041b53838744e"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/CastilianSpanish/CastilianSpanishVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 143273,
+        "sha256": "0efab2f377b27f7dbcfdc0a948e8b0318dce55669e3c2cb55786614e1be5b87a"
+      },
+      "new": {
+        "bytes": 144008,
+        "sha256": "4151034d36b3976c7aa66e023a585403e0c6b70ee8adca091336ecaef80a9b3c"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Credits.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 41254,
+        "sha256": "779fd6297d571550e458a171a287323287d999ee26175309a76e906cd7a8cc5a"
+      },
+      "new": {
+        "bytes": 42801,
+        "sha256": "3715fd3df02335d3f4cae2eb461d07ff369d8faddc3e7e27b3badc173824e6ec"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/English/EnglishDLCCompanionUpdateFinal.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 106469,
+        "sha256": "efaee9267d7896972e515a5bf9f0d6795c01b6ef50907d919db8903a7e00c107"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/English/EnglishVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1078022,
+        "sha256": "0b4446db3185536816fdf0f356305652cc7481cdec71a7678b860a21fb358a59"
+      },
+      "new": {
+        "bytes": 1075252,
+        "sha256": "610c6d735929a3a21d95a4c130b58487749e8192020c6f1eacc39a06d398b08d"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/English/EnglishVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 138561,
+        "sha256": "8901cc296ab9509548f3af4ea5b57b666ffbe7f4f60a7f08aa3fc1d93c3ff4e6"
+      },
+      "new": {
+        "bytes": 139543,
+        "sha256": "b873aa68bb7d92af11c7364ecc43f334c63782775c54910879f95a9acc48c464"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/English/EnglishVanillaEndgame.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 28819,
+        "sha256": "2f4459b5bf648884e1699c4ea2e4bf4905efc9124f6ec9e18f4b31594c98f439"
+      },
+      "new": {
+        "bytes": 28818,
+        "sha256": "e20eaa0da9a9d791299936f7bf23516509585dc6199467528684463d89ffc088"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/English/EnglishVanillaNew.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1363,
+        "sha256": "1db396e5e12657bac5e5e74eed394e4c0960224cf1ae0697187e82a095ba9a3d"
+      },
+      "new": {
+        "bytes": 2073,
+        "sha256": "6abfcad30ff94f8522b00b3bb9a3588d810304489df78ea033ddb291362245e8"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/French/FrenchDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 115317,
+        "sha256": "50226fec3b2e483b54dbf8e7c5b9a15e1d7cf60244d381310a47299959719ed2"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/French/FrenchVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1171105,
+        "sha256": "72de8e8d6adeb29fb4ee1aaf7beee74f3ede77dbe25e2fdead69099585955dd8"
+      },
+      "new": {
+        "bytes": 1167867,
+        "sha256": "8d4df38ae068356f1cf07264b292c84c88ad16a03c092d2c5693f1dd0af2eace"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/French/FrenchVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 145885,
+        "sha256": "dc5396c63317559e677e4aae677b8f1bdda876b7350c6fedad6e7c88d4638ca6"
+      },
+      "new": {
+        "bytes": 146815,
+        "sha256": "f387bd42ff037e4f60a17638291e0d36c8932368acad1bf04ee431393d3a8a73"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/German/GermanDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 116111,
+        "sha256": "f54cb683fb307a6f14cd7743e902f2a49374da566ff6951f5b5cc56acb40b50f"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/German/GermanVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1160827,
+        "sha256": "9e6c7a61196568e89ed859667724b0f7d374a3733b411926a11d64bfd53fce23"
+      },
+      "new": {
+        "bytes": 1157590,
+        "sha256": "15b20fa42ff2977cec9cefe0a024d372b2f42c0028a4c57a43adff56d0ca6b6b"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/German/GermanVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 143101,
+        "sha256": "28ea04c00f1d6c6f4a31a196455ef68960a0395ece5f60651c57703e22729114"
+      },
+      "new": {
+        "bytes": 144003,
+        "sha256": "5cfdbe4c57bcd48eec23318223579d9d24cdfecf103dd9f57eb80a883a3f3102"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Japanese/JapaneseDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 123294,
+        "sha256": "b0b69566185005628cc4b760ac3c53fe4611c0c056ad4c187b84f1858eae8923"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Japanese/JapaneseVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1190873,
+        "sha256": "ed591771422485f3d561c9eb4c23f6fb3bcb1d23e4bd30fa7f7fb8446125c915"
+      },
+      "new": {
+        "bytes": 1187824,
+        "sha256": "c03147701af1afefeba46cc5e2b439d29f17bb5be767df5f3942609fa9c0b457"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Japanese/JapaneseVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 150735,
+        "sha256": "92b4b278c0a000f795531c1f1eb45925ceb0dabe8b0aac436c60e709a2971793"
+      },
+      "new": {
+        "bytes": 151558,
+        "sha256": "b27ae267498e97790bee12573757f6d8ea39d20ebe600b0cb3e2bb0e380f0e19"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Korean/KoreanDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 119003,
+        "sha256": "ff4b445d8c9a795b4405f8dd59ff23ebc87c9180d6178e5637788349d378e9cc"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Korean/KoreanVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1167193,
+        "sha256": "d2f5d7f03c2ae04646ca1413c00bfee9b5a2d647b49181dcc7de87d12f95dad6"
+      },
+      "new": {
+        "bytes": 1163981,
+        "sha256": "88a1bc570842fb0c847dc905e22c10d793819620f3369d4319e3f78293219abb"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Korean/KoreanVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 142614,
+        "sha256": "9c9c07c619bfc9f305a2d45bbcc80ee1eef0658fa00b49b4a478c23b08e22fe8"
+      },
+      "new": {
+        "bytes": 143336,
+        "sha256": "69303fb52906d6c8caabc2f349d4162e4842c20f9d5974d56dd9aec1755ad2e9"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/LatinamericanSpanish/LatinamericanSpanishDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 113645,
+        "sha256": "9a8775b69f4b02dd9615f534f69b3bb3e7e9f9cf27f971ea4f53dd0463903526"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/LatinamericanSpanish/LatinamericanSpanishVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1128145,
+        "sha256": "34003791b617db20d20478d48859eac8d29a2a819911c600063751b89a065fe3"
+      },
+      "new": {
+        "bytes": 1125178,
+        "sha256": "9b746183534c23eeae9b146a51440798d8785294d38809ceabe281f0b3459d5f"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/LatinamericanSpanish/LatinamericanSpanishVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 143060,
+        "sha256": "70c5d6cecbbd99d82fae14486445c1bb21721726869d7cd4539678cb6864e401"
+      },
+      "new": {
+        "bytes": 143873,
+        "sha256": "805443bb21f70e848a2e214a778082bfdd60626bba3de8db53e9a85b2513d6cb"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Polish/PolishDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 113145,
+        "sha256": "3bf234645d4eb222c320f90ad88491a823b0865fd55e9613b93d08ddcfd315e2"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Polish/PolishVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1126206,
+        "sha256": "25c10b5c271cf008d2f199bab89d87ac5f8320c114f782fcfbee2a826713bcaf"
+      },
+      "new": {
+        "bytes": 1123202,
+        "sha256": "62d2bdec1f59bd169a66ba5372177023a2bed579c2ef464ca27708abf745e683"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Polish/PolishVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 140554,
+        "sha256": "c8be6289756cfe9830a095661465c2371fbdbb20aafb2c07ae5b89aafcecaa41"
+      },
+      "new": {
+        "bytes": 141489,
+        "sha256": "51552f82bdfce160328507e5883f3bcd995963beb5570beb50b4e0ebefe9c49d"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Polish/PolishVanillaFactions.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 124234,
+        "sha256": "4e680fe54f26c949cdadd5e1586942733a01903b74cb73ef31c5443541ae9adc"
+      },
+      "new": {
+        "bytes": 124235,
+        "sha256": "50457903deacf645365943406cac21499dfd0461a4ea997fae7578a8c9709076"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Russian/RussianDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 149733,
+        "sha256": "c1145d06a09aae5dc7da1ec082cade34a478814b9a3d1fbd4148a70d702ef1f4"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Russian/RussianVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1487442,
+        "sha256": "56482c6f137fa989f2591b4ae48c4e705833fe1600b10770734f4a63db2a00ee"
+      },
+      "new": {
+        "bytes": 1482866,
+        "sha256": "078a52f0405144c91138e03226cbd64e1345dbeb0ff24d2dbf7913730d483531"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Russian/RussianVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 178854,
+        "sha256": "f109c8fa94bbdbea754d363107104b4a45a9e743e6c8e7b40ecea342442c5d28"
+      },
+      "new": {
+        "bytes": 179928,
+        "sha256": "43adecf1acb61c16456b9c358044e13821629545c0222f0d75666694b88ff8b4"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 98839,
+        "sha256": "26fbc78ea002850bcb77229c2846ff49774e87c705420b0342dd2021b04edac6"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/SimplifiedChinese/SimplifiedChineseVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1003699,
+        "sha256": "ff565d41c60800b6a06ebe690599706f25ce9eb25bb3ac68dbfc290e28ecdc0a"
+      },
+      "new": {
+        "bytes": 998902,
+        "sha256": "5550efde1aee57586268da2c238059802ba1736051ea4ac7c52b50c8c47b0f2f"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/SimplifiedChinese/SimplifiedChineseVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 131300,
+        "sha256": "295d8e45b3cde881f2768cbc05c7afc9f9b73ec894fea57729a397810a5fe2ca"
+      },
+      "new": {
+        "bytes": 131964,
+        "sha256": "8547ccff5037948972fd00596cbf6b14bdd93c9305c0b549ee3eaebd1c735526"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/SimplifiedChinese/SimplifiedChineseVanillaFactions.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 110720,
+        "sha256": "09aa6173618c968ed954a1cdd77572cef15ac66f2464c026bca51834feff0331"
+      },
+      "new": {
+        "bytes": 110720,
+        "sha256": "b32b25e65c64ed3dc290aceccbed4909ef6bbcf735e12400075129ef38845a1b"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/TraditionalChinese/TraditionalChineseDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 98807,
+        "sha256": "7019a1b510c69fbde485fda24f7a4cd86b1bad88d9c767fdb9be9dd1352cafda"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/TraditionalChinese/TraditionalChineseVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1003410,
+        "sha256": "b3775f5884e6433a0bb5ac4a66bc20b11197c56fee4b9af7fd2b5e33c5dc1dd3"
+      },
+      "new": {
+        "bytes": 1000733,
+        "sha256": "a174135231bd094d029f23c57634f242b11ec782d8de4b134f6ad826c3dae4a8"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/TraditionalChinese/TraditionalChineseVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 131293,
+        "sha256": "978668f3da28bc1e9698f71556b090792d32e1fe059755e8849ef53641a4a9a2"
+      },
+      "new": {
+        "bytes": 131960,
+        "sha256": "8811cd974dca93133f30edc7a9550f125639ce8b6efe6ed299fa7c7d3f9feb26"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/TraditionalChinese/TraditionalChineseVanillaEndgame.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 25730,
+        "sha256": "5eede62b2d0c0dfa844eeee26bd6abe30b12a712fbc1399e4585b8de67f7a0f8"
+      },
+      "new": {
+        "bytes": 25730,
+        "sha256": "f5d9f148fb20ee4d624a4092762cc5f72353b73c9445dbae2eb17720c12baa9e"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Turkish/TurkishDLCCompanionUpdate.xml",
+      "state": "added",
+      "type": "xml",
+      "old": null,
+      "new": {
+        "bytes": 111941,
+        "sha256": "3943ccea346767047a8bf0d694f1a7a78f6b2f1ae1c1855f9ab9a3e5653ff14b"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Turkish/TurkishVanilla.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 1100191,
+        "sha256": "684be993b40285579ffb601f71793a0b75820c3b3437e9d937dc2bbdfeb70c6f"
+      },
+      "new": {
+        "bytes": 1097088,
+        "sha256": "37cced2e1dccba13c082336a89af00d66ce41ccce072461e80cffd2f7b046e5a"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Turkish/TurkishVanillaEditorTexts.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 146858,
+        "sha256": "d9b0e48e82e773dd3de8eaf365153a93b34841e1fb92636be3fc9683c0d10a0d"
+      },
+      "new": {
+        "bytes": 147685,
+        "sha256": "6ec28c68e07e81488fdab10869a615ce41f7cfef602250fd2e91775c6e3293e8"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Turkish/TurkishVanillaEndgame.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 30232,
+        "sha256": "f69905bcb9dcf9c58bac0954753c9b287576d2983b7cd8e1572181aa4a86cf79"
+      },
+      "new": {
+        "bytes": 30231,
+        "sha256": "9f05ee09b74582a64054904734834a25384ab1c3ad4a0b9fa1e47bcdd0434c60"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Texts/Turkish/TurkishVanillaFactions.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 124718,
+        "sha256": "6792a5d0e697e3742706bbd4b41f1aeb2489a33872df60dd434f843f24992ede"
+      },
+      "new": {
+        "bytes": 124714,
+        "sha256": "e5d37a3fb325f6b895bdffc84706f0142cc89cd6031b1734796765b25f59ba81"
+      },
+      "dataFile": "localization.json"
+    },
+    {
+      "path": "Tutorials/CampaignStartOutpost.sub",
+      "state": "modified",
+      "type": "sub",
+      "old": {
+        "bytes": 22866,
+        "sha256": "fb93dd7b629445bc71225909ddec7d0e2ce1ac3b84f7d350abd5cd2677086ef2"
+      },
+      "new": {
+        "bytes": 52640,
+        "sha256": "1543822168c91390da0b6c54398dc0324058f156e47b0776852fab2b7f94e05f"
+      },
+      "dataFile": "ships-other.json"
+    },
+    {
+      "path": "Tutorials/TutorialEvents.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 222479,
+        "sha256": "2dd246a50694e5d92555956ff5e71e12e7266ae31178431b5c47b4845f68edda"
+      },
+      "new": {
+        "bytes": 222826,
+        "sha256": "b5e3d5a42c6b2b739ff0ee40f500a99744c4b857fd2c98239b88d41236d8fc2a"
+      },
+      "dataFile": "characters-and-campaign.json"
+    },
+    {
+      "path": "UI/CampaignUIAtlas2.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 383720,
+        "sha256": "98e1e09a014574e81e8d9a8dc818fb4d709fc46a99c1af4000338612ecec3eeb"
+      },
+      "new": {
+        "bytes": 364163,
+        "sha256": "9502aa186880d4ff3f4458aafb7cfb2a61816b6703c500dfb18f74e25842ea2b"
+      }
+    },
+    {
+      "path": "UI/SettingsMenuAtlas.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 50503,
+        "sha256": "68a6002983f7a8f9fc16086b938367e8a06fb7deb0cf758df887f86984bbd6e6"
+      },
+      "new": {
+        "bytes": 41100,
+        "sha256": "1dbabcda984b3a2622263934ff2335a0bac90c244e4058a59acdc172dc29ef3f"
+      }
+    },
+    {
+      "path": "UI/style.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 186607,
+        "sha256": "b20e7750794169d75d60a693f3bfb1275d5391e5309b9659b68014ce75f8a31c"
+      },
+      "new": {
+        "bytes": 194643,
+        "sha256": "d66e0aa863a6575de85ead3e899c1ea2672fa7d7f8e1d90d9f1698f82ff849e2"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "UI/TalentsIcons4.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 282542,
+        "sha256": "80e356e995d341312379ea67bb342af1c124a7c5f792eabc4176480d8527a34a"
+      },
+      "new": {
+        "bytes": 393923,
+        "sha256": "f26215b32cf0d04d6af481e05e555b6898e9da9fd1640d1de9b9a62d33e37eb2"
+      }
+    },
+    {
+      "path": "UI/UIAtlasFrames.png",
+      "state": "modified",
+      "type": "png",
+      "old": {
+        "bytes": 61135,
+        "sha256": "1f3fa385d69f9f9df0dbb56ca1cb20fedd7208830f5862549c6ae402fbf985bc"
+      },
+      "new": {
+        "bytes": 70566,
+        "sha256": "daccba96a0d3615e9693547a1df861b011bafa02357432665a8ba0a826c14204"
+      }
+    },
+    {
+      "path": "Upgrades/UpgradeModules.xml",
+      "state": "modified",
+      "type": "xml",
+      "old": {
+        "bytes": 15137,
+        "sha256": "db5a636efd89b05bdae7e13bb8d32ef2deef2101262a64b196eee79395c4ddb2"
+      },
+      "new": {
+        "bytes": 15360,
+        "sha256": "3a2880a7a7d5ef43cb052fc6c041b7175efa43e8b60e5219f1efd7dc72828145"
+      },
+      "dataFile": "world-and-ui.json"
+    },
+    {
+      "path": "VanillaIcon.png",
+      "state": "added",
+      "type": "png",
+      "old": null,
+      "new": {
+        "bytes": 119085,
+        "sha256": "cb9dec6a9bdae822bafddc408c843ccb35d8ee2c184fb8903d533b89a58d73b3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3938 @@
+{
+  "schemaVersion": 1,
+  "baselineVersion": "1.13.5.0",
+  "targetVersion": "1.15.33.2",
+  "count": 100,
+  "entries": [
+    {
+      "topic": "electrical",
+      "id": "comparison_fixed_inputs",
+      "old": null,
+      "new": {
+        "properties": [
+          "Value1",
+          "Value2"
+        ],
+        "defaults": [
+          "",
+          ""
+        ],
+        "priority": [
+          "recent_signal",
+          "nonempty_constant",
+          "cached_value"
+        ]
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Signal/EqualsComponent.cs"
+          }
+        ]
+      },
+      "readingTopic": "02-电路与信号.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "set_falseoutput_components",
+      "old": [],
+      "new": [
+        "andcomponent",
+        "orcomponent",
+        "xorcomponent",
+        "equalscomponent",
+        "greatercomponent",
+        "signalcheckcomponent",
+        "regexcomponent"
+      ],
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/signalitems.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/signalitems.xml"
+          }
+        ]
+      },
+      "readingTopic": "02-电路与信号.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "pipe_valve_open_light_rgba",
+      "old": [
+        0,
+        0,
+        255,
+        200
+      ],
+      "new": [
+        0,
+        255,
+        0,
+        200
+      ],
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Button/button.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Button/button.xml"
+          }
+        ]
+      },
+      "readingTopic": "02-电路与信号.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "pipe_valve_wiring_locked",
+      "old": true,
+      "new": false,
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Button/button.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Button/button.xml"
+          }
+        ]
+      },
+      "readingTopic": "02-电路与信号.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "pipe_valve_post_transition_pump_disable",
+      "old": false,
+      "new": true,
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Button/button.xml",
+            "line": 131
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Button/button.xml",
+            "line": 143
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "item_spawn_effect_initialization_phase",
+      "old": "item_constructor_before_saved_properties",
+      "new": "after_saved_properties_and_component_initialization",
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1412
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1625
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 4754
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "local_chat_range",
+      "old": 2000,
+      "new": 2200,
+      "unit": "display_unit",
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/ChatMessage.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/ChatMessage.cs"
+          }
+        ]
+      },
+      "readingTopic": "02-电路与信号.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "wifi_chat_character_replacement",
+      "old": {
+        "expression": "attenuation"
+      },
+      "new": {
+        "expression": "(attenuation - 0.3) / 0.7"
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/ChatMessage.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/ChatMessage.cs"
+          }
+        ]
+      },
+      "readingTopic": "02-电路与信号.md",
+      "scope": {
+        "minimumAttenuation": 0.3
+      }
+    },
+    {
+      "topic": "power",
+      "id": "reactor_temperature_boost",
+      "old": "fissionHeat + temperatureBoost",
+      "new": "fissionHeat + min(temperatureBoost, fissionHeat)",
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs",
+            "line": 500
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs",
+            "line": 255
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "reactor_turbine_interpolations_per_update",
+      "old": 1,
+      "new": 2,
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/ReactorBase.cs"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "ethanol_generator",
+      "old": null,
+      "new": {
+        "maximumOutputKw": 400,
+        "reserveCapacity": 20,
+        "externalRechargeRate": 0,
+        "ethanolSlots": 1,
+        "minimumHullOxygenPercent": 1,
+        "submergedCharge": 0,
+        "energyChargePerRefillEffect": 20,
+        "conditionLossEffect": 0.1,
+        "conditionLossRequiresChargeAbove": 1,
+        "ports": {
+          "powerOutput": [
+            "power_out"
+          ],
+          "signals": [
+            "condition_out",
+            "load_value_out",
+            "power_value_out"
+          ],
+          "controlInputs": [
+            "disable_output"
+          ]
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/poweritems.xml"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "refuel_devices_order",
+      "old": null,
+      "new": {
+        "id": "refuelitems",
+        "targetTag": "refuelableitem",
+        "hidden": true,
+        "emptyConditionMaximum": 0.1
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Orders.xml",
+            "line": 232
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/AI/Objectives/AIObjectiveLoadItems.cs",
+            "line": 111
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "intake_vent",
+      "old": null,
+      "new": {
+        "maximumFlowPerReceiver": 10000,
+        "autoLinkTags": [
+          "vent",
+          "oxygentankrefiller"
+        ]
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/OxygenGenerator/oxygengenerator.xml",
+            "line": 232
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Vent.cs",
+            "line": 143
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "vent_animation_and_audio_flow",
+      "old": {
+        "readProperty": "OxygenFlow"
+      },
+      "new": {
+        "readProperty": "SmoothedTotalOxygenFlow",
+        "decayDelaySeconds": 1
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/OxygenGenerator/oxygengenerator.xml",
+            "line": 219
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/OxygenGenerator/oxygengenerator.xml",
+            "line": 222
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Vent.cs",
+            "line": 168
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md",
+      "scope": {
+        "itemIds": [
+          "vent",
+          "loosevent"
+        ]
+      }
+    },
+    {
+      "topic": "power",
+      "id": "intake_vent_maximum_flow",
+      "old": null,
+      "new": 10000,
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/OxygenGenerator/oxygengenerator.xml"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "oxygen_refill_cabinet_and_shelf",
+      "old": {
+        "linkedOxygenSourceRequired": false,
+        "locker": {
+          "refillFrom": "contained_suit",
+          "voltageMustExceed": 0.01
+        },
+        "threeSlotShelf": {
+          "refillFrom": "container_effect"
+        }
+      },
+      "new": {
+        "linkedOxygenSourceRequired": true,
+        "fixedOxygenConsumptionFromIntakeVent": 10,
+        "locker": {
+          "refillFrom": "linked_vent",
+          "voltageMustExceed": 0.1,
+          "recursiveContents": true
+        },
+        "threeSlotShelf": {
+          "refillFrom": "linked_vent",
+          "targetTag": "refillableoxygensource"
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Diving/divinggear.xml",
+            "line": 142
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Diving/divinggear.xml",
+            "line": 325
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Diving/divinggear.xml",
+            "line": 460
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Containers/containers.xml",
+            "line": 270
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Containers/containers.xml",
+            "line": 236
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Containers/containers.xml",
+            "line": 277
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Vent.cs",
+            "line": 124
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md",
+      "scope": {
+        "itemIds": [
+          "divingsuitlocker",
+          "oxygentankshelf2"
+        ]
+      }
+    },
+    {
+      "topic": "power",
+      "id": "outpost_oxygen_generator_slot_icons",
+      "old": [],
+      "new": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Map/Outposts/OutpostItems.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Map/Outposts/OutpostItems.xml"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "r29_ordinary_vent_links",
+      "old": {
+        "count": 15
+      },
+      "new": {
+        "count": 18,
+        "addedEntityIds": [
+          425,
+          1582,
+          611
+        ]
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Submarines/R-29.sub"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Submarines/R-29.sub"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "enhanced_resistors_coverage",
+      "old": {
+        "powerDistributor": false
+      },
+      "new": {
+        "powerDistributor": true,
+        "fireProbabilityPercentPerLevel": -10,
+        "overloadVoltagePercentPerLevel": 10
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Upgrades/UpgradeModules.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Upgrades/UpgradeModules.xml"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "electrical",
+      "id": "damaged_electrical_devices_smoke_rate",
+      "old": 60,
+      "new": 30,
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/poweritems.xml",
+            "line": 61
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/poweritems.xml",
+            "line": 62
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md",
+      "scope": {
+        "unit": "particlesPerSecond",
+        "itemIds": [
+          "junctionbox",
+          "junctionbox_tutorial",
+          "powerdistributor",
+          "battery",
+          "supercapacitor",
+          "chargingdock"
+        ]
+      }
+    },
+    {
+      "topic": "electrical",
+      "id": "npc_variant_supercapacitors",
+      "old": null,
+      "new": {
+        "capacitorsPerVessel": 2,
+        "rechargeSpeed": 700,
+        "maximumRechargeSpeed": 1000,
+        "exponentialRecharge": true,
+        "uncappedDemandKw": 490
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Map/EnemySubmarines/Dugong_NPC.sub"
+          },
+          {
+            "kind": "resource",
+            "path": "Map/EnemySubmarines/Orca_NPC.sub"
+          },
+          {
+            "kind": "resource",
+            "path": "Map/EnemySubmarines/Humpback_NPC.sub"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Power/PowerContainer.cs",
+            "line": 203
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md",
+      "scope": {
+        "vessels": [
+          "Dugong_NPC",
+          "Orca_NPC",
+          "Humpback_NPC"
+        ]
+      }
+    },
+    {
+      "topic": "power",
+      "id": "power_device_failure_particle_rate",
+      "old": 60,
+      "new": 30,
+      "unit": "per_second",
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/poweritems.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/poweritems.xml"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "engine_thrust_rotation",
+      "old": {
+        "rotationAffectsThrust": false,
+        "minimumThrottle": -100
+      },
+      "new": {
+        "rotationEnabledForNewInstances": true,
+        "legacyVersionCutoff": "1.15",
+        "minimumThrottleIfReverseDisabled": 0
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Engine.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Engine.cs"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "discharger_parameters",
+      "old": {
+        "range": "Range",
+        "duration": "Duration",
+        "durationSavedOnInstance": true,
+        "reloadSavedOnInstance": true
+      },
+      "new": {
+        "rangeMeaning": "branch_range",
+        "mainArcRange": "RaycastRange",
+        "mainArcRangeDefault": 0,
+        "duration": "DischargeDuration",
+        "durationSavedOnInstance": false,
+        "reloadSavedOnInstance": false,
+        "arcVariationDefaults": [
+          0.5,
+          0.25,
+          0.05
+        ]
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/ElectricalDischarger.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/ElectricalDischarger.cs"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "bot_active_projectile_limit",
+      "old": null,
+      "new": {
+        "property": "AIMaxActiveProjectiles",
+        "default": -1
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Turret.cs"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "emp_pulse_fuel_box",
+      "old": null,
+      "new": {
+        "itemId": "pulselaserammobox_emp",
+        "basePrice": 320,
+        "conditionPerShot": 2.25,
+        "multipliers": {
+          "power": 1,
+          "maxChargeTime": 1,
+          "reloadTime": 1
+        },
+        "fullRecipe": {
+          "seconds": 20,
+          "weaponsSkill": 50,
+          "ingredients": {
+            "lithium": 1,
+            "ballisticfiber": 1,
+            "aluminium": 1
+          }
+        },
+        "recycleRecipe": {
+          "seconds": 15,
+          "weaponsSkill": 45,
+          "replaceIngredient": "aluminium",
+          "with": {
+            "tag": "ammobox",
+            "conditionPercent": [
+              0,
+              10
+            ],
+            "defaultItemId": "pulselaserammobox"
+          }
+        },
+        "attack": {
+          "structureDamage": 0,
+          "itemDamage": 0,
+          "penetration": 1,
+          "explosionRange": 250,
+          "deviceEmpStrength": 1,
+          "characterEmpScaled": 30,
+          "characterEmpFixed": 20
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/pulselaser.xml"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "power",
+      "id": "overcharged_pulse_fuel_box",
+      "old": null,
+      "new": {
+        "itemId": "pulselaserammobox_overcharge",
+        "basePrice": 480,
+        "conditionPerShot": 5,
+        "multipliers": {
+          "power": 2,
+          "maxChargeTime": 2,
+          "reloadTime": 2
+        },
+        "fullRecipe": {
+          "seconds": 20,
+          "weaponsSkill": 50,
+          "ingredients": {
+            "dementonite": 1,
+            "fulgurium": 1,
+            "aluminium": 1
+          }
+        },
+        "recycleRecipe": {
+          "seconds": 15,
+          "weaponsSkill": 45,
+          "replaceIngredient": "aluminium",
+          "with": {
+            "tag": "ammobox",
+            "conditionPercent": [
+              0,
+              10
+            ],
+            "defaultItemId": "pulselaserammobox"
+          }
+        },
+        "attack": {
+          "structureDamage": 10,
+          "itemDamage": 75,
+          "penetration": 0.6,
+          "explosion": {
+            "range": 250,
+            "structureDamage": 80,
+            "levelWallDamage": 150,
+            "itemDamage": 250,
+            "ballastFloraDamage": 100
+          }
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/pulselaser.xml"
+          }
+        ]
+      },
+      "readingTopic": "03-供电与船载设备.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "watering_can",
+      "old": {
+        "waterAmount": 100,
+        "range": 0,
+        "effect": "restore_seed_health",
+        "rangeUsedAsVerticalCutoff": false
+      },
+      "new": {
+        "waterAmount": 10,
+        "range": 150,
+        "effect": "add_planter_water",
+        "rangeUsedAsVerticalCutoff": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "fertilizer",
+      "old": {
+        "method": "combine_with_planter",
+        "planterFertilizerDecayPerSecond": 0.1,
+        "planterTickIntervalFactor": 0.5
+      },
+      "new": {
+        "method": "apply_while_held",
+        "amount": 10,
+        "range": 150,
+        "itemConditionLossPerSecond": 10
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "small_planter",
+      "old": {
+        "slotSize": 0.25,
+        "powerInput": false,
+        "outputs": [],
+        "handsRequired": 1,
+        "detachmentToolRequired": false
+      },
+      "new": {
+        "slotSize": 1,
+        "powerInput": true,
+        "powerKw": 10,
+        "minimumVoltage": 0.5,
+        "outputs": [
+          "water_%",
+          "fertilizer_%",
+          "salinity",
+          "light",
+          "health_%"
+        ],
+        "handsRequired": 2,
+        "detachmentToolRequired": true,
+        "detachmentToolSelector": [
+          "wrench",
+          "deattachtool"
+        ],
+        "excludedDetachmentTools": [
+          "multitool"
+        ]
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "large_planter",
+      "old": null,
+      "new": {
+        "slotSize": 2,
+        "basePrice": 120,
+        "fabricationSeconds": 45,
+        "mechanicalSkill": 20,
+        "ingredients": {
+          "steel": 2,
+          "plastic": 1
+        },
+        "deconstructionSeconds": 30,
+        "returns": {
+          "steel": 1,
+          "plastic": 1
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "target_water_input",
+      "old": null,
+      "new": {
+        "port": "set_target_water",
+        "minPercent": 0,
+        "maxPercent": 100,
+        "defaultPercent": 50,
+        "exposedOnVanillaPanel": false
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "growth_processing",
+      "old": {
+        "intervalSecondsWithoutFertilizer": 1,
+        "intervalSecondsWithFertilizer": 0.5,
+        "processDueIntervalOnce": true,
+        "resetAccumulatedTime": true
+      },
+      "new": {
+        "intervalSecondsWithoutFertilizer": 1,
+        "intervalSecondsWithFertilizer": 1,
+        "processAccumulatedIntervals": true,
+        "accumulationLimitInIntervals": 50,
+        "timeBasis": "elapsed_simulation_time",
+        "authority": [
+          "single_player",
+          "multiplayer_server"
+        ],
+        "accumulationRequiresPlacedAndOutsideInventory": true,
+        "accumulationRequiresSeeds": false,
+        "accumulationRequiresBoxPower": false,
+        "addElapsedTimeBeforeProcessing": true,
+        "clampBeforeProcessing": true,
+        "excessOverCapDiscarded": true,
+        "dueCondition": "accumulated_time > tick_duration",
+        "retainsRemainder": true,
+        "timerPersisted": false,
+        "attemptsPerPlantOnEachTick": {
+          "growth": 1,
+          "production": 1
+        },
+        "submersionProcessedAfterAllGrowthTicks": true,
+        "examplesAtOneSecondInterval": [
+          {
+            "accumulatedSecondsBeforeCap": 1,
+            "ticksProcessed": 0,
+            "remainingSeconds": 1,
+            "discardedSeconds": 0
+          },
+          {
+            "accumulatedSecondsBeforeCap": 3.4,
+            "ticksProcessed": 3,
+            "remainingSeconds": 0.4,
+            "discardedSeconds": 0
+          },
+          {
+            "accumulatedSecondsBeforeCap": 65,
+            "ticksProcessed": 49,
+            "remainingSeconds": 1,
+            "discardedSeconds": 15
+          }
+        ],
+        "existingRemainderRetainedWhenAccumulationStops": true,
+        "dueCheckUsesCurrentTickDuration": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 756
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 906
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 1077
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 1327
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Timing.cs",
+            "line": 20
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/DebugConsole.cs",
+            "line": 712
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md",
+      "scope": {
+        "timer": "Planter.growthTickTimer",
+        "appliesTo": "planter_environment_ticks",
+        "normalSimulationUpdatesPerSecond": 60,
+        "intervalWithDebugMultiplier": "base_interval_seconds / DebugGrowthMultiplier",
+        "debugExample": {
+          "multiplier": 1000,
+          "tickIntervalSeconds": 0.001,
+          "approximatelyTicksPerUpdate": [
+            16,
+            17
+          ]
+        }
+      }
+    },
+    {
+      "topic": "gardening",
+      "id": "planter_power_and_gardening",
+      "old": {
+        "applicableVanillaItems": [
+          "smallplanter"
+        ],
+        "plantSimRequiresBoxPower": false,
+        "hasWiredReports": false,
+        "hasPlanterGoggles": false,
+        "hasGardeningOrder": false
+      },
+      "new": {
+        "applicableVanillaItems": [
+          "smallplanter",
+          "largeplanter"
+        ],
+        "plantSimRequiresBoxPower": false,
+        "manualWateringAndFertilizingRequireBoxPower": false,
+        "wiredPortsRequiringBoxPower": [
+          "water_%",
+          "fertilizer_%",
+          "salinity",
+          "light",
+          "health_%"
+        ],
+        "openingGogglesReadoutRequiresBoxPower": true,
+        "gardeningOrderAvailable": true,
+        "gardeningRequiresBoxPower": false,
+        "gardeningReads": "planter_environment_and_plant_state",
+        "gardeningRequiresAccessibleInteractablePlacedBox": true,
+        "gardeningMayTendUnpoweredBoxSameAsPowered": true,
+        "gardeningActions": [
+          "water",
+          "fertilize",
+          "uproot_dead_plants"
+        ],
+        "independentLightLossMayStillLimitGrowth": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml",
+            "line": 15
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs",
+            "line": 279
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml",
+            "line": 42
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs",
+            "line": 692
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/Items/Components/StatusHUD.cs",
+            "line": 399
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/AI/Objectives/AIObjectiveGardening.cs",
+            "line": 61
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/AI/Objectives/AIObjectiveGardeningSpecificPlant.cs",
+            "line": 87
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/AI/Objectives/AIObjectiveGardeningSpecificPlant.cs",
+            "line": 201
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/RepairTool.cs",
+            "line": 595
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_health_model",
+      "old": {
+        "healthAlsoStoresWater": true,
+        "maxHealthSource": "Growable.MaxWater (XML maxhealth)",
+        "dryingSource": "Hardiness",
+        "floodingLossSource": "FloodTolerance",
+        "fertilizerPerTickLossMultiplier": 0.5,
+        "blockedIncompletePlantDryingMultiplier": 10
+      },
+      "new": {
+        "maximumHealthFormula": "HealthPerVine * max(1, vineCount)",
+        "preservesHealthFractionWhenVineCountIncreases": true,
+        "ordinaryRecoveryPerGameSecond": 0.25,
+        "damagesApplyPerWholePlant": true,
+        "damageAxes": [
+          "water",
+          "fertilizer",
+          "light"
+        ],
+        "oneDamagePerAxis": true,
+        "damagesAreIndependentOfDistanceOutsideThreshold": true,
+        "ordinaryRecoveryAndVineGrowthRequireOptimalConditions": true,
+        "thresholdBoundsInclusive": true,
+        "zeroDamageBoundExcludedFromGate": true,
+        "defaultWaterUsedPerVinePerSecond": 0.0015,
+        "defaultFertilizerUsedPerVinePerSecond": 0.0008,
+        "waterConsumptionMinimumVineCount": 1,
+        "waterAndFertilizerPassiveConsumptionFollowsGrowthAndProductChecks": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 419
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 501
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 653
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 464
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 756
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 1251
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 1428
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_growth_timer",
+      "old": {
+        "clock": "planter_ticks",
+        "growthThresholdFormula": "10 / GrowthSpeed",
+        "approxPlanterTickSeconds": {
+          "fertilizerZero": 1.0,
+          "fertilizerPositive": 0.5
+        }
+      },
+      "new": {
+        "clock": "eligible_game_seconds",
+        "growthThresholdFormula": "1 / GrowthSpeed",
+        "defaultPlanterTickSeconds": 1.0,
+        "pausesWhileAnyGrowthConditionFails": true,
+        "sameCadenceAtAnyFertilizerLevelWithinRange": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 710
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs",
+            "line": 282
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 708
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 898
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 1077
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs",
+            "line": 749
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md",
+      "scope": {
+        "comparison": "elapsed_time_strictly_greater_than_threshold",
+        "resetOnAttempt": true,
+        "result": "growth_attempt_not_a_fixed_tile_count",
+        "debugMultiplier": 1
+      }
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_product_timer_and_selection",
+      "old": {
+        "clock": "planter_ticks",
+        "productThresholdInPlanterTicks": 10,
+        "normalTicksBetweenRolls": 11,
+        "approxSecondsBetweenRollsWithFertilizer": 5.5,
+        "vanillaVineFractionForProducts": 1.0,
+        "weighting": "constant_probability"
+      },
+      "new": {
+        "clock": "game_seconds",
+        "productIntervalSeconds": 10.0,
+        "normalGameSecondsBetweenRolls": 11,
+        "defaultVineFractionForProductTimer": 0.3,
+        "nonStemVineRequiredForSpawn": true,
+        "defaultProductMultiplierBeforeFullGrowth": "vineCount / MaximumVines",
+        "weighting": "lerp(ProbabilityAtMinCondition, ProbabilityAtMaxCondition, Health / MaxHealth)",
+        "resourceBandsRequiredForProductTimer": false,
+        "fertilizerSpentOnSpawn": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 409
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 552
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 590
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 625
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 889
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 934
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md",
+      "scope": {
+        "comparison": "elapsed_time_strictly_greater_than_threshold",
+        "resetOnRoll": true,
+        "debugMultiplier": 1
+      }
+    },
+    {
+      "topic": "gardening",
+      "id": "planter_salinity_and_submersion",
+      "old": {
+        "submersionAddsPerPlantWaterLoss": true,
+        "salinityTracked": false
+      },
+      "new": {
+        "submersionAddsWaterUnitsPerSecond": 33,
+        "submersionAddsSalinityPointsPerSecond": 0.025,
+        "maximumSalinityPercent": 3.5,
+        "defaultSalinityEffectPerPlantPerSecondAtMax": -0.35,
+        "defaultSaltAbsorptionPointsPerPlantPerSecond": 0.005,
+        "salinityHealthRateFormula": "SalinityEffect * Salinity / 3.5",
+        "negativeEffectAndResidualSalinityBlockOrdinaryRecoveryAndVineGrowth": true,
+        "freshwaterDilutionFormula": "oldSalinity * oldWater / newWater",
+        "dilutionRequiresNetFreshWaterAdded": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 511
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs",
+            "line": 114
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs",
+            "line": 776
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs",
+            "line": 849
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 760
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 836
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 1432
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "grow_light",
+      "old": null,
+      "new": {
+        "basePrice": 300,
+        "plantLight": 100,
+        "range": 500,
+        "powerKw": 500,
+        "fabricationSeconds": 30,
+        "electricalSkill": 20,
+        "ingredients": {
+          "fpgacircuit": 1,
+          "phosphorus": 4,
+          "copper": 4
+        },
+        "deconstructionSeconds": 10,
+        "returns": {
+          "fpgacircuit": 1,
+          "phosphorus": 2,
+          "copper": 2
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "existing_lights_plant_illumination",
+      "old": null,
+      "new": {
+        "standardLightVariants": {
+          "count": 12,
+          "plantLight": 10
+        },
+        "alienflare": 20,
+        "searchlight": 20
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Electricity/lights.xml",
+            "line": 286
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Tools/tools.xml",
+            "line": 917
+          },
+          {
+            "kind": "resource",
+            "path": "Items/SearchLight/searchlight.xml",
+            "line": 28
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "planter_goggles",
+      "old": null,
+      "new": {
+        "basePrice": 150,
+        "fabricationSeconds": 10,
+        "skills": {
+          "mechanical": 30,
+          "medical": 50
+        },
+        "ingredients": {
+          "fpgacircuit": 1,
+          "plastic": 1
+        },
+        "deconstructionSeconds": 20,
+        "returns": {
+          "copper": 1,
+          "plastic": 2
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/gardeningtools.xml"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_oxygen_per_vine",
+      "old": null,
+      "new": 15,
+      "unit": "hull_oxygen_unit_per_game_second",
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs"
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_creepingorangevineseed",
+      "old": {
+        "growthSpeed": 0.07,
+        "fullyGrownHealth": 500,
+        "approxSecondsPerGrowthAttemptWithoutFertilizer": 143,
+        "approxSecondsPerGrowthAttemptWithContinuousFertilizer": 71.5,
+        "waterLossPerPlanterTickBeforeFertilizerFactor": {
+          "Hardiness": 0.15,
+          "FloodToleranceExtra": 0.4
+        },
+        "producedItemWeights": {
+          "creepingorange": 0.95,
+          "badcreepingorange": 0.05
+        }
+      },
+      "new": {
+        "growthSpeed": 0.0067,
+        "fullyGrownHealth": 504,
+        "healthPerVine": 21,
+        "waterPercent": [
+          10,
+          90
+        ],
+        "fertilizerPercent": [
+          10,
+          90
+        ],
+        "light": [
+          3,
+          100
+        ],
+        "growthIntervalSeconds": 149.253738,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 150,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.15,
+          "OverwaterDamage": 0.062,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.01,
+          "TooMuchLightDamage": 0.0
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": -0.35,
+        "minimumVineFractionForProductTimer": 0.3,
+        "fertilizerUnitsConsumedPerProduct": {
+          "creepingorange": 2.0,
+          "badcreepingorange": 1.0
+        },
+        "producedItemWeights": {
+          "creepingorange": {
+            "atMinimumHealth": 0.7,
+            "atMaximumHealth": 0.98
+          },
+          "badcreepingorange": {
+            "atMinimumHealth": 0.3,
+            "atMaximumHealth": 0.02
+          }
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 18
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 20
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_tobaccovineseed",
+      "old": {
+        "growthSpeed": 0.065,
+        "fullyGrownHealth": 500,
+        "approxSecondsPerGrowthAttemptWithoutFertilizer": 154,
+        "approxSecondsPerGrowthAttemptWithContinuousFertilizer": 77.0,
+        "waterLossPerPlanterTickBeforeFertilizerFactor": {
+          "Hardiness": 0.071,
+          "FloodToleranceExtra": 0.5
+        }
+      },
+      "new": {
+        "growthSpeed": 0.0067,
+        "fullyGrownHealth": 480,
+        "healthPerVine": 10,
+        "waterPercent": [
+          40,
+          60
+        ],
+        "fertilizerPercent": [
+          20,
+          80
+        ],
+        "light": [
+          15,
+          100
+        ],
+        "growthIntervalSeconds": 149.253738,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 150,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.071,
+          "OverwaterDamage": 0.095,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.05,
+          "TooMuchLightDamage": 0.0
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": -0.35,
+        "minimumVineFractionForProductTimer": 0.3,
+        "fertilizerUnitsConsumedPerProduct": {
+          "tobaccobud": 3.0
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 66
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 76
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_saltvineseed",
+      "old": {
+        "growthSpeed": 0.076,
+        "fullyGrownHealth": 375,
+        "approxSecondsPerGrowthAttemptWithoutFertilizer": 132,
+        "approxSecondsPerGrowthAttemptWithContinuousFertilizer": 66.0,
+        "waterLossPerPlanterTickBeforeFertilizerFactor": {
+          "Hardiness": 0.162,
+          "FloodToleranceExtra": 0.2
+        }
+      },
+      "new": {
+        "growthSpeed": 0.005,
+        "fullyGrownHealth": 378,
+        "healthPerVine": 21,
+        "waterPercent": [
+          15,
+          55
+        ],
+        "fertilizerPercent": [
+          10,
+          90
+        ],
+        "growthIntervalSeconds": 200.0,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 201,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.162,
+          "OverwaterDamage": 0.162,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.0,
+          "TooMuchLightDamage": 0.0
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": 0.1,
+        "minimumVineFractionForProductTimer": 0.3,
+        "fertilizerUnitsConsumedPerProduct": {
+          "saltbulb": 1.0
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 113
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 131
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_raptorbaneseed",
+      "old": {
+        "growthSpeed": 0.065,
+        "fullyGrownHealth": 325,
+        "approxSecondsPerGrowthAttemptWithoutFertilizer": 154,
+        "approxSecondsPerGrowthAttemptWithContinuousFertilizer": 77.0,
+        "waterLossPerPlanterTickBeforeFertilizerFactor": {
+          "Hardiness": 0.062,
+          "FloodToleranceExtra": 0.4
+        },
+        "producedItemWeights": {
+          "raptorbane": 0.4,
+          "badraptorbane": 0.6
+        }
+      },
+      "new": {
+        "growthSpeed": 0.01,
+        "fullyGrownHealth": 324,
+        "healthPerVine": 9,
+        "waterPercent": [
+          20,
+          80
+        ],
+        "fertilizerPercent": [
+          50,
+          90
+        ],
+        "growthIntervalSeconds": 100.0,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 101,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.062,
+          "OverwaterDamage": 0.062,
+          "UnderfertilizedDamage": 0.2,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.0,
+          "TooMuchLightDamage": 0.0
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": 0.0,
+        "minimumVineFractionForProductTimer": 0.3,
+        "fertilizerUnitsConsumedPerProduct": {
+          "raptorbane": 2.0,
+          "badraptorbane": 1.0
+        },
+        "producedItemWeights": {
+          "raptorbane": {
+            "atMinimumHealth": 0.4,
+            "atMaximumHealth": 0.8
+          },
+          "badraptorbane": {
+            "atMinimumHealth": 0.6,
+            "atMaximumHealth": 0.2
+          }
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 160
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 186
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_banana",
+      "old": {
+        "growthSpeed": 0.076,
+        "fullyGrownHealth": 375,
+        "maxVineTiles": 18,
+        "approxSecondsPerGrowthAttemptWithoutFertilizer": 132,
+        "approxSecondsPerGrowthAttemptWithContinuousFertilizer": 66.0,
+        "waterLossPerPlanterTickBeforeFertilizerFactor": {
+          "Hardiness": 0.15,
+          "FloodToleranceExtra": 0.2
+        }
+      },
+      "new": {
+        "growthSpeed": 0.00167,
+        "fullyGrownHealth": 372,
+        "healthPerVine": 62,
+        "waterPercent": [
+          40,
+          80
+        ],
+        "fertilizerPercent": [
+          20,
+          80
+        ],
+        "light": [
+          15,
+          100
+        ],
+        "maxVineTiles": 6,
+        "minimumSlotSize": 2,
+        "growthIntervalSeconds": 598.802368,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 599,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.15,
+          "OverwaterDamage": 0.062,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.05,
+          "TooMuchLightDamage": 0.0
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": -0.35,
+        "minimumVineFractionForProductTimer": 0.5,
+        "fertilizerUnitsConsumedPerProduct": {
+          "banana": 2.0
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 213
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/growableplants.xml",
+            "line": 244
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_fiberplant",
+      "old": {
+        "growable": false
+      },
+      "new": {
+        "growable": true,
+        "waterPercent": [
+          99,
+          100
+        ],
+        "fertilizerPercent": [
+          20,
+          80
+        ],
+        "maxVineTiles": 2,
+        "minimumSlotSize": 1,
+        "waterPerVinePerSecond": 0.9,
+        "extraFertilizerPerHarvest": 2,
+        "growthSpeed": 0.0011,
+        "growthIntervalSeconds": 909.090942,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 910,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.15,
+          "OverwaterDamage": 0.0,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.0,
+          "TooMuchLightDamage": 0.0
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": 0.0,
+        "minimumVineFractionForProductTimer": 0.3,
+        "healthPerVine": 90,
+        "fullyGrownHealth": 180,
+        "productSpawnChanceAtFullGrowth": 0.002
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml",
+            "line": 46
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_elastinplant",
+      "old": {
+        "growable": false
+      },
+      "new": {
+        "growable": true,
+        "waterPercent": [
+          99,
+          100
+        ],
+        "fertilizerPercent": [
+          20,
+          80
+        ],
+        "light": [
+          0,
+          15
+        ],
+        "maxVineTiles": 2,
+        "minimumSlotSize": 1,
+        "waterPerVinePerSecond": 0.9,
+        "extraFertilizerPerHarvest": 2,
+        "growthSpeed": 0.0011,
+        "growthIntervalSeconds": 909.090942,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 910,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.15,
+          "OverwaterDamage": 0.0,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.0,
+          "TooMuchLightDamage": 0.1
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": 0.0,
+        "minimumVineFractionForProductTimer": 0.3,
+        "healthPerVine": 90,
+        "fullyGrownHealth": 180,
+        "productSpawnChanceAtFullGrowth": 0.002
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml",
+            "line": 120
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_aquaticpoppy",
+      "old": {
+        "growable": false
+      },
+      "new": {
+        "growable": true,
+        "waterPercent": [
+          99,
+          100
+        ],
+        "fertilizerPercent": [
+          20,
+          80
+        ],
+        "maxVineTiles": 2,
+        "minimumSlotSize": 1,
+        "waterPerVinePerSecond": 0.9,
+        "extraFertilizerPerHarvest": 5,
+        "growthSpeed": 0.0011,
+        "growthIntervalSeconds": 909.090942,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 910,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.15,
+          "OverwaterDamage": 0.0,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.1,
+          "NotEnoughLightDamage": 0.0,
+          "TooMuchLightDamage": 0.0
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": 0.0,
+        "minimumVineFractionForProductTimer": 0.3,
+        "healthPerVine": 90,
+        "fullyGrownHealth": 180,
+        "productSpawnChanceAtFullGrowth": 0.002
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml",
+            "line": 193
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_yeastshroom",
+      "old": {
+        "growable": false
+      },
+      "new": {
+        "growable": true,
+        "waterPercent": [
+          99,
+          100
+        ],
+        "fertilizerPercent": [
+          5,
+          30
+        ],
+        "light": [
+          0,
+          5
+        ],
+        "maxVineTiles": 3,
+        "minimumSlotSize": 1,
+        "waterPerVinePerSecond": 0.9,
+        "extraFertilizerPerHarvest": 0.1,
+        "growthSpeed": 0.00167,
+        "growthIntervalSeconds": 598.802368,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 599,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.15,
+          "OverwaterDamage": 0.0,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.2,
+          "NotEnoughLightDamage": 0.0,
+          "TooMuchLightDamage": 0.1
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": 0.0,
+        "minimumVineFractionForProductTimer": 0.3,
+        "healthPerVine": 60,
+        "fullyGrownHealth": 180,
+        "productSpawnChanceAtFullGrowth": 0.002
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml",
+            "line": 264
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "plant_slimebacteria",
+      "old": {
+        "growable": false
+      },
+      "new": {
+        "growable": true,
+        "waterPercent": [
+          99,
+          100
+        ],
+        "fertilizerPercent": [
+          80,
+          100
+        ],
+        "light": [
+          0,
+          5
+        ],
+        "maxVineTiles": 3,
+        "minimumSlotSize": 1,
+        "waterPerVinePerSecond": 0.9,
+        "extraFertilizerPerHarvest": 10,
+        "growthSpeed": 0.00167,
+        "growthIntervalSeconds": 598.802368,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 599,
+        "damagePerPlantPerGameSecond": {
+          "DrynessDamage": 0.15,
+          "OverwaterDamage": 0.0,
+          "UnderfertilizedDamage": 0.1,
+          "OverfertilizedDamage": 0.0,
+          "NotEnoughLightDamage": 0.0,
+          "TooMuchLightDamage": 0.1
+        },
+        "salinityEffectAtSeawaterSalinityPerSecond": 0.0,
+        "minimumVineFractionForProductTimer": 0.3,
+        "healthPerVine": 60,
+        "fullyGrownHealth": 180,
+        "productSpawnChanceAtFullGrowth": 0.002
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml",
+            "line": 337
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "customization",
+      "id": "civilian_device_swap_group",
+      "old": null,
+      "new": {
+        "group": "swapdevice",
+        "basePrices": {
+          "fabricator": 3000,
+          "medicalfabricator": 3000,
+          "deconstructor": 3000,
+          "devicehardpoint": 0
+        },
+        "oxygeneratorBlockedFor": "Player"
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Fabricators/fabricators.xml"
+          },
+          {
+            "kind": "resource",
+            "path": "Items/OxygenGenerator/oxygengenerator.xml"
+          }
+        ]
+      },
+      "readingTopic": "06-设备基座与容器分类.md"
+    },
+    {
+      "topic": "customization",
+      "id": "player_oxygen_generator_swap_allowed",
+      "old": true,
+      "new": false,
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Orca.sub"
+          },
+          {
+            "kind": "resource",
+            "path": "Submarines/Humpback.sub"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Orca.sub"
+          },
+          {
+            "kind": "resource",
+            "path": "Submarines/Humpback.sub"
+          },
+          {
+            "kind": "resource",
+            "path": "Items/OxygenGenerator/oxygengenerator.xml",
+            "line": 12
+          }
+        ]
+      },
+      "readingTopic": "06-设备基座与容器分类.md",
+      "scope": {
+        "templateId": "oxygenerator",
+        "exampleVessels": [
+          "Orca",
+          "Humpback"
+        ]
+      }
+    },
+    {
+      "topic": "customization",
+      "id": "container_type_menu_in_campaign",
+      "old": {
+        "availableOptions": 0
+      },
+      "new": {
+        "availableOptions": 16,
+        "defaultMinimumSlots": 8
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "ContainerTags.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "ContainerTags.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/ItemContainer.cs",
+            "line": 375
+          }
+        ]
+      },
+      "readingTopic": "06-设备基座与容器分类.md"
+    },
+    {
+      "topic": "customization",
+      "id": "player_storage_type_choices",
+      "old": {
+        "options": 0
+      },
+      "new": {
+        "options": 16,
+        "defaultSlotThreshold": 8
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "ContainerTags.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "ContainerTags.xml"
+          }
+        ]
+      },
+      "readingTopic": "06-设备基座与容器分类.md"
+    },
+    {
+      "topic": "equipment",
+      "id": "diving_suit",
+      "old": {
+        "basePrice": 250,
+        "changedFabricationMaterials": {
+          "titaniumaluminiumalloy": 1
+        },
+        "changedDeconstructionMaterials": {
+          "titaniumaluminiumalloy": 1
+        }
+      },
+      "new": {
+        "basePrice": 180,
+        "changedFabricationMaterials": {
+          "steel": 1
+        },
+        "changedDeconstructionMaterials": {
+          "iron": 1
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Diving/divinggear.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Diving/divinggear.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "equipment",
+      "id": "disposable_diving_suit",
+      "old": {
+        "wearingThreshold": 0,
+        "deteriorationOutsideInventory": false
+      },
+      "new": {
+        "wearingThreshold": 1,
+        "deteriorationOutsideInventory": true,
+        "deteriorationThresholdPercent": 50,
+        "conditionLossPerSecond": 0.1,
+        "removeWhenBroken": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Diving/divinggear.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Diving/divinggear.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "equipment",
+      "id": "cigar",
+      "old": {
+        "bandageCount": 0,
+        "normalStackLimit": 1,
+        "psychosisReduction": 6,
+        "canGiveMedicalSkill": true,
+        "afflictionStrengthChangePerSimulationSecond": {
+          "psychosisresistance": 20,
+          "psychosis": -6,
+          "hallucinating": -10,
+          "watchersgaze": -5,
+          "reaperstax": -1
+        }
+      },
+      "new": {
+        "bandageCount": 1,
+        "normalStackLimit": 8,
+        "psychosisReduction": 5,
+        "withdrawalReductions": {
+          "opiatewithdrawal": 4,
+          "chemwithdrawal": 4
+        },
+        "canGiveMedicalSkill": false,
+        "afflictionStrengthChangePerSimulationSecond": {
+          "psychosisresistance": 20,
+          "psychosis": -5,
+          "hallucinating": -10,
+          "watchersgaze": -5,
+          "reaperstax": -1,
+          "opiatewithdrawal": -4,
+          "chemwithdrawal": -4
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Jobgear/Captain/captain_talent_items.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs",
+            "line": 1965
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Jobgear/Captain/captain_talent_items.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Character.cs",
+            "line": 2740
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs",
+            "line": 2349
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs",
+            "line": 3376
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Health/CharacterHealth.cs",
+            "line": 525
+          },
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml",
+            "line": 2560
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md",
+      "scope": {
+        "input": "Aim",
+        "action": "OnSecondaryUse",
+        "conditionPointsConsumedPerSimulationSecond": 4,
+        "fullItemConditionPoints": 100,
+        "unit": "affliction_strength_per_simulation_second",
+        "estimateConditions": {
+          "baseHumanMaxVitality": 100,
+          "excludesOtherEffectsAndModifiers": true,
+          "capReductionsAtRemainingAfflictionStrength": true
+        },
+        "mentalFortitude": {
+          "maxStrength": 600,
+          "naturalStrengthChangePerSecond": -1,
+          "applicationsPerCharacterPerUpdate": 1
+        },
+        "conditionConsumedFrom": "cigar",
+        "doseExamples": {
+          "old": {
+            "half": {
+              "conditionBurned": 50,
+              "simulationSeconds": 12.5,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 250,
+                "psychosis": -75,
+                "hallucinating": -125,
+                "watchersgaze": -62.5,
+                "reaperstax": -12.5
+              },
+              "approximateMentalFortitudeRemainingFromZero": 237.5
+            },
+            "full": {
+              "conditionBurned": 100,
+              "simulationSeconds": 25,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 500,
+                "psychosis": -150,
+                "hallucinating": -250,
+                "watchersgaze": -125,
+                "reaperstax": -25
+              },
+              "approximateMentalFortitudeRemainingFromZero": 475
+            }
+          },
+          "new": {
+            "half": {
+              "conditionBurned": 50,
+              "simulationSeconds": 12.5,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 250,
+                "psychosis": -62.5,
+                "hallucinating": -125,
+                "watchersgaze": -62.5,
+                "reaperstax": -12.5,
+                "opiatewithdrawal": -50,
+                "chemwithdrawal": -50
+              },
+              "approximateMentalFortitudeRemainingFromZero": 237.5
+            },
+            "full": {
+              "conditionBurned": 100,
+              "simulationSeconds": 25,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 500,
+                "psychosis": -125,
+                "hallucinating": -250,
+                "watchersgaze": -125,
+                "reaperstax": -25,
+                "opiatewithdrawal": -100,
+                "chemwithdrawal": -100
+              },
+              "approximateMentalFortitudeRemainingFromZero": 475
+            }
+          }
+        }
+      }
+    },
+    {
+      "topic": "equipment",
+      "id": "captains_pipe",
+      "old": {
+        "deconstructionSeconds": null,
+        "watchersGazeReduction": null,
+        "canGiveMedicalSkill": true,
+        "afflictionStrengthChangePerSimulationSecond": {
+          "psychosisresistance": 15,
+          "psychosis": -5,
+          "hallucinating": -10
+        }
+      },
+      "new": {
+        "deconstructionSeconds": 10,
+        "deconstructionReturns": [],
+        "watchersGazeReduction": 5,
+        "canGiveMedicalSkill": false,
+        "afflictionStrengthChangePerSimulationSecond": {
+          "psychosisresistance": 15,
+          "psychosis": -5,
+          "hallucinating": -10,
+          "watchersgaze": -5
+        }
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Misc/misc.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs",
+            "line": 1965
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Misc/misc.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Character.cs",
+            "line": 2740
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs",
+            "line": 2349
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs",
+            "line": 3376
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Health/CharacterHealth.cs",
+            "line": 525
+          },
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml",
+            "line": 2560
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md",
+      "scope": {
+        "input": "Aim",
+        "action": "OnSecondaryUse",
+        "conditionPointsConsumedPerSimulationSecond": 4,
+        "fullItemConditionPoints": 100,
+        "unit": "affliction_strength_per_simulation_second",
+        "estimateConditions": {
+          "baseHumanMaxVitality": 100,
+          "excludesOtherEffectsAndModifiers": true,
+          "capReductionsAtRemainingAfflictionStrength": true
+        },
+        "mentalFortitude": {
+          "maxStrength": 600,
+          "naturalStrengthChangePerSecond": -1,
+          "applicationsPerCharacterPerUpdate": 1
+        },
+        "conditionConsumedFrom": "pipetobacco",
+        "doseExamples": {
+          "old": {
+            "half": {
+              "conditionBurned": 50,
+              "simulationSeconds": 12.5,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 187.5,
+                "psychosis": -62.5,
+                "hallucinating": -125
+              },
+              "approximateMentalFortitudeRemainingFromZero": 175
+            },
+            "full": {
+              "conditionBurned": 100,
+              "simulationSeconds": 25,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 375,
+                "psychosis": -125,
+                "hallucinating": -250
+              },
+              "approximateMentalFortitudeRemainingFromZero": 350
+            }
+          },
+          "new": {
+            "half": {
+              "conditionBurned": 50,
+              "simulationSeconds": 12.5,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 187.5,
+                "psychosis": -62.5,
+                "hallucinating": -125,
+                "watchersgaze": -62.5
+              },
+              "approximateMentalFortitudeRemainingFromZero": 175
+            },
+            "full": {
+              "conditionBurned": 100,
+              "simulationSeconds": 25,
+              "nominalAfflictionStrengthChange": {
+                "psychosisresistance": 375,
+                "psychosis": -125,
+                "hallucinating": -250,
+                "watchersgaze": -125
+              },
+              "approximateMentalFortitudeRemainingFromZero": 350
+            }
+          }
+        }
+      }
+    },
+    {
+      "topic": "equipment",
+      "id": "pet_food_base_price",
+      "old": 120,
+      "new": 20,
+      "unit": "mark",
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Pets/PetItems.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Pets/PetItems.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "equipment",
+      "id": "basic_tools_stack_limit",
+      "old": {
+        "normalContainer": 1
+      },
+      "new": {
+        "normalContainer": 8,
+        "characterInventory": 1,
+        "heldOrWornContainer": 1
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Tools/tools.xml"
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/weapons.xml"
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Jobgear/Mechanic/mechanic_talent_items.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Tools/tools.xml"
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/weapons.xml"
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Jobgear/Mechanic/mechanic_talent_items.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "equipment",
+      "id": "pomegrenade_extract_deconstruction",
+      "old": {
+        "seconds": 30,
+        "returns": {
+          "creepingorange": 2
+        }
+      },
+      "new": {
+        "seconds": 5,
+        "returns": {}
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Medical/medical.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Medical/medical.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "equipment",
+      "id": "bone_saw",
+      "old": null,
+      "new": {
+        "basePrice": 120,
+        "medicalMerchantMultiplier": 0.9,
+        "fabricationSeconds": 20,
+        "medicalSkill": 35,
+        "ingredients": {
+          "steel": 2,
+          "plastic": 1
+        },
+        "deconstructionSeconds": 10,
+        "returns": {
+          "steel": 1,
+          "plastic": 1
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Jobgear/prosthetics.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "human_limb_severance_damage_thresholds",
+      "old": {
+        "minPositiveDamage": 1,
+        "separateThresholdBelowZeroVitality": false
+      },
+      "new": {
+        "minPositiveDamageAtNonnegativeVitality": 30,
+        "minPositiveDamageBelowZeroVitality": 10,
+        "sharedByNaturalLimbsAndProstheticReplacements": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Characters/Human/Ragdolls/HumanDefaultRagdoll.xml",
+            "line": 34
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Character.cs",
+            "line": 4601
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Characters/Human/Ragdolls/HumanDefaultRagdoll.xml",
+            "line": 34
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Character.cs",
+            "line": 4924
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Wearable.cs",
+            "line": 614
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Animation/Ragdoll.cs",
+            "line": 978
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md",
+      "scope": {
+        "species": "human",
+        "partsBySide": [
+          "Forearm",
+          "Hand",
+          "LowerLeg",
+          "Foot"
+        ],
+        "requiresEligibleJointAndSeveranceProbability": true
+      }
+    },
+    {
+      "topic": "equipment",
+      "id": "prosthetics",
+      "old": null,
+      "new": {
+        "slotCount": 4,
+        "prices": {
+          "woodenLeg": 100,
+          "hook": 90,
+          "cyberneticLeg": 1000,
+          "cyberneticArm": 1000,
+          "bikeHornArm": 80
+        },
+        "woodenLegMovementModifier": -0.2,
+        "hookAimSwayModifier": 0.5,
+        "partsByImplantType": {
+          "leg": [
+            "LowerLeg",
+            "Foot"
+          ],
+          "arm": [
+            "Forearm",
+            "Hand"
+          ]
+        },
+        "restoresFunctionalStatusOfCoveredParts": true,
+        "fittingRequiresAllCoveredNaturalPartsMissing": true,
+        "usesExistingLimbHealthAndJoints": true,
+        "providesArmorDamageModifier": false,
+        "dropsOnDamageSeverance": true,
+        "bikeHornArmExclusive": {
+          "item": "prostheticbikehornarm",
+          "linkedItem": "bikehorn",
+          "linkedItemCount": 1,
+          "forceMode": 1,
+          "occupiesSameSideHandSlot": true,
+          "allowsOrdinaryHeldItemInSameSlot": false,
+          "allowDetachingLinkedItem": false,
+          "handStillCountsAsFunctional": true,
+          "linkedItemReloadSeconds": 2,
+          "linkedItemSoundRange": 1000,
+          "linkedItemAiSoundRange": 1000
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Jobgear/prosthetics.xml"
+          },
+          {
+            "kind": "resource",
+            "path": "Characters/Human/Human.xml",
+            "line": 50
+          },
+          {
+            "kind": "resource",
+            "path": "Characters/Human/Ragdolls/HumanDefaultRagdoll.xml",
+            "line": 34
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Wearable.cs",
+            "line": 614
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/CharacterInventory.cs",
+            "line": 360
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Animation/Ragdoll.cs",
+            "line": 978
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Animation/Ragdoll.cs",
+            "line": 2382
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Character.cs",
+            "line": 6564
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Animation/AnimController.cs",
+            "line": 743
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Health/CharacterHealth.cs",
+            "line": 973
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/SwappableProsthetic.cs",
+            "line": 258
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/SwappableProsthetic.cs",
+            "line": 355
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Jobgear/Clown/clown.xml",
+            "line": 275
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md",
+      "scope": {
+        "nativeComparison": {
+          "naturalLimb": {
+            "walkingSpeedStatModifier": 0,
+            "walkingSpeedMultiplier": 1,
+            "swimmingSpeedStatModifier": 0,
+            "healthyAimWobbleStrength": 0
+          },
+          "walkingSpeedMultipliers": {
+            "cyberneticLeg": 1,
+            "oneWoodenLeg": 0.8,
+            "twoWoodenLegs": 0.6
+          },
+          "swimmingSpeedStatModifierFromProsthetics": 0,
+          "aimWobbleStrength": {
+            "cyberneticArm": 0,
+            "oneHookHoldingItem": 0.5,
+            "twoHooksHoldingSameItem": 1,
+            "cap": 1
+          },
+          "damageTypeVitalityMultiplierByAnatomicalRegion": 0.5
+        }
+      }
+    },
+    {
+      "topic": "combat",
+      "id": "canister_railgun_shell",
+      "old": {
+        "projectilesActuallyLaunched": 1,
+        "recycleMaximumConditionPercent": 100
+      },
+      "new": {
+        "projectilesActuallyLaunched": 11,
+        "recycleMaximumConditionPercent": 0
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/railgun.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/changelog.txt",
+            "line": 141
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/railgun.xml"
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/changelog.txt",
+            "line": 141
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "standard_flak_shrapnel_sever_limbs_probability",
+      "old": 0.4,
+      "new": 0.2,
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/flakcannon.xml",
+            "line": 156
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Weapons/flakcannon.xml",
+            "line": 156
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "hammerhead_structure_attack",
+      "old": {
+        "cooldownSeconds": 7,
+        "contactDamageRange": 200,
+        "directStructureDamage": 75,
+        "explosionStructureDamage": 150,
+        "explosionRange": 300
+      },
+      "new": {
+        "cooldownSeconds": 10,
+        "contactDamageRange": 150,
+        "directStructureDamage": 90,
+        "explosionStructureDamage": 40,
+        "explosionRange": 250
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml",
+            "line": 115
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml",
+            "line": 115
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "golden_hammerhead_structure_attack",
+      "old": {
+        "directStructureDamage": 200,
+        "explosionStructureDamage": 100,
+        "explosionRange": 400
+      },
+      "new": {
+        "directStructureDamage": 120,
+        "explosionStructureDamage": 50,
+        "explosionRange": 350
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml",
+            "line": 115
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml",
+            "line": 115
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "tiger_thresher_jaw",
+      "old": {
+        "cooldownSeconds": 2,
+        "followUp": null
+      },
+      "new": {
+        "cooldownSeconds": 5,
+        "followUp": "FallBackUntilCanAttack",
+        "followUpDelaySeconds": 2
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "moloch_pupa",
+      "old": {
+        "mainColliderRadius": 100,
+        "latchAttackSeconds": 0.25,
+        "latchAttackRange": 50,
+        "latchStructureDamage": 0
+      },
+      "new": {
+        "mainColliderRadius": 70,
+        "latchAttackSeconds": 0.5,
+        "latchAttackRange": 150,
+        "latchStructureDamage": 1
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Characters/Molochbaby/Ragdolls/MolochbabyDefaultRagdoll.xml",
+            "line": 2
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Characters/Molochbaby/Ragdolls/MolochbabyDefaultRagdoll.xml",
+            "line": 2
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "emp_stun_in_low_ranges",
+      "old": {
+        "intervalSeconds": null,
+        "stunStrengths": [
+          1,
+          1
+        ]
+      },
+      "new": {
+        "intervalSeconds": 3,
+        "stunStrengths": [
+          1.5,
+          2
+        ],
+        "scaleByMaximumVitality": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md",
+      "scope": {
+        "ranges": [
+          [
+            0,
+            25
+          ],
+          [
+            25,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "topic": "combat",
+      "id": "mental_resistance_and_immunity_coverage",
+      "old": [
+        "psychosis"
+      ],
+      "new": [
+        "psychosis",
+        "hallucinating",
+        "watchersgaze"
+      ],
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml",
+            "line": 2552
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml",
+            "line": 2562
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md",
+      "scope": {
+        "afflictionIds": [
+          "psychosisresistance",
+          "psychosisimmunity"
+        ]
+      }
+    },
+    {
+      "topic": "combat",
+      "id": "guardian_repair_bot_maximum_emp",
+      "old": null,
+      "new": 25,
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Characters/Fractalguardian_emp/Fractalguardian_emp.xml"
+          },
+          {
+            "kind": "resource",
+            "path": "Characters/Portalguardian/Portalguardian.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "antibiotic_suitability_for_husk_infection",
+      "old": 30,
+      "new": null,
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Medical/medical.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Medical/medical.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "combat",
+      "id": "psychosis_resistance_and_immunity_scope",
+      "old": [
+        "psychosis"
+      ],
+      "new": [
+        "psychosis",
+        "hallucinating",
+        "watchersgaze"
+      ],
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Afflictions.xml"
+          }
+        ]
+      },
+      "readingTopic": "08-战斗医疗与装备.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "azimuth_base_price",
+      "old": 14000,
+      "new": 12000,
+      "unit": "mark",
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Azimuth.sub"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Azimuth.sub"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "herja_upper_engine_rectangle",
+      "old": [
+        -1824,
+        58,
+        329,
+        158
+      ],
+      "new": [
+        -1824,
+        51,
+        329,
+        158
+      ],
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Herja.sub"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Herja.sub"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "typhon_depth_charge_tube",
+      "old": {
+        "rotation": 30.000008,
+        "rotationLimits": [
+          120.75889,
+          120.75889
+        ],
+        "rectangleX": 22
+      },
+      "new": {
+        "rotation": 0,
+        "rotationLimits": [
+          90,
+          90
+        ],
+        "rectangleX": 48
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Typhon.sub"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Typhon.sub"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "typhon_brig_standard_vents",
+      "old": {
+        "count": 1
+      },
+      "new": {
+        "count": 2,
+        "addedLinkId": 1588
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Typhon.sub"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Typhon.sub"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "mule",
+      "old": null,
+      "new": {
+        "tier": 1,
+        "shipClass": "Transport",
+        "basePrice": 6000,
+        "missionCargoCapacity": 12,
+        "recommendedCrew": [
+          2,
+          4
+        ],
+        "capacitors": {
+          "count": 1,
+          "rechargeSpeed": 400,
+          "maximumRechargeSpeed": 1000
+        }
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Submarines/Mule.sub"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "outpost_module_counts",
+      "old": {
+        "ordinary": 7,
+        "mining": 8,
+        "research": 8,
+        "military": 8,
+        "city": 10
+      },
+      "new": {
+        "ordinary": 13,
+        "mining": 13,
+        "research": 14,
+        "military": 13,
+        "city": 16
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Map/Outposts/OutpostGenerationParameters.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Map/Outposts/OutpostGenerationParameters.xml"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "outpost_population_abandonment",
+      "old": null,
+      "new": {
+        "maximumPopulationFraction": 0.25,
+        "decisionWorldSteps": [
+          5,
+          7
+        ],
+        "probabilityField": 1
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Map/locationTypes.xml"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "departure_flood_warning",
+      "old": null,
+      "new": 25,
+      "unit": "percent_of_non_wet_compartment_capacity",
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/GameSession/GameModes/CampaignMode.cs",
+            "line": 453,
+            "endLine": 513
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "restricted_encounter_boarding",
+      "old": null,
+      "new": {
+        "repeatWarningAfterSeconds": 10,
+        "becomeHostileAfterSeconds": 20
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Events/Missions/SubmarineEncounterMission.cs",
+            "line": 1167,
+            "endLine": 1212
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "random_mission_event_expiry",
+      "old": null,
+      "new": 3,
+      "unit": "world_step",
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Events/MissionEvents.xml"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "nest_mission_opposing_faction_reputation",
+      "old": {
+        "penalty": -2
+      },
+      "new": {
+        "penalty": 0
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Missions.xml"
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Missions.xml"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md",
+      "scope": {
+        "missionCount": 6
+      }
+    },
+    {
+      "topic": "campaign",
+      "id": "faction_reputation_recovery",
+      "old": null,
+      "new": {
+        "incrementPerWorldStep": 1,
+        "recoverUpTo": -50,
+        "affectedFactions": 4
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Map/factions.xml"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "theft_reputation_penalty_per_item_maximum",
+      "old": 0.5,
+      "new": 1,
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/GameSession/Data/Reputation.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/GameSession/Data/Reputation.cs"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "campaign",
+      "id": "uproot_plant_reputation_penalty",
+      "old": null,
+      "new": 2,
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/GameSession/Data/Reputation.cs"
+          }
+        ]
+      },
+      "readingTopic": "07-战役任务与前哨站.md"
+    },
+    {
+      "topic": "network",
+      "id": "simplified_character_physics",
+      "old": {
+        "enterFactor": 0.5,
+        "exitFactorAfterEnterScaling": 0.9,
+        "exampleWithDefaultLimit25000": [
+          12500,
+          11250
+        ]
+      },
+      "new": {
+        "indoorRange": 2000,
+        "outdoorRange": 10000,
+        "optionalOffscreenDefault": -1,
+        "optionalOffscreenEntryFactor": 1.5
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/AICharacter.cs",
+            "line": 39,
+            "endLine": 70
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Params/CharacterParams.cs",
+            "line": 138,
+            "endLine": 154
+          }
+        ]
+      },
+      "readingTopic": "09-联机性能与界面.md"
+    },
+    {
+      "topic": "network",
+      "id": "coop_store_close_distance_fraction",
+      "old": null,
+      "new": 0.9,
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/GameSession/GameModes/MultiPlayerCampaign.cs",
+            "line": 382,
+            "endLine": 394
+          }
+        ]
+      },
+      "readingTopic": "09-联机性能与界面.md"
+    },
+    {
+      "topic": "network",
+      "id": "server_description_chunk",
+      "old": {
+        "limitInUtf16CodeUnits": 127
+      },
+      "new": {
+        "limitInUtf8Bytes": 127
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaServer/ServerSource/Steam/SteamManager.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaServer/ServerSource/Steam/SteamManager.cs"
+          }
+        ]
+      },
+      "readingTopic": "09-联机性能与界面.md"
+    },
+    {
+      "topic": "network",
+      "id": "dedicated_ban_duration",
+      "old": {
+        "fractionalAllowed": false
+      },
+      "new": {
+        "fractionalAllowed": true,
+        "zeroIndicatesPermanent": true
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/DebugConsole.cs"
+          }
+        ],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/DebugConsole.cs"
+          }
+        ]
+      },
+      "readingTopic": "09-联机性能与界面.md"
+    },
+    {
+      "topic": "network",
+      "id": "multiplayer_affliction_display_smoothing",
+      "old": null,
+      "new": 0.25,
+      "unit": "second",
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/Characters/Health/CharacterHealth.cs",
+            "line": 1827,
+            "endLine": 1848
+          }
+        ]
+      },
+      "readingTopic": "09-联机性能与界面.md"
+    },
+    {
+      "topic": "modding",
+      "id": "mission_script_location_options",
+      "old": null,
+      "new": {
+        "defaultProgressRangePercent": [
+          0,
+          100
+        ],
+        "defaultMaxDistance": null,
+        "defaultExpiryWorldSteps": -1
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Events/EventActions/MissionAction.cs"
+          }
+        ]
+      },
+      "readingTopic": "05-源码补充与模组接口.md"
+    },
+    {
+      "topic": "modding",
+      "id": "event_minimum_active_players",
+      "old": null,
+      "new": 0,
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Events/EventActions/SpawnAction.cs",
+            "line": 157,
+            "endLine": 207
+          }
+        ]
+      },
+      "readingTopic": "05-源码补充与模组接口.md"
+    },
+    {
+      "topic": "modding",
+      "id": "ai_group_target_options",
+      "old": null,
+      "new": {
+        "defaultMinimum": 0,
+        "defaultMaximum": 0,
+        "defaultRadius": 1500
+      },
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Characters/Params/CharacterParams.cs"
+          }
+        ]
+      },
+      "readingTopic": "05-源码补充与模组接口.md"
+    },
+    {
+      "topic": "modding",
+      "id": "harmonyx_direct_dependency",
+      "old": null,
+      "new": "2.16.0",
+      "source": {
+        "old": [],
+        "new": [
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/WindowsClient.csproj"
+          }
+        ]
+      },
+      "readingTopic": "05-源码补充与模组接口.md"
+    }
+  ]
+}
