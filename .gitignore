@@ -1,2 +1,5 @@
 .idea/
 
+# Local game content snapshots for the 1.15.33.2 update notes.
+/docs/barotrauma-1.15.33.2/content-new
+/docs/barotrauma-1.15.33.2/content-old

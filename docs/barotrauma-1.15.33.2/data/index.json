@@ -5,16 +5,16 @@
   "versions": {
     "old": {
       "version": "1.13.5.0",
-      "contentRoot": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old",
+      "contentRoot": "../content-old",
       "commit": "5332d91fe05e051db61360136b317389b5f5e3f3"
     },
     "new": {
       "version": "1.15.33.2",
-      "contentRoot": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New",
+      "contentRoot": "../content-new",
       "commit": "f3a7e789eda4d6ad3e338e68af66b3814732591a"
     }
   },
-  "installedExecutable": "F:/Game/Steam/steamapps/common/Barotrauma/Barotrauma.exe",
+  "installedExecutable": "E:/Game/SteamLibrary/steamapps/common/Barotrauma/Barotrauma.exe",
   "installedBuild": 26920098,
   "hashAlgorithm": "SHA-256",
   "installContentMatchesNewSnapshot": true,

@@ -3069,7 +3069,8 @@
         "old": [
           {
             "kind": "resource",
-            "path": "Items/Weapons/railgun.xml"
+            "path": "Items/Weapons/railgun.xml",
+            "line": 524
           },
           {
             "kind": "code",
@@ -3080,12 +3081,18 @@
         "new": [
           {
             "kind": "resource",
-            "path": "Items/Weapons/railgun.xml"
+            "path": "Items/Weapons/railgun.xml",
+            "line": 525
           },
           {
             "kind": "code",
             "path": "Barotrauma/BarotraumaShared/changelog.txt",
             "line": 141
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Turret.cs",
+            "line": 1004
           }
         ]
       },

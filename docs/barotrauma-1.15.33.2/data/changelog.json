@@ -195,19 +195,19 @@
       "evidence": [
         {
           "title": "「船坞」(Shipyard)模块样本",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/ShipyardModule_01.sub"
+          "target": "../content-new/Map/Outposts/ShipyardModule_01.sub"
         },
         {
           "title": "「殖民地」(Colony)农场样本",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/FarmingModule_01_Colony.sub"
+          "target": "../content-new/Map/Outposts/FarmingModule_01_Colony.sub"
         },
         {
           "title": "旧版资源",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Map/Outposts/OutpostGenerationParameters.xml:15"
+          "target": "../content-old/Map/Outposts/OutpostGenerationParameters.xml:15"
         },
         {
           "title": "新版资源",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/OutpostGenerationParameters.xml:15"
+          "target": "../content-new/Map/Outposts/OutpostGenerationParameters.xml:15"
         }
       ],
       "details": [
@@ -233,7 +233,7 @@
       "evidence": [
         {
           "title": "原版对接模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/DockingModule_01.sub"
+          "target": "../content-new/Map/Outposts/DockingModule_01.sub"
         },
         {
           "title": "机器人返船路径",
@@ -268,7 +268,7 @@
         },
         {
           "title": "检查站样本",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/Checkpoint_01.sub"
+          "target": "../content-new/Map/Outposts/Checkpoint_01.sub"
         }
       ],
       "releaseSection": "Outposts",
@@ -314,15 +314,15 @@
       "evidence": [
         {
           "title": "「乌西-图尔库」(Uusi-Turcu)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/Uusi-Turcu.sub"
+          "target": "../content-new/Map/Outposts/Uusi-Turcu.sub"
         },
         {
           "title": "「新伊阿佩特斯」(New Iapetus)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/NewIapetus.sub"
+          "target": "../content-new/Map/Outposts/NewIapetus.sub"
         },
         {
           "title": "剧情名称和任务文本",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:411"
+          "target": "../content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:411"
         }
       ],
       "releaseSection": "Outposts",
@@ -345,15 +345,15 @@
       "evidence": [
         {
           "title": "开局站生成配置",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/OutpostGenerationParameters.xml:384"
+          "target": "../content-new/Map/Outposts/OutpostGenerationParameters.xml:384"
         },
         {
           "title": "开局站整站资源",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Tutorials/CampaignStartOutpost.sub"
+          "target": "../content-new/Tutorials/CampaignStartOutpost.sub"
         },
         {
           "title": "中文名称",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:829"
+          "target": "../content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:829"
         }
       ],
       "releaseSection": "Outposts",
@@ -384,27 +384,31 @@
         },
         {
           "title": "行政模块样本",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/AdminModule_01L.sub"
+          "target": "../content-new/Map/Outposts/AdminModule_01L.sub"
         },
         {
           "title": "医疗模块样本",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/MedicalModule_01.sub"
+          "target": "../content-new/Map/Outposts/MedicalModule_01.sub"
         },
         {
           "title": "船员模块样本",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/CrewModule_01.sub"
+          "target": "../content-new/Map/Outposts/CrewModule_01.sub"
         },
         {
           "title": "本机工程模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/EngineeringModule_01_Colony.sub"
+          "target": "../content-new/Map/Outposts/EngineeringModule_01_Colony.sub"
         },
         {
           "title": "本机行政模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/AdminModule_01_Colony.sub"
+          "target": "../content-new/Map/Outposts/AdminModule_01_Colony.sub"
         },
         {
           "title": "本机对接模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/DockingModule_01_Colony.sub"
+          "target": "../content-new/Map/Outposts/DockingModule_01_Colony.sub"
+        },
+        {
+          "title": "站内工作站的交互配置",
+          "target": "../content-new/Items/Workstations/Workstations.xml:3"
         }
       ],
       "details": [
@@ -453,23 +457,23 @@
       "evidence": [
         {
           "title": "旧对接模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Map/Outposts/DockingModule_01.sub"
+          "target": "../content-old/Map/Outposts/DockingModule_01.sub"
         },
         {
           "title": "新对接模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/DockingModule_01.sub"
+          "target": "../content-new/Map/Outposts/DockingModule_01.sub"
         },
         {
           "title": "旧船员模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Map/Outposts/CrewModule_01.sub"
+          "target": "../content-old/Map/Outposts/CrewModule_01.sub"
         },
         {
           "title": "新船员模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/CrewModule_01.sub"
+          "target": "../content-new/Map/Outposts/CrewModule_01.sub"
         },
         {
           "title": "新增农场模块",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/FarmingModule_01.sub"
+          "target": "../content-new/Map/Outposts/FarmingModule_01.sub"
         }
       ],
       "releaseSection": "Outposts",
@@ -493,6 +497,18 @@
         {
           "title": "开发者的 DLC 说明",
           "target": "https://barotraumagame.com/announcements/dlc-preview-outpost-gameplay/"
+        },
+        {
+          "title": "夺取前哨站与归属变更",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/DLC/Home%20%26%20Harbor/SharedSource/Outposts/PersistentOutpostData.cs#L538-L591"
+        },
+        {
+          "title": "购买并布置前哨模块",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/DLC/Home%20%26%20Harbor/SharedSource/Outposts/OutpostBuilder.cs#L1318-L1362"
+        },
+        {
+          "title": "按目的地发起站点任务",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/DLC/Home%20%26%20Harbor/SharedSource/Economy/Resource.cs#L1063-L1156"
         }
       ],
       "releaseSection": "Outposts",
@@ -547,6 +563,18 @@
         {
           "title": "前哨站玩法预览",
           "target": "https://barotraumagame.com/announcements/dlc-preview-outpost-gameplay/"
+        },
+        {
+          "title": "本体遭遇艇的目的地与货物",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Events/Missions/SubmarineEncounterMission.cs#L532-L587"
+        },
+        {
+          "title": "扩展包航线与任务触发",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/DLC/Home%20%26%20Harbor/SharedSource/Economy/Resource.cs#L1091-L1156"
+        },
+        {
+          "title": "扩展包的沿线两站资源变化",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/DLC/Home%20%26%20Harbor/SharedSource/Economy/Resource.cs#L1173-L1231"
         }
       ],
       "releaseSection": "Submarine encounters",
@@ -592,15 +620,15 @@
       "evidence": [
         {
           "title": "「儒艮级」(Dugong) NPC",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/EnemySubmarines/Dugong_NPC.sub"
+          "target": "../content-new/Map/EnemySubmarines/Dugong_NPC.sub"
         },
         {
           "title": "「逆戟鲸级」(Orca) NPC",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/EnemySubmarines/Orca_NPC.sub"
+          "target": "../content-new/Map/EnemySubmarines/Orca_NPC.sub"
         },
         {
           "title": "「座头鲸级」(Humpback) NPC",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/EnemySubmarines/Humpback_NPC.sub"
+          "target": "../content-new/Map/EnemySubmarines/Humpback_NPC.sub"
         }
       ],
       "releaseSection": "Submarine encounters",
@@ -627,7 +655,11 @@
         },
         {
           "title": "NPC 船的电容实例",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/EnemySubmarines/Dugong_NPC.sub"
+          "target": "../content-new/Map/EnemySubmarines/Dugong_NPC.sub"
+        },
+        {
+          "title": "舰上堵漏任务分配",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Characters/AI/ShipCommand/ShipCommandManager.cs#L201-L215"
         }
       ],
       "releaseSection": "Submarine encounters",
@@ -654,11 +686,11 @@
         },
         {
           "title": "旧人体断肢参数",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Characters/Human/Ragdolls/HumanDefaultRagdoll.xml:34"
+          "target": "../content-old/Characters/Human/Ragdolls/HumanDefaultRagdoll.xml:34"
         },
         {
           "title": "新人体断肢参数",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Human/Ragdolls/HumanDefaultRagdoll.xml:34"
+          "target": "../content-new/Characters/Human/Ragdolls/HumanDefaultRagdoll.xml:34"
         },
         {
           "title": "再次断开关节时掉落义肢",
@@ -720,7 +752,7 @@
         },
         {
           "title": "「骨锯」(Bone Saw)和创伤效果",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Jobgear/prosthetics.xml:120"
+          "target": "../content-new/Items/Jobgear/prosthetics.xml:120"
         }
       ],
       "releaseSection": "Severed limbs and prosthetics",
@@ -770,7 +802,7 @@
       "evidence": [
         {
           "title": "义肢现行模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Jobgear/prosthetics.xml:3"
+          "target": "../content-new/Items/Jobgear/prosthetics.xml:3"
         },
         {
           "title": "持握与瞄准摇晃",
@@ -778,11 +810,11 @@
         },
         {
           "title": "义肢内置喇叭",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Jobgear/prosthetics.xml:97"
+          "target": "../content-new/Items/Jobgear/prosthetics.xml:97"
         },
         {
           "title": "喇叭使用间隔",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Jobgear/Clown/clown.xml:275"
+          "target": "../content-new/Items/Jobgear/Clown/clown.xml:275"
         }
       ],
       "releaseSection": "Severed limbs and prosthetics",
@@ -856,7 +888,16 @@
       "line": 43,
       "title": "光照参与生长",
       "summary": "新增光照下限和上限，超出有伤害配置的一侧会扣生命，并暂停恢复与长藤。新可培养的「弹性纤维植物」(Elastin Plant)照度上限为 15，「水生酵母菌」(Sea Yeast Shroom)和「史莱姆变形细菌」(Slime Bacteria)上限为 5。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "光照计入生命变化",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs#L756-L809"
+        },
+        {
+          "title": "生长灯照度模板",
+          "target": "../content-new/Items/Gardening/gardeningtools.xml:260"
+        }
+      ],
       "releaseSection": "Farming overhaul",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -874,7 +915,12 @@
       "line": 44,
       "title": "「异星照明弹」(Alien Flare)",
       "summary": "「异星照明弹」(Alien Flare)新增 20 点植物照度，点亮后可作为植物光源。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "照明弹的植物照度",
+          "target": "../content-new/Items/Tools/tools.xml:917"
+        }
+      ],
       "releaseSection": "Farming overhaul",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -892,7 +938,16 @@
       "line": 45,
       "title": "活植物制氧",
       "summary": "新增按实际藤格数产氧。植株生命大于 0 且位于舱内时，每格默认每游戏秒向所在舱增加 15 个氧量单位。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "每格藤蔓的默认产氧量",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs#L503-L507"
+        },
+        {
+          "title": "活植株逐帧增加舱内氧量",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs#L1028-L1040"
+        }
+      ],
       "releaseSection": "Farming overhaul",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -910,7 +965,20 @@
       "line": 46,
       "title": "点击种植箱检查或清空",
       "summary": "种植界面可读到粗略状态。清空同时移除植株、种子、水、肥和积盐。 检查与清箱",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "箱体清空和状态重置",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Planter.cs#L606-L642"
+        },
+        {
+          "title": "种植箱的概略健康读数",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Planter.cs#L178-L225"
+        },
+        {
+          "title": "种植箱的清空按钮与事件",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Planter.cs#L261-L282"
+        }
+      ],
       "releaseSection": "Farming overhaul",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -928,7 +996,16 @@
       "line": 47,
       "title": "「种植箱护目镜」(Planter Goggles)",
       "summary": "新版护目镜可读到种植箱的水、肥、盐度、植株生命、各项生命变化与预估产量。产量估计按 `ProductInterval` 换算，实际抽取还受严格超过间隔的结算条件影响。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "护目镜模板",
+          "target": "../content-new/Items/Gardening/gardeningtools.xml:230"
+        },
+        {
+          "title": "植物状态与产量读数",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/StatusHUD.cs#L555-L655"
+        }
+      ],
       "releaseSection": "Farming overhaul",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -976,7 +1053,11 @@
       "evidence": [
         {
           "title": "前哨站农场资源",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/FarmingModule_01.sub"
+          "target": "../content-new/Map/Outposts/FarmingModule_01.sub"
+        },
+        {
+          "title": "大型种植箱模板",
+          "target": "../content-new/Items/Gardening/gardeningtools.xml:70"
         }
       ],
       "releaseSection": "Farming overhaul",
@@ -1026,7 +1107,7 @@
       "evidence": [
         {
           "title": "本机 「矿骡」(Mule) 布局和元数据",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Submarines/Mule.sub"
+          "target": "../content-new/Submarines/Mule.sub"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1046,7 +1127,16 @@
       "line": 54,
       "title": "本体潜艇换装",
       "summary": "新的大型设备「自定义」(Customize)页及可用基座、加工设备、「制氧机」(Oxygen Generator)限制、旧炮位入口与扩展包边界见「设备基座」(Device foundation)专题。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "换装界面与大型设备筛选",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/GUI/UpgradeStore.cs#L536-L574"
+        },
+        {
+          "title": "原版换装类别",
+          "target": "../content-new/Upgrades/UpgradeModules.xml:53"
+        }
+      ],
       "releaseSection": "Miscellaneous changes and additions",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -1067,11 +1157,11 @@
       "evidence": [
         {
           "title": "新增 EMP 弹药",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Weapons/pulselaser.xml:311"
+          "target": "../content-new/Items/Weapons/pulselaser.xml:311"
         },
         {
           "title": "新增过载弹药",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Weapons/pulselaser.xml:395"
+          "target": "../content-new/Items/Weapons/pulselaser.xml:395"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1114,7 +1204,16 @@
       "line": 57,
       "title": "「酒精发电机」(Ethanol Power Generator)",
       "summary": "新增「酒精发电机」(Ethanol Power Generator)，使用一个「酒精」(Ethanol)槽，发电上限 400 kW，面板新增三路读数和禁用供电输入。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "发电功率与单个燃料槽",
+          "target": "../content-new/Items/Electricity/poweritems.xml:456"
+        },
+        {
+          "title": "发电机接线面板",
+          "target": "../content-new/Items/Electricity/poweritems.xml:500"
+        }
+      ],
       "releaseSection": "Miscellaneous changes and additions",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -1135,7 +1234,7 @@
       "evidence": [
         {
           "title": "原版随机任务事件",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Events/MissionEvents.xml:8"
+          "target": "../content-new/Events/MissionEvents.xml:8"
         },
         {
           "title": "设定计时",
@@ -1170,11 +1269,11 @@
       "evidence": [
         {
           "title": "旧阀门模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Items/Button/button.xml:120"
+          "target": "../content-old/Items/Button/button.xml:120"
         },
         {
           "title": "新阀门模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Button/button.xml:124"
+          "target": "../content-new/Items/Button/button.xml:124"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1194,7 +1293,16 @@
       "line": 60,
       "title": "「进气通风口」(Intake Vent)",
       "summary": "原版新增「进气通风口」(Intake Vent)，可将所在舱的氧分给相连排放口及补氧设备。新模板的来源侧流量上限是 10000。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "原版进气口模板",
+          "target": "../content-new/Items/OxygenGenerator/oxygengenerator.xml:232"
+        },
+        {
+          "title": "进气口向关联设备分配流量",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Vent.cs#L116-L194"
+        }
+      ],
       "releaseSection": "Miscellaneous changes and additions",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -1215,19 +1323,19 @@
       "evidence": [
         {
           "title": "旧潜水服补气",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Items/Diving/divinggear.xml:142"
+          "target": "../content-old/Items/Diving/divinggear.xml:142"
         },
         {
           "title": "旧置物架补气",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Items/Containers/containers.xml:270"
+          "target": "../content-old/Items/Containers/containers.xml:270"
         },
         {
           "title": "新柜体组件",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Containers/containers.xml:236"
+          "target": "../content-new/Items/Containers/containers.xml:236"
         },
         {
           "title": "新三槽架组件",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Containers/containers.xml:277"
+          "target": "../content-new/Items/Containers/containers.xml:277"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1250,7 +1358,7 @@
       "evidence": [
         {
           "title": "「一次性潜水服」(Disposable Diving Suit)的条件与移除",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Diving/divinggear.xml:586"
+          "target": "../content-new/Items/Diving/divinggear.xml:586"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1327,7 +1435,7 @@
       "evidence": [
         {
           "title": "原版派系配置",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/factions.xml:3"
+          "target": "../content-new/Map/factions.xml:3"
         },
         {
           "title": "回升公式",
@@ -1355,6 +1463,14 @@
         {
           "title": "公告条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L64-L68"
+        },
+        {
+          "title": "旧巢穴任务的派系扣分",
+          "target": "../content-old/Missions.xml:1901"
+        },
+        {
+          "title": "新巢穴任务的洞穴条件与声望",
+          "target": "../content-new/Missions.xml:1897"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1420,7 +1536,20 @@
       "line": 69,
       "title": "大型容器",
       "summary": "大型容器原先通过编辑器或内容预设分类，新版新增船内「编辑容器类型」(Edit container type)入口。默认 8 格启用分类显示，本体玩家艇有 16 种新开放的可选分类。源码负责改签、权限和同步，新资源提供各项资格。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "显示分类的格数门槛",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/ItemContainer.cs#L375-L402"
+        },
+        {
+          "title": "容器分类编辑入口",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/ItemContainer.cs#L329-L344"
+        },
+        {
+          "title": "原版分类及适用船种",
+          "target": "../content-new/ContainerTags.xml:3"
+        }
+      ],
       "releaseSection": "Miscellaneous changes and additions",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -1438,7 +1567,12 @@
       "line": 70,
       "title": "Alt 临时关闭吸附",
       "summary": "按的是「显示互动标签」(Show Interaction Labels)绑定，默认 Alt。它对可附着的手持物生效，游戏仍验证放置地点、数量和距离。详见基座与附着。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "按显示互动标签键跳过吸附",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Holdable/Holdable.cs#L163-L205"
+        }
+      ],
       "releaseSection": "Miscellaneous changes and additions",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -1456,7 +1590,20 @@
       "line": 71,
       "title": "固定比较值与假值输入",
       "summary": "哪边没有近期信号才采用常量、输入超时、空输出，以及有新脚位的七种原版元件，详见电路与信号。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "等于组件的常量回退",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Signal/EqualsComponent.cs#L61-L145"
+        },
+        {
+          "title": "大于组件的常量回退",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Signal/GreaterComponent.cs#L19-L95"
+        },
+        {
+          "title": "原版元件的假值输入脚位",
+          "target": "../content-new/Items/Electricity/signalitems.xml:315"
+        }
+      ],
       "releaseSection": "Miscellaneous changes and additions",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -1501,6 +1648,10 @@
         {
           "title": "技能描述取值",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Characters/Jobs/Skill.cs#L88-L110"
+        },
+        {
+          "title": "高对比提示框样式",
+          "target": "../content-new/UI/style.xml:474"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1523,11 +1674,11 @@
       "evidence": [
         {
           "title": "前两则提示",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Texts/English/EnglishDLCCompanionUpdateFinal.xml:202"
+          "target": "../content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml:202"
         },
         {
           "title": "无线电文字提示",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:738"
+          "target": "../content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:738"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1570,7 +1721,28 @@
       "line": 76,
       "title": "生物调整",
       "summary": "以下五条分别影响机械生物、「锤头煞」(Hammerhead)、「花生」(Peanut)、「独目哨兵」(Watcher)和「幼生摩螺克」(Moloch Pupa)。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "EMP 对机械生物的晕眩",
+          "target": "../content-new/Afflictions.xml:2858"
+        },
+        {
+          "title": "锤头煞破壁攻击",
+          "target": "../content-new/Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml:115"
+        },
+        {
+          "title": "花生感知与冻结模板",
+          "target": "../content-new/Characters/Peanut/Peanut.xml:12"
+        },
+        {
+          "title": "独目哨兵生成酸云",
+          "target": "../content-new/Characters/Watcher/Watcher.xml:82"
+        },
+        {
+          "title": "幼生摩螺克挂附",
+          "target": "../content-new/Characters/Molochbaby/Molochbaby.xml:28"
+        }
+      ],
       "releaseSection": "Miscellaneous changes and additions",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -1591,19 +1763,19 @@
       "evidence": [
         {
           "title": "旧晕眩效果",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Afflictions.xml:2851"
+          "target": "../content-old/Afflictions.xml:2851"
         },
         {
           "title": "新晕眩效果",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Afflictions.xml:2858"
+          "target": "../content-new/Afflictions.xml:2858"
         },
         {
           "title": "新增生成门槛",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Fractalguardian_emp/Fractalguardian_emp.xml:79"
+          "target": "../content-new/Characters/Fractalguardian_emp/Fractalguardian_emp.xml:79"
         },
         {
           "title": "新增生成门槛",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Portalguardian/Portalguardian.xml:78"
+          "target": "../content-new/Characters/Portalguardian/Portalguardian.xml:78"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1626,23 +1798,23 @@
       "evidence": [
         {
           "title": "本机目标列表",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Hammerhead/Hammerhead.xml:38"
+          "target": "../content-new/Characters/Hammerhead/Hammerhead.xml:38"
         },
         {
           "title": "本机破壁攻击",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml:115"
+          "target": "../content-new/Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml:115"
         },
         {
           "title": "本机金色变种冲撞",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml:115"
+          "target": "../content-new/Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml:115"
         },
         {
           "title": "旧普通型冲撞",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml:115"
+          "target": "../content-old/Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml:115"
         },
         {
           "title": "旧金色型冲撞",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml:115"
+          "target": "../content-old/Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml:115"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1665,11 +1837,11 @@
       "evidence": [
         {
           "title": "本机视听与冻结目标",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Peanut/Peanut.xml:12"
+          "target": "../content-new/Characters/Peanut/Peanut.xml:12"
         },
         {
           "title": "旧角色感知",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Characters/Peanut/Peanut.xml:12"
+          "target": "../content-old/Characters/Peanut/Peanut.xml:12"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1692,11 +1864,11 @@
       "evidence": [
         {
           "title": "「独目哨兵」(Watcher)生成酸云",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Watcher/Watcher.xml:82"
+          "target": "../content-new/Characters/Watcher/Watcher.xml:82"
         },
         {
           "title": "酸云模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Alien/alienitems.xml:2082"
+          "target": "../content-new/Items/Alien/alienitems.xml:2082"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1719,7 +1891,7 @@
       "evidence": [
         {
           "title": "本机幼体挂附配置",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Molochbaby/Molochbaby.xml:28"
+          "target": "../content-new/Characters/Molochbaby/Molochbaby.xml:28"
         },
         {
           "title": "生物附着控制器",
@@ -1769,11 +1941,11 @@
       "evidence": [
         {
           "title": "抗生素现行医疗定义",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Medical/medical.xml:1332"
+          "target": "../content-new/Items/Medical/medical.xml:1332"
         },
         {
           "title": "感染阶段条件",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Medical/medical.xml:1356"
+          "target": "../content-new/Items/Medical/medical.xml:1356"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1796,15 +1968,15 @@
       "evidence": [
         {
           "title": "旧抗性",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Afflictions.xml:2552"
+          "target": "../content-old/Afflictions.xml:2552"
         },
         {
           "title": "新抗性",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Afflictions.xml:2562"
+          "target": "../content-new/Afflictions.xml:2562"
         },
         {
           "title": "新版名称",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:390"
+          "target": "../content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml:390"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1827,11 +1999,11 @@
       "evidence": [
         {
           "title": "旧免疫覆盖",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Afflictions.xml:2569"
+          "target": "../content-old/Afflictions.xml:2569"
         },
         {
           "title": "新免疫覆盖",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Afflictions.xml:2579"
+          "target": "../content-new/Afflictions.xml:2579"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1854,19 +2026,19 @@
       "evidence": [
         {
           "title": "旧烟斗",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Items/Misc/misc.xml:70"
+          "target": "../content-old/Items/Misc/misc.xml:70"
         },
         {
           "title": "新烟斗",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Misc/misc.xml:72"
+          "target": "../content-new/Items/Misc/misc.xml:72"
         },
         {
           "title": "旧雪茄",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Items/Jobgear/Captain/captain_talent_items.xml:149"
+          "target": "../content-old/Items/Jobgear/Captain/captain_talent_items.xml:149"
         },
         {
           "title": "新雪茄",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Jobgear/Captain/captain_talent_items.xml:151"
+          "target": "../content-new/Items/Jobgear/Captain/captain_talent_items.xml:151"
         },
         {
           "title": "瞄准触发连续使用",
@@ -1897,7 +2069,7 @@
       "evidence": [
         {
           "title": "本机潜水服配方",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Diving/divinggear.xml:81"
+          "target": "../content-new/Items/Diving/divinggear.xml:81"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1920,15 +2092,15 @@
       "evidence": [
         {
           "title": "「螺丝刀」(Screwdriver)与「扳手」(Wrench)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Tools/tools.xml:505"
+          "target": "../content-new/Items/Tools/tools.xml:505"
         },
         {
           "title": "「潜水刀」(Diving Knife)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Weapons/weapons.xml:871"
+          "target": "../content-new/Items/Weapons/weapons.xml:871"
         },
         {
           "title": "「万用工具」(Multi-tool)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Jobgear/Mechanic/mechanic_talent_items.xml:30"
+          "target": "../content-new/Items/Jobgear/Mechanic/mechanic_talent_items.xml:30"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -1951,35 +2123,35 @@
       "evidence": [
         {
           "title": "本机饲料定义",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Pets/PetItems.xml:20"
+          "target": "../content-new/Items/Pets/PetItems.xml:20"
         },
         {
           "title": "旧宠物食物",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Items/Pets/PetItems.xml:22"
+          "target": "../content-old/Items/Pets/PetItems.xml:22"
         },
         {
           "title": "本机「花生」(Peanut)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Peanut/Peanut.xml:1"
+          "target": "../content-new/Characters/Peanut/Peanut.xml:1"
         },
         {
           "title": "本机「橙仔」(Orange Boy)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Orangeboy/Orangeboy.xml:1"
+          "target": "../content-new/Characters/Orangeboy/Orangeboy.xml:1"
         },
         {
           "title": "本机「巨蟾」(Psilotoad)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Psilotoad/Psilotoad.xml:1"
+          "target": "../content-new/Characters/Psilotoad/Psilotoad.xml:1"
         },
         {
           "title": "本机「克苏鲁」(Cthulhu)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Balloon/Balloon.xml:1"
+          "target": "../content-new/Characters/Balloon/Balloon.xml:1"
         },
         {
           "title": "本机「脊刺」(Spineling)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Spineling/Spineling.xml:1"
+          "target": "../content-new/Characters/Spineling/Spineling.xml:1"
         },
         {
           "title": "小型生物变体",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Variants/Crawler_hatchling/Crawler_hatchling.xml:1"
+          "target": "../content-new/Characters/Variants/Crawler_hatchling/Crawler_hatchling.xml:1"
         },
         {
           "title": "倍率计算",
@@ -2010,15 +2182,15 @@
       "evidence": [
         {
           "title": "「方位角级」(Azimuth)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Submarines/Azimuth.sub"
+          "target": "../content-new/Submarines/Azimuth.sub"
         },
         {
           "title": "「女武神级」(Herja)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Submarines/Herja.sub"
+          "target": "../content-new/Submarines/Herja.sub"
         },
         {
           "title": "「提丰级」(Typhon)",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Submarines/Typhon.sub"
+          "target": "../content-new/Submarines/Typhon.sub"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -2041,11 +2213,11 @@
       "evidence": [
         {
           "title": "「麻痹」(Paralysis)模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Afflictions.xml:1874"
+          "target": "../content-new/Afflictions.xml:1874"
         },
         {
           "title": "「麻痹抗性」(Paralysis Resistance)模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Afflictions.xml:2635"
+          "target": "../content-new/Afflictions.xml:2635"
         }
       ],
       "releaseSection": "Miscellaneous changes and additions",
@@ -2184,7 +2356,16 @@
       "line": 99,
       "title": "导线可见性裁剪",
       "summary": "导线绘制从按物品位置判断可见性改为按整条线的几何边界和视野相交判断，减少画面内漏画和画面外无效绘制。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "节点边界和视口裁剪",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Signal/Wire.cs#L402-L431"
+        },
+        {
+          "title": "物品绘制选择导线裁剪",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Item.cs#L278-L313"
+        }
+      ],
       "releaseSection": "Optimizations",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -2206,6 +2387,18 @@
         {
           "title": "遗迹生成条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L96-L100"
+        },
+        {
+          "title": "遗迹模块生成入口",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Map/Levels/Ruins/RuinGenerator.cs#L38-L49"
+        },
+        {
+          "title": "旧版大型遗迹模块配置",
+          "target": "../content-old/Map/RuinConfig.xml:99"
+        },
+        {
+          "title": "新版大型遗迹的入口顺序和模块配置",
+          "target": "../content-new/Map/RuinConfig.xml:91"
         }
       ],
       "releaseSection": "Optimizations",
@@ -2383,6 +2576,14 @@
         {
           "title": "专服稳定性条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L105-L113"
+        },
+        {
+          "title": "专服实体事件的边界校验",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaServer/ServerSource/Networking/NetEntityEvent/ServerEntityEventManager.cs#L508-L532"
+        },
+        {
+          "title": "专服异常连接处理",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaServer/ServerSource/Networking/Primitives/Peers/Server/LidgrenServerPeer.cs#L239-L266"
         }
       ],
       "releaseSection": "Fixes",
@@ -2575,6 +2776,14 @@
         {
           "title": "会话过渡条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L115-L118"
+        },
+        {
+          "title": "在已有对话框换头像并继续选项",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Events/EventActions/ConversationAction.cs#L82-L120"
+        },
+        {
+          "title": "弹窗图标更新",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/GUI/GUIMessageBox.cs#L516-L554"
         }
       ],
       "releaseSection": "Fixes",
@@ -2744,6 +2953,10 @@
         {
           "title": "姿态修复条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L123-L126"
+        },
+        {
+          "title": "按站姿高度决定是否下蹲",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Characters/Animation/AnimController.cs#L488-L512"
         }
       ],
       "releaseSection": "Fixes",
@@ -2790,6 +3003,14 @@
         {
           "title": "弹射物库存条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L125-L128"
+        },
+        {
+          "title": "弹射物离开库存与延迟同步",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Projectile.cs#L609-L625"
+        },
+        {
+          "title": "按服务端库存状态清理离槽物品",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Inventory.cs#L2275-L2295"
         }
       ],
       "releaseSection": "Fixes",
@@ -2859,6 +3080,10 @@
         {
           "title": "破片回收条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L127-L130"
+        },
+        {
+          "title": "临时墙体破片到期后由本端销毁",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Map/Levels/DestructibleLevelWall.cs#L63-L75"
         }
       ],
       "releaseSection": "Fixes",
@@ -2886,6 +3111,14 @@
         {
           "title": "「解构仪」(Deconstructor)条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L128-L131"
+        },
+        {
+          "title": "由服务端决定是否保留解构仪中的角色",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Controller.cs#L528-L546"
+        },
+        {
+          "title": "取出角色时跳过满槽限制",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Controller.cs#L967-L988"
         }
       ],
       "releaseSection": "Fixes",
@@ -2966,7 +3199,7 @@
         },
         {
           "title": "分配器过载保护定值",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Upgrades/UpgradeModules.xml:222"
+          "target": "../content-new/Upgrades/UpgradeModules.xml:222"
         }
       ],
       "details": [
@@ -3017,7 +3250,7 @@
       "evidence": [
         {
           "title": "「虎尾煞」(Tiger Thresher)下颌的现行配置",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml:30"
+          "target": "../content-new/Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml:30"
         }
       ],
       "releaseSection": "Fixes",
@@ -3129,7 +3362,16 @@
       "line": 140,
       "title": "「反应堆」(Nuclear Reactor)空堆发电",
       "summary": "失去可用燃料后的温度加成不再继续让空堆发电。旧版加成与新版裂变／温度／功率更新顺序见「反应堆」(Nuclear Reactor)详解。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "旧版温度额外加热",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs#L500-L503"
+        },
+        {
+          "title": "新版裂变热约束",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs#L255-L260"
+        }
+      ],
       "releaseSection": "Fixes",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -3150,11 +3392,19 @@
       "evidence": [
         {
           "title": "「罐装轨道炮弹」(Canister Railgun Shell)的弹丸数量",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Weapons/railgun.xml:524"
+          "target": "../content-new/Items/Weapons/railgun.xml:524"
         },
         {
           "title": "弹丸修复条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L139-L143"
+        },
+        {
+          "title": "旧版炮弹装入的弹丸配置",
+          "target": "../content-old/Items/Weapons/railgun.xml:524"
+        },
+        {
+          "title": "炮塔逐个发射装载的弹丸",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Turret.cs#L994-L1007"
         }
       ],
       "releaseSection": "Fixes",
@@ -3178,6 +3428,14 @@
         {
           "title": "弹射物旋转条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L141-L144"
+        },
+        {
+          "title": "发射时重置刚体和角度",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Projectile.cs#L441-L473"
+        },
+        {
+          "title": "原版针刺发射物定义",
+          "target": "../content-new/Items/Alien/alienitems.xml:2152"
         }
       ],
       "releaseSection": "Fixes",
@@ -3205,6 +3463,10 @@
         {
           "title": "状态效果实现",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs"
+        },
+        {
+          "title": "派生物品继承状态效果使用者",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/StatusEffects/StatusEffect.cs#L3154-L3173"
         }
       ],
       "releaseSection": "Fixes",
@@ -3224,7 +3486,16 @@
       "line": 144,
       "title": "「导航终端」(Navigation Terminal)发射的责任归属",
       "summary": "「导航终端」(Navigation Terminal)按钮通过带发送角色的信号启动发射端，「深水炸弹」(Depth Charge Shell)能追溯到具体按键者。自动化信号的来源与特殊情况见导航按钮与信号来源。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "按钮向深弹传递实际角色",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Signal/CustomInterface.cs#L396-L411"
+        },
+        {
+          "title": "专服记录操作角色",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaServer/ServerSource/Items/Components/Signal/CustomInterface.cs#L27-L109"
+        }
+      ],
       "releaseSection": "Fixes",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -3346,6 +3617,10 @@
         {
           "title": "气闸条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L147-L150"
+        },
+        {
+          "title": "通过后把门关上",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Characters/AI/IndoorsSteeringManager.cs#L786-L839"
         }
       ],
       "releaseSection": "Fixes",
@@ -3415,6 +3690,14 @@
         {
           "title": "初始物资条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L150-L153"
+        },
+        {
+          "title": "按物品标识匹配开局配给",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/GameSession/AutoItemPlacer.cs#L90-L114"
+        },
+        {
+          "title": "原版配给中的燃料棒条目",
+          "target": "../content-new/Items/StartItems.xml:15"
         }
       ],
       "releaseSection": "Fixes",
@@ -3461,6 +3744,10 @@
         {
           "title": "船外指挥条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L151-L156"
+        },
+        {
+          "title": "没有船体时退出指挥初始化",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Characters/AI/ShipCommand/ShipCommandManager.cs#L149-L177"
         }
       ],
       "releaseSection": "Fixes",
@@ -3580,6 +3867,10 @@
         {
           "title": "Steam 简中商店页的成就名",
           "target": "https://store.steampowered.com/app/602960/Barotrauma/?l=schinese"
+        },
+        {
+          "title": "共生抗性使零强度感染不触发治愈",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Characters/Health/CharacterHealth.cs#L829-L851"
         }
       ],
       "releaseSection": "Fixes",
@@ -3626,6 +3917,14 @@
         {
           "title": "新船员耳机修复条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L159-L162"
+        },
+        {
+          "title": "事件雇员加入船员并更新装备阵营",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Events/EventActions/NPCChangeTeamAction.cs#L63-L78"
+        },
+        {
+          "title": "无线电耳机队伍更新",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/GameSession/CrewManager.cs#L282-L312"
         }
       ],
       "releaseSection": "Fixes",
@@ -3718,6 +4017,14 @@
         {
           "title": "货运容量条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L163-L167"
+        },
+        {
+          "title": "只扣同航线货物所占的空间",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Events/Missions/CargoMission.cs#L83-L100"
+        },
+        {
+          "title": "同一航线的判定",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Events/Missions/CargoMission.cs#L216-L224"
         }
       ],
       "releaseSection": "Fixes",
@@ -3917,11 +4224,11 @@
       "evidence": [
         {
           "title": "旧关卡模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Map/Biomes/Common/CommonLevelObjects.xml"
+          "target": "../content-old/Map/Biomes/Common/CommonLevelObjects.xml"
         },
         {
           "title": "新关卡模板",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Biomes/Common/CommonLevelObjects.xml:274"
+          "target": "../content-new/Map/Biomes/Common/CommonLevelObjects.xml:274"
         }
       ],
       "releaseSection": "Fixes",
@@ -3998,7 +4305,7 @@
       "evidence": [
         {
           "title": "旧配方迁移配置",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Fabricators/fabricators.xml:19"
+          "target": "../content-new/Items/Fabricators/fabricators.xml:19"
         },
         {
           "title": "迁移判定",
@@ -4048,11 +4355,11 @@
       "evidence": [
         {
           "title": "旧补充效果",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Items/Containers/containers.xml:270"
+          "target": "../content-old/Items/Containers/containers.xml:270"
         },
         {
           "title": "新补充目标",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Containers/containers.xml:277"
+          "target": "../content-new/Items/Containers/containers.xml:277"
         }
       ],
       "releaseSection": "Fixes",
@@ -4095,7 +4402,16 @@
       "line": 180,
       "title": "解构「配电箱」(Circuit Box)回收线莫名断开",
       "summary": "回收线可能沿用盒内导线的 `DropOnConnect=False`，接好两端还留在物品栏，放下时断开。装备普通导线时重置该属性，盒内另行设置。 回收线及修复步骤",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "装备导线重置和普通接线脱手",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Signal/Wire.cs#L252-L372"
+        },
+        {
+          "title": "电路盒仍将导线设为盒内保留",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/CircuitBox/CircuitBoxWire.cs#L116-L129"
+        }
+      ],
       "releaseSection": "Fixes",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -4151,7 +4467,7 @@
         },
         {
           "title": "新增关阀效果",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Button/button.xml:139"
+          "target": "../content-new/Items/Button/button.xml:139"
         }
       ],
       "releaseSection": "Fixes",
@@ -4171,7 +4487,16 @@
       "line": 183,
       "title": "旋转结构的船体轮廓",
       "summary": "声呐墙线用旋转和翻转后的结构角。「状态监控器」(Status Monitor)绘制墙体贴图时也传入旋转角。「座头鲸级」(Humpback) 的船形是公告点名的例子。 监视器和声呐的坐标处理",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "声呐墙线按结构角旋转",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Machines/Sonar.cs#L1763-L1804"
+        },
+        {
+          "title": "状态监控器的墙体绘制",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Machines/MiniMap.cs#L1491-L1515"
+        }
+      ],
       "releaseSection": "Fixes",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -4189,7 +4514,12 @@
       "line": 184,
       "title": "「导航终端」(Navigation Terminal)重置监控位置",
       "summary": "重建「状态监控器」(Status Monitor)时删除「导航终端」(Navigation Terminal)上额外的横向偏移，避免重置后平面图错位。 监视器重建界面",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "重建状态监控器界面",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Machines/MiniMap.cs#L225-L274"
+        }
+      ],
       "releaseSection": "Fixes",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -4234,6 +4564,14 @@
         {
           "title": "高亮条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L185-L187"
+        },
+        {
+          "title": "角色和设备的高亮与模糊距离",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Map/Lights/LightManager.cs#L646-L698"
+        },
+        {
+          "title": "装饰精灵高亮按尺寸限制模糊",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Item.cs#L553-L580"
         }
       ],
       "releaseSection": "Fixes",
@@ -4280,6 +4618,14 @@
         {
           "title": "墙体素材条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L185-L189"
+        },
+        {
+          "title": "旧版带管内墙背景取样矩形",
+          "target": "../content-old/Map/StructurePrefabs.xml:2319"
+        },
+        {
+          "title": "新版带管内墙背景取样矩形",
+          "target": "../content-new/Map/StructurePrefabs.xml:2319"
         }
       ],
       "releaseSection": "Fixes",
@@ -4307,6 +4653,14 @@
         {
           "title": "弹药灯色配置",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/TurretAmmo.cs#L142-L144"
+        },
+        {
+          "title": "旧版壳盾的绘制参考肢体",
+          "target": "../content-old/Items/CreatureLoot/creatureloot.xml:293"
+        },
+        {
+          "title": "新版壳盾的绘制参考肢体",
+          "target": "../content-new/Items/CreatureLoot/creatureloot.xml:300"
         }
       ],
       "releaseSection": "Fixes",
@@ -4326,7 +4680,16 @@
       "line": 190,
       "title": "「R-29“大块头”」(R-29 \"Big Rig\") 的舱室供氧",
       "summary": "同一「制氧机」(Oxygen Generator)的普通排放口由 15 个增为 18 个。新增排放口分别位于「指挥室」(Command room)、「制氧机」(Oxygen generator compartment)舱和「医疗舱」(Medbay)，关联 ID 依次为 `425`、`1582`、`611`。 「R-29“大块头”」(R-29 \"Big Rig\") 布局与供氧配额",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "旧 R-29 船体 XML 压缩资源",
+          "target": "../content-old/Submarines/R-29.sub"
+        },
+        {
+          "title": "新 R-29 船体 XML 压缩资源",
+          "target": "../content-new/Submarines/R-29.sub"
+        }
+      ],
       "releaseSection": "Fixes",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -4347,11 +4710,11 @@
       "evidence": [
         {
           "title": "旧前哨站制氧机",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - Old/Map/Outposts/OutpostItems.xml:1027"
+          "target": "../content-old/Map/Outposts/OutpostItems.xml:1027"
         },
         {
           "title": "新前哨站制氧机",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Map/Outposts/OutpostItems.xml:1037"
+          "target": "../content-new/Map/Outposts/OutpostItems.xml:1037"
         }
       ],
       "releaseSection": "Fixes",
@@ -4375,6 +4738,50 @@
         {
           "title": "剧情修复原条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L189-L194"
+        },
+        {
+          "title": "从玩家钱包扣款",
+          "target": "../content-new/Events/OutpostEvents.xml:729"
+        },
+        {
+          "title": "年轻教徒的互动与会话",
+          "target": "../content-new/Events/FactionEvents.xml:1230"
+        },
+        {
+          "title": "会说话的香蕉及防清理设置",
+          "target": "../content-new/Events/OutpostEvents.xml:160"
+        },
+        {
+          "title": "Terrorism 101 的可交互目标筛选",
+          "target": "../content-new/Events/FactionEvents.xml:922"
+        },
+        {
+          "title": "Propaganda 的可交互目标筛选",
+          "target": "../content-new/Events/OutpostEvents.xml:483"
+        },
+        {
+          "title": "雅各布·苏布拉刺杀的目标筛选",
+          "target": "../content-new/Events/ChainingEvents.xml:279"
+        },
+        {
+          "title": "Stuck in the Middle 的道具生成点",
+          "target": "../content-new/Events/FactionEvents.xml:836"
+        },
+        {
+          "title": "Censorship 的道具生成点",
+          "target": "../content-new/Events/FactionEvents.xml:2052"
+        },
+        {
+          "title": "Consultant 的道具生成点",
+          "target": "../content-new/Events/OutpostEvents.xml:1000"
+        },
+        {
+          "title": "Big Brother 的道具生成点",
+          "target": "../content-new/Events/OutpostEvents.xml:1094"
+        },
+        {
+          "title": "画皮教徒事件的退出路径",
+          "target": "../content-new/Events/FactionEvents.xml:1171"
         }
       ],
       "details": [
@@ -4406,6 +4813,10 @@
         {
           "title": "语音气泡条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L192-L196"
+        },
+        {
+          "title": "允许说话才绘制语音气泡",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Networking/GameClient.cs#L508-L523"
         }
       ],
       "releaseSection": "Fixes",
@@ -4452,6 +4863,10 @@
         {
           "title": "游戏内提示条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L193-L197"
+        },
+        {
+          "title": "游戏内提示开关的早期检查",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/GameSession/HintManager.cs#L775-L805"
         }
       ],
       "releaseSection": "Fixes",
@@ -4475,6 +4890,14 @@
         {
           "title": "库存交互条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L195-L198"
+        },
+        {
+          "title": "消息框的鼠标命中优先于背包",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Inventory.cs#L980-L999"
+        },
+        {
+          "title": "交互时读取当前格位物品",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Inventory.cs#L683-L717"
         }
       ],
       "releaseSection": "Fixes",
@@ -4525,6 +4948,10 @@
         {
           "title": "其它文本边界条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L197-L201"
+        },
+        {
+          "title": "折行与高度不足时的裁切",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Utils/ToolBox.cs#L429-L464"
         }
       ],
       "releaseSection": "Fixes",
@@ -4548,6 +4975,10 @@
         {
           "title": "大厅提示条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L198-L201"
+        },
+        {
+          "title": "清空按钮提示后按模式重算",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Screens/NetLobbyScreen.cs#L4959-L4990"
         }
       ],
       "releaseSection": "Fixes",
@@ -4571,6 +5002,10 @@
         {
           "title": "模组菜单更新条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L199-L202"
+        },
+        {
+          "title": "异步更新后查找当前列表的按钮",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Steam/WorkshopMenu/Mutable/InstalledTab.cs#L608-L655"
         }
       ],
       "releaseSection": "Fixes",
@@ -4617,6 +5052,14 @@
         {
           "title": "DLC 启用条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L201-L204"
+        },
+        {
+          "title": "安装状态与启用开关",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Settings/SettingsMenu.cs#L449-L478"
+        },
+        {
+          "title": "对当前 DLC 包应用启用状态",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Steam/WorkshopMenu/Mutable/MutableWorkshopMenu.cs#L836-L856"
         }
       ],
       "releaseSection": "Fixes",
@@ -4644,6 +5087,10 @@
         {
           "title": "按键冲突修复条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L202-L204"
+        },
+        {
+          "title": "升级时迁移滚轮和射击模式绑定",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Settings/GameSettings.cs#L451-L479"
         }
       ],
       "releaseSection": "Fixes",
@@ -4713,6 +5160,14 @@
         {
           "title": "查找器崩溃条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L205-L207"
+        },
+        {
+          "title": "脱离旧船体时清理查找器界面",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Machines/MiniMap.cs#L599-L621"
+        },
+        {
+          "title": "绘制前验证船体并清理界面",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Items/Components/Machines/MiniMap.cs#L995-L1017"
         }
       ],
       "releaseSection": "Fixes",
@@ -4813,6 +5268,10 @@
         {
           "title": "载入异常条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L208-L211"
+        },
+        {
+          "title": "主线程刷新界面子控件",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/GUI/GUICanvas.cs#L39-L58"
         }
       ],
       "releaseSection": "Fixes",
@@ -4836,6 +5295,10 @@
         {
           "title": "自动炮塔流量条目",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L209-L212"
+        },
+        {
+          "title": "自动瞄准只在有待更新状态时同步",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Turret.cs#L1205-L1237"
         }
       ],
       "releaseSection": "Fixes",
@@ -4858,7 +5321,7 @@
       "evidence": [
         {
           "title": "本机提取物定义",
-          "target": "F:/Game/Steam/steamapps/common/Barotrauma/Content - New/Items/Medical/medical.xml:323"
+          "target": "../content-new/Items/Medical/medical.xml:323"
         }
       ],
       "releaseSection": "Fixes",
@@ -5005,7 +5468,16 @@
       "line": 220,
       "title": "可转向「引擎」(Engine)",
       "summary": "`Turret` 组件可让「引擎」(Engine)具有相应的转向能力。启用 `RotationAffectsThrustDirection` 后，旋转会影响推力方向，兼容代码保持某些旧船的外观旋转行为。 推力角度和旧船兼容",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "引擎旋转和旧船兼容",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Engine.cs#L68-L170"
+        },
+        {
+          "title": "角度参与推力向量",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Engine.cs#L198-L228"
+        }
+      ],
       "releaseSection": "Modding",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -5081,7 +5553,16 @@
       "line": 223,
       "title": "容器里的物品改写外层效果",
       "summary": "父物品执行命名状态效果时，优先查自己的内容物，再查关联设备的内容物，使用第一个标识匹配的覆盖。另有类似的攻击覆盖。 接口与放电实例",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "关联容器状态效果覆盖",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs#L5136-L5216"
+        },
+        {
+          "title": "关联容器攻击覆盖",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs#L5219-L5263"
+        }
+      ],
       "releaseSection": "Modding",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -5099,7 +5580,16 @@
       "line": 224,
       "title": "给已有物品追加组件",
       "summary": "内容包可按物品 ID 或标签应用扩展，添加灯、状态效果等组件。扩展如何匹配与加载，见内容扩展。",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "物品扩展文件解析",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/ContentManagement/ContentFile/ItemExtensionsFile.cs#L1-L21"
+        },
+        {
+          "title": "物品 ID 与标签匹配和去重",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/ItemExtensionPrefab.cs#L23-L77"
+        }
+      ],
       "releaseSection": "Modding",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -5117,7 +5607,20 @@
       "line": 225,
       "title": "弹药改变炮塔效果",
       "summary": "`TurretAmmo` 可携带耗电、装填、充能、伤害乘数以及发光颜色，炮塔读取当前有效弹药的属性并叠用已有炮塔数据。「过载脉冲激光燃料盒」(Overcharged Pulse Laser Fuel Box)是实装例子。 弹药与炮塔合成",
-      "evidence": [],
+      "evidence": [
+        {
+          "title": "炮塔弹药倍率与外观字段",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/TurretAmmo.cs#L10-L82"
+        },
+        {
+          "title": "有效弹药选择",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Turret.cs#L2329-L2379"
+        },
+        {
+          "title": "过载燃料盒实际配置",
+          "target": "../content-new/Items/Weapons/pulselaser.xml:395"
+        }
+      ],
       "releaseSection": "Modding",
       "steamAnnouncement": true,
       "readingTopic": {
@@ -5366,6 +5869,14 @@
         {
           "title": "依赖版本",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/WindowsClient.csproj#L136-L144"
+        },
+        {
+          "title": "可改写的联机参数",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Networking/NetConfig.cs#L6-L47"
+        },
+        {
+          "title": "Windows 专服的 HarmonyX 依赖",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaServer/WindowsServer.csproj#L86-L94"
         }
       ],
       "releaseSection": "Modding",
@@ -5389,6 +5900,14 @@
         {
           "title": "公告的素材兼容修复",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L235-L237"
+        },
+        {
+          "title": "精灵 XML 载入失败时返回",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Sprite/Sprite.cs#L262-L275"
+        },
+        {
+          "title": "忽略缺失的地点肖像",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Map/Map/LocationType.cs#L587-L611"
         }
       ],
       "releaseSection": "Modding",
@@ -5573,6 +6092,10 @@
         {
           "title": "公告的模块测试修复",
           "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L239-L244"
+        },
+        {
+          "title": "测试时从船体模块获取标记",
+          "target": "https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Map/Hull.cs#L192-L204"
         }
       ],
       "releaseSection": "Modding",
