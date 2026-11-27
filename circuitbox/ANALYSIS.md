@@ -1,6 +1,6 @@
 # 执行逻辑与移植依据
 
-分析基准固定为 FakeFishGames/Barotrauma 提交 `5332d91fe05e051db61360136b317389b5f5e3f3`，并使用本机 `DedicatedServer.dll` 1.13.5.0 直接执行对照。Blueprints 基准提交为 `f2b209eaa7787e750b0bcd7af8ef29f7447c5b47`。实际 DLL 哈希保存在 `verification.json`。
+当前对照基准为 Barotrauma 1.15.33.2 的发布源码和本机 `DedicatedServer.dll`。实际 DLL 哈希、源码提交及 Blueprints 提交保存在 `verification.json`。沿用的调度行为保留最初移植时的源码引用。
 
 ## 调度与连线
 
@@ -10,13 +10,19 @@
 
 普通信号传播是同步、深度优先的。每次 `Item.SendSignal` 清空该物品最近接收者列表并增加步数；超过 5 步检查重复接收者，超过 10 步进入延迟集合。延迟按“连接、来源、值、发送者”去重。协程首次访问只 yield，第二次访问才真正发送；协程在该轮所有物品之后执行，新协程不加入当前遍历快照。不能把它简单替换成每条线一帧或无条件“下一帧开头发送”。[Item.SendSignal / DelaySignal](https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs#L3059)、[Connection.SendSignal](https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Signal/Connection.cs#L343)、[CoroutineManager](https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaShared/SharedSource/CoroutineManager.cs)。
 
+反应堆在首次插值和燃料扣除后依次发送功率、负载、燃料热值及剩余燃料百分比，随后应用线控目标、更新温度并第二次插值涡轮。温度信号从这一段末尾发出。闭环测试在物品更新序列中插入反应堆更新，按发信号的时点同步把盒子输出写回控制端。 [ReactorBase.Update](https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/ReactorBase.cs#L162-L249) · [Reactor.Update](https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs#L132-L225)
+
+每路控制命令分别测量设置目标及进入插值的帧数。早段直接发回的信号可在采样帧设置目标。裂变使用该目标进行插值的时点在下一帧。控制器的开环和闭环对照依实际输出路径安排参照读数。同一输出依赖不同年龄的输入时，按路径比较或直接驱动原电路。 [timing-validation.json](tools/blueprint_reports/timing-validation.json)
+
+算术组件在自己的 Update 才读取最后收到的两个输入。因此可以安排默认分支先写、条件分支后写、接收算术最后更新：条件组件的 `FalseOutput` 为空，`Output` 由本帧候选值通过 `set_output` 写入。多个条件选择相同值时，可分别覆盖同一个输入，不必先 OR 或经 Mux，也不必保存已经产生的分支值。[控制减件报告](tools/blueprint_reports/history/control-refinement.json) 保留实际蓝图及新旧闭环结果。不能使用组件直接回接自身的接法；[CircuitBox.VerifyConnection](https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaShared/SharedSource/Items/Components/Signal/CircuitBox.cs#L335) 会拒绝同一节点两端之间的线。
+
 ## 组件时序
 
 | 组件族 | 收到信号时 | Update 时 |
 | --- | --- | --- |
 | 四则、Concat | 保存输入、清零对应计时器、唤醒 | 两路均未过期才输出；两路均过期才停用 |
 | AND / OR / XOR | 仅字面值 `"0"` 被忽略；空字符串也算真 | 统计有效输入，根据 Output / FalseOutput 输出 |
-| Equals / Greater | 保存输入；另一输入一直保留 | 任一路未过期就比较；Equals 为字符串相等，Greater 解析 float |
+| Equals / Greater | 保存实线输入。接线可写 `set_output` 和 `set_falseoutput` | 两侧分别选窗口内实线值、固定值或缓存。任一侧有新鲜实线值或有效固定值时比较。Equals 按字符串相等，Greater 按 float 严格大于 |
 | NOT | 立即发送反值，清零 power，标记本帧收过信号 | 仅 ContinuousOutput 启用时更新；未收到信号则发 `"1"` |
 | Memory | 可写时修改 Value；锁定输入仅 `"1"` 允许写入 | 每帧发送当前 Value，包括空字符串 |
 | SignalCheck、幂、模、单输入数学函数、三角函数 | 立即运算并发送 | 单输入运算不依赖 Update |

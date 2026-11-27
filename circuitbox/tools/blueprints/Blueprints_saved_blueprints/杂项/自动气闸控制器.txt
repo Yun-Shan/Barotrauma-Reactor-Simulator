@@ -1,0 +1,194 @@
+<Root>
+  <Item name="" identifier="circuitbox" ID="503" markedfordeconstruction="false" rect="352,267,32,32" NonInteractable="False" NonPlayerTeamInteractable="False" AllowSwapping="True" Rotation="0" ImpactTolerance="0" ImpactDamage="0" ImpactDamageProbability="1" Scale="0.5" SpriteColor="255,255,255,255" InventoryIconColor="255,255,255,255" ContainerColor="255,255,255,255" HasBeenInstantiatedOnce="True" InvulnerableToDamage="False" Tags="smallitem" DisplaySideBySideWhenLinked="False" DisallowedUpgrades="" SpriteDepth="0.9" HiddenInGame="False" conditionpercentage="100">
+    <Holdable Attached="True" DisallowAttachingOverTags="" DisallowAttachingOverSize="0,0" SpriteDepthWhenDropped="0.55" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5" CanBePicked="True" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgDetachWrench">
+      <requireditem items="wrench" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+    </Holdable>
+    <ConnectionPanel Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgRewireScrewdriver">
+      <requireditem items="screwdriver" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+      <input name="signal_in1">
+        <link w="509" i="1" />
+      </input>
+      <input name="signal_in2">
+        <link w="510" i="1" />
+      </input>
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7">
+        <link w="544" i="1" />
+      </input>
+      <input name="signal_in8">
+        <link w="511" i="0" />
+      </input>
+      <output name="signal_out1">
+        <link w="506" i="1" />
+      </output>
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+      <input name="signal_in0" />
+      <input name="signal_in9" />
+      <output name="signal_out0" />
+      <output name="signal_out9" />
+    </ConnectionPanel>
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="516,517,518,519,520,521,522,523,524,525,526,527,528,529,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," ExtraStackSize="0" />
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="530;531;532;533;534;535;536,537,538;539,540;541,542;545;546;577,578,,,," ExtraStackSize="0" />
+    <CircuitBox Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgInteractSelect">
+      <requireditem items="idcard" type="Picked" characterinventoryslottype="None" optional="false" ignoreineditor="true" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" msg="itemmsgunauthorizedaccess" />
+      <InputNode pos="-1735,-60">
+        <ConnectionLabelOverride name="signal_in8" value="<<<STRINGSTART>>>按钮开关门-潜艇内<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in1" value="<<<STRINGSTART>>>位移传感器信号-潜艇内<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in2" value="<<<STRINGSTART>>>位移传感器信号-潜艇外<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in7" value="<<<STRINGSTART>>>按钮强制开门-潜艇外<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in3" value="<<<STRINGSTART>>>对接舱口-状态输出<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in4" value="<<<STRINGSTART>>>导航-对接状态切换<<<STRINGEND>>>" />
+      </InputNode>
+      <OutputNode pos="1544,-202">
+        <ConnectionLabelOverride name="signal_out1" value="<<<STRINGSTART>>>手动舱口-设置状态<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_out2" value="<<<STRINGSTART>>>横向对接舱口-切换状态<<<STRINGEND>>>" />
+      </OutputNode>
+      <Component id="0" position="-619,655" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>><<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>0<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="1" position="736,-102" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>><<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>1<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="2" position="333,-562" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RelayComponent<<<STRINGEND>>> IsOn=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>relaycomponent<<<STRINGEND>>> />
+      <Component id="3" position="-944,-41" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>><<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />
+      <Component id="4" position="-940,-249" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="5" position="-848,-593" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>NotComponent<<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>notcomponent<<<STRINGEND>>> />
+      <Component id="6" position="-610,-234" backingitemid="6,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Component id="7" position="-616,-58" backingitemid="7,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>><<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />
+      <Component id="8" position="-309,-64" backingitemid="8,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^00[01]$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />
+      <Component id="9" position="-501,-1229" backingitemid="9,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>><<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />
+      <Component id="10" position="-156,-1250" backingitemid="10,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>01<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="11" position="-847,-750" backingitemid="11,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>NotComponent<<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>notcomponent<<<STRINGEND>>> />
+      <Component id="12" position="-512,-1037" backingitemid="12,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>0.03999999910593033<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Component id="13" position="-627,349" backingitemid="13,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>0<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="0,0" prefab="redwire">
+        <From name="signal_out" target="0" />
+        <To name="set_output" target="1" />
+      </Wire>
+      <Wire id="1" backingitemid="0,1" prefab="redwire">
+        <From name="state_out" target="2" />
+        <To name="signal_in" target="1" />
+      </Wire>
+      <Wire id="2" backingitemid="0,2" prefab="redwire">
+        <From name="state_out" target="2" />
+        <To name="signal_in1" target="3" />
+      </Wire>
+      <Wire id="3" backingitemid="" prefab="redwire">
+        <From name="signal_in2" target="" />
+        <To name="signal_in2" target="3" />
+      </Wire>
+      <Wire id="4" backingitemid="0,3" prefab="redwire">
+        <From name="signal_out1" target="2" />
+        <To name="signal_in" target="4" />
+      </Wire>
+      <Wire id="5" backingitemid="" prefab="redwire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in1" target="6" />
+      </Wire>
+      <Wire id="6" backingitemid="0,4" prefab="redwire">
+        <From name="signal_out" target="4" />
+        <To name="signal_in2" target="6" />
+      </Wire>
+      <Wire id="7" backingitemid="0,5" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in1" target="7" />
+      </Wire>
+      <Wire id="8" backingitemid="0,6" prefab="redwire">
+        <From name="signal_out" target="6" />
+        <To name="signal_in2" target="7" />
+      </Wire>
+      <Wire id="9" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Wire id="10" backingitemid="" prefab="wire">
+        <From name="signal_in7" target="" />
+        <To name="signal_in" target="5" />
+      </Wire>
+      <Wire id="11" backingitemid="1,0" prefab="wire">
+        <From name="signal_out" target="5" />
+        <To name="signal_in1" target="2" />
+      </Wire>
+      <Wire id="12" backingitemid="" prefab="wire">
+        <From name="signal_in8" target="" />
+        <To name="signal_in1" target="2" />
+      </Wire>
+      <Wire id="13" backingitemid="2,0" prefab="bluewire">
+        <From name="signal_out" target="5" />
+        <To name="set_state" target="2" />
+      </Wire>
+      <Wire id="14" backingitemid="" prefab="bluewire">
+        <From name="signal_in8" target="" />
+        <To name="signal_in" target="11" />
+      </Wire>
+      <Wire id="15" backingitemid="2,1" prefab="bluewire">
+        <From name="signal_out" target="11" />
+        <To name="set_state" target="2" />
+      </Wire>
+      <Wire id="16" backingitemid="3,0" prefab="greenwire">
+        <From name="signal_out" target="7" />
+        <To name="signal_in" target="8" />
+      </Wire>
+      <Wire id="17" backingitemid="3,1" prefab="greenwire">
+        <From name="signal_out" target="8" />
+        <To name="set_state" target="2" />
+      </Wire>
+      <Wire id="18" backingitemid="4,0" prefab="brownwire">
+        <From name="state_out" target="2" />
+        <To name="signal_in" target="12" />
+      </Wire>
+      <Wire id="19" backingitemid="4,1" prefab="brownwire">
+        <From name="signal_out" target="12" />
+        <To name="signal_in1" target="9" />
+      </Wire>
+      <Wire id="20" backingitemid="4,2" prefab="brownwire">
+        <From name="signal_out" target="10" />
+        <To name="set_state" target="2" />
+      </Wire>
+      <Wire id="21" backingitemid="4,3" prefab="brownwire">
+        <From name="signal_out" target="9" />
+        <To name="signal_in" target="10" />
+      </Wire>
+      <Wire id="22" backingitemid="" prefab="brownwire">
+        <From name="signal_in8" target="" />
+        <To name="signal_in2" target="9" />
+      </Wire>
+      <Wire id="23" backingitemid="5,0" prefab="blackwire">
+        <From name="signal_out" target="13" />
+        <To name="signal_in" target="1" />
+      </Wire>
+      <Wire id="24" backingitemid="" prefab="blackwire">
+        <From name="signal_in3" target="" />
+        <To name="signal_in" target="13" />
+      </Wire>
+      <Wire id="25" backingitemid="" prefab="orangewire">
+        <From name="signal_in2" target="" />
+        <To name="set_output" target="0" />
+      </Wire>
+      <Wire id="26" backingitemid="" prefab="orangewire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in" target="0" />
+      </Wire>
+      <Wire id="27" backingitemid="" prefab="wire">
+        <From name="signal_in4" target="" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Label id="0" color="#7ED3E0" position="-327,-1133" size="716,477" header="<<<STRINGSTART>>>强制开门时按潜艇内按钮可恢复传感器控制<<<STRINGEND>>>" body="" />
+      <Label id="1" color="#7ED3E0" position="-619,700" size="347,297" header="<<<STRINGSTART>>>传感器自动开关门<<<STRINGEND>>>" body="如果潜艇内没人，则输出信号等于潜艇外信号&#xA;&#xA;如果潜艇内有人，则输出关门信号" />
+      <Label id="2" color="#7ED3E0" position="-626,360" size="363,260" header="<<<STRINGSTART>>>对接时强制开门<<<STRINGEND>>>" body="" />
+      <Label id="3" color="#7ED3E0" position="730,-88" size="364,244" header="<<<STRINGSTART>>>输出传感器信号or强制开门<<<STRINGEND>>>" body="" />
+      <Label id="4" color="#7ED3E0" position="-624,-100" size="989,483" header="<<<STRINGSTART>>>满足条件后恢复传感器控制<<<STRINGEND>>>" body="如果是潜艇内按钮强制开门，当潜艇内外都没人强制恢复传感器控制&#xA;如果是潜艇外按钮强制开门，当潜艇外没人强制恢复传感器控制" />
+      <Label id="5" color="#7ED3E0" position="-847,-621" size="326,396" header="<<<STRINGSTART>>>强制开门<<<STRINGEND>>>" body="蓝线是强制开门线&#xA;白线是用于区分内外门开关，让上面的条件判断可以区分内外门按钮" />
+      <Label id="6" color="#7ED3E0" position="342,-505" size="381,455" header="<<<STRINGSTART>>>强制开门状态<<<STRINGEND>>>" body="使用继电器让只有最先按的按钮生效，后续的按钮要等控制权恢复才能按&#xA;同时继电器可以使用状态输出来判定是否处于强制开门状态，1为传感器控制，0为强制开门" />
+      <Label id="7" color="#7ED3E0" position="3649,3987" size="850,102" header="<<<STRINGSTART>>>Description<<<STRINGEND>>>" body="自动气闸控制器 By 云闪&#xA;由于官船对接口现在自带接线盒中有9个组件，因此只需要5个FPGA就能改一个对接口(另外还需要两个位移传感器和两个按钮)&#xA;但如果是对接口和气闸分离设计的船，建议不要用这个替换对接线路(如果对对接线路不满意可以另改)" />
+      <Label id="8" color="#96FF00" position="1190,418" size="775,574" header="<<<STRINGSTART>>>外部接线说明<<<STRINGEND>>>" body="内外传感器的检测区域不能重叠(实在不行只重叠一点也没事)&#xA;外传感器的检测区域建议尽量小，能在回船时贴近即开门就行&#xA;内传感器的检测区域最好能够覆盖整个舱室，实在不行也尽量覆盖出仓准备区域&#xA;&#xA;按钮线可以不接，但是这样就无法强制开门了&#xA;对接状态线如果不是对接门可以不接，一般不建议在对接状态线接开关，但如果有需求可以作为一个紧急长开门的开关(但一般没必要，接按钮就行)&#xA;&#xA;有条件的建议额外给内传感器接一个文本显示器提示船外人员：由于内部有人所以不会自动开门，需要强制开门&#xA;如果因为某些原因不希望判断船内是否有人，则可" />
+      <Label id="9" color="#1A79E0" position="446,416" size="617,574" header="<<<STRINGSTART>>>功能说明<<<STRINGEND>>>" body="传感器功能：&#xA;&#xA;如果对接中，固定输出1，禁用其它控制&#xA;如果潜艇外有人，且潜艇内没人，直接强制开门&#xA;如果潜艇外没人，且潜艇内也没人，则强制锁门&#xA;如果潜艇内有人，则无论潜艇外是否有人都锁门直至通过按钮强制开门&#xA;&#xA;按钮功能：&#xA;&#xA;潜艇内按钮：&#xA;进入强制开门状态(无视传感器)，直至潜艇内外都没人后才恢复传感器控制&#xA;强制开门状态中可以再按一次来取消强制开门，主动恢复传感器控制&#xA;&#xA;潜艇外按钮：&#xA;进入强制开门状态(无视传感器)，直至潜艇外没人后才恢复传感器控制" />
+    </CircuitBox>
+    <itemstats />
+  </Item>
+</Root>

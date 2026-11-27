@@ -1,0 +1,3065 @@
+{
+  "generatedAt": "2026-11-20T05:31:16.868Z",
+  "nativeMath": "native",
+  "maxDelayFrames": 10,
+  "results": [
+    {
+      "relative": "backup/[WIP]新型温控反应堆.txt",
+      "source": "Blueprints_saved_blueprints/backup/[WIP]新型温控反应堆.txt",
+      "before": 30,
+      "baselineSha256": "7bd9a0575a446cdcbf42ed80fe3a36fe478558a4183c3c24a102d61ea8cb10a8",
+      "family": "reactor",
+      "candidate": 30,
+      "candidateSha256": "42349a16486d40aee19895d4f6b0ded97598cf093f34c5c9181ec28528314b32",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 12,
+            "expected": "61.875004",
+            "actual": "62.5"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "backup/[WIP]新型温控反应堆2.txt",
+      "source": "Blueprints_saved_blueprints/backup/[WIP]新型温控反应堆2.txt",
+      "before": 30,
+      "baselineSha256": "fe86122dbf5cd8b4ded49306e5ff12d8595c490174f5211a71fc1ecf99507f47",
+      "family": "reactor",
+      "candidate": 30,
+      "candidateSha256": "6e8c34c32a9e6f28f063bf497bb84061605af3b016d04a5836aba175c0c47fe6",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "40.78125"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/KB温控反应堆.txt",
+      "source": "Blueprints_saved_blueprints/反应堆/KB温控反应堆.txt",
+      "before": 25,
+      "baselineSha256": "2fd0c3dcfde24adab70e0c3979edc0b08ebe6df9d830573313b9167b4fd348e7",
+      "family": "reactor",
+      "candidate": 25,
+      "candidateSha256": "aaa9f59081f5db4b0b142ea5296f0d8e938723476cdc651b1eac4131d412058a",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "99.04"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/LK温控-省油双模反应堆.txt",
+      "source": "Blueprints_saved_blueprints/反应堆/LK温控-省油双模反应堆.txt",
+      "before": 25,
+      "baselineSha256": "aedf5255ce25d223152d25ead460bb3a6a5e937d4453cf6950b79afc3928abfc",
+      "family": "reactor",
+      "candidate": 25,
+      "candidateSha256": "83f486028900bd5e50d74ee7656c10220091d4e387e7b87b018324173727a870",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "47.16981",
+            "actual": "0"
+          },
+          {
+            "port": "signal_out0",
+            "firstDifference": 301,
+            "expected": "53.125",
+            "actual": "38.364048"
+          },
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/LK温控反应堆.txt",
+      "source": "Blueprints_saved_blueprints/反应堆/LK温控反应堆.txt",
+      "before": 14,
+      "baselineSha256": "4ee4543d38ec2949ad5ece388314d6387910fa413a29671794a0881e92f5c00a",
+      "family": "reactor",
+      "candidate": 14,
+      "candidateSha256": "edd4bc807026fdb68e914fb32f84326dfe72cf2f9b127856c9345a02f940d250",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out1",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out0",
+            "firstDifference": 301,
+            "expected": "53.125",
+            "actual": "39.061058"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/省油公式堆.txt",
+      "source": "Blueprints_saved_blueprints/反应堆/省油公式堆.txt",
+      "before": 7,
+      "baselineSha256": "f164b1cb61cbe117f3a0bfd28dc6f5e9af8908ac7357cb50474d9aa71e9ccb34",
+      "family": "reactor",
+      "candidate": 7,
+      "candidateSha256": "521799f96c3095284373f62a7597dce9576ce9e84749f608157d109c90a69cb3",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "31.250004",
+            "actual": "0"
+          },
+          {
+            "port": "signal_out2",
+            "delay": 1,
+            "firstDifference": 301,
+            "expected": "66.66667",
+            "actual": "0"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "官船改造/袋鼠号电网控制器.txt",
+      "source": "Blueprints_saved_blueprints/官船改造/袋鼠号电网控制器.txt",
+      "before": 11,
+      "baselineSha256": "389ab94c9462b97a91d73f2c1bdb87d2dd586a1a02f614ff81d7b665b69ab077",
+      "family": "grid",
+      "candidate": 11,
+      "candidateSha256": "71b3bc9d5af233f3f0b5904079af13167244f2567184e10f45c182d0b226fe4b",
+      "max": 6,
+      "runs": 44,
+      "maxDifferingFraction": 0.07586206896551724,
+      "configuration": 17,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 19713,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 19708,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 19711,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "电网/低压电网控制器.txt",
+      "source": "Blueprints_saved_blueprints/电网/低压电网控制器.txt",
+      "before": 7,
+      "baselineSha256": "b0057695bfbb722d8c6424adaa957a249f1b830d15968172971df6a1f5d87963",
+      "family": "grid",
+      "candidate": 7,
+      "candidateSha256": "a12c2382ab79c950918a5f95ec23b381067e35bb10bf51c96e5b5acee986bc49",
+      "max": 7,
+      "runs": 22,
+      "maxDifferingFraction": 0.013888888888888888,
+      "configuration": 20,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 10801,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 10795,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 10799,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/压载舱植物处理.txt",
+      "source": "Blueprints_saved_blueprints/杂项/压载舱植物处理.txt",
+      "before": 5,
+      "baselineSha256": "c7f40b9fc6c7278377382f2874361cd7d4e64b43952a728813bd6e2ac4be8d9d",
+      "family": "ballast",
+      "candidate": 6,
+      "candidateSha256": "8bce16eb7851df5e7ed19211d869cb7f321a55c46786f9c43b9486dd613a1347",
+      "max": 4,
+      "runs": 22,
+      "maxDifferingFraction": 0.0472,
+      "configuration": 12,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 11247,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 11244,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 11244,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/倒计时.txt",
+      "source": "Blueprints_saved_blueprints/杂项/倒计时.txt",
+      "before": 4,
+      "baselineSha256": "5f07cb480168b464da3232260082bf203ed3e4b32a1f0f1a118b0fb1c9817c26",
+      "family": "countdown",
+      "candidate": 8,
+      "candidateSha256": "b360742d3cfa88ecdffbb29dd1352c28d932bd94a3db9dfa57b6eedabfbb229a",
+      "max": 3,
+      "runs": 22,
+      "configuration": 18,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 5581,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 5581,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 5581,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "反应堆/基础省油反应堆.txt",
+      "source": "Blueprints_saved_blueprints/反应堆/基础省油反应堆.txt",
+      "before": 5,
+      "baselineSha256": "3e9fcf4a49f8062e30aa1079ad3174e2b9bbd878bf59eef4e92de5d7b01d0729",
+      "family": "reactor",
+      "candidate": 5,
+      "candidateSha256": "b3cc0e51ca4df1437a00769a0c1354fd378103f7d89913e1f55de7c43d8e0910",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "62.499996",
+            "actual": "0"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "杂项/自动放电线圈.txt",
+      "source": "Blueprints_saved_blueprints/杂项/自动放电线圈.txt",
+      "before": 3,
+      "baselineSha256": "a3466f5b25e2a4d2378676e54575ce335e847c6321f8437d5767081d2c89d042",
+      "family": "discharge",
+      "candidate": 3,
+      "candidateSha256": "ba84c6b85f96b712a33ed8e34c5a2b22a91a384c9c391d89b2f561a82f8b63b5",
+      "max": 0,
+      "runs": 22,
+      "configuration": 6,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 5411,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 5411,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 5411,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/两路加法.txt",
+      "source": "Blueprints_saved_blueprints/杂项/两路加法.txt",
+      "before": 1,
+      "baselineSha256": "a48826bcb401967f246540297573ba4f689557ff33d513b27631a4d485cd4b52",
+      "family": "adder",
+      "candidate": 1,
+      "candidateSha256": "60e13ddba2a8e1299c8715eab11677d706638132f172848915702cc444ba5263",
+      "max": 1,
+      "runs": 22,
+      "configuration": 3,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 480,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 478,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 478,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "backup/[WIP]新型温控反应堆 - 副本.txt",
+      "source": "Blueprints_simplified_blueprints/backup/[WIP]新型温控反应堆 - 副本.txt",
+      "before": 29,
+      "baselineSha256": "4b04826a24436daff88bd9ac34fecb6bd49d999ee36dde4a61d46554755e8169",
+      "family": "reactor",
+      "candidate": 29,
+      "candidateSha256": "ece550f60ec9cb1eab576e02075cd46d43f7699ce1d2f457f1a8c4f948e518ef",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 302,
+            "expected": "53.28125"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "backup/[WIP]理论最优温控反应堆.txt",
+      "source": "Blueprints_simplified_blueprints/backup/[WIP]理论最优温控反应堆.txt",
+      "before": 30,
+      "baselineSha256": "739b37edf307333005a5266cc8a071a268af78463700f0f3a4cb2b76e8a52c5b",
+      "family": "reactor",
+      "candidate": 30,
+      "candidateSha256": "c88dc23d117b5d96b63105b49ee31b6ce2b118bd84bb6f8827a3ae827ecba315",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "632.53125"
+          },
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/理论最优温控反应堆.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/理论最优温控反应堆.txt",
+      "before": 37,
+      "baselineSha256": "b06de1aed64e6c3b80d544062c4c0cedc2eee88579c2cbfa6d3f66368c13e9ee",
+      "family": "reactor",
+      "candidate": 37,
+      "candidateSha256": "ba9312f10178864bfc42f37bc86a206df6a4043ccfa8d840dc7381b2a9a41ea2",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "632.53125",
+            "actual": "53.125"
+          },
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "杂项/(WIP)聊天栏输出器.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/(WIP)聊天栏输出器.txt",
+      "before": 9,
+      "baselineSha256": "4613ec91ce7633ba2e165997a158d27dbff1584d8ae9a4baae366c843f8ba65d",
+      "family": "chatQueue",
+      "candidate": 10,
+      "candidateSha256": "ff4a8697cf59e9b9a84153b52988397c4895e8f9d2dd6539893541bd56774fe8",
+      "max": 1,
+      "runs": 24,
+      "failure": {
+        "profile": "enqueue and dequeue edges",
+        "seed": -1,
+        "phase": "early",
+        "error": "event count",
+        "expected": 8,
+        "actual": 10,
+        "example": [
+          {
+            "frame": 68,
+            "channel": 0,
+            "value": "消息8"
+          },
+          {
+            "frame": 69,
+            "channel": 0,
+            "value": "消息8"
+          }
+        ],
+        "channel": 0
+      },
+      "status": "unresolved"
+    },
+    {
+      "relative": "反应堆/反应堆燃料提示.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示.txt",
+      "before": 20,
+      "baselineSha256": "75701db90ca109a620bb6f3332df5a199b0d4114aa145b54f9daff1d1d927a49",
+      "family": "fuelNotice",
+      "candidate": 22,
+      "candidateSha256": "88a9398feac4b2d6462601278737f1b46773a47bc5719a64a83f0c316c4aa51a",
+      "max": 4,
+      "runs": 22,
+      "configuration": 40,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 36154,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 36190,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 36195,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "反应堆/(WIP)反应堆燃料剩余时间计算.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/(WIP)反应堆燃料剩余时间计算.txt",
+      "before": 24,
+      "baselineSha256": "faedb247e7e848c65e8f849008dcad3f1408709557892becde79bc5ddafe11b2",
+      "family": "fuelTime",
+      "candidate": 31,
+      "candidateSha256": "2adf63be121ac00e0a8622b60ff4dc91d184f600bd26844aac324342f83b9112",
+      "max": 7,
+      "runs": 110,
+      "configuration": 48,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 26413,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0,
+          "max": 1
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 26395,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0,
+          "max": 7
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 26396,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0,
+          "max": 5
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "气闸/自动气闸控制器.txt",
+      "source": "Blueprints_simplified_blueprints/气闸/自动气闸控制器.txt",
+      "before": 13,
+      "baselineSha256": "2b3168fb40dad9784d7233ff9bfddd8ae1b2536c67f24f4be53a096a07fab56d",
+      "family": "sensorAirlock",
+      "candidate": 12,
+      "candidateSha256": "7f46000a39917da462bbae61838ce75dfcc8c3c39ec25fd31fe597f19116ee32",
+      "max": 4,
+      "runs": 3,
+      "maxDifferingFraction": 0.0077777777777777776,
+      "failure": {
+        "profile": "button-and-state-edge-0--2",
+        "seed": -1,
+        "phase": "late",
+        "error": "persistent state difference",
+        "frame": 911,
+        "ports": [
+          "signal_out1",
+          "signal_out2"
+        ],
+        "expected": {
+          "signal_out1": "0"
+        },
+        "actual": {
+          "signal_out1": "1"
+        }
+      },
+      "status": "unresolved"
+    },
+    {
+      "relative": "杂项/低耐久闪灯.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/低耐久闪灯.txt",
+      "before": 5,
+      "baselineSha256": "87738193b53662c25751ec6e73a797ee2bf0783d00a5e4f98a10772ccdea8219",
+      "family": "blink",
+      "candidate": 13,
+      "candidateSha256": "e2abdfd629cd4e8dff975f20d8548363f559589c9e6c815affa137e76e7b459c",
+      "max": 4,
+      "runs": 22,
+      "maxDifferingFraction": 0.09761904761904762,
+      "configuration": 9,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 39150,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 39150,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 39150,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "气闸/标准对接舱口.txt",
+      "source": "Blueprints_simplified_blueprints/气闸/标准对接舱口.txt",
+      "before": 7,
+      "baselineSha256": "6f1aa7a12cfa78f304625679a53d00c791b2f04ec4ebe9137e76ef388082fe33",
+      "family": "docking",
+      "candidate": 11,
+      "candidateSha256": "d498bcfc9e71f445a0e07b66e3fdc7195841b353d1dcbed45ad2cb194f900a0f",
+      "max": 2,
+      "runs": 242,
+      "configuration": 20,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 25014,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 25010,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 25012,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "气闸/对接气闸与外海门控制.txt",
+      "source": "Blueprints_simplified_blueprints/气闸/对接气闸与外海门控制.txt",
+      "before": 11,
+      "baselineSha256": "a0ec908ec199c5ae2975d255a05cbb8a53404505c8516dbda335985b6133b6e9",
+      "family": "airlock",
+      "candidate": 15,
+      "candidateSha256": "5fefc9f64fd87e484e3681141a1d5867075de988fca2908d5a98daeb3b5244e1",
+      "max": 2,
+      "runs": 66,
+      "configuration": 19,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 18649,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 18647,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 18649,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "气闸/自动关门气闸.txt",
+      "source": "Blueprints_simplified_blueprints/气闸/自动关门气闸.txt",
+      "before": 5,
+      "baselineSha256": "931a54a0fddcfa3d376b9c295ee883727dcd9a1fefd529867504d471a8f50be4",
+      "family": "airlock",
+      "candidate": 7,
+      "candidateSha256": "aa5b4f853d441d85ff1cca7614fc37ebf189c1c1b287b21986fc1489fb230a95",
+      "max": 2,
+      "runs": 66,
+      "configuration": 13,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 12378,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 12378,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 12378,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "反应堆/超频反应堆.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/超频反应堆.txt",
+      "before": 12,
+      "baselineSha256": "3a6a8b6a998679a557220e84eb6a5cd8e59b5004c4298039a48410b882c7430b",
+      "family": "reactor",
+      "candidate": 12,
+      "candidateSha256": "8ebf9475ee6e7c11364099b4dfcc8afbec17cffda0dce16e24a6927ef89ef885",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "31.09375",
+            "actual": "26.5625"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/航行自适应超频反应堆.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/航行自适应超频反应堆.txt",
+      "before": 14,
+      "baselineSha256": "a883d6b9bfc4010ea40c3e77233986b6ef15d36211b67b6a32df042499fcca02",
+      "family": "reactor",
+      "candidate": 14,
+      "candidateSha256": "366c63c33d557cf9042b1aa48b6cb9011f3cebda301b763ba7419e5111b0b09e",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "31.09375",
+            "actual": "26.5625"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/航行自适应超频反应堆_标准引擎信号版.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/航行自适应超频反应堆_标准引擎信号版.txt",
+      "before": 12,
+      "baselineSha256": "998969dd23b3a140ad527e22ac7e4adf38ecff25500e8db8144cb61aa27fd9d4",
+      "family": "reactor",
+      "candidate": 12,
+      "candidateSha256": "534ed776905230bc262bd30a3ed0cf5ac623df652b621076623006764188a742",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "31.09375",
+            "actual": "26.5625"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/控制模板/标准省油.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/控制模板/标准省油.txt",
+      "before": 5,
+      "baselineSha256": "19099f863a71d07035cf83ef80835b1b62a5957a219c42c5212f1031f444068a",
+      "family": "reactor",
+      "candidate": 5,
+      "candidateSha256": "f68f5f3494002ce7375dee5fa0d9372ff0a51467e78c25864eac8408ac00ac54",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "18.75",
+            "actual": "0"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/控制模板/标准温控.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/控制模板/标准温控.txt",
+      "before": 6,
+      "baselineSha256": "eadab658a5cea04aa68069aead981a03cb90b296bf19b6303887d43f2c87d982",
+      "family": "reactor",
+      "candidate": 6,
+      "candidateSha256": "e995e6fb29f90047ef479158621c6f9804e889b81fc0069df150bf487b891a6d",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "37.5",
+            "actual": "31.25"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/控制模板/云闪旧温控.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/控制模板/云闪旧温控.txt",
+      "before": 15,
+      "baselineSha256": "4e08661330a5b75f99a558234567e51133c4d7cce88d297355aeb3d004ae8bb9",
+      "family": "reactor",
+      "candidate": 15,
+      "candidateSha256": "aa8a75d6a3647be89a55a99952f2c84af4eef7f7fe849844e4eae0b55d45b64f",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "34.53125",
+            "actual": "56.25"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/控制模板/露卡温控.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/控制模板/露卡温控.txt",
+      "before": 13,
+      "baselineSha256": "8e7210b36df475da08493c9a6846221bce161b492b049fd2f79b7a44db10cb32",
+      "family": "reactor",
+      "candidate": 13,
+      "candidateSha256": "628392118f9efe39b1383214b71b0558cb31f85c0e2ef4587b65862a000fe62b",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 12,
+            "expected": "53.125",
+            "actual": "45.9375"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/控制模板/KB自适应温控.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/控制模板/KB自适应温控.txt",
+      "before": 26,
+      "baselineSha256": "fc1d9978b3b88492da3814b258d76e16c4dc9bc75534af15f37191e6cb32afca",
+      "family": "reactor",
+      "candidate": 26,
+      "candidateSha256": "14661add00ac6fb4406a6004026ea244ee219e6182e51fc0387d265af26a66f2",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 12,
+            "expected": "53.75"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "反应堆/控制模板/云闪新自适应温控.txt",
+      "source": "Blueprints_simplified_blueprints/反应堆/控制模板/云闪新自适应温控.txt",
+      "before": 25,
+      "baselineSha256": "08fbbd8b4fd4a3341e6d2bde7360fd541bb7558c5f64f8bbc788151f83a5b33d",
+      "family": "reactor",
+      "candidate": 25,
+      "candidateSha256": "4efead50e08f1a2c5df643cc859e21a965ccdb6843109caf24103985fa6444b5",
+      "max": 0,
+      "runs": 2,
+      "failure": {
+        "profile": "reactor-T-P-L-H-steps-and-zero-fuel",
+        "seed": -1,
+        "phase": "early",
+        "error": "commands not exactly equal at any allowed delay",
+        "probes": [
+          {
+            "port": "signal_out2",
+            "delay": 0,
+            "firstDifference": 0
+          },
+          {
+            "port": "signal_out1",
+            "firstDifference": 301,
+            "expected": "34.25",
+            "actual": "53.125"
+          }
+        ]
+      },
+      "status": "original"
+    },
+    {
+      "relative": "杂项/负载模板/慢正弦负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/慢正弦负载.txt",
+      "before": 4,
+      "baselineSha256": "5665a926f054946d5b0ef130ee75e8cb19d4916b6cfc946fccdc99ff74ccf37d",
+      "family": "wave",
+      "candidate": 4,
+      "candidateSha256": "b15d6a8f2765214adcd85a0befeb8ff05332a4f7d90685888e8cf73a126bb9b5",
+      "max": 2,
+      "runs": 22,
+      "peakPercentDifference": 0,
+      "configuration": 9,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 6750,
+          "numericToleranceMatches": 36,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 0,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 6745,
+          "numericToleranceMatches": 36,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 2,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 6745,
+          "numericToleranceMatches": 36,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 1,
+          "peakPercentDifference": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/负载模板/快正弦负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/快正弦负载.txt",
+      "before": 4,
+      "baselineSha256": "3dc4df454cbcda72ce4caa595fb33ce0718e003b82dfc9fd101c52724bd96c46",
+      "family": "wave",
+      "candidate": 4,
+      "candidateSha256": "22a7fd1b7e0d8dcbd326465c2f9ded8610c8f0a40c1f190f77907cf422d82380",
+      "max": 2,
+      "runs": 22,
+      "peakPercentDifference": 0,
+      "configuration": 9,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 6750,
+          "numericToleranceMatches": 33,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 0,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 6745,
+          "numericToleranceMatches": 33,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 2,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 6745,
+          "numericToleranceMatches": 33,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 1,
+          "peakPercentDifference": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/负载模板/方波负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/方波负载.txt",
+      "before": 2,
+      "baselineSha256": "7a3d838905e7ec42ea45b41a454c387b8770f29705082bdbe6516039fe0073f8",
+      "family": "wave",
+      "candidate": 2,
+      "candidateSha256": "73ef6ff0eed980b44b86e5dcef8be86e12740fd01451c615c7e45eb20a1ebb15",
+      "max": 1,
+      "runs": 22,
+      "peakPercentDifference": 0,
+      "configuration": 5,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 4050,
+          "numericToleranceMatches": 33,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 0,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 4048,
+          "numericToleranceMatches": 33,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 1,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 4048,
+          "numericToleranceMatches": 33,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 1,
+          "peakPercentDifference": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/负载模板/偏置正弦负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/偏置正弦负载.txt",
+      "before": 5,
+      "baselineSha256": "36a0e24702b4acdecfd6bc719da768b7e499045e80e6f5ca6aa8aa174502b6b0",
+      "family": "wave",
+      "candidate": 5,
+      "candidateSha256": "83974fd413f789b5ba0a60aa69a31c27744eaebadfeafa9bb68ed4a0d39ede58",
+      "max": 2,
+      "runs": 22,
+      "peakPercentDifference": 0,
+      "configuration": 10,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 8100,
+          "numericToleranceMatches": 40,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 0,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 8095,
+          "numericToleranceMatches": 40,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 2,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 8095,
+          "numericToleranceMatches": 40,
+          "maxAcceptedAbsoluteError": 2e-16,
+          "max": 1,
+          "peakPercentDifference": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/负载模板/三角波负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/三角波负载.txt",
+      "before": 6,
+      "baselineSha256": "b26aa64119ed74e84ee2f5b804cc925dcedf6e55feac7f4f19c2f02699d0d41e",
+      "family": "wave",
+      "candidate": 6,
+      "candidateSha256": "659310cb01d9a4df3db84b3847a9b8770013046e79c662d3ae1de11d0d7d2c7c",
+      "max": 2,
+      "runs": 22,
+      "peakPercentDifference": 0,
+      "configuration": 11,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 9450,
+          "numericToleranceMatches": 411,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 0,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 9445,
+          "numericToleranceMatches": 411,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 2,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 9448,
+          "numericToleranceMatches": 411,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 1,
+          "peakPercentDifference": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/负载模板/正锯齿负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/正锯齿负载.txt",
+      "before": 7,
+      "baselineSha256": "c80945688c1a64ecb288231046e8b0fa77b6e0b3ef0b64dc6e57410d728b2070",
+      "family": "wave",
+      "candidate": 7,
+      "candidateSha256": "87019ac0b37f88a6c16f86bc6f7ae9db590f8c854a121f0ac970df9040aea16c",
+      "max": 2,
+      "runs": 22,
+      "peakPercentDifference": 0,
+      "configuration": 11,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 10800,
+          "numericToleranceMatches": 288,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 0,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 10795,
+          "numericToleranceMatches": 288,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 2,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 10798,
+          "numericToleranceMatches": 288,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 1,
+          "peakPercentDifference": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/负载模板/反锯齿负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/反锯齿负载.txt",
+      "before": 7,
+      "baselineSha256": "e5ef31ba592b38c63eb1aa4a7f907b6a28df4f4e6b4738f9088d14aa7ad83a16",
+      "family": "wave",
+      "candidate": 7,
+      "candidateSha256": "916f4433a44a73f84bf49348c697b03e9e74d561d5e70f46ed5b59ab2f34c563",
+      "max": 2,
+      "runs": 22,
+      "peakPercentDifference": 0,
+      "configuration": 11,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 10800,
+          "numericToleranceMatches": 322,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 0,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 10795,
+          "numericToleranceMatches": 322,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 2,
+          "peakPercentDifference": 0
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 10795,
+          "numericToleranceMatches": 322,
+          "maxAcceptedAbsoluteError": 0.00001,
+          "max": 1,
+          "peakPercentDifference": 0
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "relative": "杂项/负载模板/混合波负载.txt",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/混合波负载.txt",
+      "before": 25,
+      "baselineSha256": "1cfdceab9946a8389fc87fdc5a1b6fb5c7589849b44ea137efae63122efc183c",
+      "family": "mixed",
+      "candidate": 27,
+      "candidateSha256": "820688d6cbb7a94d1b885114a9e2e691791e906e05611b9365412bd7e5a58d57",
+      "max": 4,
+      "runs": 22,
+      "peakPercentDifference": 0.26573944099999997,
+      "long": {
+        "frames": 108000,
+        "samples": [
+          {
+            "seed": 0,
+            "max": 0,
+            "peakPercentDifference": 0.006110000000006721
+          },
+          {
+            "seed": -1,
+            "max": 4,
+            "peakPercentDifference": 0.26573944099999997
+          },
+          {
+            "seed": 193,
+            "max": 2,
+            "peakPercentDifference": 0.20106888150000002
+          }
+        ]
+      },
+      "configuration": 33,
+      "dll": [
+        {
+          "seed": 0,
+          "phase": "early",
+          "version": "1.13.5.0",
+          "eventsCompared": 86800,
+          "numericToleranceMatches": 4605,
+          "maxAcceptedAbsoluteError": 0.0004,
+          "max": 0,
+          "peakPercentDifference": 0.002456665
+        },
+        {
+          "seed": -1,
+          "phase": "late",
+          "version": "1.13.5.0",
+          "eventsCompared": 86725,
+          "numericToleranceMatches": 5548,
+          "maxAcceptedAbsoluteError": 0.00033,
+          "max": 4,
+          "peakPercentDifference": 0.260509339
+        },
+        {
+          "seed": 193,
+          "phase": "middle",
+          "version": "1.13.5.0",
+          "eventsCompared": 86759,
+          "numericToleranceMatches": 5557,
+          "maxAcceptedAbsoluteError": 0.00033,
+          "max": 2,
+          "peakPercentDifference": 0.196296541
+        }
+      ],
+      "status": "verified"
+    }
+  ],
+  "selected": [
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/压载舱植物处理_时序安全版.txt",
+      "graphSha256": "814dd805badc1ca28d670ab3db77992f6259c702b25ebd1403aed1a89c4994bc",
+      "source": "Blueprints_saved_blueprints/杂项/压载舱植物处理.txt",
+      "sha256": "a8a8f39c86dc798bb79de495b401ab601fe18e58b2a26eaf8d48aaee8da49d97"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/倒计时_时序安全版.txt",
+      "graphSha256": "53b567c441678faa9dde12142415cb37555bd90ae589f00a461db9d58e7f42be",
+      "source": "barotrauma-1.15.33.2/杂项/倒计时_时序安全版.txt",
+      "sha256": "8341a3f1281e7ac79d639976d6abb761ad87e076ea68fd5fe1825e9972cc518f"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/自动放电线圈_时序安全版.txt",
+      "graphSha256": "76407160e1bee626a2a9660bb45432ae60791c3f716d1d9acd4347de692b4070",
+      "source": "Blueprints_saved_blueprints/杂项/自动放电线圈.txt",
+      "sha256": "dfe5b79f0428fd20a9a517a36131bca3e229110f6a8a301d1618515930b36fb6"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/两路加法_时序安全版.txt",
+      "graphSha256": "00201e90938d0a96f7a2468e2dc8ebc64b271015f0d2b99e2a77499a005cc486",
+      "source": "Blueprints_saved_blueprints/杂项/两路加法.txt",
+      "sha256": "a004b142bae932f2ab365f105db5e30527f99e951f8d4a08d1a89c91753bbdd2"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/低耐久闪灯_时序安全版.txt",
+      "graphSha256": "41d0a3c9e62e585ddf52f7a3738e87f7bb73960dd3492013b3d6f7776dec13d8",
+      "source": "barotrauma-1.15.33.2/comparators/杂项/低耐久闪灯_时序安全版.txt",
+      "sha256": "8ba026a45a3490cab14644c0163e30fd8794c8e9debec53685cc1576d281868c"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/气闸/对接气闸与外海门控制_时序安全版.txt",
+      "graphSha256": "9dc9b2280a0b41147d1b0e1deb800d2338b9ed52ea0f4aa427545d8b2ad3015b",
+      "source": "Blueprints_simplified_blueprints/气闸/对接气闸与外海门控制.txt",
+      "sha256": "7bd48447ec35f4dda1ed1ff01bff5edcc09943ec3f8ac5f64929672e8b57d5e1"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/气闸/自动关门气闸_时序安全版.txt",
+      "graphSha256": "c94751859a981ab18cf3ccf7b49c351f4a8e830b25388072b05be70368832ade",
+      "source": "Blueprints_simplified_blueprints/气闸/自动关门气闸.txt",
+      "sha256": "a159488832c4c008e5cddc7622ce4052f98129c76c8c50fd89509b8cf649627c"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/慢正弦负载_时序安全版.txt",
+      "graphSha256": "a95e0941fad7c4ab93ceb951ed29665d32788791d32192230f3f512c3a82c660",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/慢正弦负载.txt",
+      "sha256": "b7c1b39979ff9c2c91c258c485f3ce0e8c8ae26e6073e4a4d51db3c7edb17e47"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/快正弦负载_时序安全版.txt",
+      "graphSha256": "0dca881fe035877e2dc28fed6d0cc0c3427e1dbf3d4a938e5de08f5db4215b0c",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/快正弦负载.txt",
+      "sha256": "38946c3633133f29ea58dd9cc041572cc60b6a3de0852b6f8435662b832cb63c"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/方波负载_时序安全版.txt",
+      "graphSha256": "06a6401ebee97eba1e51370193a7fcdb3ae55eaba07aacab09a9d5c31bc41e4b",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/方波负载.txt",
+      "sha256": "a6b06ceec999dd218f843ca2f0b188a22cd35c18d06ca6bcc41e8de6d826719d"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/偏置正弦负载_时序安全版.txt",
+      "graphSha256": "1995a04ad6193b9c66f3f1b04199713baf1c71ec1bd7d5fd7cac4018ebbb8da1",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/偏置正弦负载.txt",
+      "sha256": "421ddd394302e2cbd14dfb3c545ff652b68f196c4892a4430228f17d0c07f67f"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/三角波负载_时序安全版.txt",
+      "graphSha256": "964ffb8c43c432f2916e28ffd92be72a5c431fa1eece6a45c361851f8d927ad0",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/三角波负载.txt",
+      "sha256": "edf1e0c82c1be08329156227aeb447f06b5656b1bf316547844584616ecae940"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/正锯齿负载_时序安全版.txt",
+      "graphSha256": "a9b6d585442d7c2dfb529cdc1e7d58b656c62d0a63f0e755ca0c6aafbbbf1f00",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/正锯齿负载.txt",
+      "sha256": "ffd54dfa25700cbab6e9d3c67b4fa71b1772fd452f0d25227feda87c8dc92e6c"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/反锯齿负载_时序安全版.txt",
+      "graphSha256": "90d6e219f8e807f408a4867c4aa18f1f182da0f2e8e3351edd8666fcdcc93d5a",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/反锯齿负载.txt",
+      "sha256": "dac2d1f162c3860817f7271b3fb7287a4a44dbb9244e0469b649e2f0bc235b1b"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示_时序安全版.txt",
+      "graphSha256": "cff637476a0b89adc42dfe3064b2d502e503109a7df31430c4889bb23a2de314",
+      "source": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示.txt",
+      "sha256": "0becaaa3365b4a6715e11c328416b6567b152a560acb5227eef6a32fa178c90b"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/杂项/负载模板/混合波负载_时序安全版.txt",
+      "graphSha256": "f62eaaba07f104cf3e9ea4ab92f69d166581072087fda48f97a9beeeaffe20c3",
+      "source": "Blueprints_simplified_blueprints/杂项/负载模板/混合波负载.txt",
+      "sha256": "3e2436b02cd01b357064b67009df51a83b6eef734021330629392f9bdf32887b"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/官船改造/袋鼠号电网控制器_时序安全版.txt",
+      "graphSha256": "1c4e91577e0e1da4648d6f91704998fd29278cc2c3637749017d378e75383b03",
+      "source": "Blueprints_saved_blueprints/官船改造/袋鼠号电网控制器.txt",
+      "sha256": "bd3c6517e16b29f362db1f4f1cb01ba68c9966808a1d682c4bf76aa440194a94"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/电网/低压电网控制器_时序安全版.txt",
+      "graphSha256": "cafc5ebf88391792c409ed86025b442d1b8e7cedaf4c0285baf8b90114889197",
+      "source": "Blueprints_saved_blueprints/电网/低压电网控制器.txt",
+      "sha256": "cf7634a545e0a160ffff2d6edea0fc83344fd064505100501f0d3e46c4998e08"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/气闸/标准对接舱口_时序安全版.txt",
+      "graphSha256": "26d99bb4263393a7a0bfcb683ee23e65cb02d6e733842ee903535088e265d6bc",
+      "source": "Blueprints_simplified_blueprints/气闸/标准对接舱口.txt",
+      "sha256": "442a2f92463d43034c063e1a4aedfbc6848ca6910e698b1fc3ab294fec4934ae"
+    },
+    {
+      "file": "Blueprints_simplified_blueprints/反应堆/(WIP)反应堆燃料剩余时间计算_时序安全版.txt",
+      "graphSha256": "211994110df57de8da6890ac01631153b94a1c046773a3d06e62147b89bc6d3a",
+      "source": "Blueprints_simplified_blueprints/反应堆/(WIP)反应堆燃料剩余时间计算.txt",
+      "sha256": "072eeb5249a072de0bf6ec354256fb2e7de1f7ebf6e596753977ab5498416fbf"
+    }
+  ],
+  "selectorRefinement": {
+    "verifiedAt": "2026-11-20T07:42:55.641Z",
+    "fuelDifference": {
+      "integerMin": 0,
+      "integerMax": 400,
+      "minimumAbsoluteDifference": 6,
+      "cases": 482403,
+      "separator": "% -> ",
+      "bufferedScheduling": [
+        {
+          "method": "filterDirectBeforeConcat",
+          "checks": 120,
+          "fails": 22,
+          "max": 3
+        },
+        {
+          "method": "filterAfterDelay",
+          "checks": 120,
+          "fails": 0,
+          "max": 5
+        }
+      ]
+    },
+    "entries": [
+      {
+        "filename": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示.txt",
+        "priorSha256": "d35c1a9184b35706d5e2a56cdbcf28cf7aa24be1870e46e89b44e1f433aac62c",
+        "candidateSha256": "0f1f0f88dbc25b3e4a13eecbc6543342678ae8782194a5dcbb3bfd1e32ab3e21",
+        "componentsBefore": 20,
+        "componentsAfter": 17,
+        "replayedJs": {
+          "runs": 12,
+          "maxFrames": 0
+        },
+        "gameDll": [
+          {
+            "profile": "signed five/six, decimal rollover and low message order",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48744
+          },
+          {
+            "profile": "signed five/six, decimal rollover and low message order",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48748
+          }
+        ],
+        "sha256": "01fb016223b1d67900a89d21192cfe9b3184ea51686a5c04be0edad635b2b0bb"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示_时序安全版.txt",
+        "priorSha256": "bb2a87205251922866d6efee92e6b69a93538bd7a805e30391d5209513ee3863",
+        "candidateSha256": "ac869fefc0d3f57585690eabbab6d71f422265f8fd1c6aa8280d4e5a3a64438f",
+        "componentsBefore": 22,
+        "componentsAfter": 20,
+        "replayedJs": {
+          "runs": 96,
+          "maxFrames": 4
+        },
+        "baseTiming": {
+          "file": "反应堆/反应堆燃料提示_时序安全版.txt",
+          "family": "fuelNotice",
+          "samples": 22,
+          "max": 5,
+          "recipeSamples": 7
+        },
+        "gameDll": [
+          {
+            "profile": "signed five/six, decimal rollover and low message order",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 54258
+          },
+          {
+            "profile": "signed five/six, decimal rollover and low message order",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 54252
+          },
+          {
+            "profile": "signed five/six, decimal rollover and low message order",
+            "seed": -1,
+            "phase": "late",
+            "max": 4,
+            "native": "1.13.5.0",
+            "events": 54267
+          },
+          {
+            "profile": "signed five/six, decimal rollover and low message order",
+            "seed": 193,
+            "phase": "middle",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 54286
+          }
+        ],
+        "sha256": "3fcc944d7da95a1f9ebb056e47c804c7a4bad8b43221805662f21b744430decd"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/气闸/自动关门气闸_时序安全版.txt",
+        "priorSha256": "2bdc32ba2a2196eea64239d06a4307a72a460ff5c2cca401d224f35289452531",
+        "candidateSha256": "d866f5de93b8e3a4a60c5e5344b40660759a5c398b3d7d9a9a56ba29609d4d7e",
+        "componentsBefore": 7,
+        "componentsAfter": 6,
+        "replayedJs": {
+          "runs": 72,
+          "maxFrames": 1
+        },
+        "baseTiming": {
+          "file": "气闸/自动关门气闸_时序安全版.txt",
+          "family": "airlock",
+          "samples": 66,
+          "max": 2,
+          "recipeSamples": 21
+        },
+        "gameDll": [
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30046
+          },
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30046
+          },
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": -1,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30046
+          },
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 30046
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30064
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30064
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": -1,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30064
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 30064
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30078
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30078
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": -1,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 30078
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 30078
+          }
+        ],
+        "sha256": "548087f725e00401386a9a66744e9e769b10ffe66529a3ae5960e2b79ea4edc7"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/气闸/对接气闸与外海门控制_时序安全版.txt",
+        "priorSha256": "664374f375080ff364daf359af2c3b4e210ec1d8e08f1454480838e5ebbad2f7",
+        "candidateSha256": "4e8f22331f711df411f259d46d4eca603c7f06d150e24429b4bc7c1c84a6347d",
+        "componentsBefore": 15,
+        "componentsAfter": 13,
+        "replayedJs": {
+          "runs": 72,
+          "maxFrames": 1
+        },
+        "baseTiming": {
+          "file": "气闸/对接气闸与外海门控制_时序安全版.txt",
+          "family": "airlock",
+          "samples": 66,
+          "max": 2,
+          "recipeSamples": 21
+        },
+        "gameDll": [
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48830
+          },
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48828
+          },
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 48828
+          },
+          {
+            "profile": "pressure, dock and delay -1",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 48829
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48848
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48846
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 48846
+          },
+          {
+            "profile": "pressure, dock and delay 0",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 48847
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48862
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 48860
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 48860
+          },
+          {
+            "profile": "pressure, dock and delay 1",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 48861
+          }
+        ],
+        "sha256": "23d20344b7f71c89a20778a977562e6f2229904c1a245f5611aaeab760990271"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/气闸/标准对接舱口_时序安全版.txt",
+        "priorSha256": "3f0f8b81867da7938e8188240d1225dc576b3ee7322ed82c82f6acd167176f17",
+        "candidateSha256": "76fd7d6ae10a89ee216173cb60296003f199357f02defbf63522ac22f978d591",
+        "componentsBefore": 11,
+        "componentsAfter": 10,
+        "replayedJs": {
+          "runs": 264,
+          "maxFrames": 1
+        },
+        "baseTiming": {
+          "file": "气闸/标准对接舱口_时序安全版.txt",
+          "family": "docking",
+          "samples": 242,
+          "max": 2,
+          "recipeSamples": 77
+        },
+        "gameDll": [
+          {
+            "profile": "physical-docking-and-door-edges--2-continuous",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46068
+          },
+          {
+            "profile": "physical-docking-and-door-edges--2-continuous",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46064
+          },
+          {
+            "profile": "physical-docking-and-door-edges--2-continuous",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46062
+          },
+          {
+            "profile": "physical-docking-and-door-edges--2-continuous",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46064
+          },
+          {
+            "profile": "physical-docking-and-door-edges--2-gaps",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46059
+          },
+          {
+            "profile": "physical-docking-and-door-edges--2-gaps",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46055
+          },
+          {
+            "profile": "physical-docking-and-door-edges--2-gaps",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46053
+          },
+          {
+            "profile": "physical-docking-and-door-edges--2-gaps",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46055
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-continuous",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46068
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-continuous",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46064
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-continuous",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46062
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-continuous",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46064
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-gaps",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46059
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-gaps",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46055
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-gaps",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46053
+          },
+          {
+            "profile": "physical-docking-and-door-edges--1-gaps",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46055
+          },
+          {
+            "profile": "physical-docking-and-door-edges-0-continuous",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46074
+          },
+          {
+            "profile": "physical-docking-and-door-edges-0-continuous",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 46070
+          },
+          {
+            "profile": "physical-docking-and-door-edges-0-continuous",
+            "seed": -1,
+            "phase": "late",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46068
+          },
+          {
+            "profile": "physical-docking-and-door-edges-0-continuous",
+            "seed": 193,
+            "phase": "middle",
+            "max": 1,
+            "native": "1.13.5.0",
+            "events": 46070
+          }
+        ],
+        "sha256": "19e92e62eabea183182dd8b22ddaed53c10cec62690ae6d4fec6714f040aac38"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/杂项/倒计时_时序安全版.txt",
+        "priorSha256": "c235283a8602c377f00324056c59de76be60a8c1ba22e18563abf8308c4639c4",
+        "candidateSha256": "5491037195823944269cb0dbba58687b815b67a45a9b48723201bde60a6804c0",
+        "componentsBefore": 8,
+        "componentsAfter": 7,
+        "replayedJs": {
+          "runs": 24,
+          "maxFrames": 1
+        },
+        "baseTiming": {
+          "file": "杂项/倒计时_时序安全版.txt",
+          "family": "countdown",
+          "samples": 22,
+          "max": 3,
+          "recipeSamples": 7
+        },
+        "gameDll": [
+          {
+            "profile": "reload and reset near pulses",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 12505
+          },
+          {
+            "profile": "reload and reset near pulses",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 12505
+          },
+          {
+            "profile": "reload and reset near pulses",
+            "seed": -1,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 12505
+          },
+          {
+            "profile": "reload and reset near pulses",
+            "seed": 193,
+            "phase": "middle",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 12505
+          }
+        ],
+        "sha256": "a0a0cde2d85588484b9c3b2e372603becf46a6c5923ac761b32a2eec95a83541"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/杂项/植物浇水计时器_时序安全版.txt",
+        "priorSha256": "49b03f6284b135d391680c0c01366bb61281c3a663c8d1b31c98316c13ad5942",
+        "candidateSha256": "b9e8554e4707ff67050db00f3a3844bea6fb1f989f2451ccf95e878f8e96aa9d",
+        "componentsBefore": 40,
+        "componentsAfter": 39,
+        "replayedJs": {
+          "runs": 1032,
+          "maxFrames": 6
+        },
+        "baseTiming": {
+          "file": "杂项/植物浇水计时器_时序安全版.txt",
+          "family": "plant",
+          "samples": 946,
+          "max": 7,
+          "recipeSamples": 301
+        },
+        "gameDll": [
+          {
+            "profile": "watering and warning tiers",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 167217
+          },
+          {
+            "profile": "watering and warning tiers",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 167209
+          },
+          {
+            "profile": "watering and warning tiers",
+            "seed": -1,
+            "phase": "late",
+            "max": 3,
+            "native": "1.13.5.0",
+            "events": 167200
+          },
+          {
+            "profile": "watering and warning tiers",
+            "seed": 193,
+            "phase": "middle",
+            "max": 2,
+            "native": "1.13.5.0",
+            "events": 167210
+          },
+          {
+            "profile": "water transition at debit 0/-4",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 31711
+          },
+          {
+            "profile": "water transition at debit 0/-4",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 31697
+          },
+          {
+            "profile": "water transition at debit 0/-4",
+            "seed": -1,
+            "phase": "late",
+            "max": 3,
+            "native": "1.13.5.0",
+            "events": 31695
+          },
+          {
+            "profile": "water transition at debit 0/-4",
+            "seed": 193,
+            "phase": "middle",
+            "max": 2,
+            "native": "1.13.5.0",
+            "events": 31709
+          },
+          {
+            "profile": "plant selection at debit 0/-4",
+            "seed": 0,
+            "phase": "early",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 31706
+          },
+          {
+            "profile": "plant selection at debit 0/-4",
+            "seed": 0,
+            "phase": "late",
+            "max": 0,
+            "native": "1.13.5.0",
+            "events": 31692
+          },
+          {
+            "profile": "plant selection at debit 0/-4",
+            "seed": -1,
+            "phase": "late",
+            "max": 3,
+            "native": "1.13.5.0",
+            "events": 31690
+          },
+          {
+            "profile": "plant selection at debit 0/-4",
+            "seed": 193,
+            "phase": "middle",
+            "max": 2,
+            "native": "1.13.5.0",
+            "events": 31704
+          }
+        ],
+        "sha256": "70662bc33ae73923f011e24df2b73d6df3952f40781fa9053b8578b2312133fd"
+      }
+    ]
+  },
+  "fuelDetectorRefinement": {
+    "verifiedAt": "2026-11-20T08:47:12.719Z",
+    "normalInput": "fuel_percentage_left, canonical integer 0..400",
+    "acceptedChange": "A confirmed 0% becomes the baseline for the next swap alert.",
+    "detector": {
+      "components": 5,
+      "shortSampleTicks": 9,
+      "notificationTicks": 80,
+      "baselineTicks": 81,
+      "bufferedWriteTicks": 2
+    },
+    "ordinaryJs": {
+      "cases": 255,
+      "bodyDifferences": 0,
+      "continuousFrameShift": 0,
+      "interruptedFrameShift": 6
+    },
+    "reorderedJs": {
+      "fuelChange": {
+        "continuous": {
+          "runs": 1242,
+          "changed": 0,
+          "earliest": 0,
+          "latest": 3
+        },
+        "interrupted": {
+          "runs": 27,
+          "changed": 0,
+          "earliest": 0,
+          "latest": 9
+        }
+      },
+      "lowFuel": {
+        "continuous": {
+          "runs": 1242,
+          "changed": 0,
+          "earliest": -1,
+          "latest": 1
+        },
+        "interrupted": {
+          "runs": 27,
+          "changed": 0,
+          "earliest": 0,
+          "latest": 7
+        }
+      },
+      "rodCount": {
+        "continuous": {
+          "runs": 1242,
+          "changed": 0,
+          "earliest": 0,
+          "latest": 1
+        },
+        "interrupted": {
+          "runs": 27,
+          "changed": 0,
+          "earliest": 0,
+          "latest": 0
+        }
+      }
+    },
+    "uiSettings": 35,
+    "entries": [
+      {
+        "filename": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示.txt",
+        "priorSha256": "01fb016223b1d67900a89d21192cfe9b3184ea51686a5c04be0edad635b2b0bb",
+        "componentsBefore": 17,
+        "componentsAfter": 16,
+        "wires": 21,
+        "candidateSha256": "9ac37204947834d27d74a54b139300dcfb8c3a1d1842dba6865f0fcee9092aed",
+        "gameDll": [
+          {
+            "profile": "slow thresholds",
+            "seed": 0,
+            "phase": "early",
+            "events": 32,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 97728,
+            "maxFrames": 0
+          },
+          {
+            "profile": "brief fuel 1 for 9 updates",
+            "seed": 0,
+            "phase": "early",
+            "events": 8,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 20497,
+            "maxFrames": 0
+          },
+          {
+            "profile": "stable timeout near the edge 80",
+            "seed": 0,
+            "phase": "early",
+            "events": 11,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 17302,
+            "maxFrames": 0
+          },
+          {
+            "profile": "slow thresholds",
+            "seed": 0,
+            "phase": "late",
+            "events": 32,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 97725,
+            "maxFrames": 0
+          },
+          {
+            "profile": "brief fuel 1 for 9 updates",
+            "seed": 0,
+            "phase": "late",
+            "events": 8,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 20491,
+            "maxFrames": 0
+          },
+          {
+            "profile": "stable timeout near the edge 80",
+            "seed": 0,
+            "phase": "late",
+            "events": 11,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 17296,
+            "maxFrames": 0
+          }
+        ],
+        "sha256": "3ff10eac568e2f3e9eb0241c526dd144ad3c48e25d07a5ee4bc11e66acb69061"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示_时序安全版.txt",
+        "priorSha256": "3fcc944d7da95a1f9ebb056e47c804c7a4bad8b43221805662f21b744430decd",
+        "componentsBefore": 20,
+        "componentsAfter": 18,
+        "wires": 23,
+        "candidateSha256": "8a61dcfe255a57bc8599192f5d7639c05e0bc77806ef599b67ee052bb53f0aa3",
+        "gameDll": [
+          {
+            "profile": "slow thresholds",
+            "seed": 0,
+            "phase": "early",
+            "events": 32,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 104098,
+            "maxFrames": 0
+          },
+          {
+            "profile": "brief fuel 1 for 9 updates",
+            "seed": 0,
+            "phase": "early",
+            "events": 8,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 21844,
+            "maxFrames": 0
+          },
+          {
+            "profile": "stable timeout near the edge 80",
+            "seed": 0,
+            "phase": "early",
+            "events": 11,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 18318,
+            "maxFrames": 0
+          },
+          {
+            "profile": "slow thresholds",
+            "seed": -1,
+            "phase": "late",
+            "events": 32,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 104085,
+            "maxFrames": 3
+          },
+          {
+            "profile": "brief fuel 1 for 9 updates",
+            "seed": -1,
+            "phase": "late",
+            "events": 8,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 21828,
+            "maxFrames": 3
+          },
+          {
+            "profile": "stable timeout near the edge 80",
+            "seed": -1,
+            "phase": "late",
+            "events": 11,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 18302,
+            "maxFrames": 3
+          },
+          {
+            "profile": "slow thresholds",
+            "seed": 193,
+            "phase": "middle",
+            "events": 32,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 104088,
+            "maxFrames": 1
+          },
+          {
+            "profile": "brief fuel 1 for 9 updates",
+            "seed": 193,
+            "phase": "middle",
+            "events": 8,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 21837,
+            "maxFrames": 1
+          },
+          {
+            "profile": "stable timeout near the edge 80",
+            "seed": 193,
+            "phase": "middle",
+            "events": 11,
+            "version": "1.13.5.0",
+            "matchedWireEvents": 18311,
+            "maxFrames": 1
+          }
+        ],
+        "sha256": "cdc3cbd481f5d9a4992c92ada3e1505cc0302f930f30bb8e4889e5dcf5a172b8"
+      }
+    ]
+  },
+  "fuelSnapshotRepair": {
+    "verifiedAt": "2026-11-20T10:01:00.266Z",
+    "newReadingTicks": 80,
+    "confirmTicks": 81,
+    "memoryReadDelaySeconds": 0.04,
+    "memoryReadDelayTicks": 2,
+    "rodWarning": {
+      "rearm": "full-rod match emits an empty capture",
+      "missingInitialSignal": "silent",
+      "retainWifiCooldown": true
+    },
+    "experiments": [
+      {
+        "candidate": "selectorDelayOnly",
+        "delay": ".05",
+        "components": 17,
+        "runs": 748,
+        "differentChatBodies": 176
+      },
+      {
+        "candidate": "selectorDelayTwo",
+        "delay": ".05",
+        "components": 18,
+        "runs": 748,
+        "differentChatBodies": 0
+      },
+      {
+        "candidate": "selectorDelayBoth",
+        "delay": ".05",
+        "components": 18,
+        "runs": 748,
+        "differentChatBodies": 0
+      },
+      {
+        "candidate": "valueSnapshot6",
+        "delay": ".02",
+        "components": 17,
+        "runs": 748,
+        "differentChatBodies": 44
+      },
+      {
+        "candidate": "valueSnapshot6",
+        "delay": ".03",
+        "components": 17,
+        "runs": 748,
+        "differentChatBodies": 44
+      },
+      {
+        "candidate": "valueSnapshot5",
+        "delay": ".04",
+        "components": 16,
+        "runs": 748,
+        "differentChatBodies": 51
+      },
+      {
+        "candidate": "valueSnapshot5",
+        "delay": ".02",
+        "components": 16,
+        "runs": 748,
+        "differentChatBodies": 215
+      }
+    ],
+    "uiSettings": 32,
+    "entries": [
+      {
+        "filename": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示.txt",
+        "before": 16,
+        "after": 17,
+        "wires": 22,
+        "runs": 3128,
+        "baselineTicks": 81,
+        "minFrames": -1,
+        "maxFrames": 2,
+        "priorSha256": "3ff10eac568e2f3e9eb0241c526dd144ad3c48e25d07a5ee4bc11e66acb69061",
+        "gameDll": [
+          {
+            "safe": false,
+            "case": "previous 1% race",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 200%"
+                  },
+                  {
+                    "frame": 241,
+                    "value": "反应堆剩余燃料：200% -> 53%"
+                  },
+                  {
+                    "frame": 481,
+                    "value": "反应堆剩余燃料：1% -> 278%"
+                  }
+                ],
+                "traceEvents": 6363
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 240,
+                    "value": "反应堆燃料已不足60%，请注意补充燃料！"
+                  },
+                  {
+                    "frame": 320,
+                    "value": "反应堆燃料已不足10%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 6363
+              }
+            ]
+          },
+          {
+            "safe": false,
+            "case": "long held 1% followed by refill",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 70%"
+                  },
+                  {
+                    "frame": 2381,
+                    "value": "反应堆剩余燃料：1% -> 89%"
+                  },
+                  {
+                    "frame": 2531,
+                    "value": "反应堆剩余燃料：89% -> 0%"
+                  },
+                  {
+                    "frame": 2701,
+                    "value": "反应堆剩余燃料：0% -> 400%"
+                  }
+                ],
+                "traceEvents": 40919
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 231,
+                    "value": "反应堆燃料已不足10%，请注意补充燃料！"
+                  },
+                  {
+                    "frame": 2531,
+                    "value": "反应堆燃料已不足00%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 40919
+              }
+            ]
+          },
+          {
+            "safe": false,
+            "case": "exactly 80, new difference under five",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 200%"
+                  },
+                  {
+                    "frame": 231,
+                    "value": "反应堆剩余燃料：200% -> 53%"
+                  },
+                  {
+                    "frame": 311,
+                    "value": "反应堆剩余燃料：200% -> 56%"
+                  }
+                ],
+                "traceEvents": 4435
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 231,
+                    "value": "反应堆燃料已不足60%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 4435
+              }
+            ]
+          },
+          {
+            "safe": false,
+            "case": "exactly 80, difference to original baseline under five",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 200%"
+                  },
+                  {
+                    "frame": 231,
+                    "value": "反应堆剩余燃料：200% -> 53%"
+                  }
+                ],
+                "traceEvents": 4095
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 231,
+                    "value": "反应堆燃料已不足60%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 4095
+              }
+            ]
+          },
+          {
+            "safe": false,
+            "case": "full before and after three separate shortages",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 15,
+                "events": [
+                  {
+                    "frame": 86,
+                    "value": "反应堆内的燃料不足4棒，请及时填充！"
+                  },
+                  {
+                    "frame": 264,
+                    "value": "反应堆内的燃料不足4棒，请及时填充！"
+                  },
+                  {
+                    "frame": 440,
+                    "value": "反应堆内的燃料不足4棒，请及时填充！"
+                  }
+                ],
+                "traceEvents": 6027
+              }
+            ]
+          }
+        ],
+        "sha256": "736f97068649069586558357ed82cf27f31c48e9ecd3d878ea7258a2446969c7"
+      },
+      {
+        "filename": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示_时序安全版.txt",
+        "before": 18,
+        "after": 17,
+        "wires": 22,
+        "runs": 3128,
+        "baselineTicks": 81,
+        "minFrames": -1,
+        "maxFrames": 2,
+        "priorSha256": "cdc3cbd481f5d9a4992c92ada3e1505cc0302f930f30bb8e4889e5dcf5a172b8",
+        "gameDll": [
+          {
+            "safe": true,
+            "case": "previous 1% race",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 200%"
+                  },
+                  {
+                    "frame": 241,
+                    "value": "反应堆剩余燃料：200% -> 53%"
+                  },
+                  {
+                    "frame": 481,
+                    "value": "反应堆剩余燃料：1% -> 278%"
+                  }
+                ],
+                "traceEvents": 6401
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 240,
+                    "value": "反应堆燃料已不足60%，请注意补充燃料！"
+                  },
+                  {
+                    "frame": 320,
+                    "value": "反应堆燃料已不足10%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 6401
+              }
+            ]
+          },
+          {
+            "safe": true,
+            "case": "long held 1% followed by refill",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 70%"
+                  },
+                  {
+                    "frame": 2381,
+                    "value": "反应堆剩余燃料：1% -> 89%"
+                  },
+                  {
+                    "frame": 2531,
+                    "value": "反应堆剩余燃料：89% -> 0%"
+                  },
+                  {
+                    "frame": 2701,
+                    "value": "反应堆剩余燃料：0% -> 400%"
+                  }
+                ],
+                "traceEvents": 40961
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 231,
+                    "value": "反应堆燃料已不足10%，请注意补充燃料！"
+                  },
+                  {
+                    "frame": 2531,
+                    "value": "反应堆燃料已不足00%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 40961
+              }
+            ]
+          },
+          {
+            "safe": true,
+            "case": "exactly 80, new difference under five",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 200%"
+                  },
+                  {
+                    "frame": 231,
+                    "value": "反应堆剩余燃料：200% -> 53%"
+                  },
+                  {
+                    "frame": 311,
+                    "value": "反应堆剩余燃料：200% -> 56%"
+                  }
+                ],
+                "traceEvents": 4468
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 231,
+                    "value": "反应堆燃料已不足60%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 4468
+              }
+            ]
+          },
+          {
+            "safe": true,
+            "case": "exactly 80, difference to original baseline under five",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 10,
+                "events": [
+                  {
+                    "frame": 82,
+                    "value": "反应堆剩余燃料：0% -> 200%"
+                  },
+                  {
+                    "frame": 231,
+                    "value": "反应堆剩余燃料：200% -> 53%"
+                  }
+                ],
+                "traceEvents": 4121
+              },
+              {
+                "version": "1.13.5.0",
+                "radio": 13,
+                "events": [
+                  {
+                    "frame": 231,
+                    "value": "反应堆燃料已不足60%，请注意补充燃料！"
+                  }
+                ],
+                "traceEvents": 4121
+              }
+            ]
+          },
+          {
+            "safe": true,
+            "case": "full before and after three separate shortages",
+            "game": [
+              {
+                "version": "1.13.5.0",
+                "radio": 15,
+                "events": [
+                  {
+                    "frame": 86,
+                    "value": "反应堆内的燃料不足4棒，请及时填充！"
+                  },
+                  {
+                    "frame": 264,
+                    "value": "反应堆内的燃料不足4棒，请及时填充！"
+                  },
+                  {
+                    "frame": 440,
+                    "value": "反应堆内的燃料不足4棒，请及时填充！"
+                  }
+                ],
+                "traceEvents": 6034
+              }
+            ]
+          }
+        ],
+        "sha256": "a9de6e496622d542b0494c5bd37f6c61686c10cb1f9e346a02fb51b7a52bf81f"
+      }
+    ]
+  },
+  "revalidations": [
+    {
+      "gameVersion": "1.15.33.2",
+      "id": "countdown",
+      "relative": "杂项/倒计时_时序安全版.txt",
+      "before": 7,
+      "after": 5,
+      "beforeSha256": "a0a0cde2d85588484b9c3b2e372603becf46a6c5923ac761b32a2eec95a83541",
+      "matchedOrderCases": 882,
+      "nativeChecks": [
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        }
+      ],
+      "measuredAddedDelayFrames": 0
+    }
+  ]
+}

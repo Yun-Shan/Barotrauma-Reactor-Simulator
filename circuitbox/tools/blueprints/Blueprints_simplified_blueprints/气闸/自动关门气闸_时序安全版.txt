@@ -1,0 +1,106 @@
+<Root>
+  <Item name="" identifier="circuitbox" ID="1013" markedfordeconstruction="false" flippedx="true" rect="208,-8,32,32" NonInteractable="False" NonPlayerTeamInteractable="False" AllowSwapping="True" Rotation="0" Scale="0.5" SpriteColor="255,255,255,255" InventoryIconColor="255,255,255,255" ContainerColor="255,255,255,255" InvulnerableToDamage="False" Tags="smallitem" DisplaySideBySideWhenLinked="False" DisallowedUpgrades="" SpriteDepth="0.8" HiddenInGame="False" conditionpercentage="100">
+    <Holdable Attached="True" SpriteDepthWhenDropped="0.55" PickingTime="5" CanBePicked="True" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgDetachWrench">
+      <requireditem items="wrench" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+    </Holdable>
+    <ConnectionPanel Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgRewireScrewdriver">
+      <requireditem items="screwdriver" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <output name="signal_out1" />
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+    </ConnectionPanel>
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="1138,1139,1140,1182,1183,1184,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," ExtraStackSize="0" />
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="1185;1186;2928,,,,,,,,," ExtraStackSize="0" />
+    <CircuitBox Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgInteractSelect">
+      <InputNode pos="-1109,-189">
+        <ConnectionLabelOverride name="signal_in1" value="导航切换对接" />
+        <ConnectionLabelOverride name="signal_in2" value="舱门状态" />
+        <ConnectionLabelOverride name="signal_in3" value="对接舱口状态" />
+        <ConnectionLabelOverride name="signal_in5" value="分离事件" />
+      </InputNode>
+      <OutputNode pos="1110,387">
+        <ConnectionLabelOverride name="signal_out1" value="切换对接舱口" />
+        <ConnectionLabelOverride name="signal_out2" value="切换舱门" />
+      </OutputNode>
+      <requireditem items="idcard" type="Picked" characterinventoryslottype="None" optional="false" ignoreineditor="true" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" msg="UNAUTHORIZED ACCESS" />
+      <Component id="0" position="-533,651" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>GreaterComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>greatercomponent<<<STRINGEND>>> />
+      <Component id="1" position="-574,227" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>8<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Component id="2" position="515,67" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplexerComponent<<<STRINGEND>>> SelectedConnection=<<<STRINGSTART>>>1<<<STRINGEND>>> WrapAround=<<<STRINGSTART>>>false<<<STRINGEND>>> SkipEmptyConnections=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplexercomponent<<<STRINGEND>>> />
+      <Component id="3" position="375,-645" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplexerComponent<<<STRINGEND>>> SelectedConnection=<<<STRINGSTART>>>0<<<STRINGEND>>> WrapAround=<<<STRINGSTART>>>false<<<STRINGEND>>> SkipEmptyConnections=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplexercomponent<<<STRINGEND>>> />
+      <Component id="4" position="-59,195" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="5" position="-155,-485" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>0.04<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="" prefab="bluewire">
+        <From name="signal_in3" target="" />
+        <To name="signal_in1" target="0" />
+      </Wire>
+      <Wire id="1" backingitemid="" prefab="bluewire">
+        <From name="signal_in2" target="" />
+        <To name="signal_in" target="1" />
+      </Wire>
+      <Wire id="2" backingitemid="" prefab="redwire">
+        <From name="signal_in1" target="" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Wire id="3" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="0" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Wire id="4" backingitemid="" prefab="redwire">
+        <From name="signal_in2" target="" />
+        <To name="signal_in2" target="0" />
+      </Wire>
+      <Wire id="5" backingitemid="5,0" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_in" target="4" />
+      </Wire>
+      <Wire id="6" backingitemid="" prefab="redwire">
+        <From name="signal_in3" target="" />
+        <To name="set_input" target="2" />
+      </Wire>
+      <Wire id="7" backingitemid="7,0" prefab="redwire">
+        <From name="signal_out" target="4" />
+        <To name="signal_in0" target="2" />
+      </Wire>
+      <Wire id="8" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="2" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Wire id="9" backingitemid="" prefab="redwire">
+        <From name="signal_in2" target="" />
+        <To name="set_input" target="3" />
+      </Wire>
+      <Wire id="10" backingitemid="" prefab="redwire">
+        <From name="signal_in5" target="" />
+        <To name="signal_in" target="5" />
+      </Wire>
+      <Wire id="11" backingitemid="11,0" prefab="redwire">
+        <From name="signal_out" target="5" />
+        <To name="signal_in1" target="3" />
+      </Wire>
+      <Wire id="12" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Label id="0" color="#56D368" position="-533,675" size="532,292" header="对接后开门" body="" />
+      <Label id="1" color="#FFCC66" position="1,91" size="1599,548" header="航行中延时关门" body="" />
+      <Label id="2" color="#56D368" position="140,-621" size="1040,548" header="分离后关门" body="" />
+      <Label id="3" color="#56D368" position="-717,969" size="1020,48" header="自动关门气闸" body="对接后开门，航行中按设定延迟关闭，分离事件触发关门。输入1接导航切换，2、3接舱门及对接口状态，5接分离事件。" />
+      <Label id="4" color="#3296FA" position="251,969" size="820,48" header="使用与设置" body="输出1接对接舱口切换，输出2接舱门切换。状态传感器每帧输出默认0/1信号。" />
+      <Label id="5" color="#FFCC66" position="-632,-1043" size="1190,48" header="放置与接线顺序" body="状态线使用设备的 state_out，发出默认 0/1。" />
+    </CircuitBox>
+    <itemstats />
+  </Item>
+</Root>

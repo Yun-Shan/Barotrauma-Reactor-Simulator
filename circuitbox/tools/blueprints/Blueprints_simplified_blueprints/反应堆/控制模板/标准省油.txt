@@ -1,0 +1,77 @@
+<Root>
+  <Item identifier="circuitbox" ID="1">
+    <ConnectionPanel>
+      <input name="signal_in0" />
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <input name="signal_in9" />
+      <output name="signal_out0" />
+      <output name="signal_out1" />
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+      <output name="signal_out9" />
+    </ConnectionPanel>
+    <CircuitBox>
+      <InputNode pos="-1069,122">
+        <ConnectionLabelOverride name="signal_in1" value="当前负载（kW）" />
+        <ConnectionLabelOverride name="signal_in2" value="燃料热值" />
+      </InputNode>
+      <OutputNode pos="1085,-374">
+        <ConnectionLabelOverride name="signal_out1" value="设置裂变率" />
+        <ConnectionLabelOverride name="signal_out2" value="设置涡轮输出" />
+      </OutputNode>
+      <Component id="0" position="-511,338" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>50<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="1" position="-511,90" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>100<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="2" position="53,132" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>75<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="3" position="53,380" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="4" position="541,318" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="" prefab="redwire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in1" target="1" />
+      </Wire>
+      <Wire id="1" backingitemid="1,0" prefab="redwire">
+        <From name="signal_out" target="0" />
+        <To name="signal_in2" target="1" />
+      </Wire>
+      <Wire id="2" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Wire id="3" backingitemid="3,0" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_in1" target="3" />
+      </Wire>
+      <Wire id="4" backingitemid="4,0" prefab="redwire">
+        <From name="signal_out" target="2" />
+        <To name="signal_in2" target="3" />
+      </Wire>
+      <Wire id="5" backingitemid="5,0" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in1" target="4" />
+      </Wire>
+      <Wire id="6" backingitemid="" prefab="redwire">
+        <From name="signal_in2" target="" />
+        <To name="signal_in2" target="4" />
+      </Wire>
+      <Wire id="7" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="4" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Label id="0" color="#3296FA" position="-511,259" size="468,518" header="按负载设置涡轮" body="内存填额定功率 ÷ 100。" />
+      <Label id="1" color="#56D368" position="297,280" size="956,476" header="省油裂变公式" body="" />
+      <Label id="2" color="#56D368" position="-692,678" size="1020,72" header="标准省油" body="按端口名称接入反应堆，输出 1 接 set_fissionrate，输出 2 接 set_turbineoutput。&#xA;额定功率 5000 kW。" />
+      <Label id="3" color="#FFCC66" position="-613,-750" size="1179,120" header="放置与接线顺序" body="先放反应堆，再放电路盒。暂停更新后导入，再恢复运行。&#xA;手动搭建时按以下顺序依次放置。&#xA;“按负载设置涡轮”内存 → 除法&#xA;“省油裂变公式”内存 → 乘法 → 除法" />
+    </CircuitBox>
+  </Item>
+</Root>

@@ -1,0 +1,1353 @@
+{
+  "startedAt": "2026-11-13T03:58:16.285Z",
+  "completedAt": "2026-11-13T04:00:11.548Z",
+  "defaultMathBackend": "ucrt",
+  "scope": "Only circuit-box math backend changes. Reference preset JavaScript and Reactor physics remain identical for both runs. Same blueprint bytes and input scenarios.",
+  "replaced": [
+    "sin",
+    "cos",
+    "tan",
+    "asin",
+    "acos",
+    "atan",
+    "sine oscillator double sin"
+  ],
+  "retained": [
+    "pow",
+    "atan2",
+    "sqrt",
+    "round",
+    "basic float32 arithmetic",
+    "unit conversions",
+    "component scheduling"
+  ],
+  "sourceHashes": {
+    "../game-math.js": "58d2795714990e901ae44589bf664838dcf81b64a6e2c2720e8793d9995743cd",
+    "math.js": "9bc1e99f81f7535e50d0fedc3b8912df2143e2a09f8411abad39c2a8471b517e",
+    "ucrt-math.js": "4136875efba7e674f79ea062597b13c4c7d833e795fbd929c1985407ec8d2585",
+    "numeric.js": "1c4ccbd1b103387c72b91f8f4016ea2ab3b4936c859f5face81e0ec764a8ce5f",
+    "components.js": "e97306a5c0346030a0c8af2d57f3d8a3fd6031438f8d9d801a0cde39097a608e",
+    "simulator.js": "91e4533a27948fe0026cf400741dd44fc9595551969064f143adf6261709be77"
+  },
+  "radians": [
+    {
+      "function": "sin",
+      "distribution": "seeded uniform [-1800, 1800]",
+      "native": {
+        "samples": 50000,
+        "exactDifferences": 69,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.0000000005838672e-7,
+        "maxErrorExample": {
+          "input": "-211.26852482557297",
+          "js": "0.7045695",
+          "game": "0.7045696"
+        }
+      },
+      "ucrt": {
+        "samples": 50000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "cos",
+      "distribution": "seeded uniform [-1800, 1800]",
+      "native": {
+        "samples": 50000,
+        "exactDifferences": 65,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.0000000005838672e-7,
+        "maxErrorExample": {
+          "input": "1232.3250054381788",
+          "js": "0.6817597",
+          "game": "0.6817598"
+        }
+      },
+      "ucrt": {
+        "samples": 50000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "tan",
+      "distribution": "seeded uniform [-1800, 1800]",
+      "native": {
+        "samples": 50000,
+        "exactDifferences": 16,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 2.9999999995311555e-7,
+        "maxErrorExample": {
+          "input": "-1578.3749842084944",
+          "js": "-3.5400534",
+          "game": "-3.5400531"
+        }
+      },
+      "ucrt": {
+        "samples": 50000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "asin",
+      "distribution": "seeded uniform [-1, 1]",
+      "native": {
+        "samples": 50000,
+        "exactDifferences": 3119,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 2.0000000011677344e-7,
+        "maxErrorExample": {
+          "input": "0.9255851646885276",
+          "js": "1.1825784",
+          "game": "1.1825786"
+        }
+      },
+      "ucrt": {
+        "samples": 50000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "acos",
+      "distribution": "seeded uniform [-1, 1]",
+      "native": {
+        "samples": 50000,
+        "exactDifferences": 940,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 4.0000000023354687e-7,
+        "maxErrorExample": {
+          "input": "-0.6743923295289278",
+          "js": "2.3109376",
+          "game": "2.310938"
+        }
+      },
+      "ucrt": {
+        "samples": 50000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "atan",
+      "distribution": "seeded uniform [-10, 10]",
+      "native": {
+        "samples": 50000,
+        "exactDifferences": 1,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.0000000005838672e-7,
+        "maxErrorExample": {
+          "input": "-2.8053869493305683",
+          "js": "-1.2283807",
+          "game": "-1.2283808"
+        }
+      },
+      "ucrt": {
+        "samples": 50000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "sin",
+      "distribution": "seeded finite float32 bit patterns",
+      "native": {
+        "samples": 10000,
+        "exactDifferences": 2,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.0000000005838672e-7,
+        "maxErrorExample": {
+          "input": "-102.89559173583984",
+          "js": "-0.7011191",
+          "game": "-0.7011192"
+        }
+      },
+      "ucrt": {
+        "samples": 10000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "cos",
+      "distribution": "seeded finite float32 bit patterns",
+      "native": {
+        "samples": 10000,
+        "exactDifferences": 6,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 9.999999994736442e-8,
+        "maxErrorExample": {
+          "input": "-181.40814208984375",
+          "js": "0.6936647",
+          "game": "0.6936648"
+        }
+      },
+      "ucrt": {
+        "samples": 10000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "tan",
+      "distribution": "seeded finite float32 bit patterns",
+      "native": {
+        "samples": 10000,
+        "exactDifferences": 1,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 7.000000001866624e-8,
+        "maxErrorExample": {
+          "input": "89341230731310920000",
+          "js": "-0.67265207",
+          "game": "-0.672652"
+        }
+      },
+      "ucrt": {
+        "samples": 10000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "atan",
+      "distribution": "seeded finite float32 bit patterns",
+      "native": {
+        "samples": 10000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      },
+      "ucrt": {
+        "samples": 10000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "function": "atan2",
+      "distribution": "seeded x/y in [-10, 10]",
+      "native": {
+        "samples": 5000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      },
+      "ucrt": {
+        "samples": 5000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    }
+  ],
+  "oscillators": [
+    {
+      "frequency": "0.02",
+      "frames": 3600,
+      "native": {
+        "samples": 3600,
+        "exactDifferences": 95,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "maxErrorExample": {
+          "input": {
+            "frame": 264
+          },
+          "js": "0.525172985419111",
+          "game": "0.5251729854191108"
+        }
+      },
+      "ucrt": {
+        "samples": 3600,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "frequency": "0.06",
+      "frames": 3600,
+      "native": {
+        "samples": 3600,
+        "exactDifferences": 95,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "maxErrorExample": {
+          "input": {
+            "frame": 91
+          },
+          "js": "0.5411212775369082",
+          "game": "0.5411212775369081"
+        }
+      },
+      "ucrt": {
+        "samples": 3600,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "frequency": "0.1",
+      "frames": 3600,
+      "native": {
+        "samples": 3600,
+        "exactDifferences": 83,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "maxErrorExample": {
+          "input": {
+            "frame": 71
+          },
+          "js": "0.6768756514639679",
+          "game": "0.6768756514639678"
+        }
+      },
+      "ucrt": {
+        "samples": 3600,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "frequency": "0.15",
+      "frames": 3600,
+      "native": {
+        "samples": 3600,
+        "exactDifferences": 89,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "maxErrorExample": {
+          "input": {
+            "frame": 64
+          },
+          "js": "0.8443276977648286",
+          "game": "0.8443276977648287"
+        }
+      },
+      "ucrt": {
+        "samples": 3600,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "frequency": "0.4",
+      "frames": 3600,
+      "native": {
+        "samples": 3600,
+        "exactDifferences": 90,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "maxErrorExample": {
+          "input": {
+            "frame": 196
+          },
+          "js": "0.9372838489851443",
+          "game": "0.9372838489851444"
+        }
+      },
+      "ucrt": {
+        "samples": 3600,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    },
+    {
+      "frequency": "13.55",
+      "frames": 3600,
+      "native": {
+        "samples": 3600,
+        "exactDifferences": 78,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.1102230246251565e-16,
+        "maxErrorExample": {
+          "input": {
+            "frame": 50
+          },
+          "js": "0.965924409235325",
+          "game": "0.9659244092353249"
+        }
+      },
+      "ucrt": {
+        "samples": 3600,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      }
+    }
+  ],
+  "degreeConversion": {
+    "condition": "Both sides start from the identical float32 radian value; inverse-kernel error is excluded",
+    "comparison": "exact float32 bits for non-NaN results, exact formatted strings for all results",
+    "toleranceApplied": false,
+    "mathHelperAssembly": "XNATypes, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "mathHelperDll": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\XNATypes.dll",
+    "mathHelperDllSha256": "8b5b545776a4599e623cbd32dcad357b2100dd691abbebd14eba51f1b7488411",
+    "testedGameMathPaths": [
+      "asin",
+      "acos",
+      "atan",
+      "atan2"
+    ],
+    "distinctRadianInputs": 59996,
+    "exactDegreeComparisons": 239984,
+    "radianBitsSha256": "687933d4f3b94cc300714a24342f278423863acf630d3ea564d2f4b5a33c063a",
+    "mismatches": 0
+  },
+  "presets": {
+    "native": {
+      "mathBackend": "native",
+      "summary": {
+        "blueprints": 16,
+        "controlTemplates": 6,
+        "loadTemplates": 8,
+        "phaseOnlyCompanions": 2,
+        "controlOpenLoopFrames": 187200,
+        "controlClosedLoopFrames": 388800,
+        "maxClosedLoopPowerKwDifference": 51,
+        "maxClosedLoopTemperatureSignalDifference": 51.00746154785156,
+        "maxLoadErrorAllowingOneFrameShift": 0.13326433333257626,
+        "maxSmoothLoadPercentagePointError": 0.020433198279413034,
+        "maxLoadDiscontinuityFrameDifference": 1,
+        "gameFullSignalEventsCompared": 267016
+      },
+      "variants": [
+        {
+          "filename": "preset_action_1.txt",
+          "sha256": "41b02841d0e55d4f0c967103772cdd272367badc067151ab14be264a28c45e2f",
+          "components": 5,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 8,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 4200,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 1,
+          "maxMeanPowerKwDifference": 0.0001388888888888889,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxRawFissionCommandDifference": 0.000009999999988963282
+        },
+        {
+          "filename": "preset_action_2.txt",
+          "sha256": "91eef4310279e1ba997ec939d18539475016e4402271bff9571d089182cc324f",
+          "components": 6,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 10,
+            "propertyWrites": 14,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 4800,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 0,
+          "maxMeanPowerKwDifference": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxRawFissionCommandDifference": 0.000010000000003174137
+        },
+        {
+          "filename": "preset_action_3.txt",
+          "sha256": "af24279751b7330292436f03c2a7cf6aa296bc294c35ed9d6c57a4c5904422d0",
+          "components": 22,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 31,
+            "propertyWrites": 51,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 14996,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 49,
+          "maxMeanPowerKwDifference": 7.720277777777322,
+          "maxTemperatureSignalDifference": 48.91815185546875,
+          "maxRawFissionCommandDifference": 6.243749999999999
+        },
+        {
+          "filename": "preset_action_4.txt",
+          "sha256": "9d39a65f358620e232ef736bf07c089180e36632ad9b5174f9d3dbc28bcff7e4",
+          "components": 16,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 28,
+            "propertyWrites": 53,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 11247,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 1,
+          "maxMeanPowerKwDifference": 0.0006944444444444445,
+          "maxTemperatureSignalDifference": 0.0030517578125,
+          "maxRawFissionCommandDifference": 0.000008665141123742615
+        },
+        {
+          "filename": "preset_action_5.txt",
+          "sha256": "b9b2d84d3696cc62c28e715bd2471d91ca24719b198160759bcba453f0f91f65",
+          "components": 28,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 46,
+            "propertyWrites": 75,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 19574,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 51,
+          "maxMeanPowerKwDifference": 7.047083333333196,
+          "maxTemperatureSignalDifference": 51.00746154785156,
+          "maxRawFissionCommandDifference": 0.0010210272352253469
+        },
+        {
+          "filename": "preset_action_6.txt",
+          "sha256": "af39edb8b06c49a63ce61751e835f9a353bb60ce1e26129be9aa03221fe80ce4",
+          "components": 28,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 47,
+            "propertyWrites": 79,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 17799,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 30,
+          "maxMeanPowerKwDifference": 6.3769444444446455,
+          "maxTemperatureSignalDifference": 29.982757568359375,
+          "maxRawFissionCommandDifference": 1.9444433333333322
+        },
+        {
+          "filename": "preset_load_1_percent.txt",
+          "sha256": "b194cf6cc9caf511ccbd2267a7a3d0a682bf22131ee9a8b085933d4bf7017bba",
+          "components": 4,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 10,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 6000,
+            "numericToleranceMatches": 34,
+            "maxAcceptedAbsoluteError": 2e-16
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.020433198279413034,
+            "maxErrorAllowingOneFrameShift": 0.020433198279413034,
+            "maxSmoothPercentagePointError": 0.020433198279413034,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.006515028037331995,
+            "minPercent": 0,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_2_percent.txt",
+          "sha256": "d39205fd1f80d8428696a3aa4c2a01bff57a3a0d9f0089c5682927ca718a5aa5",
+          "components": 4,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 10,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 6000,
+            "numericToleranceMatches": 26,
+            "maxAcceptedAbsoluteError": 2e-16
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.0031620461295389646,
+            "maxErrorAllowingOneFrameShift": 0.0031620461295389646,
+            "maxSmoothPercentagePointError": 0.0031620461295389646,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.0010000509753966967,
+            "minPercent": 0,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_3_percent.txt",
+          "sha256": "a2739e6dd377f6c105c15eb8d86b265d7b14c3529d108518a8df294b2d9b3552",
+          "components": 2,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 2,
+            "propertyWrites": 6,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 3600,
+            "numericToleranceMatches": 26,
+            "maxAcceptedAbsoluteError": 2e-16
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 40,
+            "maxErrorAllowingOneFrameShift": 0,
+            "maxSmoothPercentagePointError": 0,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.1277777777777777,
+            "minPercent": 20,
+            "maxPercent": 60,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 60,
+              "actual": 20
+            }
+          }
+        },
+        {
+          "filename": "preset_load_4_percent.txt",
+          "sha256": "687b17fda388e160d7a2b6517a4f5d92088565f9c2815464ff02fe00f20ff25f",
+          "components": 5,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 7200,
+            "numericToleranceMatches": 37,
+            "maxAcceptedAbsoluteError": 2e-16
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.003749999953768679,
+            "maxErrorAllowingOneFrameShift": 0.003749999953768679,
+            "maxSmoothPercentagePointError": 0.003749999953768679,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.0011847887739426285,
+            "minPercent": 20,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_5_percent.txt",
+          "sha256": "40afd8b3f677e094d543b861309c6e051ac537b4e37a5b1148871fbbe886b1e0",
+          "components": 6,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 6,
+            "propertyWrites": 12,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": false,
+            "eventsCompared": 8400,
+            "numericToleranceMatches": 365,
+            "maxAcceptedAbsoluteError": 0.00001
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.0023979999713965583,
+            "maxErrorAllowingOneFrameShift": 0.0023979999713965583,
+            "maxSmoothPercentagePointError": 0.0023979999713965583,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.0011785069302302723,
+            "minPercent": 20,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_6_percent.txt",
+          "sha256": "d7aa2ffd7df2826ddafefdd8210b09a6c87f3875d34a474ff51d5ef5d21ece9e",
+          "components": 7,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 7,
+            "propertyWrites": 13,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": false,
+            "eventsCompared": 9600,
+            "numericToleranceMatches": 288,
+            "maxAcceptedAbsoluteError": 0.00001
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99991999999924,
+            "maxErrorAllowingOneFrameShift": 0.1332533333325756,
+            "maxSmoothPercentagePointError": 0.0008133333424922284,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.13373290514321748,
+            "minPercent": 20.132599,
+            "maxPercent": 99.99992,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 20.000000000000764,
+              "actual": 99.99992
+            }
+          }
+        },
+        {
+          "filename": "preset_load_7_percent.txt",
+          "sha256": "742a838448ee30e538abecf3341a7cb2c3a5b75ac9e233eeb0a9ea5c46dae457",
+          "components": 7,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 7,
+            "propertyWrites": 13,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": false,
+            "eventsCompared": 9600,
+            "numericToleranceMatches": 322,
+            "maxAcceptedAbsoluteError": 0.00001
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99992399999923,
+            "maxErrorAllowingOneFrameShift": 0.13325733333257617,
+            "maxSmoothPercentagePointError": 0.0008123333424983059,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.13373291102284718,
+            "minPercent": 20.000076,
+            "maxPercent": 99.8674,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 99.99999999999923,
+              "actual": 20.000076
+            }
+          }
+        },
+        {
+          "filename": "preset_load_8_percent.txt",
+          "sha256": "00dd7f7b42e4e71eaaa16a6f121fbfe2e6d8ea2897a5f4fb1957fe3d5568fff1",
+          "components": 34,
+          "gameCheck": {
+            "frames": 3600,
+            "inputEvents": 0,
+            "acceptedWires": 48,
+            "propertyWrites": 87,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 129600,
+            "numericToleranceMatches": 90,
+            "maxAcceptedAbsoluteError": 2e-16
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.01840189627040445,
+            "maxErrorAllowingOneFrameShift": 0.01840189627040445,
+            "maxSmoothPercentagePointError": 0.01840189627040445,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.005594419131607303,
+            "minPercent": 0.00020217896,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_6_percent_phase_only.txt",
+          "sha256": "572691cbfa22758098ec3768c17fc3fadd9b9e56121eb335621d816da3ef45fb",
+          "components": 5,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 7200,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99992999999924,
+            "maxErrorAllowingOneFrameShift": 0.13326333333257878,
+            "maxSmoothPercentagePointError": 0.0008100000091246784,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.13373291083766195,
+            "minPercent": 20.132599,
+            "maxPercent": 99.99993,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 20.000000000000764,
+              "actual": 99.99993
+            }
+          }
+        },
+        {
+          "filename": "preset_load_7_percent_phase_only.txt",
+          "sha256": "e22690d99c4724a55174fe49d523b3ed86bedf014f0e0448a2004a0f99546ab1",
+          "components": 5,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 7200,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99993099999924,
+            "maxErrorAllowingOneFrameShift": 0.13326433333257626,
+            "maxSmoothPercentagePointError": 0.0008086666758266858,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.13373288505062497,
+            "minPercent": 20.000069,
+            "maxPercent": 99.8674,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 99.99999999999923,
+              "actual": 20.000069
+            }
+          }
+        }
+      ]
+    },
+    "ucrt": {
+      "mathBackend": "ucrt",
+      "summary": {
+        "blueprints": 16,
+        "controlTemplates": 6,
+        "loadTemplates": 8,
+        "phaseOnlyCompanions": 2,
+        "controlOpenLoopFrames": 187200,
+        "controlClosedLoopFrames": 388800,
+        "maxClosedLoopPowerKwDifference": 51,
+        "maxClosedLoopTemperatureSignalDifference": 51.00746154785156,
+        "maxLoadErrorAllowingOneFrameShift": 0.13326433333257626,
+        "maxSmoothLoadPercentagePointError": 0.020433198279413034,
+        "maxLoadDiscontinuityFrameDifference": 1,
+        "gameFullSignalEventsCompared": 267016
+      },
+      "variants": [
+        {
+          "filename": "preset_action_1.txt",
+          "sha256": "41b02841d0e55d4f0c967103772cdd272367badc067151ab14be264a28c45e2f",
+          "components": 5,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 8,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 4200,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 1,
+          "maxMeanPowerKwDifference": 0.0001388888888888889,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxRawFissionCommandDifference": 0.000009999999988963282
+        },
+        {
+          "filename": "preset_action_2.txt",
+          "sha256": "91eef4310279e1ba997ec939d18539475016e4402271bff9571d089182cc324f",
+          "components": 6,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 10,
+            "propertyWrites": 14,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 4800,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 0,
+          "maxMeanPowerKwDifference": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxRawFissionCommandDifference": 0.000010000000003174137
+        },
+        {
+          "filename": "preset_action_3.txt",
+          "sha256": "af24279751b7330292436f03c2a7cf6aa296bc294c35ed9d6c57a4c5904422d0",
+          "components": 22,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 31,
+            "propertyWrites": 51,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 14996,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 49,
+          "maxMeanPowerKwDifference": 7.720277777777322,
+          "maxTemperatureSignalDifference": 48.91815185546875,
+          "maxRawFissionCommandDifference": 6.243749999999999
+        },
+        {
+          "filename": "preset_action_4.txt",
+          "sha256": "9d39a65f358620e232ef736bf07c089180e36632ad9b5174f9d3dbc28bcff7e4",
+          "components": 16,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 28,
+            "propertyWrites": 53,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 11247,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 1,
+          "maxMeanPowerKwDifference": 0.0006944444444444445,
+          "maxTemperatureSignalDifference": 0.0030517578125,
+          "maxRawFissionCommandDifference": 0.000008665141123742615
+        },
+        {
+          "filename": "preset_action_5.txt",
+          "sha256": "b9b2d84d3696cc62c28e715bd2471d91ca24719b198160759bcba453f0f91f65",
+          "components": 28,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 46,
+            "propertyWrites": 75,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 19574,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 51,
+          "maxMeanPowerKwDifference": 7.047083333333196,
+          "maxTemperatureSignalDifference": 51.00746154785156,
+          "maxRawFissionCommandDifference": 0.0010210272352253469
+        },
+        {
+          "filename": "preset_action_6.txt",
+          "sha256": "af39edb8b06c49a63ce61751e835f9a353bb60ce1e26129be9aa03221fe80ce4",
+          "components": 28,
+          "gameCheck": {
+            "frames": 600,
+            "inputEvents": 2400,
+            "acceptedWires": 47,
+            "propertyWrites": 79,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 17799,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "maxPowerKwDifference": 30,
+          "maxMeanPowerKwDifference": 6.3769444444446455,
+          "maxTemperatureSignalDifference": 29.982757568359375,
+          "maxRawFissionCommandDifference": 1.9444433333333322
+        },
+        {
+          "filename": "preset_load_1_percent.txt",
+          "sha256": "b194cf6cc9caf511ccbd2267a7a3d0a682bf22131ee9a8b085933d4bf7017bba",
+          "components": 4,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 10,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 6000,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.020433198279413034,
+            "maxErrorAllowingOneFrameShift": 0.020433198279413034,
+            "maxSmoothPercentagePointError": 0.020433198279413034,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.006515028037331995,
+            "minPercent": 0,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_2_percent.txt",
+          "sha256": "d39205fd1f80d8428696a3aa4c2a01bff57a3a0d9f0089c5682927ca718a5aa5",
+          "components": 4,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 10,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 6000,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.0031620461295389646,
+            "maxErrorAllowingOneFrameShift": 0.0031620461295389646,
+            "maxSmoothPercentagePointError": 0.0031620461295389646,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.0010000509753966967,
+            "minPercent": 0,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_3_percent.txt",
+          "sha256": "a2739e6dd377f6c105c15eb8d86b265d7b14c3529d108518a8df294b2d9b3552",
+          "components": 2,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 2,
+            "propertyWrites": 6,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 3600,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 40,
+            "maxErrorAllowingOneFrameShift": 0,
+            "maxSmoothPercentagePointError": 0,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.1277777777777777,
+            "minPercent": 20,
+            "maxPercent": 60,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 60,
+              "actual": 20
+            }
+          }
+        },
+        {
+          "filename": "preset_load_4_percent.txt",
+          "sha256": "687b17fda388e160d7a2b6517a4f5d92088565f9c2815464ff02fe00f20ff25f",
+          "components": 5,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 7200,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.003749999953768679,
+            "maxErrorAllowingOneFrameShift": 0.003749999953768679,
+            "maxSmoothPercentagePointError": 0.003749999953768679,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.0011847887739426285,
+            "minPercent": 20,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_5_percent.txt",
+          "sha256": "40afd8b3f677e094d543b861309c6e051ac537b4e37a5b1148871fbbe886b1e0",
+          "components": 6,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 6,
+            "propertyWrites": 12,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 8400,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.0024019999713971174,
+            "maxErrorAllowingOneFrameShift": 0.0024019999713971174,
+            "maxSmoothPercentagePointError": 0.0024019999713971174,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.0011785027635636033,
+            "minPercent": 20,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_6_percent.txt",
+          "sha256": "d7aa2ffd7df2826ddafefdd8210b09a6c87f3875d34a474ff51d5ef5d21ece9e",
+          "components": 7,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 7,
+            "propertyWrites": 13,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 9600,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99991999999924,
+            "maxErrorAllowingOneFrameShift": 0.1332533333325756,
+            "maxSmoothPercentagePointError": 0.0008133333424922284,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.13373282833766215,
+            "minPercent": 20.132599,
+            "maxPercent": 99.99992,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 20.000000000000764,
+              "actual": 99.99992
+            }
+          }
+        },
+        {
+          "filename": "preset_load_7_percent.txt",
+          "sha256": "742a838448ee30e538abecf3341a7cb2c3a5b75ac9e233eeb0a9ea5c46dae457",
+          "components": 7,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 7,
+            "propertyWrites": 13,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 9600,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99992399999923,
+            "maxErrorAllowingOneFrameShift": 0.13325733333257617,
+            "maxSmoothPercentagePointError": 0.0008123333424983059,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.1337328447728473,
+            "minPercent": 20.000076,
+            "maxPercent": 99.8674,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 99.99999999999923,
+              "actual": 20.000076
+            }
+          }
+        },
+        {
+          "filename": "preset_load_8_percent.txt",
+          "sha256": "00dd7f7b42e4e71eaaa16a6f121fbfe2e6d8ea2897a5f4fb1957fe3d5568fff1",
+          "components": 34,
+          "gameCheck": {
+            "frames": 3600,
+            "inputEvents": 0,
+            "acceptedWires": 48,
+            "propertyWrites": 87,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 129600,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 0.01840189627040445,
+            "maxErrorAllowingOneFrameShift": 0.01840189627040445,
+            "maxSmoothPercentagePointError": 0.01840189627040445,
+            "maxJumpFrameDifference": 0,
+            "meanPercentagePointError": 0.005594419131607303,
+            "minPercent": 0.00020217896,
+            "maxPercent": 100,
+            "missingFrames": 0,
+            "firstLargeDifference": null
+          }
+        },
+        {
+          "filename": "preset_load_6_percent_phase_only.txt",
+          "sha256": "572691cbfa22758098ec3768c17fc3fadd9b9e56121eb335621d816da3ef45fb",
+          "components": 5,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 7200,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99992999999924,
+            "maxErrorAllowingOneFrameShift": 0.13326333333257878,
+            "maxSmoothPercentagePointError": 0.0008100000091246784,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.13373291083766195,
+            "minPercent": 20.132599,
+            "maxPercent": 99.99993,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 20.000000000000764,
+              "actual": 99.99993
+            }
+          }
+        },
+        {
+          "filename": "preset_load_7_percent_phase_only.txt",
+          "sha256": "e22690d99c4724a55174fe49d523b3ed86bedf014f0e0448a2004a0f99546ab1",
+          "components": 5,
+          "gameCheck": {
+            "frames": 1200,
+            "inputEvents": 0,
+            "acceptedWires": 5,
+            "propertyWrites": 11,
+            "absoluteNumericTolerance": 0.0001,
+            "strictSimulatorTolerancePassed": true,
+            "eventsCompared": 7200,
+            "numericToleranceMatches": 0,
+            "maxAcceptedAbsoluteError": 0
+          },
+          "waveform": {
+            "frames": 7200,
+            "maxPercentagePointError": 79.99993099999924,
+            "maxErrorAllowingOneFrameShift": 0.13326433333257626,
+            "maxSmoothPercentagePointError": 0.0008086666758266858,
+            "maxJumpFrameDifference": 1,
+            "meanPercentagePointError": 0.13373288505062497,
+            "minPercent": 20.000069,
+            "maxPercent": 99.8674,
+            "missingFrames": 0,
+            "firstLargeDifference": {
+              "frame": 600,
+              "expected": 99.99999999999923,
+              "actual": 20.000069
+            }
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "native": {
+      "radians": {
+        "samples": 345000,
+        "exactDifferences": 4219,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 4.0000000023354687e-7
+      },
+      "oscillators": {
+        "samples": 21600,
+        "exactDifferences": 530,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 1.1102230246251565e-16
+      },
+      "presetStrictDLLPasses": 13,
+      "presetBitIdenticalTraces": 8,
+      "maxPresetDLLAbsoluteError": 0.00001,
+      "blueprints": 16,
+      "controlTemplates": 6,
+      "loadTemplates": 8,
+      "phaseOnlyCompanions": 2,
+      "controlOpenLoopFrames": 187200,
+      "controlClosedLoopFrames": 388800,
+      "maxClosedLoopPowerKwDifference": 51,
+      "maxClosedLoopTemperatureSignalDifference": 51.00746154785156,
+      "maxLoadErrorAllowingOneFrameShift": 0.13326433333257626,
+      "maxSmoothLoadPercentagePointError": 0.020433198279413034,
+      "maxLoadDiscontinuityFrameDifference": 1,
+      "gameFullSignalEventsCompared": 267016
+    },
+    "ucrt": {
+      "radians": {
+        "samples": 345000,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      },
+      "oscillators": {
+        "samples": 21600,
+        "exactDifferences": 0,
+        "toleranceFailures": 0,
+        "maxAbsoluteError": 0
+      },
+      "presetStrictDLLPasses": 16,
+      "presetBitIdenticalTraces": 16,
+      "maxPresetDLLAbsoluteError": 0,
+      "blueprints": 16,
+      "controlTemplates": 6,
+      "loadTemplates": 8,
+      "phaseOnlyCompanions": 2,
+      "controlOpenLoopFrames": 187200,
+      "controlClosedLoopFrames": 388800,
+      "maxClosedLoopPowerKwDifference": 51,
+      "maxClosedLoopTemperatureSignalDifference": 51.00746154785156,
+      "maxLoadErrorAllowingOneFrameShift": 0.13326433333257626,
+      "maxSmoothLoadPercentagePointError": 0.020433198279413034,
+      "maxLoadDiscontinuityFrameDifference": 1,
+      "gameFullSignalEventsCompared": 267016
+    }
+  }
+}

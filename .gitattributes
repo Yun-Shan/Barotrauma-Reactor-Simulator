@@ -1,0 +1,2 @@
+# Keep serialized blueprint bytes consistent with the import and validation reports.
+circuitbox/tools/blueprints/** -text

@@ -1,0 +1,6904 @@
+{
+  "generatedAt": "2026-11-27T09:49:34.945Z",
+  "presetSourceSha256": "8ca597b4366fd93af780e5ddef333cab3af6421266f815eaa7ddc294702ebf71",
+  "mathBackend": "native",
+  "mathSourceHashes": {
+    "numeric.js": "6a933b5943ee18e17934ed8875e3cef2c28dfdd91ece6a5c48624d25b82abb8f",
+    "math.js": "6b58472808a18c067748e3cfd5b5e82a00107a731183036ea798bedd97aee784",
+    "ucrt-math.js": "4136875efba7e674f79ea062597b13c4c7d833e795fbd929c1985407ec8d2585",
+    "../game-math.js": "58d2795714990e901ae44589bf664838dcf81b64a6e2c2720e8793d9995743cd"
+  },
+  "timingSourceHashes": {
+    "tools/blueprint-timing.cjs": "813330a5e781068d23e4107f2978d251f1a6f5a4f578d6dcf6e6d782666c70d7",
+    "tools/generate-preset-blueprints.cjs": "a4529171892bc9afd1d57070f69914ea4ccf57682b5feca3d20fa5b013670b9f",
+    "simulator.js": "e71dc09c2ed0b1bd3e1a03a0b8c5aec445af732700b73c64a0529d7067cb6487",
+    "tools/GameOracle.cs": "0c660579d23775e257e3a6cf9745b5e8a8bae9c904bd17203015d7394845bf6c"
+  },
+  "ratedLoadKw": 5000,
+  "outputUnit": "percent; 100 percent is 5000 kW",
+  "scope": "6 action presets, 8 load presets, 2 phase-only sawtooth companions",
+  "acceptance": {
+    "control": "120 second closed-loop comparisons; explicit reactor position, real Reactor signal emission order, immediate actuator delivery; JS reference FIFO set from measured actuator delays. Max power error <= 60 kW, mean error <= 10 kW, temperature signal error <= 60",
+    "load": "Output 0..100%; max smooth amplitude error <= .1 percentage point; each discontinuity within one frame. Discontinuity windows excluded from smooth-amplitude metric. Float phase drift measured for 120 seconds.",
+    "claims": "Smallest verified constructions found here, not a proof of a global lower bound. Stateful script branches can differ at float32 boundaries; raw setpoint differences are recorded, not hidden."
+  },
+  "variants": [
+    {
+      "group": "action",
+      "index": 0,
+      "title": "标准省油公式(最大功率5000kw)",
+      "filename": "preset_action_1.txt",
+      "components": 5,
+      "wires": 8,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "name": "signal_in1",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 1
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 1
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_out2",
+              "target": null
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 3
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "name": "signal_out",
+              "target": 2
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 3
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 4
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 4
+            }
+          },
+          {
+            "id": 7,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_out1",
+              "target": null
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "probes": [
+          {
+            "input": "signal_in1",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 361,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          }
+        ],
+        "referenceSignalDelayFrames": {
+          "signal_out1": 0,
+          "signal_out2": 0
+        },
+        "mixedInputAges": false,
+        "caution": "Step probes establish response timing in these states, not a proof for every branch. Mixed path ages require an explicit path model, not a single FIFO."
+      },
+      "sha256": "a8fe618d41407340f4b40c1be54f12a20c4ed7df5305d65b3856973d6ac60df4",
+      "checks": [
+        {
+          "profile": "integer-boundaries-and-power-zero",
+          "frames": 2400,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 2401,
+          "actuatorComparisons": 2400,
+          "maxFissionAbsoluteError": 0,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-1",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000009999999988963282,
+          "maxTurbineAbsoluteError": 1.4210854715202004e-14,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-2",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000004999999994481641,
+          "maxTurbineAbsoluteError": 1.4210854715202004e-14,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-3",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-4",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000009999999988963282,
+          "maxTurbineAbsoluteError": 1.4210854715202004e-14,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-5",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000013333333370724176,
+          "maxTurbineAbsoluteError": 1.4210854715202004e-14,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-6",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 1.7763568394002505e-15,
+          "maxTurbineAbsoluteError": 1.4210854715202004e-14,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-7",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000009999999988963282,
+          "maxTurbineAbsoluteError": 1.4210854715202004e-14,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-8",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000005000000001587068,
+          "maxTurbineAbsoluteError": 1.4210854715202004e-14,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        }
+      ],
+      "closedLoopChecks": [
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.00000762939453125,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.000009999999988963282
+        },
+        {
+          "loadPreset": 2,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000003814697265625,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.000004999999994481641
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0
+        },
+        {
+          "loadPreset": 4,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.00000762939453125,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.000009999999988963282
+        },
+        {
+          "loadPreset": 5,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000013333333370724176
+        },
+        {
+          "loadPreset": 6,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 1.7763568394002505e-15
+        },
+        {
+          "loadPreset": 7,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.000009999999988963282
+        },
+        {
+          "loadPreset": 8,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000003814697265625,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.000005000000001587068
+        }
+      ],
+      "gameCheck": {
+        "frames": 600,
+        "inputEvents": 2400,
+        "acceptedWires": 8,
+        "propertyWrites": 11,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 4200,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    },
+    {
+      "group": "action",
+      "index": 1,
+      "title": "标准温控公式(最大功率5000kw)",
+      "filename": "preset_action_2.txt",
+      "components": 6,
+      "wires": 10,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "name": "signal_in1",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 1
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 1
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_out2",
+              "target": null
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 2
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 2
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "name": "signal_out",
+              "target": 2
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 4
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 4
+            }
+          },
+          {
+            "id": 7,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 5
+            }
+          },
+          {
+            "id": 8,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 5
+            }
+          },
+          {
+            "id": 9,
+            "from": {
+              "name": "signal_out",
+              "target": 5
+            },
+            "to": {
+              "name": "signal_out1",
+              "target": null
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "probes": [
+          {
+            "input": "signal_in1",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          }
+        ],
+        "referenceSignalDelayFrames": {
+          "signal_out1": 0,
+          "signal_out2": 0
+        },
+        "mixedInputAges": false,
+        "caution": "Step probes establish response timing in these states, not a proof for every branch. Mixed path ages require an explicit path model, not a single FIFO."
+      },
+      "sha256": "e058044a5418b347d6a5e0fcfa9e5b563839203925af4cfd3214478b79197356",
+      "checks": [
+        {
+          "profile": "integer-boundaries-and-power-zero",
+          "frames": 2400,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 2401,
+          "actuatorComparisons": 2400,
+          "maxFissionAbsoluteError": 3.333333342681044e-7,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-1",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000010000000003174137,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-2",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000004777777782294379,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-3",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 3.333333342681044e-7,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-4",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000010000000003174137,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-5",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000004111111117310884,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-6",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000016666666660114515,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-7",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000010000000003174137,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-8",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000004999999994481641,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        }
+      ],
+      "closedLoopChecks": [
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0.00000762939453125,
+          "maxCommandDifference": 0.000010000000003174137
+        },
+        {
+          "loadPreset": 2,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000003814697265625,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.000004777777782294379
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 3.333333342681044e-7
+        },
+        {
+          "loadPreset": 4,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.000010000000003174137
+        },
+        {
+          "loadPreset": 5,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000003814697265625,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.000004111111117310884
+        },
+        {
+          "loadPreset": 6,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 9.5367431640625e-7,
+          "maxFissionTargetDifference": 9.5367431640625e-7,
+          "maxCommandDifference": 0.0000016666666660114515
+        },
+        {
+          "loadPreset": 7,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0.00000762939453125,
+          "maxCommandDifference": 0.000010000000003174137
+        },
+        {
+          "loadPreset": 8,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000003814697265625,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.000004999999994481641
+        }
+      ],
+      "gameCheck": {
+        "frames": 600,
+        "inputEvents": 2400,
+        "acceptedWires": 10,
+        "propertyWrites": 14,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 4800,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    },
+    {
+      "group": "action",
+      "index": 2,
+      "title": "云闪优化温控公式-旧(最大功率5000kw)",
+      "filename": "preset_action_3.txt",
+      "components": 16,
+      "wires": 27,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 0
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "name": "signal_in1",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 2
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 2
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "name": "signal_out",
+              "target": 2
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 3
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 3
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 4
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 4
+            }
+          },
+          {
+            "id": 7,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 6
+            }
+          },
+          {
+            "id": 8,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 6
+            }
+          },
+          {
+            "id": 9,
+            "from": {
+              "name": "signal_out",
+              "target": 5
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 8
+            }
+          },
+          {
+            "id": 10,
+            "from": {
+              "name": "signal_out",
+              "target": 6
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 8
+            }
+          },
+          {
+            "id": 11,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 9
+            }
+          },
+          {
+            "id": 12,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 7
+            }
+          },
+          {
+            "id": 13,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "set_output",
+              "target": 8
+            }
+          },
+          {
+            "id": 14,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "set_output",
+              "target": 9
+            }
+          },
+          {
+            "id": 15,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 10
+            }
+          },
+          {
+            "id": 16,
+            "from": {
+              "name": "signal_out",
+              "target": 7
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 10
+            }
+          },
+          {
+            "id": 17,
+            "from": {
+              "name": "signal_out",
+              "target": 8
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 10
+            }
+          },
+          {
+            "id": 18,
+            "from": {
+              "name": "signal_out",
+              "target": 9
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 10
+            }
+          },
+          {
+            "id": 19,
+            "from": {
+              "name": "signal_out",
+              "target": 10
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 11
+            }
+          },
+          {
+            "id": 20,
+            "from": {
+              "name": "signal_out",
+              "target": 5
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 11
+            }
+          },
+          {
+            "id": 21,
+            "from": {
+              "name": "signal_out",
+              "target": 12
+            },
+            "to": {
+              "name": "signal_out2",
+              "target": null
+            }
+          },
+          {
+            "id": 22,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 14
+            }
+          },
+          {
+            "id": 23,
+            "from": {
+              "name": "signal_out",
+              "target": 13
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 14
+            }
+          },
+          {
+            "id": 24,
+            "from": {
+              "name": "signal_out",
+              "target": 11
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 15
+            }
+          },
+          {
+            "id": 25,
+            "from": {
+              "name": "signal_out",
+              "target": 14
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 15
+            }
+          },
+          {
+            "id": 26,
+            "from": {
+              "name": "signal_out",
+              "target": 15
+            },
+            "to": {
+              "name": "signal_out1",
+              "target": null
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "probes": [
+          {
+            "input": "signal_in1",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          }
+        ],
+        "referenceSignalDelayFrames": {
+          "signal_out1": 0,
+          "signal_out2": 0
+        },
+        "mixedInputAges": false,
+        "caution": "Step probes establish response timing in these states, not a proof for every branch. Mixed path ages require an explicit path model, not a single FIFO."
+      },
+      "sha256": "7f0cc5be50076c5fa6c7ceea210284255b6fa1ec09958ee638de58db3b65433d",
+      "checks": [
+        {
+          "profile": "integer-boundaries-and-power-zero",
+          "frames": 2400,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 2401,
+          "actuatorComparisons": 2400,
+          "maxFissionAbsoluteError": 9.999999974752427e-7,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-1",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-2",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000022222222284540294,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-3",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 6.66666666759852e-7,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-4",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-5",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000022222222284540294,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-6",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 6.66666666759852e-7,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-7",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-8",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000022222222284540294,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        }
+      ],
+      "closedLoopChecks": [
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0
+        },
+        {
+          "loadPreset": 2,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000022222222284540294
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 6.66666666759852e-7
+        },
+        {
+          "loadPreset": 4,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0
+        },
+        {
+          "loadPreset": 5,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000022222222284540294
+        },
+        {
+          "loadPreset": 6,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 6.66666666759852e-7
+        },
+        {
+          "loadPreset": 7,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0
+        },
+        {
+          "loadPreset": 8,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000022222222284540294
+        }
+      ],
+      "gameCheck": {
+        "frames": 600,
+        "inputEvents": 2400,
+        "acceptedWires": 27,
+        "propertyWrites": 44,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 10099,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    },
+    {
+      "group": "action",
+      "index": 3,
+      "title": "露卡优化温控公式(最大功率5000kw)",
+      "filename": "preset_action_4.txt",
+      "components": 13,
+      "wires": 25,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 0
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "name": "signal_in3",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 0
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 1
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "set_falseoutput",
+              "target": 1
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 2
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "name": "signal_in1",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 2
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "name": "signal_out",
+              "target": 2
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 3
+            }
+          },
+          {
+            "id": 7,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 3
+            }
+          },
+          {
+            "id": 8,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 5
+            }
+          },
+          {
+            "id": 9,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 4
+            }
+          },
+          {
+            "id": 10,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "set_output",
+              "target": 5
+            }
+          },
+          {
+            "id": 11,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 6
+            }
+          },
+          {
+            "id": 12,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 7
+            }
+          },
+          {
+            "id": 13,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 8
+            }
+          },
+          {
+            "id": 14,
+            "from": {
+              "name": "signal_out",
+              "target": 7
+            },
+            "to": {
+              "name": "signal_out2",
+              "target": null
+            }
+          },
+          {
+            "id": 15,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 9
+            }
+          },
+          {
+            "id": 16,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 9
+            }
+          },
+          {
+            "id": 17,
+            "from": {
+              "name": "signal_out",
+              "target": 5
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 9
+            }
+          },
+          {
+            "id": 18,
+            "from": {
+              "name": "signal_out",
+              "target": 9
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 10
+            }
+          },
+          {
+            "id": 19,
+            "from": {
+              "name": "signal_out",
+              "target": 6
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 10
+            }
+          },
+          {
+            "id": 20,
+            "from": {
+              "name": "signal_out",
+              "target": 10
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 11
+            }
+          },
+          {
+            "id": 21,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 11
+            }
+          },
+          {
+            "id": 22,
+            "from": {
+              "name": "signal_out",
+              "target": 11
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 12
+            }
+          },
+          {
+            "id": 23,
+            "from": {
+              "name": "signal_out",
+              "target": 8
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 12
+            }
+          },
+          {
+            "id": 24,
+            "from": {
+              "name": "signal_out",
+              "target": 12
+            },
+            "to": {
+              "name": "signal_out1",
+              "target": null
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "probes": [
+          {
+            "input": "signal_in3",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in3",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "reactor-early",
+            "firstActuatorUseFrame": 360,
+            "firstRateUpdateFrame": 360,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": -1
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          }
+        ],
+        "referenceSignalDelayFrames": {
+          "signal_out1": 0,
+          "signal_out2": -1
+        },
+        "mixedInputAges": false,
+        "caution": "Step probes establish response timing in these states, not a proof for every branch. Mixed path ages require an explicit path model, not a single FIFO."
+      },
+      "sha256": "3b06b93bc8c01cbe1016f64241b51e6c385c12569e80ba94036c45089ca0b823",
+      "checks": [
+        {
+          "profile": "integer-boundaries-and-power-zero",
+          "frames": 2400,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 2401,
+          "actuatorComparisons": 2400,
+          "maxFissionAbsoluteError": 9.999999974752427e-7,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-1",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000004761904762062841,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-2",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000022222222284540294,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-3",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000010731070503311457,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-4",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000008665141123742615,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-5",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000003790156206662232,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-6",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000011177693117758736,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-7",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000007598152421905979,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-8",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0000037336942000365525,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        }
+      ],
+      "closedLoopChecks": [
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.000004761904762062841
+        },
+        {
+          "loadPreset": 2,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000022222222284540294
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 9.5367431640625e-7,
+          "maxCommandDifference": 0.0000010731070503311457
+        },
+        {
+          "loadPreset": 4,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.000008665141123742615
+        },
+        {
+          "loadPreset": 5,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.00000390307452136085
+        },
+        {
+          "loadPreset": 6,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 2.3283064365386963e-10,
+          "maxCommandDifference": 0.0000011177693117758736
+        },
+        {
+          "loadPreset": 7,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.0030517578125,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.0001388888888888889,
+          "rmsPowerKwDifference": 0.011785113019775792,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.0000152587890625,
+          "maxFissionTargetDifference": 0.00000762939453125,
+          "maxCommandDifference": 0.0062500000000085265,
+          "maxPowerExample": {
+            "frame": 4410,
+            "reference": {
+              "temperature": 2819,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 90,
+              "power": 2807,
+              "load": 3600
+            },
+            "actual": {
+              "temperature": 2819,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 90,
+              "power": 2806,
+              "load": 3600
+            }
+          }
+        },
+        {
+          "loadPreset": 8,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000003814697265625,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.0000037336942000365525
+        },
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": true,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.0006944444444444445,
+          "rmsPowerKwDifference": 0.026352313834736494,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.00000762939453125,
+          "maxFissionTargetDifference": 0.00000762939453125,
+          "maxCommandDifference": 0.000009999999988963282,
+          "maxPowerExample": {
+            "frame": 2361,
+            "reference": {
+              "temperature": 3887,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 94,
+              "power": 4669,
+              "load": 4416
+            },
+            "actual": {
+              "temperature": 3887,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 94,
+              "power": 4670,
+              "load": 4416
+            }
+          }
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": true,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 9.5367431640625e-7,
+          "maxCommandDifference": 0.0000011083505846443131
+        }
+      ],
+      "gameCheck": {
+        "frames": 600,
+        "inputEvents": 2400,
+        "acceptedWires": 25,
+        "propertyWrites": 45,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 8322,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    },
+    {
+      "group": "action",
+      "index": 4,
+      "title": "KB优化温控(自适应功率)",
+      "filename": "preset_action_5.txt",
+      "components": 26,
+      "wires": 44,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 2
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "name": "signal_in3",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 2
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "name": "signal_out",
+              "target": 2
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 3
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "name": "signal_out",
+              "target": 2
+            },
+            "to": {
+              "name": "set_output",
+              "target": 3
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "name": "signal_in1",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 4
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 4
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 5
+            }
+          },
+          {
+            "id": 7,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 5
+            }
+          },
+          {
+            "id": 8,
+            "from": {
+              "name": "signal_out",
+              "target": 5
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 6
+            }
+          },
+          {
+            "id": 9,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 6
+            }
+          },
+          {
+            "id": 10,
+            "from": {
+              "name": "signal_out",
+              "target": 6
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 7
+            }
+          },
+          {
+            "id": 11,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 7
+            }
+          },
+          {
+            "id": 12,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 8
+            }
+          },
+          {
+            "id": 13,
+            "from": {
+              "name": "signal_out",
+              "target": 7
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 8
+            }
+          },
+          {
+            "id": 14,
+            "from": {
+              "name": "signal_out",
+              "target": 8
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 0
+            }
+          },
+          {
+            "id": 15,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 10
+            }
+          },
+          {
+            "id": 16,
+            "from": {
+              "name": "signal_out",
+              "target": 9
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 10
+            }
+          },
+          {
+            "id": 17,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 11
+            }
+          },
+          {
+            "id": 18,
+            "from": {
+              "name": "signal_out",
+              "target": 10
+            },
+            "to": {
+              "name": "set_output",
+              "target": 11
+            }
+          },
+          {
+            "id": 19,
+            "from": {
+              "name": "signal_in1",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 12
+            }
+          },
+          {
+            "id": 20,
+            "from": {
+              "name": "signal_out",
+              "target": 12
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 13
+            }
+          },
+          {
+            "id": 21,
+            "from": {
+              "name": "signal_out",
+              "target": 13
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 11
+            }
+          },
+          {
+            "id": 22,
+            "from": {
+              "name": "signal_out",
+              "target": 8
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 14
+            }
+          },
+          {
+            "id": 23,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 14
+            }
+          },
+          {
+            "id": 24,
+            "from": {
+              "name": "signal_out",
+              "target": 11
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 15
+            }
+          },
+          {
+            "id": 25,
+            "from": {
+              "name": "signal_out",
+              "target": 14
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 15
+            }
+          },
+          {
+            "id": 26,
+            "from": {
+              "name": "signal_out",
+              "target": 15
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 16
+            }
+          },
+          {
+            "id": 27,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 16
+            }
+          },
+          {
+            "id": 28,
+            "from": {
+              "name": "signal_out",
+              "target": 16
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 1
+            }
+          },
+          {
+            "id": 29,
+            "from": {
+              "name": "signal_out",
+              "target": 15
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 18
+            }
+          },
+          {
+            "id": 30,
+            "from": {
+              "name": "signal_out",
+              "target": 17
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 18
+            }
+          },
+          {
+            "id": 31,
+            "from": {
+              "name": "signal_out",
+              "target": 18
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 19
+            }
+          },
+          {
+            "id": 32,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 19
+            }
+          },
+          {
+            "id": 33,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 20
+            }
+          },
+          {
+            "id": 34,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 21
+            }
+          },
+          {
+            "id": 35,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 22
+            }
+          },
+          {
+            "id": 36,
+            "from": {
+              "name": "signal_out",
+              "target": 21
+            },
+            "to": {
+              "name": "signal_out2",
+              "target": null
+            }
+          },
+          {
+            "id": 37,
+            "from": {
+              "name": "signal_out",
+              "target": 19
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 23
+            }
+          },
+          {
+            "id": 38,
+            "from": {
+              "name": "signal_out",
+              "target": 20
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 23
+            }
+          },
+          {
+            "id": 39,
+            "from": {
+              "name": "signal_out",
+              "target": 23
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 24
+            }
+          },
+          {
+            "id": 40,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 24
+            }
+          },
+          {
+            "id": 41,
+            "from": {
+              "name": "signal_out",
+              "target": 24
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 25
+            }
+          },
+          {
+            "id": 42,
+            "from": {
+              "name": "signal_out",
+              "target": 22
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 25
+            }
+          },
+          {
+            "id": 43,
+            "from": {
+              "name": "signal_out",
+              "target": 25
+            },
+            "to": {
+              "name": "signal_out1",
+              "target": null
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "probes": [
+          {
+            "input": "signal_in3",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in3",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "reactor-early",
+            "firstActuatorUseFrame": 360,
+            "firstRateUpdateFrame": 360,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": -1
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          }
+        ],
+        "referenceSignalDelayFrames": {
+          "signal_out1": 0,
+          "signal_out2": -1
+        },
+        "mixedInputAges": false,
+        "caution": "Step probes establish response timing in these states, not a proof for every branch. Mixed path ages require an explicit path model, not a single FIFO."
+      },
+      "sha256": "fe63ef5468a9da298da7ed49fb805baadaf45e9233cbcfee67b49ede1f0723fb",
+      "checks": [
+        {
+          "profile": "integer-boundaries-and-power-zero",
+          "frames": 2400,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 2401,
+          "actuatorComparisons": 2400,
+          "maxFissionAbsoluteError": 0.00011468888735066685,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 13,
+          "firstDifference": {
+            "actuatorFrame": 586,
+            "sample": {
+              "load": 0,
+              "power": 2000,
+              "temperature": 4000,
+              "allHeatPotential": 100,
+              "fuelRodDurabilityRate": 100
+            },
+            "expected": 71.2692428458437,
+            "actual": 71.26914
+          }
+        },
+        {
+          "profile": "physical-load-1",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0001373524770400536,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 124,
+          "firstDifference": {
+            "actuatorFrame": 423,
+            "sample": {
+              "temperature": 3913,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 99,
+              "power": 3908,
+              "load": 3676
+            },
+            "expected": 82.39740029543164,
+            "actual": 82.3973
+          }
+        },
+        {
+          "profile": "physical-load-2",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000041208618121402196,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-3",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.00003824962197107595,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-4",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.00006147355306040936,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-5",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0005465046731139012,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 14,
+          "firstDifference": {
+            "actuatorFrame": 550,
+            "sample": {
+              "temperature": 3668,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 198,
+              "power": 3651,
+              "load": 4020
+            },
+            "expected": 40.92343315378041,
+            "actual": 40.923954
+          }
+        },
+        {
+          "profile": "physical-load-6",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.00019325058654651173,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 4,
+          "firstDifference": {
+            "actuatorFrame": 1403,
+            "sample": {
+              "temperature": 2202,
+              "allHeatPotential": 600,
+              "fuelRodDurabilityRate": 397,
+              "power": 2185,
+              "load": 2346
+            },
+            "expected": 10.880169249413454,
+            "actual": 10.8803625
+          }
+        },
+        {
+          "profile": "physical-load-7",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.0009555515881487509,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 69,
+          "firstDifference": {
+            "actuatorFrame": 265,
+            "sample": {
+              "temperature": 2116,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 99,
+              "power": 2103,
+              "load": 3240
+            },
+            "expected": 86.41296944841186,
+            "actual": 86.413925
+          }
+        },
+        {
+          "profile": "physical-load-8",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000030646864239258775,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        }
+      ],
+      "closedLoopChecks": [
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 1.0101318359375,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.04750000000000016,
+          "rmsPowerKwDifference": 0.21794494717703405,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.00630950927734375,
+          "maxFissionTargetDifference": 0.01619720458984375,
+          "maxCommandDifference": 0.017538907000144377,
+          "maxPowerExample": {
+            "frame": 653,
+            "reference": {
+              "temperature": 2340,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 98,
+              "power": 2353,
+              "load": 450
+            },
+            "actual": {
+              "temperature": 2340,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 98,
+              "power": 2352,
+              "load": 450
+            }
+          }
+        },
+        {
+          "loadPreset": 2,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00762939453125,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000019073486328125,
+          "maxFissionTargetDifference": 0.000030517578125,
+          "maxCommandDifference": 0.000047936677475490796
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.30364990234375,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.0037500000000000003,
+          "rmsPowerKwDifference": 0.06123724356957946,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.0002536773681640625,
+          "maxFissionTargetDifference": 0.015526771545410156,
+          "maxCommandDifference": 0.015526623741445533,
+          "maxPowerExample": {
+            "frame": 937,
+            "reference": {
+              "temperature": 931,
+              "allHeatPotential": 600,
+              "fuelRodDurabilityRate": 398,
+              "power": 930,
+              "load": 1000
+            },
+            "actual": {
+              "temperature": 931,
+              "allHeatPotential": 600,
+              "fuelRodDurabilityRate": 398,
+              "power": 929,
+              "load": 1000
+            }
+          }
+        },
+        {
+          "loadPreset": 4,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00762939453125,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.002361111111111111,
+          "rmsPowerKwDifference": 0.0485912657903775,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.0000457763671875,
+          "maxFissionTargetDifference": 0.00003814697265625,
+          "maxCommandDifference": 0.00006147355306040936,
+          "maxPowerExample": {
+            "frame": 732,
+            "reference": {
+              "temperature": 3170,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 98,
+              "power": 3181,
+              "load": 1247
+            },
+            "actual": {
+              "temperature": 3170,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 98,
+              "power": 3180,
+              "load": 1247
+            }
+          }
+        },
+        {
+          "loadPreset": 5,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.04119873046875,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.005694444444444445,
+          "rmsPowerKwDifference": 0.07546154281781181,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000133514404296875,
+          "maxFissionTargetDifference": 0.00014495849609375,
+          "maxCommandDifference": 0.0005465046731139012,
+          "maxPowerExample": {
+            "frame": 1017,
+            "reference": {
+              "temperature": 4352,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 198,
+              "power": 4367,
+              "load": 2660
+            },
+            "actual": {
+              "temperature": 4352,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 198,
+              "power": 4368,
+              "load": 2660
+            }
+          }
+        },
+        {
+          "loadPreset": 6,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 45.943450927734375,
+          "maxPowerKwDifference": 46,
+          "meanPowerKwDifference": 6.730277777777753,
+          "rmsPowerKwDifference": 12.083068962625061,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.042301177978515625,
+          "maxFissionTargetDifference": 0.39730072021484375,
+          "maxCommandDifference": 1.0188560289503865,
+          "maxPowerExample": {
+            "frame": 6620,
+            "reference": {
+              "temperature": 4872,
+              "allHeatPotential": 600,
+              "fuelRodDurabilityRate": 392,
+              "power": 4889,
+              "load": 1133
+            },
+            "actual": {
+              "temperature": 4826,
+              "allHeatPotential": 600,
+              "fuelRodDurabilityRate": 392,
+              "power": 4843,
+              "load": 1133
+            }
+          }
+        },
+        {
+          "loadPreset": 7,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 49.108123779296875,
+          "maxPowerKwDifference": 49,
+          "meanPowerKwDifference": 5.066111111110775,
+          "rmsPowerKwDifference": 9.787676491951665,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.30692291259765625,
+          "maxFissionTargetDifference": 0.44336700439453125,
+          "maxCommandDifference": 6.527237350489926,
+          "maxPowerExample": {
+            "frame": 3787,
+            "reference": {
+              "temperature": 2327,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 91,
+              "power": 2314,
+              "load": 3753
+            },
+            "actual": {
+              "temperature": 2375,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 91,
+              "power": 2363,
+              "load": 3753
+            }
+          }
+        },
+        {
+          "loadPreset": 8,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.08087158203125,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.0005555555555555556,
+          "rmsPowerKwDifference": 0.023570226039551584,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000225067138671875,
+          "maxFissionTargetDifference": 0.013561248779296875,
+          "maxCommandDifference": 0.01355983587087195,
+          "maxPowerExample": {
+            "frame": 1656,
+            "reference": {
+              "temperature": 1925,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 196,
+              "power": 1934,
+              "load": 2127
+            },
+            "actual": {
+              "temperature": 1925,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 196,
+              "power": 1935,
+              "load": 2127
+            }
+          }
+        },
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": true,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.01068115234375,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.0005555555555555556,
+          "rmsPowerKwDifference": 0.023570226039551584,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000064849853515625,
+          "maxFissionTargetDifference": 0.00006866455078125,
+          "maxCommandDifference": 0.0015715413313017734,
+          "maxPowerExample": {
+            "frame": 445,
+            "reference": {
+              "temperature": 3657,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 99,
+              "power": 4392,
+              "load": 3346
+            },
+            "actual": {
+              "temperature": 3657,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 99,
+              "power": 4391,
+              "load": 3346
+            }
+          }
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": true,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.736236572265625,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.008194444444444443,
+          "rmsPowerKwDifference": 0.0905231707600018,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.0006132125854492188,
+          "maxFissionTargetDifference": 0.015597343444824219,
+          "maxCommandDifference": 0.015597830415783775,
+          "maxPowerExample": {
+            "frame": 1413,
+            "reference": {
+              "temperature": 2509,
+              "allHeatPotential": 600,
+              "fuelRodDurabilityRate": 397,
+              "power": 3009,
+              "load": 3000
+            },
+            "actual": {
+              "temperature": 2509,
+              "allHeatPotential": 600,
+              "fuelRodDurabilityRate": 397,
+              "power": 3008,
+              "load": 3000
+            }
+          }
+        }
+      ],
+      "gameCheck": {
+        "frames": 600,
+        "inputEvents": 2400,
+        "acceptedWires": 44,
+        "propertyWrites": 73,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 16599,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    },
+    {
+      "group": "action",
+      "index": 5,
+      "title": "云闪优化温控公式-新(自适应功率)",
+      "filename": "preset_action_6.txt",
+      "components": 25,
+      "wires": 44,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 1
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "name": "signal_in3",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 1
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 2
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "name": "signal_out",
+              "target": 1
+            },
+            "to": {
+              "name": "set_output",
+              "target": 2
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "name": "signal_out",
+              "target": 2
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 3
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "name": "signal_in1",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 3
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 0
+            }
+          },
+          {
+            "id": 7,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 4
+            }
+          },
+          {
+            "id": 8,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 4
+            }
+          },
+          {
+            "id": 9,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 6
+            }
+          },
+          {
+            "id": 10,
+            "from": {
+              "name": "signal_out",
+              "target": 5
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 6
+            }
+          },
+          {
+            "id": 11,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 7
+            }
+          },
+          {
+            "id": 12,
+            "from": {
+              "name": "signal_out",
+              "target": 6
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 7
+            }
+          },
+          {
+            "id": 13,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 8
+            }
+          },
+          {
+            "id": 14,
+            "from": {
+              "name": "signal_out",
+              "target": 0
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 8
+            }
+          },
+          {
+            "id": 15,
+            "from": {
+              "name": "signal_out",
+              "target": 8
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 9
+            }
+          },
+          {
+            "id": 16,
+            "from": {
+              "name": "signal_out",
+              "target": 10
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 11
+            }
+          },
+          {
+            "id": 17,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 11
+            }
+          },
+          {
+            "id": 18,
+            "from": {
+              "name": "signal_out",
+              "target": 11
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 12
+            }
+          },
+          {
+            "id": 19,
+            "from": {
+              "name": "signal_out",
+              "target": 9
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 12
+            }
+          },
+          {
+            "id": 20,
+            "from": {
+              "name": "signal_out",
+              "target": 3
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 13
+            }
+          },
+          {
+            "id": 21,
+            "from": {
+              "name": "signal_out",
+              "target": 12
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 13
+            }
+          },
+          {
+            "id": 22,
+            "from": {
+              "name": "signal_out",
+              "target": 12
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 14
+            }
+          },
+          {
+            "id": 23,
+            "from": {
+              "name": "signal_out",
+              "target": 4
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 14
+            }
+          },
+          {
+            "id": 24,
+            "from": {
+              "name": "signal_out",
+              "target": 13
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 15
+            }
+          },
+          {
+            "id": 25,
+            "from": {
+              "name": "signal_out",
+              "target": 7
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 15
+            }
+          },
+          {
+            "id": 26,
+            "from": {
+              "name": "signal_out",
+              "target": 15
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 16
+            }
+          },
+          {
+            "id": 27,
+            "from": {
+              "name": "signal_out",
+              "target": 12
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 16
+            }
+          },
+          {
+            "id": 28,
+            "from": {
+              "name": "signal_out",
+              "target": 14
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 17
+            }
+          },
+          {
+            "id": 29,
+            "from": {
+              "name": "signal_out",
+              "target": 16
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 17
+            }
+          },
+          {
+            "id": 30,
+            "from": {
+              "name": "signal_out",
+              "target": 15
+            },
+            "to": {
+              "name": "set_output",
+              "target": 17
+            }
+          },
+          {
+            "id": 31,
+            "from": {
+              "name": "signal_out",
+              "target": 7
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 18
+            }
+          },
+          {
+            "id": 32,
+            "from": {
+              "name": "signal_out",
+              "target": 17
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 18
+            }
+          },
+          {
+            "id": 33,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 19
+            }
+          },
+          {
+            "id": 34,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in",
+              "target": 20
+            }
+          },
+          {
+            "id": 35,
+            "from": {
+              "name": "signal_in4",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 21
+            }
+          },
+          {
+            "id": 36,
+            "from": {
+              "name": "signal_out",
+              "target": 20
+            },
+            "to": {
+              "name": "signal_out2",
+              "target": null
+            }
+          },
+          {
+            "id": 37,
+            "from": {
+              "name": "signal_out",
+              "target": 18
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 22
+            }
+          },
+          {
+            "id": 38,
+            "from": {
+              "name": "signal_out",
+              "target": 19
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 22
+            }
+          },
+          {
+            "id": 39,
+            "from": {
+              "name": "signal_out",
+              "target": 22
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 23
+            }
+          },
+          {
+            "id": 40,
+            "from": {
+              "name": "signal_in2",
+              "target": null
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 23
+            }
+          },
+          {
+            "id": 41,
+            "from": {
+              "name": "signal_out",
+              "target": 23
+            },
+            "to": {
+              "name": "signal_in1",
+              "target": 24
+            }
+          },
+          {
+            "id": 42,
+            "from": {
+              "name": "signal_out",
+              "target": 21
+            },
+            "to": {
+              "name": "signal_in2",
+              "target": 24
+            }
+          },
+          {
+            "id": 43,
+            "from": {
+              "name": "signal_out",
+              "target": 24
+            },
+            "to": {
+              "name": "signal_out1",
+              "target": null
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "probes": [
+          {
+            "input": "signal_in3",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in3",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in1",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in2",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "reactor-early",
+            "firstActuatorUseFrame": 360,
+            "firstRateUpdateFrame": 360,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": -1
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out1",
+            "sampleFrame": 360,
+            "firstOutputFrame": 360,
+            "outputPhase": "after-reactor",
+            "firstActuatorUseFrame": 361,
+            "firstRateUpdateFrame": 362,
+            "outputDelayFrames": 0,
+            "referenceSignalDelayFrames": 0
+          },
+          {
+            "input": "signal_in4",
+            "output": "signal_out2",
+            "sampleFrame": 360,
+            "response": "constant, unused, or insensitive at this probe"
+          }
+        ],
+        "referenceSignalDelayFrames": {
+          "signal_out1": 0,
+          "signal_out2": -1
+        },
+        "mixedInputAges": false,
+        "caution": "Step probes establish response timing in these states, not a proof for every branch. Mixed path ages require an explicit path model, not a single FIFO."
+      },
+      "sha256": "bf9b057df813ecda2148ac9d56dc70dd75049967d161824aaebb99de57015bfc",
+      "checks": [
+        {
+          "profile": "integer-boundaries-and-power-zero",
+          "frames": 2400,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 2401,
+          "actuatorComparisons": 2400,
+          "maxFissionAbsoluteError": 0.2999999999999545,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 1,
+          "firstDifference": {
+            "actuatorFrame": 1701,
+            "sample": {
+              "load": 3000,
+              "power": 2000,
+              "temperature": 5052,
+              "allHeatPotential": 100,
+              "fuelRodDurabilityRate": 100
+            },
+            "expected": 817.05,
+            "actual": 816.75
+          }
+        },
+        {
+          "profile": "physical-load-1",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 7.281251250000004,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 6,
+          "firstDifference": {
+            "actuatorFrame": 715,
+            "sample": {
+              "temperature": 0,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 98,
+              "power": 6,
+              "load": 63
+            },
+            "expected": 53.125,
+            "actual": 59.375
+          }
+        },
+        {
+          "profile": "physical-load-2",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000019197488896338655,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-3",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000004316365988188409,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-4",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.00004272151886652864,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-5",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000022921465308911593,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-6",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000008181332839640731,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-7",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 0.000023333333388109168,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 0,
+          "firstDifference": null
+        },
+        {
+          "profile": "physical-load-8",
+          "frames": 3600,
+          "sourceErrors": 0,
+          "missingFission": 0,
+          "extraFission": 0,
+          "multipleOutputs": 0,
+          "reactorIndex": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "simulatedFrames": 3601,
+          "actuatorComparisons": 3600,
+          "maxFissionAbsoluteError": 1.2277779777777802,
+          "maxTurbineAbsoluteError": 0,
+          "rateDifferencesAbove0001": 3,
+          "firstDifference": {
+            "actuatorFrame": 2243,
+            "sample": {
+              "temperature": 1,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 195,
+              "power": 3,
+              "load": 24
+            },
+            "expected": 26.53148148148148,
+            "actual": 26.438889
+          }
+        }
+      ],
+      "closedLoopChecks": [
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.002288818359375,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.0000152587890625,
+          "maxFissionTargetDifference": 0.00000762939453125,
+          "maxCommandDifference": 7.343751250000004
+        },
+        {
+          "loadPreset": 2,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00457763671875,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.0001388888888888889,
+          "rmsPowerKwDifference": 0.011785113019775792,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000011444091796875,
+          "maxFissionTargetDifference": 0.0000152587890625,
+          "maxCommandDifference": 0.0027755555555586398,
+          "maxPowerExample": {
+            "frame": 4137,
+            "reference": {
+              "temperature": 799,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 192,
+              "power": 786,
+              "load": 967
+            },
+            "actual": {
+              "temperature": 799,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 192,
+              "power": 787,
+              "load": 967
+            }
+          }
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 9.5367431640625e-7,
+          "maxFissionTargetDifference": 0.00000476837158203125,
+          "maxCommandDifference": 0.000004316365988188409
+        },
+        {
+          "loadPreset": 4,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.000762939453125,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.000003814697265625,
+          "maxFissionTargetDifference": 0.000003814697265625,
+          "maxCommandDifference": 0.00004272151886652864
+        },
+        {
+          "loadPreset": 5,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 21.32415771484375,
+          "maxPowerKwDifference": 22,
+          "meanPowerKwDifference": 0.13250000000000003,
+          "rmsPowerKwDifference": 1.5595583420386112,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.059234619140625,
+          "maxFissionTargetDifference": 0.16666412353515625,
+          "maxCommandDifference": 1.8518510740740766,
+          "maxPowerExample": {
+            "frame": 7177,
+            "reference": {
+              "temperature": 2193,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 186,
+              "power": 2177,
+              "load": 2540
+            },
+            "actual": {
+              "temperature": 2172,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 186,
+              "power": 2155,
+              "load": 2540
+            }
+          }
+        },
+        {
+          "loadPreset": 6,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.0030517578125,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.0000019073486328125,
+          "maxFissionTargetDifference": 0.00000858306884765625,
+          "maxCommandDifference": 0.000008181332839640731
+        },
+        {
+          "loadPreset": 7,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.00152587890625,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.00000762939453125,
+          "maxFissionTargetDifference": 0.00000762939453125,
+          "maxCommandDifference": 0.000010975965039961011
+        },
+        {
+          "loadPreset": 8,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 3.55377197265625,
+          "maxPowerKwDifference": 4,
+          "meanPowerKwDifference": 0.018611111111111085,
+          "rmsPowerKwDifference": 0.1641476300299353,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.0098724365234375,
+          "maxFissionTargetDifference": 0.20296478271484375,
+          "maxCommandDifference": 1.2277779777777802,
+          "maxPowerExample": {
+            "frame": 433,
+            "reference": {
+              "temperature": 4026,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 199,
+              "power": 4019,
+              "load": 4037
+            },
+            "actual": {
+              "temperature": 4022,
+              "allHeatPotential": 180,
+              "fuelRodDurabilityRate": 199,
+              "power": 4015,
+              "load": 4037
+            }
+          }
+        },
+        {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": true,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0.484466552734375,
+          "maxPowerKwDifference": 1,
+          "meanPowerKwDifference": 0.001388888888888889,
+          "rmsPowerKwDifference": 0.037267799624996496,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0.00302886962890625,
+          "maxFissionTargetDifference": 0.0582733154296875,
+          "maxCommandDifference": 7.737501250000001,
+          "maxPowerExample": {
+            "frame": 1304,
+            "reference": {
+              "temperature": 4060,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 97,
+              "power": 4872,
+              "load": 4857
+            },
+            "actual": {
+              "temperature": 4060,
+              "allHeatPotential": 80,
+              "fuelRodDurabilityRate": 97,
+              "power": 4873,
+              "load": 4857
+            }
+          }
+        },
+        {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": true,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": -1
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0.0000019073486328125,
+          "maxCommandDifference": 0.0000031505918247631826
+        }
+      ],
+      "gameCheck": {
+        "frames": 600,
+        "inputEvents": 2400,
+        "acceptedWires": 44,
+        "propertyWrites": 69,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 15497,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    },
+    {
+      "group": "load",
+      "index": 0,
+      "title": "0~3000kw，0.06Hz正弦",
+      "filename": "preset_load_1_percent.txt",
+      "components": 4,
+      "wires": 5,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "8db46e55c2cecfc1a1b3b452920f35a19e0f12f45e7c9ae87e26f20783199933",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 0.020433198279413034,
+          "maxErrorAllowingOneFrameShift": 0.020433198279413034,
+          "maxSmoothPercentagePointError": 0.020433198279413034,
+          "maxJumpFrameDifference": 0,
+          "meanPercentagePointError": 0.006515028037331995,
+          "minPercent": 0,
+          "maxPercent": 100,
+          "missingFrames": 0,
+          "firstLargeDifference": null
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 5,
+        "propertyWrites": 10,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 6000,
+        "numericToleranceMatches": 34,
+        "maxAcceptedAbsoluteError": 2e-16
+      }
+    },
+    {
+      "group": "load",
+      "index": 1,
+      "title": "0~3000kw，0.1Hz正弦",
+      "filename": "preset_load_2_percent.txt",
+      "components": 4,
+      "wires": 5,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "996bec9111e46ab979fd455f49aff44ee730947764139d214aa859e90e4c22bd",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 0.0031620461295389646,
+          "maxErrorAllowingOneFrameShift": 0.0031620461295389646,
+          "maxSmoothPercentagePointError": 0.0031620461295389646,
+          "maxJumpFrameDifference": 0,
+          "meanPercentagePointError": 0.0010000509753966967,
+          "minPercent": 0,
+          "maxPercent": 100,
+          "missingFrames": 0,
+          "firstLargeDifference": null
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 5,
+        "propertyWrites": 10,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 6000,
+        "numericToleranceMatches": 26,
+        "maxAcceptedAbsoluteError": 2e-16
+      }
+    },
+    {
+      "group": "load",
+      "index": 2,
+      "title": "1000/3000kw，0.1Hz方波",
+      "filename": "preset_load_3_percent.txt",
+      "components": 2,
+      "wires": 2,
+      "timing": {
+        "componentOrder": [
+          0,
+          1
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 1,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "74be70a78df4a32b33ddc0315cca270183de141f46d5af8350b81bec8aa20fa2",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 40,
+          "maxErrorAllowingOneFrameShift": 0,
+          "maxSmoothPercentagePointError": 0,
+          "maxJumpFrameDifference": 1,
+          "meanPercentagePointError": 0.1277777777777777,
+          "minPercent": 20,
+          "maxPercent": 60,
+          "missingFrames": 0,
+          "firstLargeDifference": {
+            "frame": 600,
+            "expected": 60,
+            "actual": 20
+          }
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 2,
+        "propertyWrites": 6,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 3600,
+        "numericToleranceMatches": 26,
+        "maxAcceptedAbsoluteError": 2e-16
+      }
+    },
+    {
+      "group": "load",
+      "index": 3,
+      "title": "1000~5000kw，0.15Hz正弦",
+      "filename": "preset_load_4_percent.txt",
+      "components": 5,
+      "wires": 5,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 4,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "c1f616d14025597940d42f1449d652d5f03389cec5bf6f89f28a398c611e1d43",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 0.003749999953768679,
+          "maxErrorAllowingOneFrameShift": 0.003749999953768679,
+          "maxSmoothPercentagePointError": 0.003749999953768679,
+          "maxJumpFrameDifference": 0,
+          "meanPercentagePointError": 0.0011847887739426285,
+          "minPercent": 20,
+          "maxPercent": 100,
+          "missingFrames": 0,
+          "firstLargeDifference": null
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 5,
+        "propertyWrites": 11,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 7200,
+        "numericToleranceMatches": 37,
+        "maxAcceptedAbsoluteError": 2e-16
+      }
+    },
+    {
+      "group": "load",
+      "index": 4,
+      "title": "1000~5000kw，0.15Hz三角",
+      "filename": "preset_load_5_percent.txt",
+      "components": 6,
+      "wires": 6,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 1,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 5,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 4,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 5,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "target": 5,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "ef17bd7cf36485fffcea4c26241178a4a7217b4b4c2ec06aa4b315fa903d5079",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 0.0023979999713965583,
+          "maxErrorAllowingOneFrameShift": 0.0023979999713965583,
+          "maxSmoothPercentagePointError": 0.0023979999713965583,
+          "maxJumpFrameDifference": 0,
+          "meanPercentagePointError": 0.0011785069302302723,
+          "minPercent": 20,
+          "maxPercent": 100,
+          "missingFrames": 0,
+          "firstLargeDifference": null
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 6,
+        "propertyWrites": 12,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": false,
+        "eventsCompared": 8400,
+        "numericToleranceMatches": 365,
+        "maxAcceptedAbsoluteError": 0.00001
+      }
+    },
+    {
+      "group": "load",
+      "index": 5,
+      "title": "1000~5000kw，0.1Hz正锯齿",
+      "filename": "preset_load_6_percent.txt",
+      "components": 7,
+      "wires": 7,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 1,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 4,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 6,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "target": 5,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 6,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "target": 6,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "b2e62ccb93ed5dd1bcc54e6599ef508fc526f09720372b765b3f6bb2f8a87b96",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 79.99991999999924,
+          "maxErrorAllowingOneFrameShift": 0.1332533333325756,
+          "maxSmoothPercentagePointError": 0.0008133333424922284,
+          "maxJumpFrameDifference": 1,
+          "meanPercentagePointError": 0.13373290514321748,
+          "minPercent": 20.132599,
+          "maxPercent": 99.99992,
+          "missingFrames": 0,
+          "firstLargeDifference": {
+            "frame": 600,
+            "expected": 20.000000000000764,
+            "actual": 99.99992
+          }
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 7,
+        "propertyWrites": 13,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": false,
+        "eventsCompared": 9600,
+        "numericToleranceMatches": 288,
+        "maxAcceptedAbsoluteError": 0.00001
+      }
+    },
+    {
+      "group": "load",
+      "index": 6,
+      "title": "1000~5000kw，0.1Hz反锯齿",
+      "filename": "preset_load_7_percent.txt",
+      "components": 7,
+      "wires": 7,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 1,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 5,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 4,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 5,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 6,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "target": 5,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 6,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "target": 6,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "b283c1d8b033b7cabd9255ba4eaed9c8eb41149086fbd17a98eabac457b8f94b",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 79.99992399999923,
+          "maxErrorAllowingOneFrameShift": 0.13325733333257617,
+          "maxSmoothPercentagePointError": 0.0008123333424983059,
+          "maxJumpFrameDifference": 1,
+          "meanPercentagePointError": 0.13373291102284718,
+          "minPercent": 20.000076,
+          "maxPercent": 99.8674,
+          "missingFrames": 0,
+          "firstLargeDifference": {
+            "frame": 600,
+            "expected": 99.99999999999923,
+            "actual": 20.000076
+          }
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 7,
+        "propertyWrites": 13,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": false,
+        "eventsCompared": 9600,
+        "numericToleranceMatches": 322,
+        "maxAcceptedAbsoluteError": 0.00001
+      }
+    },
+    {
+      "group": "load",
+      "index": 7,
+      "title": "1000~5000kw，平缓+剧烈混合波动",
+      "filename": "preset_load_8_percent.txt",
+      "components": 34,
+      "wires": 48,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 1,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 5,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 7,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 6,
+            "from": {
+              "target": 6,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 7,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 7,
+            "from": {
+              "target": 5,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 8,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 8,
+            "from": {
+              "target": 7,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 8,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 9,
+            "from": {
+              "target": 4,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 9,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 10,
+            "from": {
+              "target": 8,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 9,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 11,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 11,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 12,
+            "from": {
+              "target": 10,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 11,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 13,
+            "from": {
+              "target": 11,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 13,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 14,
+            "from": {
+              "target": 12,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 13,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 15,
+            "from": {
+              "target": 13,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 14,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 16,
+            "from": {
+              "target": 13,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 14,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 17,
+            "from": {
+              "target": 15,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 16,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 18,
+            "from": {
+              "target": 14,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 16,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 19,
+            "from": {
+              "target": 16,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 17,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 20,
+            "from": {
+              "target": 15,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 18,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 21,
+            "from": {
+              "target": 17,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 18,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 22,
+            "from": {
+              "target": 18,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 20,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 23,
+            "from": {
+              "target": 19,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 20,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 24,
+            "from": {
+              "target": 20,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 22,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 25,
+            "from": {
+              "target": 21,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 22,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 26,
+            "from": {
+              "target": 16,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 23,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 27,
+            "from": {
+              "target": 22,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 23,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 28,
+            "from": {
+              "target": 14,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 24,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 29,
+            "from": {
+              "target": 12,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 24,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 30,
+            "from": {
+              "target": 24,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 25,
+              "name": "signal_in"
+            }
+          },
+          {
+            "id": 31,
+            "from": {
+              "target": 24,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 26,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 32,
+            "from": {
+              "target": 24,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 26,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 33,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 27,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 34,
+            "from": {
+              "target": 26,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 27,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 35,
+            "from": {
+              "target": 25,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 28,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 36,
+            "from": {
+              "target": 27,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 28,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 37,
+            "from": {
+              "target": 28,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 29,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 38,
+            "from": {
+              "target": 15,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 29,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 39,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 30,
+              "name": "set_input"
+            }
+          },
+          {
+            "id": 40,
+            "from": {
+              "target": 9,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 30,
+              "name": "signal_in0"
+            }
+          },
+          {
+            "id": 41,
+            "from": {
+              "target": 23,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 30,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 42,
+            "from": {
+              "target": 29,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 30,
+              "name": "signal_in3"
+            }
+          },
+          {
+            "id": 43,
+            "from": {
+              "target": 30,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 32,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 44,
+            "from": {
+              "target": 31,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 32,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 45,
+            "from": {
+              "target": 32,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 33,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 46,
+            "from": {
+              "target": 31,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 33,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 47,
+            "from": {
+              "target": 33,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "990828b5e64bda3f7e2118e38e472a9c909cb06374c78d4f36b7f3f2557e5291",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 0.01840189627040445,
+          "maxErrorAllowingOneFrameShift": 0.01840189627040445,
+          "maxSmoothPercentagePointError": 0.01840189627040445,
+          "maxJumpFrameDifference": 0,
+          "meanPercentagePointError": 0.005594419131607303,
+          "minPercent": 0.00020217896,
+          "maxPercent": 100,
+          "missingFrames": 0,
+          "firstLargeDifference": null
+        }
+      ],
+      "gameCheck": {
+        "frames": 3600,
+        "inputEvents": 0,
+        "acceptedWires": 48,
+        "propertyWrites": 87,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 129600,
+        "numericToleranceMatches": 90,
+        "maxAcceptedAbsoluteError": 2e-16
+      }
+    },
+    {
+      "group": "load-phase-only",
+      "index": 5,
+      "title": "1000~5000kw，0.1Hz正锯齿",
+      "filename": "preset_load_6_percent_phase_only.txt",
+      "components": 5,
+      "wires": 5,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 2,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 4,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "81cb7839f5eb232cb5f63f1d44683046877c8da0324ad4c6a68a5b683c078f71",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 79.99992999999924,
+          "maxErrorAllowingOneFrameShift": 0.13326333333257878,
+          "maxSmoothPercentagePointError": 0.0008100000091246784,
+          "maxJumpFrameDifference": 1,
+          "meanPercentagePointError": 0.13373291083766195,
+          "minPercent": 20.132599,
+          "maxPercent": 99.99993,
+          "missingFrames": 0,
+          "firstLargeDifference": {
+            "frame": 600,
+            "expected": 20.000000000000764,
+            "actual": 99.99993
+          }
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 5,
+        "propertyWrites": 11,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 7200,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    },
+    {
+      "group": "load-phase-only",
+      "index": 6,
+      "title": "1000~5000kw，0.1Hz反锯齿",
+      "filename": "preset_load_7_percent_phase_only.txt",
+      "components": 5,
+      "wires": 5,
+      "timing": {
+        "componentOrder": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "reactorIndex": 0,
+        "placementOrder": [
+          "REACTOR",
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "wireOrder": [
+          {
+            "id": 0,
+            "from": {
+              "target": 0,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 1,
+            "from": {
+              "target": 2,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 3,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 2,
+            "from": {
+              "target": 1,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in1"
+            }
+          },
+          {
+            "id": 3,
+            "from": {
+              "target": 3,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": 4,
+              "name": "signal_in2"
+            }
+          },
+          {
+            "id": 4,
+            "from": {
+              "target": 4,
+              "name": "signal_out"
+            },
+            "to": {
+              "target": null,
+              "name": "signal_out0"
+            }
+          }
+        ],
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "model": "Synchronous ReceiveSignal; power/load/fuel before reactor commands; temperature after the turbine update; coroutine pass after all components",
+        "intentionalFeedbackWires": []
+      },
+      "sha256": "1229bcda917099dd1779a9beba11d8aebdd2e28f02478f2fd1a18b08a5307a49",
+      "checks": [
+        {
+          "frames": 7200,
+          "maxPercentagePointError": 79.99993099999924,
+          "maxErrorAllowingOneFrameShift": 0.13326433333257626,
+          "maxSmoothPercentagePointError": 0.0008086666758266858,
+          "maxJumpFrameDifference": 1,
+          "meanPercentagePointError": 0.13373288505062497,
+          "minPercent": 20.000069,
+          "maxPercent": 99.8674,
+          "missingFrames": 0,
+          "firstLargeDifference": {
+            "frame": 600,
+            "expected": 99.99999999999923,
+            "actual": 20.000069
+          }
+        }
+      ],
+      "gameCheck": {
+        "frames": 1200,
+        "inputEvents": 0,
+        "acceptedWires": 5,
+        "propertyWrites": 11,
+        "reactorIndex": 0,
+        "inputOrder": [
+          "power",
+          "load",
+          "allHeatPotential",
+          "temperature"
+        ],
+        "absoluteNumericTolerance": 0.0001,
+        "strictSimulatorTolerancePassed": true,
+        "eventsCompared": 7200,
+        "numericToleranceMatches": 0,
+        "maxAcceptedAbsoluteError": 0
+      }
+    }
+  ],
+  "summary": {
+    "blueprints": 16,
+    "controlTemplates": 6,
+    "loadTemplates": 8,
+    "phaseOnlyCompanions": 2,
+    "controlOpenLoopFrames": 187200,
+    "controlOpenLoopSimulatedFrames": 187254,
+    "controlClosedLoopFrames": 388800,
+    "maxClosedLoopPowerKwDifference": 49,
+    "maxClosedLoopTemperatureSignalDifference": 49.108123779296875,
+    "maxLoadErrorAllowingOneFrameShift": 0.13326433333257626,
+    "maxSmoothLoadPercentagePointError": 0.020433198279413034,
+    "maxLoadDiscontinuityFrameDifference": 1,
+    "gameFullSignalEventsCompared": 253917
+  },
+  "gameDllSha256": "8b39b613abc8de1f53248f085d36b9646af79e6a1f7028e3491354d6d7a82a02"
+}

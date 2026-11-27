@@ -1,0 +1,33 @@
+{
+  "confirmedOn": "2026-11-17",
+  "ids": [
+    "plant_binary_remaining_counter",
+    "pomegranate_remaining_counter",
+    "warning_lookup",
+    "time_accumulated_sum"
+  ],
+  "approvedIds": [
+    "plant_binary_remaining_counter",
+    "pomegranate_remaining_counter",
+    "warning_lookup",
+    "time_accumulated_sum"
+  ],
+  "userAnswers": {
+    "wifiUsage": "只用于聊天提示",
+    "senderNames": "允许改变发送者名称（推荐）",
+    "plantCounter": "采用递减寿命＋默认 0/1：通用 20 件（推荐）",
+    "fuelTimeAfterClarification": "采用 25 件自动累计版（推荐）"
+  },
+  "acceptedDifferences": {
+    "senderNames": "石榴浇水和低燃料提示的聊天发送者由串联组件名变为正则组件名；单独此项不改变正文及发送时刻。",
+    "plantCounter": "直接递减剩余寿命；已测显示最多差1秒，部分分档边界可差一次1Hz更新。内存保存剩余寿命，重置值为19500。",
+    "binaryWater": "通用植物输入1使用水传感器signal_out默认0/1，不使用water_%百分比或自定义文字。",
+    "fuelTime": "自动累计并估算，无需日常手工调整；跳过首次无效0:0。仅主动手工覆盖内部估算值时，按原均值m乘当前采样数n填写累计值。"
+  },
+  "operatingConditions": [
+    "保留现有组件参数、植物消耗率、燃料时间公式和阈值。",
+    "暂停更新后在空电路盒导入，保留文件中的组件放置及接线顺序。",
+    "Wi-Fi仅用于聊天；服务器需允许Wi-Fi链接聊天，并有频道、队伍、距离条件合适的接收耳机。",
+    "燃料时间保留此前已确认的秒位%60和小数正则修复。"
+  ]
+}

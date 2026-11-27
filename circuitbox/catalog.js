@@ -1,6 +1,6 @@
 'use strict';
 
-// Vanilla circuitboxcomponent prefabs, Barotrauma 1.13.5.0. No game assets required.
+// Vanilla circuitboxcomponent prefabs, Barotrauma 1.15.33.2. No game assets required.
 const catalog = {
   "andcomponent": {
     "className": "AndComponent",
@@ -8,7 +8,8 @@ const catalog = {
     "inputs": [
       "signal_in1",
       "signal_in2",
-      "set_output"
+      "set_output",
+      "set_falseoutput"
     ],
     "outputs": [
       "signal_out"
@@ -21,7 +22,8 @@ const catalog = {
     "inputs": [
       "signal_in1",
       "signal_in2",
-      "set_output"
+      "set_output",
+      "set_falseoutput"
     ],
     "outputs": [
       "signal_out"
@@ -34,7 +36,8 @@ const catalog = {
     "inputs": [
       "signal_in1",
       "signal_in2",
-      "set_output"
+      "set_output",
+      "set_falseoutput"
     ],
     "outputs": [
       "signal_out"
@@ -121,7 +124,8 @@ const catalog = {
     "inputs": [
       "signal_in1",
       "signal_in2",
-      "set_output"
+      "set_output",
+      "set_falseoutput"
     ],
     "outputs": [
       "signal_out"
@@ -134,7 +138,8 @@ const catalog = {
     "inputs": [
       "signal_in1",
       "signal_in2",
-      "set_output"
+      "set_output",
+      "set_falseoutput"
     ],
     "outputs": [
       "signal_out"
@@ -395,6 +400,7 @@ const catalog = {
     "inputs": [
       "signal_in",
       "set_output",
+      "set_falseoutput",
       "set_targetsignal"
     ],
     "outputs": [
@@ -407,7 +413,8 @@ const catalog = {
     "prefabProperties": {},
     "inputs": [
       "signal_in",
-      "set_output"
+      "set_output",
+      "set_falseoutput"
     ],
     "outputs": [
       "signal_out"

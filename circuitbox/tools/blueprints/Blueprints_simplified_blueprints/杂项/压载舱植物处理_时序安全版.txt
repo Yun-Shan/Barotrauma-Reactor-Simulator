@@ -1,0 +1,100 @@
+<Root>
+  <Item name="" identifier="circuitbox" ID="1013" markedfordeconstruction="false" flippedx="true" rect="208,-8,32,32" NonInteractable="False" NonPlayerTeamInteractable="False" AllowSwapping="True" Rotation="0" Scale="0.5" SpriteColor="255,255,255,255" InventoryIconColor="255,255,255,255" ContainerColor="255,255,255,255" InvulnerableToDamage="False" Tags="smallitem" DisplaySideBySideWhenLinked="False" DisallowedUpgrades="" SpriteDepth="0.8" HiddenInGame="False" conditionpercentage="100">
+    <Holdable Attached="True" SpriteDepthWhenDropped="0.55" PickingTime="5" CanBePicked="True" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgDetachWrench">
+      <requireditem items="wrench" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+    </Holdable>
+    <ConnectionPanel Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgRewireScrewdriver">
+      <requireditem items="screwdriver" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <output name="signal_out1" />
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+    </ConnectionPanel>
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="1138,1139,1140,1182,1183,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," ExtraStackSize="0" />
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="1184;2928;2929,,,,,,,,," ExtraStackSize="0" />
+    <CircuitBox Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgInteractSelect">
+      <InputNode pos="-1377,390">
+        <ConnectionLabelOverride name="signal_in1" value="排水开关" />
+        <ConnectionLabelOverride name="signal_in2" value="导航纵向速度" />
+        <ConnectionLabelOverride name="signal_in3" value="水传感器" />
+      </InputNode>
+      <OutputNode pos="1357,-266">
+        <ConnectionLabelOverride name="signal_out1" value="指示灯开关及颜色" />
+        <ConnectionLabelOverride name="signal_out2" value="水泵目标水位" />
+        <ConnectionLabelOverride name="signal_out3" value="水泵开关" />
+      </OutputNode>
+      <requireditem items="idcard" type="Picked" characterinventoryslottype="None" optional="false" ignoreineditor="true" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" msg="UNAUTHORIZED ACCESS" />
+      <Component id="0" position="-801,240" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>OrComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>orcomponent<<<STRINGEND>>> />
+      <Component id="1" position="758,198" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>4.5999985<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>-100<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="2" position="-296,-224" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ColorComponent<<<STRINGEND>>> UseHSV=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>colorcomponent<<<STRINGEND>>> />
+      <Component id="3" position="-801,-24" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>NotComponent<<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>notcomponent<<<STRINGEND>>> />
+      <Component id="4" position="-801,-256" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>0.3<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="5" position="243,230" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>.04<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="" prefab="orangewire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in1" target="0" />
+      </Wire>
+      <Wire id="1" backingitemid="" prefab="bluewire">
+        <From name="signal_in2" target="" />
+        <To name="set_output" target="1" />
+      </Wire>
+      <Wire id="2" backingitemid="" prefab="orangewire">
+        <From name="signal_in3" target="" />
+        <To name="signal_in2" target="0" />
+      </Wire>
+      <Wire id="3" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="0" />
+        <To name="signal_out3" target="" />
+      </Wire>
+      <Wire id="4" backingitemid="" prefab="bluewire">
+        <From name="signal_out" target="1" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Wire id="5" backingitemid="5,0" prefab="greenwire">
+        <From name="signal_out" target="0" />
+        <To name="signal_r" target="2" />
+      </Wire>
+      <Wire id="6" backingitemid="" prefab="greenwire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in" target="3" />
+      </Wire>
+      <Wire id="7" backingitemid="7,0" prefab="greenwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_g" target="2" />
+      </Wire>
+      <Wire id="8" backingitemid="8,0" prefab="greenwire">
+        <From name="signal_out" target="4" />
+        <To name="signal_a" target="2" />
+      </Wire>
+      <Wire id="9" backingitemid="" prefab="greenwire">
+        <From name="signal_out" target="2" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Wire id="10" backingitemid="" prefab="redwire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in" target="5" />
+      </Wire>
+      <Wire id="11" backingitemid="11,0" prefab="redwire">
+        <From name="signal_out" target="5" />
+        <To name="signal_in" target="1" />
+      </Wire>
+      <Label id="0" color="#56D368" position="-572,32" size="989,756" header="灯光与排水状态" body="" />
+      <Label id="1" color="#3296FA" position="523,243" size="1009,334" header="导航控制与排水开关" body="开关置 0 时排水。" />
+      <Label id="2" color="#56D368" position="-985,730" size="1020,48" header="压载舱植物处理" body="开关0排水，开关1恢复正常控制。红、黄、绿灯分别表示开关状态、水中状态及排干状态。" />
+      <Label id="3" color="#3296FA" position="-17,730" size="820,48" header="使用与设置" body="绿灯后可开始处理压载舱植物。" />
+    </CircuitBox>
+    <itemstats />
+  </Item>
+</Root>

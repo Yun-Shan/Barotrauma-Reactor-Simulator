@@ -103,6 +103,7 @@ class Reactor {
    * 这里是内部计算使用的温度，UI显示和线控输出温度都是在这个值上乘100
    */
   temperature = 0;
+  temperatureBoost = 0;
 
   /**
    * 船上是否有工程师拥有反应堆最大输出增加10%的天赋(buzzing)
@@ -168,7 +169,8 @@ class Reactor {
    * 获取当前生成热量
    */
   getGeneratedHeat(allHeatPotential = this.getAllHeatPotential()) {
-    return f32(f32(f32(this.fissionRate) * f32(f32(allHeatPotential) / 100)) * 2);
+    const fissionHeat = f32(f32(f32(this.fissionRate) * f32(f32(allHeatPotential) / 100)) * 2);
+    return f32(fissionHeat + Math.min(f32(this.temperatureBoost), fissionHeat));
   }
 
   optimalFissionRate = [0, 0];
@@ -179,12 +181,13 @@ class Reactor {
 
   /**
    * 模拟游戏中的逻辑刻更新。游戏的每个逻辑帧使用固定的 1/60 秒步长。
-   * 本帧功率按更新前的状态结算，温度信号使用更新后的温度；燃料耐久消耗采用近似计算。
+   * 功率在物品更新前结算。可同步接收各输出信号，模拟反应堆发信号时直接回到线控输入的接线。
    *
    * @param deltaTime 本逻辑帧推进的游戏时间（单位：秒）
    * @param load 当前负载
+   * @param onSignal 输出回调，参数为信号字段和值
    */
-  update(deltaTime, load) {
+  update(deltaTime, load, onSignal) {
     if (deltaTime <= 0) throw Error("经过的时间必须大于0")
 
     // 游戏传入 Reactor.Update 的 1/60 秒为 float；图表和负载代码仍使用原始时间步长。
@@ -199,6 +202,31 @@ class Reactor {
     // 电网在反应堆更新前结算，因此功率使用上一帧的温度、涡轮和仪表区域。
     const reactorLoad = Math.max(f32(load), 0);
     const powerOut = this.getPowerOutByLoad(reactorLoad);
+    const allHeatPotential = f32(this.getAllHeatPotential());
+
+    // ReactorBase 先按现有目标插值，再扣除燃料。线控在 Reactor.Update 后半段更新目标。
+    this.fissionRate = clamp(lerp(this.fissionRate, Math.min(this.targetFissionRate, allHeatPotential), floatStep), 0, 100);
+    this.turbineOutput = clamp(lerp(this.turbineOutput, this.targetTurbineOutput, floatStep), 0, 100);
+    // 保留网页模拟器的燃料耐久近似，线控百分比按单精度累加后截断。
+    let fuelLeft = 0;
+    for (const fuelRod of this.fuelsContainer) {
+      if (!fuelRod) continue;
+      if (this.fissionRate > 0) {
+        fuelRod.durability = Math.max(0, fuelRod.durability - this.fissionRate / 100 * this.getFuelConsumption() * deltaTime);
+      }
+      const condition = f32(fuelRod.durability);
+      const maxCondition = f32(FuelRodType[fuelRod.typeName].durability);
+      fuelLeft = f32(fuelLeft + f32(f32(condition / maxCondition) * 100));
+    }
+    const emit = (key, value) => {
+      const signal = Math.trunc(value);
+      this.signal.out[key] = signal;
+      onSignal?.(key, signal);
+    };
+    emit('power', powerOut);
+    emit('load', reactorLoad);
+    emit('allHeatPotential', allHeatPotential);
+    emit('fuelRodDurabilityRate', fuelLeft);
 
     // 限制线控速率
     this.signal.in.fissionRate = clamp(f32(this.signal.in.fissionRate), 0, 100);
@@ -208,7 +236,7 @@ class Reactor {
 
     // 计算仪表盘绿色区域
     const maxPowerOut = this.getMaxOutput();
-    if (maxPowerOut > 0.1) {
+    if (maxPowerOut >= f32(0.0001)) {
       const desiredOutput = f32(f32(reactorLoad / maxPowerOut) * 100);
       const correction = clamp(f32(desiredOutput - this.correctTurbineOutput), -20, 20);
       this.correctTurbineOutput = f32(this.correctTurbineOutput + f32(correction * floatStep));
@@ -217,14 +245,11 @@ class Reactor {
     this.optimalTurbineOutput = [f32(this.correctTurbineOutput - tolerance), f32(this.correctTurbineOutput + tolerance)];
     tolerance = 5;
     this.allowedTurbineOutput = [f32(this.correctTurbineOutput - tolerance), f32(this.correctTurbineOutput + tolerance)];
-    const allHeatPotential = f32(this.getAllHeatPotential());
     const optimalFissionMax = f32(allHeatPotential - 20);
     this.optimalFissionRate = [Math.min(30, f32(optimalFissionMax - 10)), optimalFissionMax];
     this.allowedFissionRate = [Math.min(20, f32(allHeatPotential - 10)), allHeatPotential];
 
-    // region 核心逻辑
-
-    // 生成的热量
+    // 用第一次插值后的裂变和涡轮值计算温度，再按新目标插值一次涡轮。
     const heatAmount = this.getGeneratedHeat(allHeatPotential);
     // 温度变化量
     const temperatureDiff = f32(f32(heatAmount - this.turbineOutput) - this.temperature);
@@ -235,39 +260,9 @@ class Reactor {
       f32(this.temperature + clamp(f32(Math.sign(temperatureDiff) * 10 * floatStep), -Math.abs(temperatureDiff), Math.abs(temperatureDiff))),
       0, 100
     );
-    // 实际裂变速率是通过lerp函数过渡的
-    this.fissionRate = clamp(
-      lerp(this.fissionRate, Math.min(this.targetFissionRate, allHeatPotential), floatStep),
-      0, 100
-    );
-    // 实际涡轮输出是通过lerp函数过渡的
-    this.turbineOutput = clamp(
-      lerp(this.turbineOutput, this.targetTurbineOutput, floatStep),
-      0, 100
-    );
-
-    // endregion 核心逻辑
-
-    // 燃料耐久按裂变速率、消耗速率和 deltaTime 近似递减；百分比和累计值按游戏的 float 运算。
-    let fuelLeft = 0.0
-    for (const fuelRod of this.fuelsContainer) {
-      if (!fuelRod) continue;
-      if (this.fissionRate > 0) {
-        fuelRod.durability = Math.max(0, fuelRod.durability - this.fissionRate / 100 * this.getFuelConsumption() * deltaTime);
-      }
-      const condition = f32(fuelRod.durability);
-      const maxCondition = f32(FuelRodType[fuelRod.typeName].durability);
-      const conditionPercentage = f32(f32(condition / maxCondition) * 100);
-      fuelLeft = f32(fuelLeft + conditionPercentage);
-    }
-
-    // 游戏将输出信号向零截断为整数；燃料剩余量先求各棒百分比之和再截断。
-    this.signal.out.temperature = Math.trunc(f32(this.temperature * 100));
-    // 燃料信号使用本帧消耗前的热值，耗尽的燃料棒从下一帧开始不再提供热值。
-    this.signal.out.allHeatPotential = Math.trunc(allHeatPotential);
-    this.signal.out.fuelRodDurabilityRate = Math.trunc(fuelLeft);
-    this.signal.out.load = Math.trunc(reactorLoad);
-    this.signal.out.power = Math.trunc(powerOut);
+    this.temperatureBoost = adjustValueWithoutOverShooting(f32(this.temperatureBoost), 0, floatStep);
+    this.turbineOutput = clamp(lerp(this.turbineOutput, this.targetTurbineOutput, floatStep), 0, 100);
+    emit('temperature', f32(this.temperature * 100));
   }
 
   getPowerOutByLoad(load) {

@@ -6,12 +6,15 @@ const { DotNetRegex, RegexTimeout } = require('./regex.js');
 const { f, numberOrZero: number, parseFloat32, parseAnyFloat, parseInt32, int32, gameClamp, nearlyEqual, formatFloat: fmt, formatDouble, gameMath } = N;
 const arithmetic = { AdderComponent: 'add', SubtractComponent: 'sub', MultiplyComponent: 'mul', DivideComponent: 'div' };
 const booleans = new Set(['AndComponent', 'OrComponent', 'XorComponent']);
+const comparisons = new Set(['EqualsComponent', 'GreaterComponent']);
 const selectors = new Set(['MultiplexerComponent', 'DemultiplexerComponent']);
 const waves = ['Pulse', 'Sawtooth', 'Sine', 'Square', 'Triangle'];
 const functions = ['Round', 'Ceil', 'Floor', 'Factorial', 'AbsoluteValue', 'SquareRoot'];
 const trigFunctions = ['Sin', 'Cos', 'Tan', 'Asin', 'Acos', 'Atan'];
 const common = { TimeFrame: 0, ClampMin: -999999, ClampMax: 999999, MaxOutputLength: 200, Output: '1', FalseOutput: '0' };
 const defaults = {
+  EqualsComponent: { ...common, Value1: '', Value2: '' },
+  GreaterComponent: { ...common, Value1: '', Value2: '' },
   MemoryComponent: { MaxValueLength: 200, Value: '', Writeable: true },
   NotComponent: { ContinuousOutput: false },
   DelayComponent: { Delay: 1, ResetWhenSignalReceived: false, ResetWhenDifferentSignalReceived: false },
@@ -41,12 +44,14 @@ class Component {
     if (!this.definition) throw new Error('Unsupported circuit box prefab: ' + prefab);
     if (definition.className && definition.className !== this.definition.className) throw new Error(`Class ${definition.className} does not match ${prefab}`);
     this.id = definition.id; this.prefab = prefab; this.kind = this.definition.className; this.environment = environment;
-    this.properties = { ...(arithmetic[this.kind] || booleans.has(this.kind) || ['EqualsComponent', 'GreaterComponent'].includes(this.kind) ? common : defaults[this.kind]) };
+    this.math = environment.gameMath || gameMath;
+    this.properties = { ...(arithmetic[this.kind] || booleans.has(this.kind) ? common : defaults[this.kind]) };
     this.active = !(arithmetic[this.kind] || this.kind === 'ConcatComponent' || this.kind === 'NotComponent' || selectors.has(this.kind));
     this.condition = f(definition.condition ?? 100);
     const position = definition.worldPosition || environment.position || { x: 0, y: 0 };
     this.position = { x: f(position.x), y: f(position.y) };
     this.times = [f(0.1), f(0.1)]; this.values = [0, 0]; this.senders = [null, null];
+    if (this.kind === 'GreaterComponent') this.fixedNumbers = [0, 0];
     if (this.kind === 'EqualsComponent' || this.kind === 'ConcatComponent') this.values = [null, null];
     if (this.kind === 'TrigonometricFunctionComponent') this.times = [0, 0];
     this.queue = []; this.previousQueued = null; this.delayTicks = 60; this.queueSize = 120;
@@ -82,6 +87,13 @@ class Component {
         if (booleans.has(this.kind)) this.active = true;
         break;
       case 'Value': value = value.slice(0, p.MaxValueLength); break;
+      case 'Value1': case 'Value2':
+        if (this.kind === 'GreaterComponent') {
+          const parsed = parseFloat32(value);
+          this.fixedNumbers[key === 'Value1' ? 0 : 1] = parsed ?? 0;
+          if (parsed === undefined) value = '';
+        }
+        break;
       case 'Modulus': if (nearlyEqual(value, 0)) value = 1; break;
       case 'Delay':
         if (value !== p.Delay) { this.delayTicks = int32(value / (1 / 60)); this.queueSize = Math.imul(Math.max(this.delayTicks, 1), 2); this.queue.length = 0; }
@@ -125,14 +137,24 @@ class Component {
       this.times = this.times.map(t => f(t + delta));
       const state = kind === 'AndComponent' ? count >= 2 : kind === 'OrComponent' ? count > 0 : count === 1;
       const output = state ? p.Output : p.FalseOutput;
-      if (output === '') { if (!state && count === 0) this.active = false; return; }
+      if (!output) { if (!state && count === 0) this.active = false; return; }
       this.send('signal_out', this.fresh(output, { sender: this.senders[0] ?? this.senders[1] }));
-    } else if (kind === 'EqualsComponent' || kind === 'GreaterComponent') {
-      const outputNow = this.times.some(t => t <= p.TimeFrame);
-      this.times = this.times.map(t => f(t + delta));
-      const state = kind === 'EqualsComponent' ? this.values[0] === this.values[1] : this.values[0] > this.values[1];
+    } else if (comparisons.has(kind)) {
+      const isEquals = kind === 'EqualsComponent';
+      const values = isEquals ? this.values : [...this.values];
+      let outputNow = false;
+      for (let i = 0; i < 2; i++) {
+        const fixed = i === 0 ? p.Value1 : p.Value2;
+        if (this.times[i] <= p.TimeFrame) outputNow = true;
+        else if (fixed !== '') {
+          values[i] = isEquals ? fixed : this.fixedNumbers[i];
+          outputNow = true;
+        }
+        this.times[i] = f(this.times[i] + delta);
+      }
+      const state = isEquals ? values[0] === values[1] : values[0] > values[1];
       const output = state ? p.Output : p.FalseOutput;
-      if (outputNow && output !== '') this.send('signal_out', this.fresh(output, { sender: kind === 'EqualsComponent' ? this.senders[0] ?? this.senders[1] : null }));
+      if (outputNow && output) this.send('signal_out', this.fresh(output, { sender: isEquals ? this.senders[0] ?? this.senders[1] : null }));
     } else if (kind === 'MemoryComponent') this.send('signal_out', p.Value);
     else if (kind === 'NotComponent') { if (!this.signalReceived) this.send('signal_out', '1'); this.signalReceived = false; }
     else if (kind === 'ColorComponent') this.send('signal_out', this.colorOutput);
@@ -151,7 +173,7 @@ class Component {
     else if (kind === 'OscillatorComponent') this.tickOscillator(delta);
     else if (kind === 'TrigonometricFunctionComponent' && p.Function === 'Atan') {
       for (let i = 0; i < 2; i++) { this.times[i] = f(this.times[i] + delta); if (this.times[i] > f(0.1)) this.values[i] = NaN; }
-      if (!this.values.some(Number.isNaN)) this.send('signal_out', this.fresh(fmt(gameMath.atan2(this.values[1], this.values[0], p.UseRadians)), { sender: this.sender }));
+      if (!this.values.some(Number.isNaN)) this.send('signal_out', this.fresh(fmt(this.math.atan2(this.values[1], this.values[0], p.UseRadians)), { sender: this.sender }));
     } else if (selectors.has(kind)) this.send(kind === 'MultiplexerComponent' ? 'selected_input_out' : 'selected_output_out', String(p.SelectedConnection));
     else if (kind === 'WifiComponent') {
       this.chatCooldown = f(this.chatCooldown - delta); this.setProperty('JamTimer', f(p.JamTimer - delta));
@@ -161,13 +183,14 @@ class Component {
   receive(signal, pin) {
     const p = this.properties, kind = this.kind;
     const index = pin === 'signal_in1' ? 0 : pin === 'signal_in2' ? 1 : -1;
-    if (arithmetic[kind] || kind === 'ConcatComponent' || booleans.has(kind) || kind === 'EqualsComponent' || kind === 'GreaterComponent') {
+    if (arithmetic[kind] || kind === 'ConcatComponent' || booleans.has(kind) || comparisons.has(kind)) {
       if (index >= 0) {
         if (booleans.has(kind) && signal.value === '0') return;
         this.times[index] = 0; this.senders[index] = signal.sender;
         this.values[index] = arithmetic[kind] || kind === 'GreaterComponent' ? number(signal.value) : signal.value;
         if (arithmetic[kind] || booleans.has(kind) || kind === 'ConcatComponent') this.active = true;
       } else if (pin === 'set_output' && p.Output !== undefined) p.Output = signal.value;
+      else if (pin === 'set_falseoutput' && (booleans.has(kind) || comparisons.has(kind))) p.FalseOutput = signal.value;
     } else if (kind === 'MemoryComponent') {
       if (pin === 'signal_in' && p.Writeable) this.setProperty('Value', signal.value);
       else if (pin === 'lock_state' || pin === 'signal_store') p.Writeable = signal.value === '1';
@@ -175,26 +198,28 @@ class Component {
       this.send('signal_out', { ...signal, value: signal.value === '0' || !signal.value ? '1' : '0', power: 0 }); this.signalReceived = true;
     } else if (kind === 'SignalCheckComponent') {
       if (pin === 'set_output') this.setProperty('Output', signal.value);
+      else if (pin === 'set_falseoutput') p.FalseOutput = signal.value;
       else if (pin === 'set_targetsignal') this.setProperty('TargetSignal', signal.value);
-      else if (pin === 'signal_in') { const value = signal.value === p.TargetSignal ? p.Output : p.FalseOutput; if (value !== '') this.send('signal_out', { ...signal, value }); }
+      else if (pin === 'signal_in') { const value = signal.value === p.TargetSignal ? p.Output : p.FalseOutput; if (value) this.send('signal_out', { ...signal, value }); }
     } else if (kind === 'RegExFindComponent') {
       if (pin === 'signal_in') { this.received = signal.value; this.nonContinuousSent = false; }
       else if (pin === 'set_output') this.setProperty('Output', signal.value);
+      else if (pin === 'set_falseoutput') p.FalseOutput = signal.value;
     } else if (kind === 'ExponentiationComponent' || kind === 'ModuloComponent') {
       const property = kind === 'ModuloComponent' ? 'Modulus' : 'Exponent', input = property.toLowerCase();
       if (pin === 'set_' + input || pin === input) this.setProperty(property, number(signal.value));
-      else if (pin === 'signal_in') this.send('signal_out', { ...signal, value: fmt(kind === 'ModuloComponent' ? f(number(signal.value) % p.Modulus) : gameMath.pow(signal.value, p.Exponent)) });
+      else if (pin === 'signal_in') this.send('signal_out', { ...signal, value: fmt(kind === 'ModuloComponent' ? f(number(signal.value) % p.Modulus) : this.math.pow(signal.value, p.Exponent)) });
     } else if (kind === 'FunctionComponent' && pin === 'signal_in') {
       const value = parseFloat32(signal.value); if (value === undefined || p.Function === 'SquareRoot' && value < 0) return;
       const fn = { Round: 'round', Ceil: 'ceil', Floor: 'floor', Factorial: 'factorial', AbsoluteValue: 'abs', SquareRoot: 'sqrt' }[p.Function];
       if (!fn) throw new Error('Unknown Function ' + p.Function);
-      this.send('signal_out', { ...signal, value: fmt(gameMath[fn](value)) });
+      this.send('signal_out', { ...signal, value: fmt(this.math[fn](value)) });
     } else if (kind === 'TrigonometricFunctionComponent') {
       this.sender = signal.sender;
       if (p.Function === 'Atan' && (pin === 'signal_in_x' || pin === 'signal_in_y')) {
         const index = pin === 'signal_in_x' ? 0 : 1; this.values[index] = number(signal.value); this.times[index] = 0;
       } else {
-        const result = gameMath[p.Function.toLowerCase()](number(signal.value), p.UseRadians);
+        const result = this.math[p.Function.toLowerCase()](number(signal.value), p.UseRadians);
         this.send('signal_out', { ...signal, value: fmt(result) });
       }
     } else if (kind === 'ColorComponent') {
@@ -273,7 +298,7 @@ class Component {
       if (!p.UseCaptureGroup) value = p.Output;
       else if (this.previousGroups?.has(p.Output)) { value = this.previousGroups.get(p.Output); allowEmpty = p.OutputEmptyCaptureGroup; }
     }
-    if (value !== '' || allowEmpty) this.send('signal_out', value);
+    if (value || allowEmpty) this.send('signal_out', value);
     if (!p.ContinuousOutput) this.nonContinuousSent = true;
   }
   tickOscillator(delta) {
@@ -289,7 +314,7 @@ class Component {
     const positivePhase = f(f(f(f(this.phase - f(0.25)) % 1) + 1) % 1);
     const triangle = f(f(4 * Math.abs(f(positivePhase - f(0.5)))) - 1);
     const value = p.OutputType === 'Sawtooth' ? fmt(this.phase) : p.OutputType === 'Square' ? this.phase < 0.5 ? '0' : '1'
-      : p.OutputType === 'Sine' ? formatDouble(gameMath.sinDouble(f(this.phase * f(Math.PI * 2)))) : fmt(triangle);
+      : p.OutputType === 'Sine' ? formatDouble(this.math.sinDouble(f(this.phase * f(Math.PI * 2)))) : fmt(triangle);
     this.send('signal_out', value);
   }
 }

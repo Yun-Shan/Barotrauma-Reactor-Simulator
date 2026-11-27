@@ -1,0 +1,91 @@
+<Root>
+  <Item name="" identifier="circuitbox" ID="1" markedfordeconstruction="false" rect="-64,248,32,32" NonInteractable="False" NonPlayerTeamInteractable="False" AllowSwapping="True" Rotation="0" Scale="0.5" SpriteColor="255,255,255,255" InventoryIconColor="255,255,255,255" ContainerColor="255,255,255,255" InvulnerableToDamage="False" Tags="smallitem" DisplaySideBySideWhenLinked="False" DisallowedUpgrades="" SpriteDepth="0.8" HiddenInGame="False" conditionpercentage="100">
+    <Holdable Attached="True" SpriteDepthWhenDropped="0.55" PickingTime="5" CanBePicked="True" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgDetachWrench">
+      <requireditem items="deattachtool,wrench" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" excludedidentifiers="multitool" />
+    </Holdable>
+    <ConnectionPanel Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgRewireScrewdriver">
+      <requireditem items="screwdriver" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <output name="signal_out1" />
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+    </ConnectionPanel>
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="2,3,4,5,6,7,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," ExtraStackSize="0" />
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="9;10;11;12;13;14,,,,,,,,," ExtraStackSize="0" />
+    <CircuitBox Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgInteractSelect">
+      <requireditem items="idcard" type="Picked" characterinventoryslottype="None" optional="false" ignoreineditor="true" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" msg="itemmsgunauthorizedaccess" />
+      <InputNode pos="-837,233">
+        <ConnectionLabelOverride name="signal_in3" value="<<<STRINGSTART>>>反应堆燃料输出(燃料热值)<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in2" value="<<<STRINGSTART>>>反应堆温度<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in1" value="<<<STRINGSTART>>>反应堆负载<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in4" value="<<<STRINGSTART>>>反应堆功率<<<STRINGEND>>>" />
+      </InputNode>
+      <OutputNode pos="934,126">
+        <ConnectionLabelOverride name="signal_out1" value="<<<STRINGSTART>>>裂变<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_out2" value="<<<STRINGSTART>>>涡轮<<<STRINGEND>>>" />
+      </OutputNode>
+      <Component id="0" position="-538,654" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>3000<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="1" position="-115,326" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>1<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>0<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="2" position="229,339" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="3" position="118,626" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>100<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="4" position="288,-22" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="5" position="-130,136" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>75<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="6" position="277,-259" backingitemid="6,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="0,0" prefab="orangewire">
+        <From name="signal_out" target="0" />
+        <To name="signal_in2" target="1" />
+      </Wire>
+      <Wire id="1" backingitemid="" prefab="orangewire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in1" target="1" />
+      </Wire>
+      <Wire id="2" backingitemid="0,1" prefab="orangewire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in1" target="2" />
+      </Wire>
+      <Wire id="3" backingitemid="0,2" prefab="orangewire">
+        <From name="signal_out" target="1" />
+        <To name="signal_in2" target="2" />
+      </Wire>
+      <Wire id="4" backingitemid="0,3" prefab="orangewire">
+        <From name="signal_out" target="5" />
+        <To name="signal_in2" target="4" />
+      </Wire>
+      <Wire id="5" backingitemid="0,4" prefab="orangewire">
+        <From name="signal_out" target="2" />
+        <To name="signal_in1" target="4" />
+      </Wire>
+      <Wire id="6" backingitemid="0,5" prefab="orangewire">
+        <From name="signal_out" target="4" />
+        <To name="signal_in1" target="6" />
+      </Wire>
+      <Wire id="7" backingitemid="" prefab="orangewire">
+        <From name="signal_in3" target="" />
+        <To name="signal_in2" target="6" />
+      </Wire>
+      <Wire id="8" backingitemid="" prefab="orangewire">
+        <From name="signal_out" target="6" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Wire id="9" backingitemid="" prefab="orangewire">
+        <From name="signal_out" target="2" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Label id="0" color="#56D368" position="614,517" size="395,146" header="<<<STRINGSTART>>>省油公式堆<<<STRINGEND>>>" body="应当在后期燃料富裕后更换为温控堆&#xA;调整效率对比：&#xA;自带自动控制：2%/s&#xA;省油公式堆：5%/s 最省油&#xA;温控堆：20%/s 最费油" />
+      <Label id="1" color="#7ED3E0" position="-544,674" size="638,306" header="<<<STRINGSTART>>>反应堆最大功率<<<STRINGEND>>>" body="可参考wiki：https://barotraumagame.com/wiki/Nuclear_Reactor#Submarine_Power_Statistics" />
+    </CircuitBox>
+    <itemstats />
+  </Item>
+</Root>

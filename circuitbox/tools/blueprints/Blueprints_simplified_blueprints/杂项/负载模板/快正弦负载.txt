@@ -1,0 +1,59 @@
+<Root>
+  <Item identifier="circuitbox" ID="1">
+    <ConnectionPanel>
+      <input name="signal_in0" />
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <input name="signal_in9" />
+      <output name="signal_out0" />
+      <output name="signal_out1" />
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+      <output name="signal_out9" />
+    </ConnectionPanel>
+    <CircuitBox>
+      <InputNode pos="-1048,52" />
+      <OutputNode pos="1005,-100">
+        <ConnectionLabelOverride name="signal_out0" value="负载百分比" />
+      </OutputNode>
+      <Component id="0" position="-531,106" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>OscillatorComponent<<<STRINGEND>>> OutputType=<<<STRINGSTART>>>Sine<<<STRINGEND>>> Frequency=<<<STRINGSTART>>>0.1<<<STRINGEND>>> item=<<<STRINGSTART>>>oscillator<<<STRINGEND>>> />
+      <Component id="1" position="-531,-142" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>50<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="2" position="-17,106" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="3" position="471,44" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>0<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>100<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="0,0" prefab="redwire">
+        <From name="signal_out" target="0" />
+        <To name="signal_in1" target="2" />
+      </Wire>
+      <Wire id="1" backingitemid="1,0" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_in2" target="2" />
+      </Wire>
+      <Wire id="2" backingitemid="2,0" prefab="redwire">
+        <From name="signal_out" target="2" />
+        <To name="signal_in1" target="3" />
+      </Wire>
+      <Wire id="3" backingitemid="3,0" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_in2" target="3" />
+      </Wire>
+      <Wire id="4" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_out0" target="" />
+      </Wire>
+      <Label id="0" color="#56D368" position="-43,6" size="1497,476" header="正弦 → 负载百分比" body="" />
+      <Label id="1" color="#56D368" position="-634,416" size="957,96" header="快正弦负载" body="0.1Hz正弦，范围0～100%。&#xA;输出 0 接引擎的 set_force 或水泵的 set_speed。&#xA;按可调设备的满负载功率换算百分比。" />
+      <Label id="2" color="#FFCC66" position="-568,-452" size="1089,72" header="放置与接线顺序" body="手动搭建时按以下顺序依次放置。&#xA;“正弦 → 负载百分比”振荡器 → 内存 → 乘法 → 加法" />
+    </CircuitBox>
+  </Item>
+</Root>

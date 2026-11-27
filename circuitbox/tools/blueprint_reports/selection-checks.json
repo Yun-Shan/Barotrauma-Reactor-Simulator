@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-11-17T09:43:37.370Z",
+  "mathBackend": "native",
+  "coreSourcesUnchanged": true,
+  "coreSourceHashes": {
+    "blueprint-timing.cjs": "fb763ca4b7b590c2ab32f3b537998a3b0d72000e30a5f224411ba07bc7164baa",
+    "GameOracle.cs": "9d68c7214950c06f429d39cd7f47714245cdde71b267e0309c7f8c60e9263b36",
+    "../simulator.js": "e71dc09c2ed0b1bd3e1a03a0b8c5aec445af732700b73c64a0529d7067cb6487",
+    "../components.js": "e97306a5c0346030a0c8af2d57f3d8a3fd6031438f8d9d801a0cde39097a608e"
+  },
+  "warmupSha256": "9c87185ca51dbbf3524feec0a0dfea666e148a7115b1565b66eba60e32d2ca68",
+  "tests": {
+    "total": 91,
+    "pass": 91,
+    "fail": 0,
+    "clockProtection": "unchanged; interpreter warmed",
+    "durationMs": 44140.3675,
+    "command": "node --require ./circuitbox/tests/helpers/regex-warmup.cjs --test --test-concurrency=1 tests/*.test.cjs circuitbox/tests/*.test.cjs",
+    "equivalentPreloadUsedForRecordedRun": "circuitbox/.cache/library-selection/regex-warmup.cjs"
+  },
+  "earlierRuns": [
+    {
+      "pass": 90,
+      "fail": 1,
+      "reason": "fuel lookup JS wall-clock TIMEOUT"
+    },
+    {
+      "pass": 6,
+      "fail": 1,
+      "reason": "same test at a different input"
+    }
+  ],
+  "logs": {
+    "library-selection-tests.log": {
+      "sha256": "0eaaa6c29c1d6cdc400ba081f9d712562ad8b1f82409794a9a8bdfdb721cac67"
+    },
+    "library-selection-tests-notifications.log": {
+      "sha256": "184194b73d489d018d28d67b4a5ff1a9dfe77dca0deef2e02396695959d72d2e"
+    },
+    "library-selection-tests-notifications-warm.log": {
+      "sha256": "e77a4390d566b9344c14b49785de0f0f01399c95192709fe712766a643923cc0"
+    },
+    "library-selection-tests-warm.log": {
+      "sha256": "b4867f034de9038c356cf29b910d400fdc3c5b95a4dbf2a273d39219d3ef057d"
+    }
+  }
+}

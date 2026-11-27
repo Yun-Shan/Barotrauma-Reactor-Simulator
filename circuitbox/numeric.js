@@ -162,4 +162,9 @@ function formatDouble(value) {
   return general(String(value), 17);
 }
 
-module.exports = { f, gameMath, EPSILON, FLOAT_MAX, parseFloat32, numberOrZero, parseAnyFloat, parseInt32, int32, clamp, gameClamp, nearlyEqual, formatFloat, formatDouble };
+// UCRT is an opt-in experiment; normal simulation does not load its module.
+let experimentalUcrt;
+const mathBackends = Object.freeze({ native: gameMath, get ucrt() {
+  return experimentalUcrt ||= require('./math.js').createUcrtMath({ numberOrZero, nearlyEqual });
+} });
+module.exports = { f, gameMath, mathBackends, defaultMathBackend: 'native', EPSILON, FLOAT_MAX, parseFloat32, numberOrZero, parseAnyFloat, parseInt32, int32, clamp, gameClamp, nearlyEqual, formatFloat, formatDouble };

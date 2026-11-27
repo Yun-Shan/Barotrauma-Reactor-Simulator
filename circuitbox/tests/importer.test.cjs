@@ -14,6 +14,19 @@ test('mod import creates fresh items, resolves legacy prefabs and ignores non-ed
   assert.equal(raw.components[0].id, 42);
 });
 
+test('conditional WiFi chat linking enables reception without an output wire and respects server restrictions', () => {
+  const circuit = { components: [
+    { id: 0, prefab: 'wificomponent', properties: { Channel: '17', LinkToChat: 'true' } },
+    { id: 1, prefab: 'wificomponent', properties: { Channel: '17', LinkToChat: 'true' } }
+  ], wires: [{ id: 0, from: { target: null, name: 'signal_in0' }, to: { target: 0, name: 'signal_in' } }] };
+  for (const allowed of [true, false]) {
+    const sim = new CircuitSimulator(circuit, { loadMode: 'blueprints', trace: true, allowLinkingWifiToChat: allowed });
+    sim.step([{ port: 'signal_in0', value: '低燃料提示' }]);
+    const received = sim.world.trace.filter(e => e.component === 1 && e.port === 'signal_out');
+    assert.deepEqual(received.map(e => e.value), allowed ? ['低燃料提示'] : []);
+  }
+});
+
 test('mod import uses current box connector indices despite old saved panels', () => {
   const text = '<CircuitBox><Component id="0" item="memorycomponent" Class="MemoryComponent" Value="42"/><Wire id="0" prefab="wire"><From target="0" name="signal_out"/><To target="" name="signal_out0"/></Wire></CircuitBox>';
   const imported = importBlueprint(text);

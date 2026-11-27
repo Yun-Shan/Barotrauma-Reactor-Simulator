@@ -1,0 +1,5054 @@
+{
+  "gameVersion": "1.15.33.2",
+  "checkedOriginalHashes": 34,
+  "retiredBlueprints": [
+    "Blueprints_simplified_blueprints/杂项/植物浇水计时器.txt",
+    "Blueprints_simplified_blueprints/杂项/植物浇水计时器(石榴爆弹专属).txt",
+    "Blueprints_simplified_blueprints/杂项/植物浇水计时器(手动通用版).txt",
+    "Blueprints_simplified_blueprints/杂项/植物浇水计时器_时序安全版.txt"
+  ],
+  "simplifications": [
+    {
+      "id": "theory",
+      "relative": "反应堆/理论最优温控反应堆.txt",
+      "before": 37,
+      "after": 36,
+      "beforeSha256": "c52ed700691bd7e4cd858543ac31b814a21bba69db67f6ff2ac0c6545116a900",
+      "nativeChecks": [
+        {
+          "frames": 625,
+          "outputEvents": 1149,
+          "eventsComparedJsAndDll": 46990
+        },
+        {
+          "frames": 625,
+          "outputEvents": 1148
+        }
+      ],
+      "afterSha256": "5b3addbfac8a54096d29946379f256b7f0ddbfea1d25e23931cbf3756c74411e"
+    },
+    {
+      "id": "countdown",
+      "relative": "杂项/倒计时_时序安全版.txt",
+      "before": 7,
+      "after": 5,
+      "beforeSha256": "a0a0cde2d85588484b9c3b2e372603becf46a6c5923ac761b32a2eec95a83541",
+      "matchedOrderCases": 882,
+      "nativeChecks": [
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        },
+        {
+          "frames": 960,
+          "outputEvents": 15,
+          "eventsComparedJsAndDll": 3053
+        }
+      ],
+      "afterSha256": "8341a3f1281e7ac79d639976d6abb761ad87e076ea68fd5fe1825e9972cc518f"
+    }
+  ],
+  "closedLoop": [
+    {
+      "name": "load-wave-1",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2428,
+        "negativeErrorFrames": 4714,
+        "maxPositiveKw": 3036,
+        "maxNegativeKw": -4377,
+        "meanPositiveKwOverAllFrames": 246.20805555555498,
+        "meanNegativeKwOverAllFrames": -435.2777777777811
+      }
+    },
+    {
+      "name": "load-wave-1",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2428,
+        "negativeErrorFrames": 4714,
+        "maxPositiveKw": 3036,
+        "maxNegativeKw": -4377,
+        "meanPositiveKwOverAllFrames": 246.20805555555498,
+        "meanNegativeKwOverAllFrames": -435.2777777777811
+      }
+    },
+    {
+      "name": "load-wave-2",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "thorium",
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 3817,
+        "negativeErrorFrames": 3325,
+        "maxPositiveKw": 4229,
+        "maxNegativeKw": -4484,
+        "meanPositiveKwOverAllFrames": 495.84569444444577,
+        "meanNegativeKwOverAllFrames": -462.78152777777797
+      }
+    },
+    {
+      "name": "load-wave-2",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "thorium",
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 3817,
+        "negativeErrorFrames": 3325,
+        "maxPositiveKw": 4229,
+        "maxNegativeKw": -4484,
+        "meanPositiveKwOverAllFrames": 495.84569444444577,
+        "meanNegativeKwOverAllFrames": -462.78152777777797
+      }
+    },
+    {
+      "name": "load-wave-3",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2176,
+        "negativeErrorFrames": 2853,
+        "maxPositiveKw": 3009,
+        "maxNegativeKw": -2950,
+        "meanPositiveKwOverAllFrames": 329.6301388888893,
+        "meanNegativeKwOverAllFrames": -310.41138888888906
+      }
+    },
+    {
+      "name": "load-wave-3",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2176,
+        "negativeErrorFrames": 2853,
+        "maxPositiveKw": 3009,
+        "maxNegativeKw": -2950,
+        "meanPositiveKwOverAllFrames": 329.6301388888893,
+        "meanNegativeKwOverAllFrames": -310.41138888888906
+      }
+    },
+    {
+      "name": "load-wave-4",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 3357,
+        "negativeErrorFrames": 3833,
+        "maxPositiveKw": 1792,
+        "maxNegativeKw": -4673,
+        "meanPositiveKwOverAllFrames": 504.3502777777796,
+        "meanNegativeKwOverAllFrames": -692.897638888888
+      }
+    },
+    {
+      "name": "load-wave-4",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 3357,
+        "negativeErrorFrames": 3833,
+        "maxPositiveKw": 1792,
+        "maxNegativeKw": -4673,
+        "meanPositiveKwOverAllFrames": 504.3502777777796,
+        "meanNegativeKwOverAllFrames": -692.897638888888
+      }
+    },
+    {
+      "name": "load-wave-5",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "thorium",
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 3644,
+        "negativeErrorFrames": 3528,
+        "maxPositiveKw": 3405,
+        "maxNegativeKw": -4658,
+        "meanPositiveKwOverAllFrames": 355.1712499999999,
+        "meanNegativeKwOverAllFrames": -381.028194444445
+      }
+    },
+    {
+      "name": "load-wave-5",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "thorium",
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 3644,
+        "negativeErrorFrames": 3528,
+        "maxPositiveKw": 3405,
+        "maxNegativeKw": -4658,
+        "meanPositiveKwOverAllFrames": 355.1712499999999,
+        "meanNegativeKwOverAllFrames": -381.028194444445
+      }
+    },
+    {
+      "name": "load-wave-6",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2700,
+        "negativeErrorFrames": 4490,
+        "maxPositiveKw": 3904,
+        "maxNegativeKw": -2576,
+        "meanPositiveKwOverAllFrames": 582.4405555555544,
+        "meanNegativeKwOverAllFrames": -166.05722222220794
+      }
+    },
+    {
+      "name": "load-wave-6",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2700,
+        "negativeErrorFrames": 4490,
+        "maxPositiveKw": 3904,
+        "maxNegativeKw": -2576,
+        "meanPositiveKwOverAllFrames": 582.4405555555544,
+        "meanNegativeKwOverAllFrames": -166.05722222220794
+      }
+    },
+    {
+      "name": "load-wave-7",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 301,
+        "negativeErrorFrames": 6889,
+        "maxPositiveKw": 1311,
+        "maxNegativeKw": -4943,
+        "meanPositiveKwOverAllFrames": 21.687499999999996,
+        "meanNegativeKwOverAllFrames": -1154.910416666668
+      }
+    },
+    {
+      "name": "load-wave-7",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 301,
+        "negativeErrorFrames": 6889,
+        "maxPositiveKw": 1311,
+        "maxNegativeKw": -4943,
+        "meanPositiveKwOverAllFrames": 21.687499999999996,
+        "meanNegativeKwOverAllFrames": -1154.910416666668
+      }
+    },
+    {
+      "name": "load-wave-8",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "thorium",
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2200,
+        "negativeErrorFrames": 4838,
+        "maxPositiveKw": 1305,
+        "maxNegativeKw": -2450,
+        "meanPositiveKwOverAllFrames": 111.77333333333326,
+        "meanNegativeKwOverAllFrames": -298.1177777777945
+      }
+    },
+    {
+      "name": "load-wave-8",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "thorium",
+        "uranium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 2200,
+        "negativeErrorFrames": 4838,
+        "maxPositiveKw": 1305,
+        "maxNegativeKw": -2450,
+        "meanPositiveKwOverAllFrames": 111.77333333333326,
+        "meanNegativeKwOverAllFrames": -298.1177777777945
+      }
+    },
+    {
+      "name": "hot-start",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 313,
+        "negativeErrorFrames": 1607,
+        "maxPositiveKw": 4904,
+        "maxNegativeKw": -5000,
+        "meanPositiveKwOverAllFrames": 111.22583333333337,
+        "meanNegativeKwOverAllFrames": -548.6263888888884
+      }
+    },
+    {
+      "name": "hot-start",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 313,
+        "negativeErrorFrames": 1607,
+        "maxPositiveKw": 4904,
+        "maxNegativeKw": -5000,
+        "meanPositiveKwOverAllFrames": 111.22583333333337,
+        "meanNegativeKwOverAllFrames": -548.6263888888884
+      }
+    },
+    {
+      "name": "idle-to-full-load",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 1167,
+        "negativeErrorFrames": 193,
+        "maxPositiveKw": 4081,
+        "maxNegativeKw": -2733,
+        "meanPositiveKwOverAllFrames": 364.3483333333336,
+        "meanNegativeKwOverAllFrames": -38.56069444444444
+      }
+    },
+    {
+      "name": "idle-to-full-load",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [
+        "fulgurium",
+        "fulgurium",
+        "fulgurium",
+        "fulgurium"
+      ],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 1167,
+        "negativeErrorFrames": 193,
+        "maxPositiveKw": 4081,
+        "maxNegativeKw": -2733,
+        "meanPositiveKwOverAllFrames": 364.3483333333336,
+        "meanNegativeKwOverAllFrames": -38.56069444444444
+      }
+    },
+    {
+      "name": "zero-fuel-shutdown",
+      "phase": "early",
+      "frames": 7200,
+      "rods": [],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 0,
+        "negativeErrorFrames": 7200,
+        "maxPositiveKw": 0,
+        "maxNegativeKw": -3000,
+        "meanPositiveKwOverAllFrames": 0,
+        "meanNegativeKwOverAllFrames": -2984.7690277775855
+      }
+    },
+    {
+      "name": "zero-fuel-shutdown",
+      "phase": "late",
+      "frames": 7200,
+      "rods": [],
+      "maxPowerDifference": 0,
+      "maxTemperatureDifference": 0,
+      "maxCommandDifference": 0,
+      "baselineLoadFit": {
+        "positiveErrorFrames": 0,
+        "negativeErrorFrames": 7200,
+        "maxPositiveKw": 0,
+        "maxNegativeKw": -3000,
+        "meanPositiveKwOverAllFrames": 0,
+        "meanNegativeKwOverAllFrames": -2984.7690277775855
+      }
+    }
+  ],
+  "generatedAt": "2026-11-27T09:48:19.469Z",
+  "comparisonReplacements": {
+    "boards": 9,
+    "components": 21,
+    "checks": [
+      {
+        "relative": "反应堆/理论最优温控反应堆.txt",
+        "name": "theory-forecast-sign",
+        "beforeSha256": "1b2f2d9e7f03b2b560595b006d424dfb8e8b1c3453b7175530f3e2235c396215",
+        "afterCircuitSha256": "514069b96747e29f424ee69a195b4fe5497c1f14d5629fe9614b5f6e5ca69221",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 1408
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 1407
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "idle",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "idle",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [
+          {
+            "name": "load-wave-1",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2428,
+              "negativeErrorFrames": 4714,
+              "maxPositiveKw": 3036,
+              "maxNegativeKw": -4377,
+              "meanPositiveKwOverAllFrames": 246.20805555555498,
+              "meanNegativeKwOverAllFrames": -435.2777777777811
+            }
+          },
+          {
+            "name": "load-wave-1",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2428,
+              "negativeErrorFrames": 4714,
+              "maxPositiveKw": 3036,
+              "maxNegativeKw": -4377,
+              "meanPositiveKwOverAllFrames": 246.20805555555498,
+              "meanNegativeKwOverAllFrames": -435.2777777777811
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3817,
+              "negativeErrorFrames": 3325,
+              "maxPositiveKw": 4229,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 495.84569444444577,
+              "meanNegativeKwOverAllFrames": -462.78152777777797
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3817,
+              "negativeErrorFrames": 3325,
+              "maxPositiveKw": 4229,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 495.84569444444577,
+              "meanNegativeKwOverAllFrames": -462.78152777777797
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2176,
+              "negativeErrorFrames": 2853,
+              "maxPositiveKw": 3009,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 329.6301388888893,
+              "meanNegativeKwOverAllFrames": -310.41138888888906
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2176,
+              "negativeErrorFrames": 2853,
+              "maxPositiveKw": 3009,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 329.6301388888893,
+              "meanNegativeKwOverAllFrames": -310.41138888888906
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3357,
+              "negativeErrorFrames": 3833,
+              "maxPositiveKw": 1792,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 504.3502777777796,
+              "meanNegativeKwOverAllFrames": -692.897638888888
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3357,
+              "negativeErrorFrames": 3833,
+              "maxPositiveKw": 1792,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 504.3502777777796,
+              "meanNegativeKwOverAllFrames": -692.897638888888
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3644,
+              "negativeErrorFrames": 3528,
+              "maxPositiveKw": 3405,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 355.1712499999999,
+              "meanNegativeKwOverAllFrames": -381.028194444445
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3644,
+              "negativeErrorFrames": 3528,
+              "maxPositiveKw": 3405,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 355.1712499999999,
+              "meanNegativeKwOverAllFrames": -381.028194444445
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2700,
+              "negativeErrorFrames": 4490,
+              "maxPositiveKw": 3904,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 582.4405555555544,
+              "meanNegativeKwOverAllFrames": -166.05722222220794
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2700,
+              "negativeErrorFrames": 4490,
+              "maxPositiveKw": 3904,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 582.4405555555544,
+              "meanNegativeKwOverAllFrames": -166.05722222220794
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 301,
+              "negativeErrorFrames": 6889,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 21.687499999999996,
+              "meanNegativeKwOverAllFrames": -1154.910416666668
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 301,
+              "negativeErrorFrames": 6889,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 21.687499999999996,
+              "meanNegativeKwOverAllFrames": -1154.910416666668
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2200,
+              "negativeErrorFrames": 4838,
+              "maxPositiveKw": 1305,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 111.77333333333326,
+              "meanNegativeKwOverAllFrames": -298.1177777777945
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2200,
+              "negativeErrorFrames": 4838,
+              "maxPositiveKw": 1305,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 111.77333333333326,
+              "meanNegativeKwOverAllFrames": -298.1177777777945
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 313,
+              "negativeErrorFrames": 1607,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 111.22583333333337,
+              "meanNegativeKwOverAllFrames": -548.6263888888884
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 313,
+              "negativeErrorFrames": 1607,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 111.22583333333337,
+              "meanNegativeKwOverAllFrames": -548.6263888888884
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 193,
+              "maxPositiveKw": 4081,
+              "maxNegativeKw": -2733,
+              "meanPositiveKwOverAllFrames": 364.3483333333336,
+              "meanNegativeKwOverAllFrames": -38.56069444444444
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 193,
+              "maxPositiveKw": 4081,
+              "maxNegativeKw": -2733,
+              "meanPositiveKwOverAllFrames": 364.3483333333336,
+              "meanNegativeKwOverAllFrames": -38.56069444444444
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          }
+        ],
+        "comparators": [
+          {
+            "id": 25,
+            "before": "^\\-.+",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "0",
+              "Output": "1",
+              "FalseOutput": "2",
+              "Value1": "0"
+            }
+          }
+        ],
+        "afterSha256": "5b3addbfac8a54096d29946379f256b7f0ddbfea1d25e23931cbf3756c74411e"
+      },
+      {
+        "relative": "backup/[WIP]理论最优温控反应堆.txt",
+        "name": "backup-forecast-sign",
+        "beforeSha256": "323136d6d98a7f83aafe06b67edb627d0e0023f45aa06fa7287c115af788215f",
+        "afterCircuitSha256": "0550e42ff6e0f11cd7f6b29af5d0a6d275e68fb2fc24f89a59423e90863b2108",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 1300
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 1299
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "idle",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "idle",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [
+          {
+            "name": "load-wave-1",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 806,
+              "negativeErrorFrames": 6336,
+              "maxPositiveKw": 2335,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 114.9251388888888,
+              "meanNegativeKwOverAllFrames": -2122.4429166666737
+            }
+          },
+          {
+            "name": "load-wave-1",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 806,
+              "negativeErrorFrames": 6336,
+              "maxPositiveKw": 2335,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 114.9251388888888,
+              "meanNegativeKwOverAllFrames": -2122.4429166666737
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3719,
+              "negativeErrorFrames": 3462,
+              "maxPositiveKw": 3196,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 485.973472222223,
+              "meanNegativeKwOverAllFrames": -460.2654166666674
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3719,
+              "negativeErrorFrames": 3462,
+              "maxPositiveKw": 3196,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 485.973472222223,
+              "meanNegativeKwOverAllFrames": -460.2654166666674
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 4495,
+              "negativeErrorFrames": 2585,
+              "maxPositiveKw": 2660,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 357.9913888888908,
+              "meanNegativeKwOverAllFrames": -286.7704166666675
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 4495,
+              "negativeErrorFrames": 2585,
+              "maxPositiveKw": 2660,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 357.9913888888908,
+              "meanNegativeKwOverAllFrames": -286.7704166666675
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3296,
+              "negativeErrorFrames": 3902,
+              "maxPositiveKw": 1782,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 484.57569444444385,
+              "meanNegativeKwOverAllFrames": -710.5052777777752
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3296,
+              "negativeErrorFrames": 3902,
+              "maxPositiveKw": 1782,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 484.57569444444385,
+              "meanNegativeKwOverAllFrames": -710.5052777777752
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3375,
+              "negativeErrorFrames": 3797,
+              "maxPositiveKw": 2365,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 415.7318055555546,
+              "meanNegativeKwOverAllFrames": -569.8781944444459
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3375,
+              "negativeErrorFrames": 3797,
+              "maxPositiveKw": 2365,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 415.7318055555546,
+              "meanNegativeKwOverAllFrames": -569.8781944444459
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 4276,
+              "negativeErrorFrames": 2794,
+              "maxPositiveKw": 3904,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 594.1369444444437,
+              "meanNegativeKwOverAllFrames": -156.57930555555214
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 4276,
+              "negativeErrorFrames": 2794,
+              "maxPositiveKw": 3904,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 594.1369444444437,
+              "meanNegativeKwOverAllFrames": -156.57930555555214
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 285,
+              "negativeErrorFrames": 6904,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 19.226944444444438,
+              "meanNegativeKwOverAllFrames": -1154.0241666666434
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 285,
+              "negativeErrorFrames": 6904,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 19.226944444444438,
+              "meanNegativeKwOverAllFrames": -1154.0241666666434
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 970,
+              "negativeErrorFrames": 6199,
+              "maxPositiveKw": 1339,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 59.292916666666635,
+              "meanNegativeKwOverAllFrames": -2102.1461111111025
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 970,
+              "negativeErrorFrames": 6199,
+              "maxPositiveKw": 1339,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 59.292916666666635,
+              "meanNegativeKwOverAllFrames": -2102.1461111111025
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 537,
+              "negativeErrorFrames": 4824,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 109.27624999999985,
+              "meanNegativeKwOverAllFrames": -2939.400277777509
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 537,
+              "negativeErrorFrames": 4824,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 109.27624999999985,
+              "meanNegativeKwOverAllFrames": -2939.400277777509
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 456,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -212.41666666666654
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 456,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -212.41666666666654
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          }
+        ],
+        "comparators": [
+          {
+            "id": 18,
+            "before": "^\\-.+",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "0",
+              "Output": "1",
+              "FalseOutput": "2",
+              "Value1": "0"
+            }
+          }
+        ],
+        "afterSha256": "bceabb69d88e957f2c18f2ff4a5e7c0190faf203d3f624f9048e5a4da2ef37bd"
+      },
+      {
+        "relative": "反应堆/控制模板/露卡温控.txt",
+        "name": "ruka-bounds",
+        "beforeSha256": "181b9ae425a54cebb0549bd3dee0eeb9544034b9e0488d0e2e2c16e814872d78",
+        "afterCircuitSha256": "1a7ee8382b293cd5f898c8dfe8e073e4bdd6d43b42821876aadba9baf64a9d9e",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 1409
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 1408
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "idle",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "idle",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [
+          {
+            "name": "load-wave-1",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3065,
+              "negativeErrorFrames": 4092,
+              "maxPositiveKw": 3036,
+              "maxNegativeKw": -4368,
+              "meanPositiveKwOverAllFrames": 607.1220833333334,
+              "meanNegativeKwOverAllFrames": -709.553472222222
+            }
+          },
+          {
+            "name": "load-wave-1",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3065,
+              "negativeErrorFrames": 4092,
+              "maxPositiveKw": 3036,
+              "maxNegativeKw": -4368,
+              "meanPositiveKwOverAllFrames": 607.1220833333334,
+              "meanNegativeKwOverAllFrames": -709.553472222222
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3609,
+              "negativeErrorFrames": 3580,
+              "maxPositiveKw": 4229,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 761.5213888888886,
+              "meanNegativeKwOverAllFrames": -773.444305555554
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3609,
+              "negativeErrorFrames": 3580,
+              "maxPositiveKw": 4229,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 761.5213888888886,
+              "meanNegativeKwOverAllFrames": -773.444305555554
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3554,
+              "negativeErrorFrames": 3622,
+              "maxPositiveKw": 3438,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 347.7870833333339,
+              "meanNegativeKwOverAllFrames": -285.9924999999995
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3554,
+              "negativeErrorFrames": 3622,
+              "maxPositiveKw": 3438,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 347.7870833333339,
+              "meanNegativeKwOverAllFrames": -285.9924999999995
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3382,
+              "negativeErrorFrames": 3808,
+              "maxPositiveKw": 2403,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 715.2443055555555,
+              "meanNegativeKwOverAllFrames": -873.3427777777754
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3382,
+              "negativeErrorFrames": 3808,
+              "maxPositiveKw": 2403,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 715.2443055555555,
+              "meanNegativeKwOverAllFrames": -873.3427777777754
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3433,
+              "negativeErrorFrames": 3739,
+              "maxPositiveKw": 3405,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 539.3672222222217,
+              "meanNegativeKwOverAllFrames": -649.4843055555565
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3433,
+              "negativeErrorFrames": 3739,
+              "maxPositiveKw": 3405,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 539.3672222222217,
+              "meanNegativeKwOverAllFrames": -649.4843055555565
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2287,
+              "negativeErrorFrames": 4900,
+              "maxPositiveKw": 3896,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 549.0052777777776,
+              "meanNegativeKwOverAllFrames": -223.23750000000345
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2287,
+              "negativeErrorFrames": 4900,
+              "maxPositiveKw": 3896,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 549.0052777777776,
+              "meanNegativeKwOverAllFrames": -223.23750000000345
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3919,
+              "negativeErrorFrames": 3269,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 150.8558333333332,
+              "meanNegativeKwOverAllFrames": -995.6126388888867
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3919,
+              "negativeErrorFrames": 3269,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 150.8558333333332,
+              "meanNegativeKwOverAllFrames": -995.6126388888867
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2065,
+              "negativeErrorFrames": 5032,
+              "maxPositiveKw": 1140,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 107.68666666666661,
+              "meanNegativeKwOverAllFrames": -372.2243055555508
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2065,
+              "negativeErrorFrames": 5032,
+              "maxPositiveKw": 1140,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 107.68666666666661,
+              "meanNegativeKwOverAllFrames": -372.2243055555508
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 307,
+              "negativeErrorFrames": 5120,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 108.86583333333338,
+              "meanNegativeKwOverAllFrames": -547.4169444443068
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 307,
+              "negativeErrorFrames": 5120,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 108.86583333333338,
+              "meanNegativeKwOverAllFrames": -547.4169444443068
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 5731,
+              "maxPositiveKw": 4034,
+              "maxNegativeKw": -3159,
+              "meanPositiveKwOverAllFrames": 359.35486111111135,
+              "meanNegativeKwOverAllFrames": -49.995000000012375
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 5731,
+              "maxPositiveKw": 4034,
+              "maxNegativeKw": -3159,
+              "meanPositiveKwOverAllFrames": 359.35486111111135,
+              "meanNegativeKwOverAllFrames": -49.995000000012375
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          }
+        ],
+        "comparators": [
+          {
+            "id": 1,
+            "before": "^(1|0\\.(?:83[4-9][0-9]*|8[4-9][0-9]*|9[0-9]*))$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "0",
+              "Output": "0.834",
+              "FalseOutput": "0.834",
+              "Value1": "0.834"
+            }
+          },
+          {
+            "id": 8,
+            "before": "^(?:[1-4]?.{1,3}|5[0,1]..)$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "2",
+              "FalseOutput": "10000",
+              "Value1": "5200",
+              "Value2": "5200"
+            }
+          }
+        ],
+        "afterSha256": "f78169fd32d75e0e37ce078b8666af3b2649dd019f358770c2479cb520fff6ba"
+      },
+      {
+        "relative": "反应堆/控制模板/KB自适应温控.txt",
+        "name": "kb-bounds",
+        "beforeSha256": "990e856cbdbd673d8f490e79d5c6fa2472025ac7c0e0c9de58f5d16715a9a3a8",
+        "afterCircuitSha256": "21302709f56997aa89a1f061d257f68ce6adee5f61903f5613a0d65bda827057",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 1409
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 1408
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "idle",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "idle",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [
+          {
+            "name": "load-wave-1",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2886,
+              "negativeErrorFrames": 4311,
+              "maxPositiveKw": 2996,
+              "maxNegativeKw": -4368,
+              "meanPositiveKwOverAllFrames": 405.2594444444453,
+              "meanNegativeKwOverAllFrames": -575.7570833333331
+            }
+          },
+          {
+            "name": "load-wave-1",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2886,
+              "negativeErrorFrames": 4311,
+              "maxPositiveKw": 2996,
+              "maxNegativeKw": -4368,
+              "meanPositiveKwOverAllFrames": 405.2594444444453,
+              "meanNegativeKwOverAllFrames": -575.7570833333331
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3533,
+              "negativeErrorFrames": 3656,
+              "maxPositiveKw": 3962,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 692.1812500000001,
+              "meanNegativeKwOverAllFrames": -769.9805555555585
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3533,
+              "negativeErrorFrames": 3656,
+              "maxPositiveKw": 3962,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 692.1812500000001,
+              "meanNegativeKwOverAllFrames": -769.9805555555585
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3733,
+              "negativeErrorFrames": 3443,
+              "maxPositiveKw": 2905,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 295.19388888888915,
+              "meanNegativeKwOverAllFrames": -301.9420833333344
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3733,
+              "negativeErrorFrames": 3443,
+              "maxPositiveKw": 2905,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 295.19388888888915,
+              "meanNegativeKwOverAllFrames": -301.9420833333344
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3401,
+              "negativeErrorFrames": 3789,
+              "maxPositiveKw": 2642,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 753.3011111111072,
+              "meanNegativeKwOverAllFrames": -891.5319444444519
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3401,
+              "negativeErrorFrames": 3789,
+              "maxPositiveKw": 2642,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 753.3011111111072,
+              "meanNegativeKwOverAllFrames": -891.5319444444519
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3400,
+              "negativeErrorFrames": 3772,
+              "maxPositiveKw": 2585,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 631.7924999999989,
+              "meanNegativeKwOverAllFrames": -758.5134722222231
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3400,
+              "negativeErrorFrames": 3772,
+              "maxPositiveKw": 2585,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 631.7924999999989,
+              "meanNegativeKwOverAllFrames": -758.5134722222231
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2303,
+              "negativeErrorFrames": 4856,
+              "maxPositiveKw": 3901,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 564.9605555555555,
+              "meanNegativeKwOverAllFrames": -170.63833333332835
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2303,
+              "negativeErrorFrames": 4856,
+              "maxPositiveKw": 3901,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 564.9605555555555,
+              "meanNegativeKwOverAllFrames": -170.63833333332835
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2103,
+              "negativeErrorFrames": 5070,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 20.955138888889024,
+              "meanNegativeKwOverAllFrames": -1085.6159722222258
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2103,
+              "negativeErrorFrames": 5070,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 20.955138888889024,
+              "meanNegativeKwOverAllFrames": -1085.6159722222258
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2046,
+              "negativeErrorFrames": 5007,
+              "maxPositiveKw": 1178,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 99.5413888888889,
+              "meanNegativeKwOverAllFrames": -327.63513888889383
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2046,
+              "negativeErrorFrames": 5007,
+              "maxPositiveKw": 1178,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 99.5413888888889,
+              "meanNegativeKwOverAllFrames": -327.63513888889383
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 309,
+              "negativeErrorFrames": 1946,
+              "maxPositiveKw": 4901,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 109.87361111111115,
+              "meanNegativeKwOverAllFrames": -546.0969444444457
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 309,
+              "negativeErrorFrames": 1946,
+              "maxPositiveKw": 4901,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 109.87361111111115,
+              "meanNegativeKwOverAllFrames": -546.0969444444457
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 312,
+              "maxPositiveKw": 2442,
+              "maxNegativeKw": -4929,
+              "meanPositiveKwOverAllFrames": 199.15361111111093,
+              "meanNegativeKwOverAllFrames": -112.20027777777771
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 312,
+              "maxPositiveKw": 2442,
+              "maxNegativeKw": -4929,
+              "meanPositiveKwOverAllFrames": 199.15361111111093,
+              "meanNegativeKwOverAllFrames": -112.20027777777771
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          }
+        ],
+        "comparators": [
+          {
+            "id": 3,
+            "before": "^(?!-?0$)(.+)$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "0",
+              "Output": "1",
+              "FalseOutput": "1",
+              "Value2": "0"
+            }
+          },
+          {
+            "id": 22,
+            "before": "^(0|[1-9]\\d{0,2}|[1-4]\\d{3}|50[0-4]\\d)$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "2",
+              "FalseOutput": "999999",
+              "Value1": "5050",
+              "Value2": "5050"
+            }
+          }
+        ],
+        "afterSha256": "a9ac3343ee6fd62038a569e33bb0a09a7b047a144225c2b8aa8cb7b0c7a03902"
+      },
+      {
+        "relative": "反应堆/控制模板/云闪新自适应温控.txt",
+        "name": "new-yun-bounds",
+        "beforeSha256": "fbb686cd4c1838206c45000b0a49816ab165fb78872d9ba9157224c4811f9880",
+        "afterCircuitSha256": "80bfea5f90820abed7dae429c04aff1f2a3cc4b55ca0aa63c13f1b849675c05c",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 1409
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 1408
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "idle",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "idle",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [
+          {
+            "name": "load-wave-1",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2440,
+              "negativeErrorFrames": 4703,
+              "maxPositiveKw": 3036,
+              "maxNegativeKw": -4368,
+              "meanPositiveKwOverAllFrames": 249.14402777777775,
+              "meanNegativeKwOverAllFrames": -455.6830555555572
+            }
+          },
+          {
+            "name": "load-wave-1",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2440,
+              "negativeErrorFrames": 4703,
+              "maxPositiveKw": 3036,
+              "maxNegativeKw": -4368,
+              "meanPositiveKwOverAllFrames": 249.14402777777775,
+              "meanNegativeKwOverAllFrames": -455.6830555555572
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3797,
+              "negativeErrorFrames": 3342,
+              "maxPositiveKw": 4229,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 485.5834722222232,
+              "meanNegativeKwOverAllFrames": -464.0384722222232
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3797,
+              "negativeErrorFrames": 3342,
+              "maxPositiveKw": 4229,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 485.5834722222232,
+              "meanNegativeKwOverAllFrames": -464.0384722222232
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2404,
+              "negativeErrorFrames": 2747,
+              "maxPositiveKw": 3078,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 335.8581944444454,
+              "meanNegativeKwOverAllFrames": -306.5849999999999
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2404,
+              "negativeErrorFrames": 2747,
+              "maxPositiveKw": 3078,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 335.8581944444454,
+              "meanNegativeKwOverAllFrames": -306.5849999999999
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3380,
+              "negativeErrorFrames": 3811,
+              "maxPositiveKw": 1800,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 519.8919444444449,
+              "meanNegativeKwOverAllFrames": -687.3638888888893
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3380,
+              "negativeErrorFrames": 3811,
+              "maxPositiveKw": 1800,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 519.8919444444449,
+              "meanNegativeKwOverAllFrames": -687.3638888888893
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3753,
+              "negativeErrorFrames": 3417,
+              "maxPositiveKw": 3405,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 383.4136111111121,
+              "meanNegativeKwOverAllFrames": -354.81180555555403
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3753,
+              "negativeErrorFrames": 3417,
+              "maxPositiveKw": 3405,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 383.4136111111121,
+              "meanNegativeKwOverAllFrames": -354.81180555555403
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2696,
+              "negativeErrorFrames": 4492,
+              "maxPositiveKw": 3904,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 582.4344444444431,
+              "meanNegativeKwOverAllFrames": -162.57194444441123
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2696,
+              "negativeErrorFrames": 4492,
+              "maxPositiveKw": 3904,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 582.4344444444431,
+              "meanNegativeKwOverAllFrames": -162.57194444441123
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 302,
+              "negativeErrorFrames": 6887,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 21.844444444444434,
+              "meanNegativeKwOverAllFrames": -1152.7299999999766
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 302,
+              "negativeErrorFrames": 6887,
+              "maxPositiveKw": 1311,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 21.844444444444434,
+              "meanNegativeKwOverAllFrames": -1152.7299999999766
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2113,
+              "negativeErrorFrames": 4889,
+              "maxPositiveKw": 1299,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 109.40861111111117,
+              "meanNegativeKwOverAllFrames": -298.0205555555787
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2113,
+              "negativeErrorFrames": 4889,
+              "maxPositiveKw": 1299,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 109.40861111111117,
+              "meanNegativeKwOverAllFrames": -298.0205555555787
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 312,
+              "negativeErrorFrames": 1617,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 110.53625,
+              "meanNegativeKwOverAllFrames": -548.155694444444
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 312,
+              "negativeErrorFrames": 1617,
+              "maxPositiveKw": 4904,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 110.53625,
+              "meanNegativeKwOverAllFrames": -548.155694444444
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 191,
+              "maxPositiveKw": 4121,
+              "maxNegativeKw": -2694,
+              "meanPositiveKwOverAllFrames": 365.59708333333316,
+              "meanNegativeKwOverAllFrames": -37.555416666666694
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 191,
+              "maxPositiveKw": 4121,
+              "maxNegativeKw": -2694,
+              "meanPositiveKwOverAllFrames": 365.59708333333316,
+              "meanNegativeKwOverAllFrames": -37.555416666666694
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          }
+        ],
+        "comparators": [
+          {
+            "id": 2,
+            "before": "^(?!-?0$)(.+)$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "0",
+              "Output": "1",
+              "FalseOutput": "1",
+              "Value2": "0"
+            }
+          },
+          {
+            "id": 21,
+            "before": "^(?:[1-4]?.{1,3}|5[0,1]..)$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "2",
+              "FalseOutput": "10000",
+              "Value1": "5200",
+              "Value2": "5200"
+            }
+          }
+        ],
+        "afterSha256": "67e81d6ac235ae18520be041f3d0d85496b5f33375a908b641079a7c095ad972"
+      },
+      {
+        "relative": "反应堆/控制模板/云闪旧温控.txt",
+        "name": "old-yun-heat",
+        "beforeSha256": "cc9392bcf106472b11f79fff423604fe2941cc85b6d7a3b85ea4eec5ce31f606",
+        "afterCircuitSha256": "a33b38674f4d3882b5f551435663fcdbc7da7046635813bc770b89ce6b5e7dd4",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 1409
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 1408
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "idle",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "idle",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [
+          {
+            "name": "load-wave-1",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2554,
+              "negativeErrorFrames": 4642,
+              "maxPositiveKw": 3032,
+              "maxNegativeKw": -4359,
+              "meanPositiveKwOverAllFrames": 460.69208333333364,
+              "meanNegativeKwOverAllFrames": -994.9772222222199
+            }
+          },
+          {
+            "name": "load-wave-1",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2554,
+              "negativeErrorFrames": 4643,
+              "maxPositiveKw": 3036,
+              "maxNegativeKw": -4368,
+              "meanPositiveKwOverAllFrames": 460.93111111111136,
+              "meanNegativeKwOverAllFrames": -995.3697222222202
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3567,
+              "negativeErrorFrames": 3619,
+              "maxPositiveKw": 4203,
+              "maxNegativeKw": -4488,
+              "meanPositiveKwOverAllFrames": 697.6133333333332,
+              "meanNegativeKwOverAllFrames": -741.723333333333
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3569,
+              "negativeErrorFrames": 3620,
+              "maxPositiveKw": 4205,
+              "maxNegativeKw": -4484,
+              "meanPositiveKwOverAllFrames": 697.0098611111117,
+              "meanNegativeKwOverAllFrames": -741.8475000000011
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3623,
+              "negativeErrorFrames": 3369,
+              "maxPositiveKw": 3476,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 350.66722222222967,
+              "meanNegativeKwOverAllFrames": -278.95875000000007
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3611,
+              "negativeErrorFrames": 3359,
+              "maxPositiveKw": 3480,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 351.62236111111827,
+              "meanNegativeKwOverAllFrames": -277.4780555555559
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2895,
+              "negativeErrorFrames": 4295,
+              "maxPositiveKw": 2871,
+              "maxNegativeKw": -4677,
+              "meanPositiveKwOverAllFrames": 472.8499999999987,
+              "meanNegativeKwOverAllFrames": -1002.779999999998
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2895,
+              "negativeErrorFrames": 4295,
+              "maxPositiveKw": 2863,
+              "maxNegativeKw": -4673,
+              "meanPositiveKwOverAllFrames": 472.7427777777765,
+              "meanNegativeKwOverAllFrames": -1003.2526388888868
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3428,
+              "negativeErrorFrames": 3748,
+              "maxPositiveKw": 3120,
+              "maxNegativeKw": -4662,
+              "meanPositiveKwOverAllFrames": 495.5000000000005,
+              "meanNegativeKwOverAllFrames": -607.691944444444
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3425,
+              "negativeErrorFrames": 3746,
+              "maxPositiveKw": 3111,
+              "maxNegativeKw": -4658,
+              "meanPositiveKwOverAllFrames": 493.9091666666668,
+              "meanNegativeKwOverAllFrames": -607.7662499999997
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2338,
+              "negativeErrorFrames": 4840,
+              "maxPositiveKw": 3949,
+              "maxNegativeKw": -2580,
+              "meanPositiveKwOverAllFrames": 567.5500000000001,
+              "meanNegativeKwOverAllFrames": -183.54652777778978
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2340,
+              "negativeErrorFrames": 4841,
+              "maxPositiveKw": 3949,
+              "maxNegativeKw": -2576,
+              "meanPositiveKwOverAllFrames": 567.9298611111108,
+              "meanNegativeKwOverAllFrames": -183.12972222223416
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3108,
+              "negativeErrorFrames": 4080,
+              "maxPositiveKw": 2159,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 228.05986111111247,
+              "meanNegativeKwOverAllFrames": -1092.1694444444452
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3108,
+              "negativeErrorFrames": 4080,
+              "maxPositiveKw": 2151,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 227.97916666666814,
+              "meanNegativeKwOverAllFrames": -1092.5056944444452
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2039,
+              "negativeErrorFrames": 5023,
+              "maxPositiveKw": 1352,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 107.87180555555564,
+              "meanNegativeKwOverAllFrames": -323.65819444444696
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2044,
+              "negativeErrorFrames": 5008,
+              "maxPositiveKw": 1345,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 107.27263888888889,
+              "meanNegativeKwOverAllFrames": -323.15138888889226
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 327,
+              "negativeErrorFrames": 1576,
+              "maxPositiveKw": 4949,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 110.69708333333335,
+              "meanNegativeKwOverAllFrames": -572.7418055555553
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 327,
+              "negativeErrorFrames": 1575,
+              "maxPositiveKw": 4949,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 110.69708333333335,
+              "meanNegativeKwOverAllFrames": -572.0543055555552
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1166,
+              "negativeErrorFrames": 131,
+              "maxPositiveKw": 4539,
+              "maxNegativeKw": -1615,
+              "meanPositiveKwOverAllFrames": 381.1545833333336,
+              "meanNegativeKwOverAllFrames": -15.368611111111113
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 132,
+              "maxPositiveKw": 4539,
+              "maxNegativeKw": -1633,
+              "meanPositiveKwOverAllFrames": 381.64791666666696,
+              "meanNegativeKwOverAllFrames": -15.636111111111102
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.8784722220303
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2984.7690277775855
+            }
+          }
+        ],
+        "comparators": [
+          {
+            "id": 9,
+            "before": "^(?:[5-9][0-9]{3}|[1-9][0-9]{4,})$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "0",
+              "Output": "1",
+              "FalseOutput": "",
+              "Value2": "4999"
+            }
+          }
+        ],
+        "afterSha256": "8bd97de0810dc778f2f0cd6d52b6c4175b3b2ae93b37f07b38cab54c5da9a4e4"
+      },
+      {
+        "relative": "反应堆/航行自适应超频反应堆_标准引擎信号版.txt",
+        "name": "engine-speed",
+        "beforeSha256": "46b46004418e0204cb118693b4c0c0cafc618f401dfd2a7261469f88640658c6",
+        "afterCircuitSha256": "5883313ce5c3cfbbb2dc9a7938eeb8919c2330675c77e0eed7ea3d9f5f753260",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 1406
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 1406
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "idle",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "idle",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "thresholds and cold restart",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "changing load and rounded temperatures",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "partial device signals",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "zero forecast and factor boundaries",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [
+          {
+            "name": "load-wave-1",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2119,
+              "negativeErrorFrames": 5072,
+              "maxPositiveKw": 1788,
+              "maxNegativeKw": -4373,
+              "meanPositiveKwOverAllFrames": 91.96194444444414,
+              "meanNegativeKwOverAllFrames": -625.7343055555614
+            }
+          },
+          {
+            "name": "load-wave-1",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2118,
+              "negativeErrorFrames": 5073,
+              "maxPositiveKw": 1784,
+              "maxNegativeKw": -4371,
+              "meanPositiveKwOverAllFrames": 91.84749999999966,
+              "meanNegativeKwOverAllFrames": -625.4087500000059
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2736,
+              "negativeErrorFrames": 4450,
+              "maxPositiveKw": 4221,
+              "maxNegativeKw": -4492,
+              "meanPositiveKwOverAllFrames": 341.3508333333343,
+              "meanNegativeKwOverAllFrames": -830.4174999999988
+            }
+          },
+          {
+            "name": "load-wave-2",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2736,
+              "negativeErrorFrames": 4450,
+              "maxPositiveKw": 4225,
+              "maxNegativeKw": -4488,
+              "meanPositiveKwOverAllFrames": 341.4526388888904,
+              "meanNegativeKwOverAllFrames": -830.2337499999982
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1744,
+              "negativeErrorFrames": 5432,
+              "maxPositiveKw": 3196,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 252.91999999999982,
+              "meanNegativeKwOverAllFrames": -479.7238888888804
+            }
+          },
+          {
+            "name": "load-wave-3",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1745,
+              "negativeErrorFrames": 5431,
+              "maxPositiveKw": 3192,
+              "maxNegativeKw": -2950,
+              "meanPositiveKwOverAllFrames": 252.60027777777756,
+              "meanNegativeKwOverAllFrames": -479.6655555555471
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2929,
+              "negativeErrorFrames": 4268,
+              "maxPositiveKw": 1825,
+              "maxNegativeKw": -4681,
+              "meanPositiveKwOverAllFrames": 469.59208333333146,
+              "meanNegativeKwOverAllFrames": -1072.8413888888913
+            }
+          },
+          {
+            "name": "load-wave-4",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 2928,
+              "negativeErrorFrames": 4269,
+              "maxPositiveKw": 1824,
+              "maxNegativeKw": -4677,
+              "meanPositiveKwOverAllFrames": 469.27097222222204,
+              "meanNegativeKwOverAllFrames": -1073.1226388888904
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3015,
+              "negativeErrorFrames": 4160,
+              "maxPositiveKw": 3396,
+              "maxNegativeKw": -4666,
+              "meanPositiveKwOverAllFrames": 276.72555555555624,
+              "meanNegativeKwOverAllFrames": -792.8294444444415
+            }
+          },
+          {
+            "name": "load-wave-5",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 3016,
+              "negativeErrorFrames": 4160,
+              "maxPositiveKw": 3401,
+              "maxNegativeKw": -4662,
+              "meanPositiveKwOverAllFrames": 276.800972222223,
+              "meanNegativeKwOverAllFrames": -792.5179166666638
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1851,
+              "negativeErrorFrames": 5348,
+              "maxPositiveKw": 3079,
+              "maxNegativeKw": -2584,
+              "meanPositiveKwOverAllFrames": 366.54305555555493,
+              "meanNegativeKwOverAllFrames": -619.5244444444452
+            }
+          },
+          {
+            "name": "load-wave-6",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1850,
+              "negativeErrorFrames": 5350,
+              "maxPositiveKw": 3074,
+              "maxNegativeKw": -2580,
+              "meanPositiveKwOverAllFrames": 366.6920833333329,
+              "meanNegativeKwOverAllFrames": -619.3248611111117
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 553,
+              "negativeErrorFrames": 6625,
+              "maxPositiveKw": 1303,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 14.68972222222221,
+              "meanNegativeKwOverAllFrames": -1120.636527777781
+            }
+          },
+          {
+            "name": "load-wave-7",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 553,
+              "negativeErrorFrames": 6627,
+              "maxPositiveKw": 1307,
+              "maxNegativeKw": -4943,
+              "meanPositiveKwOverAllFrames": 14.631666666666668,
+              "meanNegativeKwOverAllFrames": -1120.3138888888923
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 6023,
+              "maxPositiveKw": 1181,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 34.11208333333338,
+              "meanNegativeKwOverAllFrames": -601.1112500000006
+            }
+          },
+          {
+            "name": "load-wave-8",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "thorium",
+              "uranium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1167,
+              "negativeErrorFrames": 6022,
+              "maxPositiveKw": 1168,
+              "maxNegativeKw": -2450,
+              "meanPositiveKwOverAllFrames": 34.083055555555596,
+              "meanNegativeKwOverAllFrames": -600.6337500000008
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 263,
+              "negativeErrorFrames": 5400,
+              "maxPositiveKw": 4250,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 80.11305555555555,
+              "meanNegativeKwOverAllFrames": -945.1463888887766
+            }
+          },
+          {
+            "name": "hot-start",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 263,
+              "negativeErrorFrames": 5400,
+              "maxPositiveKw": 4250,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 80.11305555555555,
+              "meanNegativeKwOverAllFrames": -944.5630555554434
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1165,
+              "negativeErrorFrames": 6001,
+              "maxPositiveKw": 2411,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 194.09305555555548,
+              "meanNegativeKwOverAllFrames": -704.9922222221869
+            }
+          },
+          {
+            "name": "idle-to-full-load",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [
+              "fulgurium",
+              "fulgurium",
+              "fulgurium",
+              "fulgurium"
+            ],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 1166,
+              "negativeErrorFrames": 6001,
+              "maxPositiveKw": 2411,
+              "maxNegativeKw": -5000,
+              "meanPositiveKwOverAllFrames": 194.09458333333325,
+              "meanNegativeKwOverAllFrames": -705.0411111110758
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "early",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2985.1387499998077
+            }
+          },
+          {
+            "name": "zero-fuel-shutdown",
+            "phase": "late",
+            "frames": 7200,
+            "rods": [],
+            "maxPowerDifference": 0,
+            "maxTemperatureDifference": 0,
+            "maxCommandDifference": 0,
+            "baselineLoadFit": {
+              "positiveErrorFrames": 0,
+              "negativeErrorFrames": 7200,
+              "maxPositiveKw": 0,
+              "maxNegativeKw": -3000,
+              "meanPositiveKwOverAllFrames": 0,
+              "meanNegativeKwOverAllFrames": -2985.038888888697
+            }
+          }
+        ],
+        "comparators": [
+          {
+            "id": 11,
+            "before": "^[+-]?(?:(?:[1-9][0-9]{2,}|[2-9][0-9]|1[1-9])(?:\\.[0-9]*)?|10\\.[0-9]*[1-9][0-9]*)$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "0",
+              "Output": "2.3",
+              "FalseOutput": "1.7",
+              "Value2": "10"
+            }
+          }
+        ],
+        "afterSha256": "e74caeea4323e7cc796ddb466ce3dd0f6984df83f1c600094f9ccb90f7a6728a"
+      },
+      {
+        "relative": "杂项/低耐久闪灯.txt",
+        "name": "blink-low",
+        "beforeSha256": "edb8ae600dc5c2cc9dc8e1b627d2ff91688e4529e7569ae3f78134b64564b717",
+        "afterCircuitSha256": "7ef825fa4aa84ea9a09146acbe9d6af83c9ca883bce749bd031e3366b328aea1",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 760
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 760
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "condition integers, unplugged and absent inputs",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "condition integers, unplugged and absent inputs",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "condition endpoints at each scan position",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "condition endpoints at each scan position",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [],
+        "comparators": [
+          {
+            "id": 0,
+            "before": "^([0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          }
+        ],
+        "afterSha256": "871f1fc784af1035013a503c388317a5231ba5a59c074c5b323a0acaba1b9ba8"
+      },
+      {
+        "relative": "杂项/低耐久闪灯_时序安全版.txt",
+        "name": "blink-safe-low",
+        "beforeSha256": "88fbdcddb3c0c6d95e05ae50dfbed3fb25a1cad425a055abc5f4f38d2ea5d2b7",
+        "afterCircuitSha256": "f839b70882cd56be61528f687685e5379763b289c338135e9f6202e727600031",
+        "native": [
+          {
+            "late": false,
+            "frames": 760,
+            "outputs": 7600
+          },
+          {
+            "late": true,
+            "frames": 760,
+            "outputs": 7600
+          }
+        ],
+        "openLoop": [
+          {
+            "profile": "condition integers, unplugged and absent inputs",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "condition integers, unplugged and absent inputs",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "condition endpoints at each scan position",
+            "late": false,
+            "diffs": 0,
+            "first": null
+          },
+          {
+            "profile": "condition endpoints at each scan position",
+            "late": true,
+            "diffs": 0,
+            "first": null
+          }
+        ],
+        "closedLoop": [],
+        "comparators": [
+          {
+            "id": 3,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 4,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 5,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 6,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 7,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 8,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 9,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 10,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 11,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          },
+          {
+            "id": 12,
+            "before": "^(?:[0-9]|1[0-9])(?:\\.[0-9]*)?$",
+            "prefab": "greatercomponent",
+            "properties": {
+              "TimeFrame": "600000",
+              "Output": "0",
+              "FalseOutput": "0",
+              "Value1": "20",
+              "Value2": "20"
+            }
+          }
+        ],
+        "afterSha256": "8ba026a45a3490cab14644c0163e30fd8794c8e9debec53685cc1576d281868c"
+      }
+    ],
+    "retained": [
+      {
+        "relative": "反应堆/理论最优温控反应堆.txt",
+        "trial": "theory-heat",
+        "firstMismatch": {
+          "profile": "partial device signals",
+          "late": false,
+          "diffs": 100,
+          "first": {
+            "frame": 627,
+            "values": [
+              [
+                [
+                  "signal_out2",
+                  "99.1"
+                ]
+              ],
+              [
+                [
+                  "signal_out2",
+                  "99.1"
+                ],
+                [
+                  "signal_out1",
+                  "11.591682"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "relative": "反应堆/理论最优温控反应堆.txt",
+        "trial": "theory-product",
+        "firstMismatch": {
+          "profile": "thresholds and cold restart",
+          "late": false,
+          "diffs": 1,
+          "first": {
+            "frame": 1,
+            "values": [
+              [
+                [
+                  "signal_out2",
+                  "85"
+                ]
+              ],
+              [
+                [
+                  "signal_out2",
+                  "85"
+                ],
+                [
+                  "signal_out1",
+                  "53.125"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "relative": "backup/[WIP]理论最优温控反应堆.txt",
+        "trial": "backup-heat",
+        "firstMismatch": {
+          "profile": "partial device signals",
+          "late": false,
+          "diffs": 100,
+          "first": {
+            "frame": 627,
+            "values": [
+              [
+                [
+                  "signal_out2",
+                  "99.1"
+                ]
+              ],
+              [
+                [
+                  "signal_out2",
+                  "99.1"
+                ],
+                [
+                  "signal_out1",
+                  "8.258333"
+                ]
+              ]
+            ]
+          }
+        }
+      },
+      {
+        "relative": "反应堆/控制模板/露卡温控.txt",
+        "trial": "ruka-magnitude",
+        "firstMismatch": {
+          "profile": "partial device signals",
+          "late": false,
+          "diffs": 65,
+          "first": {
+            "frame": 681,
+            "values": [
+              [
+                [
+                  "signal_out2",
+                  "99.1"
+                ]
+              ],
+              [
+                [
+                  "signal_out2",
+                  "99.1"
+                ],
+                [
+                  "signal_out1",
+                  "11.505834"
+                ]
+              ]
+            ]
+          }
+        }
+      }
+    ],
+    "remainingRegex": [
+      {
+        "reason": "保持缺少温度输入时的静默或启动时的选择状态",
+        "components": [
+          {
+            "file": "backup/[WIP]理论最优温控反应堆.txt",
+            "component": 26
+          },
+          {
+            "file": "反应堆/理论最优温控反应堆.txt",
+            "component": 22
+          },
+          {
+            "file": "反应堆/理论最优温控反应堆.txt",
+            "component": 32
+          }
+        ]
+      },
+      {
+        "reason": "燃料采样格式筛选或字段捕获",
+        "components": [
+          {
+            "file": "反应堆/(WIP)反应堆燃料剩余时间计算.txt",
+            "component": 13
+          },
+          {
+            "file": "反应堆/(WIP)反应堆燃料剩余时间计算_时序安全版.txt",
+            "component": 10
+          },
+          {
+            "file": "反应堆/(WIP)反应堆燃料剩余时间计算_时序安全版.txt",
+            "component": 21
+          }
+        ]
+      },
+      {
+        "reason": "燃料档位、数值差和完整提示正文",
+        "components": [
+          {
+            "file": "反应堆/反应堆燃料提示.txt",
+            "component": 8
+          },
+          {
+            "file": "反应堆/反应堆燃料提示.txt",
+            "component": 11
+          },
+          {
+            "file": "反应堆/反应堆燃料提示.txt",
+            "component": 14
+          },
+          {
+            "file": "反应堆/反应堆燃料提示_时序安全版.txt",
+            "component": 8
+          },
+          {
+            "file": "反应堆/反应堆燃料提示_时序安全版.txt",
+            "component": 11
+          },
+          {
+            "file": "反应堆/反应堆燃料提示_时序安全版.txt",
+            "component": 14
+          }
+        ]
+      },
+      {
+        "reason": "绝对差值比的双侧阈值",
+        "components": [
+          {
+            "file": "反应堆/控制模板/云闪旧温控.txt",
+            "component": 8
+          }
+        ]
+      },
+      {
+        "reason": "双侧温差范围与缺少负载读数时的输出抑制",
+        "components": [
+          {
+            "file": "反应堆/控制模板/露卡温控.txt",
+            "component": 5
+          }
+        ]
+      },
+      {
+        "reason": "拆分和提取排队消息",
+        "components": [
+          {
+            "file": "杂项/(WIP)聊天栏输出器.txt",
+            "component": 1
+          },
+          {
+            "file": "杂项/(WIP)聊天栏输出器.txt",
+            "component": 5
+          }
+        ]
+      },
+      {
+        "reason": "相位区间或分档捕获",
+        "components": [
+          {
+            "file": "杂项/负载模板/混合波负载.txt",
+            "component": 6
+          },
+          {
+            "file": "杂项/负载模板/混合波负载_时序安全版.txt",
+            "component": 16
+          }
+        ]
+      },
+      {
+        "reason": "组合状态和触发脉冲共同决定动作",
+        "components": [
+          {
+            "file": "气闸/标准对接舱口.txt",
+            "component": 6
+          },
+          {
+            "file": "气闸/自动气闸控制器.txt",
+            "component": 7
+          }
+        ]
+      },
+      {
+        "reason": "电压区间与可用读数筛选",
+        "components": [
+          {
+            "file": "电网/低压电网控制器_时序安全版.txt",
+            "component": 2
+          },
+          {
+            "file": "电网/低压电网控制器_时序安全版.txt",
+            "component": 5
+          }
+        ]
+      }
+    ]
+  },
+  "yunshanOldReference": {
+    "previousPeakKw": 92,
+    "fixed": [
+      {
+        "loadIndex": 0,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 1,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0
+        }
+      },
+      {
+        "loadIndex": 1,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 2,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000022222222284540294
+        }
+      },
+      {
+        "loadIndex": 2,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 3,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 6.66666666759852e-7
+        }
+      },
+      {
+        "loadIndex": 3,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 4,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0
+        }
+      },
+      {
+        "loadIndex": 4,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 5,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000022222222284540294
+        }
+      },
+      {
+        "loadIndex": 5,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 6,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 6.66666666759852e-7
+        }
+      },
+      {
+        "loadIndex": 6,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 7,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0
+        }
+      },
+      {
+        "loadIndex": 7,
+        "exactBeforeAfter": true,
+        "reference": {
+          "loadPreset": 8,
+          "frames": 7200,
+          "upgraded": false,
+          "sourceErrors": 0,
+          "maxTemperatureSignalDifference": 0,
+          "maxPowerKwDifference": 0,
+          "meanPowerKwDifference": 0,
+          "rmsPowerKwDifference": 0,
+          "framesPowerDifferenceAbove50Kw": 0,
+          "longestRunAbove50Kw": 0,
+          "referenceSignalDelayFrames": {
+            "signal_out1": 0,
+            "signal_out2": 0
+          },
+          "reactorIndex": 0,
+          "maxActualFissionDifference": 0,
+          "maxFissionTargetDifference": 0,
+          "maxCommandDifference": 0.0000022222222284540294
+        }
+      }
+    ]
+  },
+  "libraryDllVerification": {
+    "gameVersion": "1.15.33.2",
+    "files": 48,
+    "repositoryUnitTests": 105,
+    "waveformMaximumOutputDeltaPercentagePoints": 0.00002,
+    "waveformProfilesAboveStrictTolerance": 14,
+    "reactorFrameChecks": 1800,
+    "modSignalEvents": 1138986
+  },
+  "loadTemplateReplay": {
+    "sets": 16,
+    "frames": 115200,
+    "peakSmoothDeltaPercentagePoints": 0.020433198279413034,
+    "peakJumpFrames": 1,
+    "missingFrames": 0
+  }
+}

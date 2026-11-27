@@ -1,0 +1,1358 @@
+{
+  "game": "F:/Game/Steam/steamapps/common/Barotrauma",
+  "profile": "20px connector fonts, English and Simplified Chinese; 16px body; 32px title; 1x GUI scale; extra 16px connector margin",
+  "sourceCommit": "5332d91fe05e051db61360136b317389b5f5e3f3",
+  "rules": {
+    "connector": 32,
+    "padding": 64,
+    "header": 48,
+    "textPadding": 8
+  },
+  "components": {
+    "andcomponent": {
+      "width": 480,
+      "height": 192,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "equalscomponent": {
+      "width": 480,
+      "height": 192,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "greatercomponent": {
+      "width": 480,
+      "height": 192,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "addercomponent": {
+      "width": 416,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "colorcomponent": {
+      "width": 385,
+      "height": 192,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_r",
+          "signal_g",
+          "signal_b",
+          "signal_a"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_r",
+          "signal_g",
+          "signal_b",
+          "signal_a"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "subtractcomponent": {
+      "width": 416,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "multiplycomponent": {
+      "width": 416,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "dividecomponent": {
+      "width": 416,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "powcomponent": {
+      "width": 443,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "set_exponent"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "set_exponent"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "orcomponent": {
+      "width": 480,
+      "height": 192,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "xorcomponent": {
+      "width": 480,
+      "height": 192,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "notcomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "concatcomponent": {
+      "width": 416,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_1",
+          "signal_in_2"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "sincomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "coscomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "tancomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "asincomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "acoscomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "atancomponent": {
+      "width": 417,
+      "height": 160,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "signal_in_x",
+          "signal_in_y"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "signal_in_x",
+          "signal_in_y"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "roundcomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "ceilcomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "floorcomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "factorialcomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "abscomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "squarerootcomponent": {
+      "width": 393,
+      "height": 96,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "modulocomponent": {
+      "width": 435,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "set_modulus"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "set_modulus"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "relaycomponent": {
+      "width": 515,
+      "height": 352,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "power_in",
+          "signal_in_1",
+          "signal_in_2",
+          "toggle_state",
+          "set_state",
+          "signal_in_3",
+          "signal_in_4",
+          "signal_in_5"
+        ],
+        "English/outputs": [
+          "power_out",
+          "signal_out_1",
+          "signal_out_2",
+          "state_out",
+          "load_value_out",
+          "power_value_out",
+          "signal_out_3",
+          "signal_out_4",
+          "signal_out_5"
+        ],
+        "SimplifiedChinese/inputs": [
+          "power_in",
+          "signal_in_1",
+          "signal_in_2",
+          "toggle_state",
+          "set_state",
+          "signal_in_3",
+          "signal_in_4",
+          "signal_in_5"
+        ],
+        "SimplifiedChinese/outputs": [
+          "power_out",
+          "signal_out_1",
+          "signal_out_2",
+          "state_out",
+          "load_value_out",
+          "power_value_out",
+          "signal_out_3",
+          "signal_out_4",
+          "signal_out_5"
+        ]
+      }
+    },
+    "delaycomponent": {
+      "width": 398,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "set_delay"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "set_delay"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "memorycomponent": {
+      "width": 415,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "lock_state"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "lock_state"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "signalcheckcomponent": {
+      "width": 487,
+      "height": 192,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "set_output",
+          "set_falseoutput",
+          "set_targetsignal"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "set_output",
+          "set_falseoutput",
+          "set_targetsignal"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "regexcomponent": {
+      "width": 480,
+      "height": 160,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "set_output",
+          "set_falseoutput"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "oscillator": {
+      "width": 469,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "set_frequency",
+          "set_outputtype"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "set_frequency",
+          "set_outputtype"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "wificomponent": {
+      "width": 430,
+      "height": 128,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "set_channel"
+        ],
+        "English/outputs": [
+          "signal_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "set_channel"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out"
+        ]
+      }
+    },
+    "multiplexercomponent": {
+      "width": 518,
+      "height": 448,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in_0",
+          "signal_in_1",
+          "signal_in_2",
+          "signal_in_3",
+          "signal_in_4",
+          "signal_in_5",
+          "signal_in_6",
+          "signal_in_7",
+          "signal_in_8",
+          "signal_in_9",
+          "set_input",
+          "move_input"
+        ],
+        "English/outputs": [
+          "signal_out",
+          "selected_input_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in_0",
+          "signal_in_1",
+          "signal_in_2",
+          "signal_in_3",
+          "signal_in_4",
+          "signal_in_5",
+          "signal_in_6",
+          "signal_in_7",
+          "signal_in_8",
+          "signal_in_9",
+          "set_input",
+          "move_input"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out",
+          "selected_input_out"
+        ]
+      }
+    },
+    "demultiplexercomponent": {
+      "width": 560,
+      "height": 416,
+      "header": 48,
+      "connectorLabels": {
+        "English/inputs": [
+          "signal_in",
+          "set_output",
+          "move_output"
+        ],
+        "English/outputs": [
+          "signal_out_0",
+          "signal_out_1",
+          "signal_out_2",
+          "signal_out_3",
+          "signal_out_4",
+          "signal_out_5",
+          "signal_out_6",
+          "signal_out_7",
+          "signal_out_8",
+          "signal_out_9",
+          "selected_output_out"
+        ],
+        "SimplifiedChinese/inputs": [
+          "signal_in",
+          "set_output",
+          "move_output"
+        ],
+        "SimplifiedChinese/outputs": [
+          "signal_out_0",
+          "signal_out_1",
+          "signal_out_2",
+          "signal_out_3",
+          "signal_out_4",
+          "signal_out_5",
+          "signal_out_6",
+          "signal_out_7",
+          "signal_out_8",
+          "signal_out_9",
+          "selected_output_out"
+        ]
+      }
+    }
+  },
+  "advances": {
+    "body": {
+      " ": 4.0,
+      "!": 5.0,
+      "\"": 8.0,
+      "#": 9.0,
+      "$": 9.0,
+      "%": 15.0,
+      "&": 11.0,
+      "'": 5.0,
+      "(": 6.0,
+      ")": 6.0,
+      "*": 8.0,
+      "+": 9.0,
+      ",": 5.0,
+      "-": 6.0,
+      ".": 5.0,
+      "/": 6.0,
+      "0": 9.0,
+      "1": 9.0,
+      "2": 9.0,
+      "3": 9.0,
+      "4": 9.0,
+      "5": 9.0,
+      "6": 9.0,
+      "7": 9.0,
+      "8": 9.0,
+      "9": 9.0,
+      ":": 5.0,
+      ";": 5.0,
+      "<": 9.0,
+      "=": 9.0,
+      ">": 9.0,
+      "?": 8.0,
+      "@": 16.0,
+      "A": 10.0,
+      "B": 11.0,
+      "C": 10.0,
+      "D": 11.0,
+      "E": 10.0,
+      "F": 9.0,
+      "G": 11.0,
+      "H": 12.0,
+      "I": 5.0,
+      "J": 9.0,
+      "K": 11.0,
+      "L": 9.0,
+      "M": 13.0,
+      "N": 12.0,
+      "O": 12.0,
+      "P": 10.0,
+      "Q": 12.0,
+      "R": 10.0,
+      "S": 10.0,
+      "T": 10.0,
+      "U": 12.0,
+      "V": 10.0,
+      "W": 14.0,
+      "X": 10.0,
+      "Y": 9.0,
+      "Z": 10.0,
+      "[": 6.0,
+      "\\": 6.0,
+      "]": 6.0,
+      "^": 9.0,
+      "_": 9.0,
+      "`": 10.0,
+      "a": 9.0,
+      "b": 10.0,
+      "c": 8.0,
+      "d": 10.0,
+      "e": 9.0,
+      "f": 6.0,
+      "g": 9.0,
+      "h": 10.0,
+      "i": 5.0,
+      "j": 5.0,
+      "k": 9.0,
+      "l": 5.0,
+      "m": 15.0,
+      "n": 10.0,
+      "o": 10.0,
+      "p": 10.0,
+      "q": 10.0,
+      "r": 7.0,
+      "s": 8.0,
+      "t": 6.0,
+      "u": 10.0,
+      "v": 9.0,
+      "w": 13.0,
+      "x": 8.0,
+      "y": 9.0,
+      "z": 8.0,
+      "{": 6.0,
+      "|": 5.0,
+      "}": 6.0,
+      "~": 9.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      "": 16.0,
+      " ": 4.0,
+      "¡": 5.0,
+      "¢": 9.0,
+      "£": 9.0,
+      "¤": 9.0,
+      "¥": 9.0,
+      "¦": 5.0,
+      "§": 16.0,
+      "¨": 10.0,
+      "©": 13.0,
+      "ª": 6.0,
+      "«": 8.0,
+      "¬": 9.0,
+      "­": 9.0,
+      "®": 8.0,
+      "¯": 10.0,
+      "°": 6.0,
+      "±": 16.0,
+      "²": 7.0,
+      "³": 7.0,
+      "´": 10.0,
+      "µ": 10.0,
+      "¶": 16.0,
+      "·": 9.0,
+      "¸": 10.0,
+      "¹": 7.0,
+      "º": 7.0,
+      "»": 8.0,
+      "¼": 14.0,
+      "½": 15.0,
+      "¾": 14.0,
+      "¿": 8.0,
+      "À": 10.0,
+      "Á": 10.0,
+      "Â": 10.0,
+      "Ã": 10.0,
+      "Ä": 10.0,
+      "Å": 10.0,
+      "Æ": 15.0,
+      "Ç": 10.0,
+      "È": 10.0,
+      "É": 10.0,
+      "Ê": 10.0,
+      "Ë": 10.0,
+      "Ì": 5.0,
+      "Í": 5.0,
+      "Î": 5.0,
+      "Ï": 5.0,
+      "Ð": 12.0,
+      "Ñ": 12.0,
+      "Ò": 12.0,
+      "Ó": 12.0,
+      "Ô": 12.0,
+      "Õ": 12.0,
+      "Ö": 12.0,
+      "×": 16.0,
+      "Ø": 12.0,
+      "Ù": 12.0,
+      "Ú": 12.0,
+      "Û": 12.0,
+      "Ü": 12.0,
+      "Ý": 9.0,
+      "Þ": 11.0,
+      "ß": 11.0,
+      "à": 9.0,
+      "á": 9.0,
+      "â": 9.0,
+      "ã": 9.0,
+      "ä": 9.0,
+      "å": 9.0,
+      "æ": 14.0,
+      "ç": 8.0,
+      "è": 9.0,
+      "é": 9.0,
+      "ê": 9.0,
+      "ë": 9.0,
+      "ì": 5.0,
+      "í": 5.0,
+      "î": 5.0,
+      "ï": 5.0,
+      "ð": 10.0,
+      "ñ": 10.0,
+      "ò": 10.0,
+      "ó": 10.0,
+      "ô": 10.0,
+      "õ": 10.0,
+      "ö": 10.0,
+      "÷": 16.0,
+      "ø": 10.0,
+      "ù": 10.0,
+      "ú": 10.0,
+      "û": 10.0,
+      "ü": 10.0,
+      "ý": 9.0,
+      "þ": 10.0,
+      "ÿ": 9.0,
+      "π": 11.0,
+      "Δ": 11.0,
+      "δ": 10.0,
+      "σ": 10.0,
+      "％": 16.0,
+      "≤": 16.0,
+      "≥": 16.0,
+      "→": 16.0,
+      "①": 16.0,
+      "②": 16.0,
+      "③": 16.0,
+      "④": 16.0,
+      "⑤": 16.0,
+      "⑥": 16.0,
+      "⑦": 16.0,
+      "⑧": 16.0,
+      "⑨": 16.0,
+      "⑩": 16.0,
+      "（": 16.0,
+      "）": 16.0,
+      "【": 16.0,
+      "】": 16.0,
+      "；": 16.0,
+      "，": 16.0,
+      "。": 16.0,
+      "：": 16.0,
+      "“": 16.0,
+      "”": 16.0,
+      "‘": 16.0,
+      "’": 16.0,
+      "、": 16.0,
+      "—": 14.0,
+      "…": 16.0,
+      "℃": 16.0,
+      "α": 10.0,
+      "β": 10.0
+    },
+    "header": {
+      " ": 7.0,
+      "!": 12.0,
+      "\"": 18.0,
+      "#": 19.0,
+      "$": 19.0,
+      "%": 31.0,
+      "&": 24.0,
+      "'": 10.0,
+      "(": 12.0,
+      ")": 12.0,
+      "*": 16.0,
+      "+": 19.0,
+      ",": 10.0,
+      "-": 12.0,
+      ".": 10.0,
+      "/": 12.0,
+      "0": 19.0,
+      "1": 19.0,
+      "2": 19.0,
+      "3": 19.0,
+      "4": 19.0,
+      "5": 19.0,
+      "6": 19.0,
+      "7": 19.0,
+      "8": 19.0,
+      "9": 19.0,
+      ":": 10.0,
+      ";": 10.0,
+      "<": 19.0,
+      "=": 19.0,
+      ">": 19.0,
+      "?": 16.0,
+      "@": 32.0,
+      "A": 21.0,
+      "B": 22.0,
+      "C": 21.0,
+      "D": 23.0,
+      "E": 20.0,
+      "F": 19.0,
+      "G": 23.0,
+      "H": 24.0,
+      "I": 11.0,
+      "J": 18.0,
+      "K": 22.0,
+      "L": 18.0,
+      "M": 27.0,
+      "N": 24.0,
+      "O": 25.0,
+      "P": 21.0,
+      "Q": 25.0,
+      "R": 22.0,
+      "S": 20.0,
+      "T": 20.0,
+      "U": 24.0,
+      "V": 20.0,
+      "W": 29.0,
+      "X": 20.0,
+      "Y": 19.0,
+      "Z": 20.0,
+      "[": 12.0,
+      "\\": 12.0,
+      "]": 12.0,
+      "^": 19.0,
+      "_": 18.0,
+      "`": 20.0,
+      "a": 19.0,
+      "b": 21.0,
+      "c": 17.0,
+      "d": 21.0,
+      "e": 19.0,
+      "f": 12.0,
+      "g": 19.0,
+      "h": 20.0,
+      "i": 10.0,
+      "j": 10.0,
+      "k": 19.0,
+      "l": 10.0,
+      "m": 31.0,
+      "n": 21.0,
+      "o": 20.0,
+      "p": 21.0,
+      "q": 21.0,
+      "r": 14.0,
+      "s": 16.0,
+      "t": 13.0,
+      "u": 20.0,
+      "v": 18.0,
+      "w": 28.0,
+      "x": 18.0,
+      "y": 18.0,
+      "z": 16.0,
+      "{": 12.0,
+      "|": 9.0,
+      "}": 12.0,
+      "~": 19.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      "": 32.0,
+      " ": 7.0,
+      "¡": 12.0,
+      "¢": 19.0,
+      "£": 19.0,
+      "¤": 19.0,
+      "¥": 19.0,
+      "¦": 9.0,
+      "§": 32.0,
+      "¨": 20.0,
+      "©": 27.0,
+      "ª": 13.0,
+      "«": 17.0,
+      "¬": 19.0,
+      "­": 19.0,
+      "®": 16.0,
+      "¯": 20.0,
+      "°": 13.0,
+      "±": 32.0,
+      "²": 14.0,
+      "³": 14.0,
+      "´": 20.0,
+      "µ": 21.0,
+      "¶": 32.0,
+      "·": 19.0,
+      "¸": 20.0,
+      "¹": 14.0,
+      "º": 13.0,
+      "»": 17.0,
+      "¼": 29.0,
+      "½": 30.0,
+      "¾": 29.0,
+      "¿": 16.0,
+      "À": 21.0,
+      "Á": 21.0,
+      "Â": 21.0,
+      "Ã": 21.0,
+      "Ä": 21.0,
+      "Å": 21.0,
+      "Æ": 30.0,
+      "Ç": 21.0,
+      "È": 20.0,
+      "É": 20.0,
+      "Ê": 20.0,
+      "Ë": 20.0,
+      "Ì": 11.0,
+      "Í": 11.0,
+      "Î": 11.0,
+      "Ï": 11.0,
+      "Ð": 24.0,
+      "Ñ": 24.0,
+      "Ò": 25.0,
+      "Ó": 25.0,
+      "Ô": 25.0,
+      "Õ": 25.0,
+      "Ö": 25.0,
+      "×": 32.0,
+      "Ø": 25.0,
+      "Ù": 24.0,
+      "Ú": 24.0,
+      "Û": 24.0,
+      "Ü": 24.0,
+      "Ý": 19.0,
+      "Þ": 22.0,
+      "ß": 22.0,
+      "à": 19.0,
+      "á": 19.0,
+      "â": 19.0,
+      "ã": 19.0,
+      "ä": 19.0,
+      "å": 19.0,
+      "æ": 29.0,
+      "ç": 17.0,
+      "è": 19.0,
+      "é": 19.0,
+      "ê": 19.0,
+      "ë": 19.0,
+      "ì": 10.0,
+      "í": 10.0,
+      "î": 10.0,
+      "ï": 10.0,
+      "ð": 20.0,
+      "ñ": 21.0,
+      "ò": 20.0,
+      "ó": 20.0,
+      "ô": 20.0,
+      "õ": 20.0,
+      "ö": 20.0,
+      "÷": 32.0,
+      "ø": 20.0,
+      "ù": 20.0,
+      "ú": 20.0,
+      "û": 20.0,
+      "ü": 20.0,
+      "ý": 18.0,
+      "þ": 21.0,
+      "ÿ": 18.0,
+      "π": 23.0,
+      "Δ": 23.0,
+      "δ": 20.0,
+      "σ": 21.0,
+      "％": 32.0,
+      "≤": 32.0,
+      "≥": 32.0,
+      "→": 32.0,
+      "①": 32.0,
+      "②": 32.0,
+      "③": 32.0,
+      "④": 32.0,
+      "⑤": 32.0,
+      "⑥": 32.0,
+      "⑦": 32.0,
+      "⑧": 32.0,
+      "⑨": 32.0,
+      "⑩": 32.0,
+      "（": 32.0,
+      "）": 32.0,
+      "【": 32.0,
+      "】": 32.0,
+      "；": 32.0,
+      "，": 32.0,
+      "。": 32.0,
+      "：": 32.0,
+      "“": 32.0,
+      "”": 32.0,
+      "‘": 32.0,
+      "’": 32.0,
+      "、": 32.0,
+      "—": 29.0,
+      "…": 32.0,
+      "℃": 32.0,
+      "α": 21.0,
+      "β": 21.0
+    }
+  },
+  "files": {
+    "Content\\UI\\style.xml": "d66e0aa863a6575de85ead3e899c1ea2672fa7d7f8e1d90d9f1698f82ff849e2",
+    "Content\\Items\\Electricity\\signalitems.xml": "95b06a67f8a5182683793f806283b3a1fa0a6bfe0565426312b167bc7fdf1b7f"
+  }
+}

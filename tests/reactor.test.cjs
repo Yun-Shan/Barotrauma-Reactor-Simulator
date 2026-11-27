@@ -249,3 +249,15 @@ test('power upgrade and engineer talent use the game float32 calculation order',
 
   assert.equal(reactor.getMaxOutput(), 3497.999755859375);
 });
+
+test('old Yunshan controller matches the blueprint at startup and an exact trend tie', () => {
+  const { code } = require('../preset-templates.js').action[2];
+  const control = new Function('memory', 'signal', code);
+  const startup = { out: { temperature: 4516, load: 1006, allHeatPotential: 600 }, in: {} };
+  control({}, startup);
+  assert.equal(startup.in.fissionRate, 13516 / 1200);
+
+  const tie = { out: { temperature: 3109, load: 3193, allHeatPotential: 600 }, in: {} };
+  control({ lastTemperature: 3097 }, tie);
+  assert.equal(tie.in.fissionRate, 14109 / 1200);
+});

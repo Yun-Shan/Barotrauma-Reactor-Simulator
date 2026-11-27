@@ -1,0 +1,404 @@
+{
+  "entries": [
+    {
+      "relative": "Blueprints_simplified_blueprints/杂项/植物浇水计时器.txt",
+      "text": "<Root>\n  <Item name=\"\" identifier=\"circuitbox\" ID=\"383\" markedfordeconstruction=\"false\" rect=\"-112,264,32,32\" NonInteractable=\"False\" NonPlayerTeamInteractable=\"False\" AllowSwapping=\"True\" Rotation=\"0\" ImpactTolerance=\"0\" ImpactDamage=\"0\" ImpactDamageProbability=\"1\" Scale=\"0.5\" SpriteColor=\"255,255,255,255\" InventoryIconColor=\"255,255,255,255\" ContainerColor=\"255,255,255,255\" HasBeenInstantiatedOnce=\"True\" InvulnerableToDamage=\"False\" Tags=\"smallitem\" DisplaySideBySideWhenLinked=\"False\" DisallowedUpgrades=\"\" SpriteDepth=\"0.8\" HiddenInGame=\"False\" conditionpercentage=\"100\">\n    <Holdable Attached=\"True\" DisallowAttachingOverTags=\"\" DisallowAttachingOverSize=\"0,0\" SpriteDepthWhenDropped=\"0.55\" MsgWhenDropped=\"ItemMsgPickupSelect\" PickingTime=\"5\" CanBePicked=\"True\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgDetachWrench\">\n      <requireditem items=\"wrench\" type=\"Equipped\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"false\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" />\n    </Holdable>\n    <ConnectionPanel Locked=\"False\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgRewireScrewdriver\">\n      <requireditem items=\"screwdriver\" type=\"Equipped\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"false\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" />\n      <input name=\"signal_in1\">\n        <link w=\"415\" i=\"1\" />\n      </input>\n      <input name=\"signal_in2\" />\n      <input name=\"signal_in3\" />\n      <input name=\"signal_in4\" />\n      <input name=\"signal_in5\" />\n      <input name=\"signal_in6\" />\n      <input name=\"signal_in7\">\n        <link w=\"416\" i=\"1\" />\n      </input>\n      <input name=\"signal_in8\">\n        <link w=\"417\" i=\"0\" />\n      </input>\n      <output name=\"signal_out1\">\n        <link w=\"412\" i=\"0\" />\n      </output>\n      <output name=\"signal_out2\">\n        <link w=\"411\" i=\"0\" />\n      </output>\n      <output name=\"signal_out3\" />\n      <output name=\"signal_out4\" />\n      <output name=\"signal_out5\" />\n      <output name=\"signal_out6\" />\n      <output name=\"signal_out7\" />\n      <output name=\"signal_out8\" />\n      <input name=\"signal_in0\" />\n      <input name=\"signal_in9\" />\n      <output name=\"signal_out0\" />\n      <output name=\"signal_out9\" />\n    </ConnectionPanel>\n    <ItemContainer QuickUseMovesItemsInside=\"False\" ContainableRestrictions=\"\" AutoFill=\"True\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"\" contained=\"384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,,,,597,403,,,404,405,406,407,422,546,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\" ExtraStackSize=\"0\" />\n    <ItemContainer QuickUseMovesItemsInside=\"False\" ContainableRestrictions=\"\" AutoFill=\"True\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"\" contained=\"547;548;549;550;551;552;553;555;559;560;573;574;575,554,556;557;558,561;562;563;564;565;566;567;568;569;570;571;572,598,,,,,\" ExtraStackSize=\"0\" />\n    <CircuitBox Locked=\"False\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgInteractSelect\">\n      <InputNode pos=\"-2265,435\">\n        <ConnectionLabelOverride name=\"signal_in8\" value=\"切换植物类型\" />\n        <ConnectionLabelOverride name=\"signal_in7\" value=\"重置倒计时\" />\n        <ConnectionLabelOverride name=\"signal_in1\" value=\"是否正在泡水\" />\n      </InputNode>\n      <OutputNode pos=\"2096,504\">\n        <ConnectionLabelOverride name=\"signal_out2\" value=\"剩余干枯时间(秒)\" />\n        <ConnectionLabelOverride name=\"signal_out1\" value=\"当前植物名\" />\n      </OutputNode>\n      <requireditem items=\"idcard\" type=\"Picked\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"true\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" msg=\"itemmsgunauthorizedaccess\" />\n      <Component id=\"0\" position=\"325,1379\" backingitemid=\"0,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>OscillatorComponent<<<STRINGEND>>> OutputType=<<<STRINGSTART>>>Pulse<<<STRINGEND>>> Frequency=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>oscillator<<<STRINGEND>>> />\n      <Component id=\"1\" position=\"891,375\" backingitemid=\"1,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>message<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^(?:(?=(?:0(?:0)?)(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:[12345](?:[0123456789])?|0[123456789]|6(?:0)?|[789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:6[123456789]|[789][0123456789]|1(?:[01][0123456789]|20)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:1(?:2[123456789]|[34567][0123456789]|80))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:1(?:8[123456789]|9[0123456789])|2(?:[0123][0123456789]|40)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:2(?:4[123456789]|[56789][0123456789])|300))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:3(?:0[123456789]|[12345][0123456789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"2\" position=\"886,-300\" backingitemid=\"2,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>>#[0:0分钟，请及时浇水！][1:1分钟，请及时浇水！][2:2分钟，请及时浇水！][3:3分钟，请及时浇水！][4:4分钟，请及时浇水！][5:5分钟，请及时浇水！][6:6分钟，请及时浇水！]#<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />\n      <Component id=\"3\" position=\"877,-492\" backingitemid=\"3,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>>枯萎已不足<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />\n      <Component id=\"4\" position=\"1227,-509\" backingitemid=\"4,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>WifiComponent<<<STRINGEND>>> LinkToChat=<<<STRINGSTART>>>true<<<STRINGEND>>> Channel=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>wificomponent<<<STRINGEND>>> />\n      <Component id=\"5\" position=\"542,-493\" backingitemid=\"5,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />\n      <Component id=\"6\" position=\"889,-113\" backingitemid=\"6,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>>距离<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />\n      <Component id=\"7\" position=\"528,359\" backingitemid=\"7,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>0.03999999910593033<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />\n      <Component id=\"8\" position=\"691,1351\" backingitemid=\"8,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>8.424<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />\n      <Component id=\"9\" position=\"1065,1356\" backingitemid=\"9,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SubtractComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>19500<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-980499<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>subtractcomponent<<<STRINGEND>>> />\n      <Component id=\"10\" position=\"1065,1536\" backingitemid=\"10,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>19359.365<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />\n      <Component id=\"11\" position=\"1295,905\" backingitemid=\"11,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />\n      <Component id=\"12\" position=\"596,1596\" backingitemid=\"12,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>19500<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />\n      <Component id=\"13\" position=\"1618,907\" backingitemid=\"13,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>FunctionComponent<<<STRINGEND>>> item=<<<STRINGSTART>>>roundcomponent<<<STRINGEND>>> />\n      <Component id=\"14\" position=\"-1349,982\" backingitemid=\"14,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>[爆弹石榴,5.85,21.45],[盐木磷,8.424,18.824],[烟草芽,2.769,22.269],[香蕉,7.8,18.2],[猛龙杀手,3.72,27.72]<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />\n      <Component id=\"15\" position=\"-1014,967\" backingitemid=\"15,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>2<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\])$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"16\" position=\"-1724,727\" backingitemid=\"16,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^[06789]$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"17\" position=\"-428,789\" backingitemid=\"17,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>0<<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^\\[([^,]+)<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"18\" position=\"-118,1202\" backingitemid=\"18,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>0<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> Expression=<<<STRINGSTART>>>[^,\\[\\]]+(?=,([^,\\[\\]]+)\\]$)<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"19\" position=\"-1719,1067\" backingitemid=\"19,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>DemultiplexerComponent<<<STRINGEND>>> SelectedConnection=<<<STRINGSTART>>>2<<<STRINGEND>>> WrapAround=<<<STRINGSTART>>>true<<<STRINGEND>>> SkipEmptyConnections=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>demultiplexercomponent<<<STRINGEND>>> />\n      <Wire id=\"0\" backingitemid=\"0,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"0\" />\n        <To name=\"signal_in\" target=\"8\" />\n      </Wire>\n      <Wire id=\"1\" backingitemid=\"1,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"8\" />\n        <To name=\"signal_in2\" target=\"9\" />\n      </Wire>\n      <Wire id=\"2\" backingitemid=\"2,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"10\" />\n        <To name=\"signal_in1\" target=\"9\" />\n      </Wire>\n      <Wire id=\"3\" backingitemid=\"3,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"9\" />\n        <To name=\"signal_in\" target=\"10\" />\n      </Wire>\n      <Wire id=\"4\" backingitemid=\"4,0\" prefab=\"greenwire\">\n        <From name=\"signal_out\" target=\"12\" />\n        <To name=\"signal_in\" target=\"10\" />\n      </Wire>\n      <Wire id=\"5\" backingitemid=\"\" prefab=\"greenwire\">\n        <From name=\"signal_in7\" target=\"\" />\n        <To name=\"signal_in\" target=\"12\" />\n      </Wire>\n      <Wire id=\"6\" backingitemid=\"6,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"14\" />\n        <To name=\"signal_in\" target=\"15\" />\n      </Wire>\n      <Wire id=\"7\" backingitemid=\"7,0\" prefab=\"bluewire\">\n        <From name=\"signal_out\" target=\"15\" />\n        <To name=\"signal_in\" target=\"18\" />\n      </Wire>\n      <Wire id=\"8\" backingitemid=\"8,0\" prefab=\"bluewire\">\n        <From name=\"signal_out\" target=\"15\" />\n        <To name=\"signal_in\" target=\"17\" />\n      </Wire>\n      <Wire id=\"9\" backingitemid=\"\" prefab=\"orangewire\">\n        <From name=\"signal_out\" target=\"17\" />\n        <To name=\"signal_out1\" target=\"\" />\n      </Wire>\n      <Wire id=\"10\" backingitemid=\"10,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"18\" />\n        <To name=\"set_output\" target=\"8\" />\n      </Wire>\n      <Wire id=\"11\" backingitemid=\"11,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"18\" />\n        <To name=\"signal_in2\" target=\"11\" />\n      </Wire>\n      <Wire id=\"12\" backingitemid=\"12,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"3\" />\n        <To name=\"signal_in\" target=\"4\" />\n      </Wire>\n      <Wire id=\"13\" backingitemid=\"13,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"17\" />\n        <To name=\"signal_in\" target=\"7\" />\n      </Wire>\n      <Wire id=\"14\" backingitemid=\"14,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"7\" />\n        <To name=\"signal_in2\" target=\"6\" />\n      </Wire>\n      <Wire id=\"15\" backingitemid=\"\" prefab=\"wire\">\n        <From name=\"signal_in8\" target=\"\" />\n        <To name=\"move_output\" target=\"19\" />\n      </Wire>\n      <Wire id=\"16\" backingitemid=\"16,0\" prefab=\"wire\">\n        <From name=\"selected_output_out\" target=\"19\" />\n        <To name=\"set_output\" target=\"15\" />\n      </Wire>\n      <Wire id=\"17\" backingitemid=\"17,0\" prefab=\"wire\">\n        <From name=\"selected_output_out\" target=\"19\" />\n        <To name=\"signal_in\" target=\"16\" />\n      </Wire>\n      <Wire id=\"18\" backingitemid=\"18,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"16\" />\n        <To name=\"set_output\" target=\"19\" />\n      </Wire>\n      <Wire id=\"19\" backingitemid=\"19,0\" prefab=\"brownwire\">\n        <From name=\"signal_out\" target=\"11\" />\n        <To name=\"signal_in\" target=\"13\" />\n      </Wire>\n      <Wire id=\"20\" backingitemid=\"\" prefab=\"brownwire\">\n        <From name=\"signal_out\" target=\"13\" />\n        <To name=\"signal_out2\" target=\"\" />\n      </Wire>\n      <Wire id=\"21\" backingitemid=\"21,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"5\" />\n        <To name=\"signal_in1\" target=\"6\" />\n      </Wire>\n      <Wire id=\"22\" backingitemid=\"22,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"11\" />\n        <To name=\"signal_in1\" target=\"2\" />\n      </Wire>\n      <Wire id=\"23\" backingitemid=\"23,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"2\" />\n        <To name=\"signal_in\" target=\"1\" />\n      </Wire>\n      <Wire id=\"24\" backingitemid=\"24,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"5\" />\n        <To name=\"signal_in2\" target=\"2\" />\n      </Wire>\n      <Wire id=\"25\" backingitemid=\"25,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in1\" target=\"3\" />\n      </Wire>\n      <Wire id=\"26\" backingitemid=\"26,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"1\" />\n        <To name=\"signal_in2\" target=\"3\" />\n      </Wire>\n      <Wire id=\"27\" backingitemid=\"27,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"10\" />\n        <To name=\"signal_in1\" target=\"11\" />\n      </Wire>\n      <Wire id=\"28\" backingitemid=\"\" prefab=\"redwire\">\n        <From name=\"signal_in1\" target=\"\" />\n        <To name=\"set_output\" target=\"18\" />\n      </Wire>\n      <Label id=\"0\" color=\"#3296FA\" position=\"-1145,1380\" size=\"595,57\" header=\"预设值说明\" body=\"根据游戏文件中的值填写，并按各个植物的最大生命值的最小公倍数扩大\" />\n      <Label id=\"1\" color=\"#7ED3E0\" position=\"712,1518\" size=\"1125,549\" header=\"每秒增加生命值降低量\" body=\"\" />\n      <Label id=\"2\" color=\"#7ED3E0\" position=\"475,925\" size=\"341,248\" header=\"剩余寿命初始值\" body=\"19500并入计时内存初始值及重置检查器输出；本版直接递减剩余寿命。\" />\n      <Label id=\"3\" color=\"#7ED3E0\" position=\"594,1613\" size=\"365,234\" header=\"剩余寿命重置为19500\" body=\"按重置键写入19500。\" />\n      <Label id=\"4\" color=\"#7ED3E0\" position=\"1288,921\" size=\"1020,238\" header=\"计算当前生命值，并计算还能存活多少秒\" body=\"\" />\n      <Label id=\"6\" color=\"#7ED3E0\" position=\"3861,3939\" size=\"437,186\" header=\"Description\" body=\"植物浇水计时器 By 云闪\" />\n      <Label id=\"7\" color=\"#32D332\" position=\"-303,401\" size=\"726,284\" header=\"接线说明\" body=\"放一个和最低的盆等高的水传感器，并将输入1接在水传感器上。&#xA;输入7和输入8都要接按钮(输入8的按钮可以只临时接，设完就拆)&#xA;最好多加文字显示器说明各按钮用途\" />\n      <Label id=\"8\" color=\"#7ED3E0\" position=\"-1716,997\" size=\"365,717\" header=\"循环选择器\" body=\"在1-5中循环切换\" />\n      <Label id=\"9\" color=\"#7ED3E0\" position=\"-1135,1065\" size=\"746,422\" header=\"植物储存和选择\" body=\"储存格式：[植物名,标准生命值减少量,泡水时生命值减少量]&#xA;内存：&#xA;[爆弹石榴,5.85,21.45],[盐木磷,8.424,18.824],[烟草芽,2.769,22.269],[香蕉,7.8,18.2],[猛龙杀手,3.72,27.72]&#xA;正则：&#xA;^(\\[[^]]\\]),(\\[[^]]\\]),(\\[[^]]\\]),(\\[[^]]\\]),(\\[[^]]\\])$&#xA;&#xA;特殊说明：迅猛龙杀手储存为猛龙杀手，因为5字不行(x)5个字会滚动不好看(√)\" />\n      <Label id=\"10\" color=\"#7ED3E0\" position=\"-298,1210\" size=\"700,246\" header=\"获取植物每秒生命值降低量\" body=\"\" />\n      <Label id=\"11\" color=\"#7ED3E0\" position=\"-421,803\" size=\"338,213\" header=\"获取植物名\" body=\"\" />\n      <Label id=\"12\" color=\"#7ED3E0\" position=\"877,26\" size=\"1114,1242\" header=\"接近枯萎时发出提示\" body=\"提示文字和分钟档位保存在查表串联组件的分隔符。修改文字请同步修改表内各档消息；不再使用原文字内存。\" />\n      <Label id=\"13\" color=\"#7ED3E0\" position=\"894,414\" size=\"321,256\" header=\"判断剩余枯萎时间\" body=\"小于360视为接近枯萎\" />\n      <Label id=\"14\" color=\"#7ED3E0\" position=\"529,402\" size=\"337,279\" header=\"略微延迟植物名更新时间\" body=\"避免某些情况下错误输出(快枯萎了，浇完水不点重置计时器去点切换植物，不延迟会导致多输出一个错误提示)\" />\n      <Label id=\"15\" color=\"#7ED3E0\" position=\"2115,854\" size=\"268,63\" header=\"植物浇水计时器模块\" body=\"作者：云闪\" />\n    </CircuitBox>\n    <itemstats />\n  </Item>\n</Root>\n",
+      "meta": {
+        "relative": "Blueprints_simplified_blueprints/杂项/植物浇水计时器.txt",
+        "simplified": true,
+        "notification": true
+      },
+      "source": "notification_simplified/植物浇水计时器.txt",
+      "sourceSha256": "17d403de53d72760cc9020c9c429382a008d206eaa62ea8a0a6a5b1eff6d4ece"
+    },
+    {
+      "relative": "Blueprints_simplified_blueprints/杂项/植物浇水计时器(石榴爆弹专属).txt",
+      "text": "<Root>\n  <Item name=\"\" identifier=\"circuitbox\" ID=\"635\" markedfordeconstruction=\"false\" rect=\"-288,120,32,32\" NonInteractable=\"False\" NonPlayerTeamInteractable=\"False\" AllowSwapping=\"True\" Rotation=\"0\" Scale=\"0.5\" SpriteColor=\"255,255,255,255\" InventoryIconColor=\"255,255,255,255\" ContainerColor=\"255,255,255,255\" InvulnerableToDamage=\"False\" Tags=\"smallitem\" DisplaySideBySideWhenLinked=\"False\" DisallowedUpgrades=\"\" SpriteDepth=\"0.8\" HiddenInGame=\"False\" conditionpercentage=\"100\">\n    <Holdable Attached=\"True\" SpriteDepthWhenDropped=\"0.55\" MsgWhenDropped=\"ItemMsgPickupSelect\" PickingTime=\"5\" CanBePicked=\"True\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgDetachWrench\">\n      <requireditem items=\"wrench,deattachtool\" type=\"Equipped\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"false\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" excludedidentifiers=\"multitool\" />\n    </Holdable>\n    <ConnectionPanel Locked=\"False\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgRewireScrewdriver\">\n      <requireditem items=\"screwdriver\" type=\"Equipped\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"false\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" />\n      <input name=\"signal_in1\" />\n      <input name=\"signal_in2\" />\n      <input name=\"signal_in3\" />\n      <input name=\"signal_in4\" />\n      <input name=\"signal_in5\" />\n      <input name=\"signal_in6\" />\n      <input name=\"signal_in7\" />\n      <input name=\"signal_in8\" />\n      <output name=\"signal_out1\" />\n      <output name=\"signal_out2\" />\n      <output name=\"signal_out3\" />\n      <output name=\"signal_out4\" />\n      <output name=\"signal_out5\" />\n      <output name=\"signal_out6\" />\n      <output name=\"signal_out7\" />\n      <output name=\"signal_out8\" />\n    </ConnectionPanel>\n    <ItemContainer QuickUseMovesItemsInside=\"False\" ContainableRestrictions=\"\" AutoFill=\"True\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"\" contained=\"636,637,638,639,640,641,642,643,644,645,,,648,649,650,651,652,653,654,655,,,,,,661,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\" ExtraStackSize=\"0\" />\n    <ItemContainer QuickUseMovesItemsInside=\"False\" ContainableRestrictions=\"\" AutoFill=\"True\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"\" contained=\"663;664;665;666;667;668;669;647;659,670,,677;678;679;680;682;684;685;686;646,692,,,,,\" ExtraStackSize=\"0\" />\n    <CircuitBox Locked=\"False\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgInteractSelect\">\n      <InputNode pos=\"-1053,643\">\n        <ConnectionLabelOverride name=\"signal_in7\" value=\"重置倒计时\" />\n        <ConnectionLabelOverride name=\"signal_in1\" value=\"是否正在泡水\" />\n      </InputNode>\n      <OutputNode pos=\"1940,504\">\n        <ConnectionLabelOverride name=\"signal_out2\" value=\"剩余干枯时间(秒)\" />\n      </OutputNode>\n      <requireditem items=\"idcard\" type=\"Picked\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"true\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" msg=\"itemmsgunauthorizedaccess\" />\n      <Component id=\"0\" position=\"169,1379\" backingitemid=\"0,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>OscillatorComponent<<<STRINGEND>>> OutputType=<<<STRINGSTART>>>Pulse<<<STRINGEND>>> Frequency=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>oscillator<<<STRINGEND>>> />\n      <Component id=\"1\" position=\"735,375\" backingitemid=\"1,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>message<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^(?:(?=(?:0(?:0)?)(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:[12345](?:[0123456789])?|0[123456789]|6(?:0)?|[789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:6[123456789]|[789][0123456789]|1(?:[01][0123456789]|20)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:1(?:2[123456789]|[34567][0123456789]|80))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:1(?:8[123456789]|9[0123456789])|2(?:[0123][0123456789]|40)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:2(?:4[123456789]|[56789][0123456789])|300))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:3(?:0[123456789]|[12345][0123456789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"2\" position=\"718,-116\" backingitemid=\"2,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>>#[0:距离爆弹石榴枯萎已不足0分钟，请及时浇水！][1:距离爆弹石榴枯萎已不足1分钟，请及时浇水！][2:距离爆弹石榴枯萎已不足2分钟，请及时浇水！][3:距离爆弹石榴枯萎已不足3分钟，请及时浇水！][4:距离爆弹石榴枯萎已不足4分钟，请及时浇水！][5:距离爆弹石榴枯萎已不足5分钟，请及时浇水！][6:距离爆弹石榴枯萎已不足6分钟，请及时浇水！]#<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />\n      <Component id=\"3\" position=\"1028,-301\" backingitemid=\"3,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>WifiComponent<<<STRINGEND>>> LinkToChat=<<<STRINGSTART>>>true<<<STRINGEND>>> Channel=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>wificomponent<<<STRINGEND>>> />\n      <Component id=\"4\" position=\"535,1351\" backingitemid=\"4,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>><<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />\n      <Component id=\"5\" position=\"909,1356\" backingitemid=\"5,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SubtractComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>19500<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-980499<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>subtractcomponent<<<STRINGEND>>> />\n      <Component id=\"6\" position=\"909,1536\" backingitemid=\"6,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>19500<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />\n      <Component id=\"7\" position=\"1139,905\" backingitemid=\"7,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />\n      <Component id=\"8\" position=\"440,1596\" backingitemid=\"8,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>19500<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />\n      <Component id=\"9\" position=\"1462,907\" backingitemid=\"9,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>FunctionComponent<<<STRINGEND>>> item=<<<STRINGSTART>>>roundcomponent<<<STRINGEND>>> />\n      <Component id=\"10\" position=\"-271,1183\" backingitemid=\"10,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>5.85<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>21.45<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />\n      <Wire id=\"0\" backingitemid=\"0,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"0\" />\n        <To name=\"signal_in\" target=\"4\" />\n      </Wire>\n      <Wire id=\"1\" backingitemid=\"1,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"4\" />\n        <To name=\"signal_in2\" target=\"5\" />\n      </Wire>\n      <Wire id=\"2\" backingitemid=\"2,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in1\" target=\"5\" />\n      </Wire>\n      <Wire id=\"3\" backingitemid=\"3,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"5\" />\n        <To name=\"signal_in\" target=\"6\" />\n      </Wire>\n      <Wire id=\"4\" backingitemid=\"4,0\" prefab=\"greenwire\">\n        <From name=\"signal_out\" target=\"8\" />\n        <To name=\"signal_in\" target=\"6\" />\n      </Wire>\n      <Wire id=\"5\" backingitemid=\"\" prefab=\"greenwire\">\n        <From name=\"signal_in7\" target=\"\" />\n        <To name=\"signal_in\" target=\"8\" />\n      </Wire>\n      <Wire id=\"6\" backingitemid=\"\" prefab=\"bluewire\">\n        <From name=\"signal_in1\" target=\"\" />\n        <To name=\"signal_in\" target=\"10\" />\n      </Wire>\n      <Wire id=\"7\" backingitemid=\"7,0\" prefab=\"brownwire\">\n        <From name=\"signal_out\" target=\"7\" />\n        <To name=\"signal_in\" target=\"9\" />\n      </Wire>\n      <Wire id=\"8\" backingitemid=\"\" prefab=\"brownwire\">\n        <From name=\"signal_out\" target=\"9\" />\n        <To name=\"signal_out2\" target=\"\" />\n      </Wire>\n      <Wire id=\"9\" backingitemid=\"9,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"10\" />\n        <To name=\"set_output\" target=\"4\" />\n      </Wire>\n      <Wire id=\"10\" backingitemid=\"10,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"10\" />\n        <To name=\"signal_in2\" target=\"7\" />\n      </Wire>\n      <Wire id=\"11\" backingitemid=\"11,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"7\" />\n        <To name=\"signal_in1\" target=\"2\" />\n      </Wire>\n      <Wire id=\"12\" backingitemid=\"12,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"2\" />\n        <To name=\"signal_in\" target=\"1\" />\n      </Wire>\n      <Wire id=\"13\" backingitemid=\"13,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"1\" />\n        <To name=\"signal_in\" target=\"3\" />\n      </Wire>\n      <Wire id=\"14\" backingitemid=\"14,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in1\" target=\"7\" />\n      </Wire>\n      <Wire id=\"15\" backingitemid=\"15,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in2\" target=\"2\" />\n      </Wire>\n      <Label id=\"0\" color=\"#3296FA\" position=\"-253,941\" size=\"663,102\" header=\"预设值说明\" body=\"根据游戏文件中的值填写，并按各个植物的最大生命值的最小公倍数扩大，虽然这里只有一个植物，但是这个模块是通用版简化过来的所以数值用的也是扩大后的&#xA;\" />\n      <Label id=\"1\" color=\"#7ED3E0\" position=\"556,1518\" size=\"1125,549\" header=\"每秒增加生命值降低量\" body=\"\" />\n      <Label id=\"2\" color=\"#7ED3E0\" position=\"319,925\" size=\"341,248\" header=\"剩余寿命初始值\" body=\"19500并入计时内存初始值及重置检查器输出；本版直接递减剩余寿命。\" />\n      <Label id=\"3\" color=\"#7ED3E0\" position=\"438,1613\" size=\"365,234\" header=\"剩余寿命重置为19500\" body=\"按重置键写入19500。\" />\n      <Label id=\"4\" color=\"#7ED3E0\" position=\"1132,921\" size=\"1020,238\" header=\"计算当前生命值，并计算还能存活多少秒\" body=\"\" />\n      <Label id=\"5\" color=\"#7ED3E0\" position=\"3861,3939\" size=\"437,186\" header=\"Description\" body=\"植物浇水计时器 By 云闪\" />\n      <Label id=\"6\" color=\"#32D332\" position=\"-259,522\" size=\"646,239\" header=\"接线说明\" body=\"放一个和最低的盆等高的水传感器，并将输入1接在水传感器上。&#xA;输入7接重置按钮&#xA;最好多加文字显示器说明\" />\n      <Label id=\"9\" color=\"#7ED3E0\" position=\"-264,1193\" size=\"366,248\" header=\"获取植物每秒生命值降低量\" body=\"\" />\n      <Label id=\"11\" color=\"#7ED3E0\" position=\"721,126\" size=\"1114,1041\" header=\"接近枯萎时发出提示\" body=\"提示文字和分钟档位保存在查表串联组件的分隔符。修改文字请同步修改表内各档消息；不再使用原文字内存。\" />\n      <Label id=\"12\" color=\"#7ED3E0\" position=\"738,414\" size=\"321,256\" header=\"判断剩余枯萎时间\" body=\"小于360视为接近枯萎\" />\n      <Label id=\"14\" color=\"#7ED3E0\" position=\"1959,854\" size=\"268,63\" header=\"植物浇水计时器模块\" body=\"作者：云闪\" />\n      <Label id=\"15\" color=\"#0082FF\" position=\"4096,3939\" size=\"512,256\" header=\"Blueprints\" body=\"Circuit made with Blueprints. &#xA; &#xA; Get it now on the steam workshop!\" />\n    </CircuitBox>\n    <itemstats />\n  </Item>\n</Root>\n",
+      "meta": {
+        "relative": "Blueprints_simplified_blueprints/杂项/植物浇水计时器(石榴爆弹专属).txt",
+        "simplified": true,
+        "notification": true
+      },
+      "source": "notification_simplified/植物浇水计时器(石榴爆弹专属).txt",
+      "sourceSha256": "c8747f0095146bd897569df552ad27e45a8f63fd2cd104df5574b8368d8f9547"
+    },
+    {
+      "relative": "Blueprints_simplified_blueprints/杂项/植物浇水计时器(手动通用版).txt",
+      "text": "<Root>\n  <Item name=\"\" identifier=\"circuitbox\" ID=\"635\" markedfordeconstruction=\"false\" rect=\"-288,120,32,32\" NonInteractable=\"False\" NonPlayerTeamInteractable=\"False\" AllowSwapping=\"True\" Rotation=\"0\" Scale=\"0.5\" SpriteColor=\"255,255,255,255\" InventoryIconColor=\"255,255,255,255\" ContainerColor=\"255,255,255,255\" InvulnerableToDamage=\"False\" Tags=\"smallitem\" DisplaySideBySideWhenLinked=\"False\" DisallowedUpgrades=\"\" SpriteDepth=\"0.8\" HiddenInGame=\"False\" conditionpercentage=\"100\">\n    <Holdable Attached=\"True\" SpriteDepthWhenDropped=\"0.55\" MsgWhenDropped=\"ItemMsgPickupSelect\" PickingTime=\"5\" CanBePicked=\"True\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgDetachWrench\">\n      <requireditem items=\"wrench,deattachtool\" type=\"Equipped\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"false\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" excludedidentifiers=\"multitool\" />\n    </Holdable>\n    <ConnectionPanel Locked=\"False\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgRewireScrewdriver\">\n      <requireditem items=\"screwdriver\" type=\"Equipped\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"false\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" />\n      <input name=\"signal_in1\" />\n      <input name=\"signal_in2\" />\n      <input name=\"signal_in3\" />\n      <input name=\"signal_in4\" />\n      <input name=\"signal_in5\" />\n      <input name=\"signal_in6\" />\n      <input name=\"signal_in7\" />\n      <input name=\"signal_in8\" />\n      <output name=\"signal_out1\" />\n      <output name=\"signal_out2\" />\n      <output name=\"signal_out3\" />\n      <output name=\"signal_out4\" />\n      <output name=\"signal_out5\" />\n      <output name=\"signal_out6\" />\n      <output name=\"signal_out7\" />\n      <output name=\"signal_out8\" />\n    </ConnectionPanel>\n    <ItemContainer QuickUseMovesItemsInside=\"False\" ContainableRestrictions=\"\" AutoFill=\"True\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"\" contained=\"636,637,638,639,640,641,642,643,644,645,,,648,649,650,651,652,653,654,655,,,,,,661,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\" ExtraStackSize=\"0\" />\n    <ItemContainer QuickUseMovesItemsInside=\"False\" ContainableRestrictions=\"\" AutoFill=\"True\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"\" contained=\"663;664;665;666;667;668;669;647;659,670,,677;678;679;680;682;684;685;686;646,692,,,,,\" ExtraStackSize=\"0\" />\n    <CircuitBox Locked=\"False\" PickingTime=\"0\" CanBePicked=\"False\" LockGuiFramePosition=\"False\" GuiFrameOffset=\"0,0\" AllowInGameEditing=\"True\" Msg=\"ItemMsgInteractSelect\">\n      <InputNode pos=\"-1053,643\">\n        <ConnectionLabelOverride name=\"signal_in7\" value=\"重置倒计时\" />\n        <ConnectionLabelOverride name=\"signal_in1\" value=\"是否正在泡水\" />\n      </InputNode>\n      <OutputNode pos=\"1940,504\">\n        <ConnectionLabelOverride name=\"signal_out2\" value=\"剩余存活秒数\" />\n        <ConnectionLabelOverride name=\"signal_out1\" value=\"植物名称\" />\n      </OutputNode>\n      <requireditem items=\"idcard\" type=\"Picked\" characterinventoryslottype=\"None\" optional=\"false\" ignoreineditor=\"true\" excludebroken=\"true\" requireempty=\"false\" excludefullcondition=\"false\" targetslot=\"-1\" allowvariants=\"true\" rotation=\"0\" setactive=\"false\" msg=\"itemmsgunauthorizedaccess\" />\n      <Component id=\"0\" position=\"325,1379\" backingitemid=\"0,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>OscillatorComponent<<<STRINGEND>>> OutputType=<<<STRINGSTART>>>Pulse<<<STRINGEND>>> Frequency=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>oscillator<<<STRINGEND>>> />\n      <Component id=\"1\" position=\"325,1379\" backingitemid=\"1,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>message<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^(?:(?=(?:0(?:0)?)(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:[12345](?:[0123456789])?|0[123456789]|6(?:0)?|[789]))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:6[123456789]|[789][0123456789]|1(?:[01][0123456789]|20)))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:1(?:2[123456789]|[34567][0123456789]|80))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:1(?:8[123456789]|9[0123456789])|2(?:[0123][0123456789]|40)))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:2(?:4[123456789]|[56789][0123456789])|300))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:3(?:0[123456789]|[12345][0123456789]))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"2\" position=\"325,1379\" backingitemid=\"2,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>>#(8.424,18.824)#[0:距离盐木磷枯萎已不足0分钟，请及时浇水！][1:距离盐木磷枯萎已不足1分钟，请及时浇水！][2:距离盐木磷枯萎已不足2分钟，请及时浇水！][3:距离盐木磷枯萎已不足3分钟，请及时浇水！][4:距离盐木磷枯萎已不足4分钟，请及时浇水！][5:距离盐木磷枯萎已不足5分钟，请及时浇水！][6:距离盐木磷枯萎已不足6分钟，请及时浇水！]#<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />\n      <Component id=\"3\" position=\"325,1379\" backingitemid=\"3,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>WifiComponent<<<STRINGEND>>> LinkToChat=<<<STRINGSTART>>>true<<<STRINGEND>>> Channel=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>wificomponent<<<STRINGEND>>> />\n      <Component id=\"4\" position=\"325,1379\" backingitemid=\"4,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>><<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />\n      <Component id=\"5\" position=\"325,1379\" backingitemid=\"5,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SubtractComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>19500<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-980499<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>subtractcomponent<<<STRINGEND>>> />\n      <Component id=\"6\" position=\"325,1379\" backingitemid=\"6,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>19500<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />\n      <Component id=\"7\" position=\"325,1379\" backingitemid=\"7,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />\n      <Component id=\"8\" position=\"325,1379\" backingitemid=\"8,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>19500<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />\n      <Component id=\"9\" position=\"325,1379\" backingitemid=\"9,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>FunctionComponent<<<STRINGEND>>> item=<<<STRINGSTART>>>roundcomponent<<<STRINGEND>>> />\n      <Component id=\"10\" position=\"325,1379\" backingitemid=\"10,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Expression=<<<STRINGSTART>>>(?<=#\\()[^,()]+(?=,([^()]+)\\))<<<STRINGEND>>> Output=<<<STRINGSTART>>>0<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Component id=\"11\" position=\"325,1379\" backingitemid=\"11,0\" usedresource=\"fpgacircuit\" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Expression=<<<STRINGSTART>>>(?<=\\[0:距离).+?(?=枯萎已不足0分钟)<<<STRINGEND>>> Output=<<<STRINGSTART>>>0<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />\n      <Wire id=\"0\" backingitemid=\"0,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"0\" />\n        <To name=\"signal_in\" target=\"4\" />\n      </Wire>\n      <Wire id=\"1\" backingitemid=\"1,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"4\" />\n        <To name=\"signal_in2\" target=\"5\" />\n      </Wire>\n      <Wire id=\"2\" backingitemid=\"2,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in1\" target=\"5\" />\n      </Wire>\n      <Wire id=\"3\" backingitemid=\"3,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"5\" />\n        <To name=\"signal_in\" target=\"6\" />\n      </Wire>\n      <Wire id=\"4\" backingitemid=\"4,0\" prefab=\"greenwire\">\n        <From name=\"signal_out\" target=\"8\" />\n        <To name=\"signal_in\" target=\"6\" />\n      </Wire>\n      <Wire id=\"5\" backingitemid=\"\" prefab=\"greenwire\">\n        <From name=\"signal_in7\" target=\"\" />\n        <To name=\"signal_in\" target=\"8\" />\n      </Wire>\n      <Wire id=\"6\" backingitemid=\"\" prefab=\"bluewire\">\n        <From name=\"signal_in1\" target=\"\" />\n        <To name=\"set_output\" target=\"10\" />\n      </Wire>\n      <Wire id=\"7\" backingitemid=\"7,0\" prefab=\"brownwire\">\n        <From name=\"signal_out\" target=\"7\" />\n        <To name=\"signal_in\" target=\"9\" />\n      </Wire>\n      <Wire id=\"8\" backingitemid=\"\" prefab=\"brownwire\">\n        <From name=\"signal_out\" target=\"9\" />\n        <To name=\"signal_out2\" target=\"\" />\n      </Wire>\n      <Wire id=\"9\" backingitemid=\"9,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"10\" />\n        <To name=\"set_output\" target=\"4\" />\n      </Wire>\n      <Wire id=\"10\" backingitemid=\"10,0\" prefab=\"wire\">\n        <From name=\"signal_out\" target=\"10\" />\n        <To name=\"signal_in2\" target=\"7\" />\n      </Wire>\n      <Wire id=\"11\" backingitemid=\"11,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"7\" />\n        <To name=\"signal_in1\" target=\"2\" />\n      </Wire>\n      <Wire id=\"12\" backingitemid=\"12,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"2\" />\n        <To name=\"signal_in\" target=\"1\" />\n      </Wire>\n      <Wire id=\"13\" backingitemid=\"13,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"1\" />\n        <To name=\"signal_in\" target=\"3\" />\n      </Wire>\n      <Wire id=\"14\" backingitemid=\"14,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in1\" target=\"7\" />\n      </Wire>\n      <Wire id=\"15\" backingitemid=\"15,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in2\" target=\"2\" />\n      </Wire>\n      <Wire id=\"16\" backingitemid=\"16,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"6\" />\n        <To name=\"signal_in1\" target=\"2\" />\n      </Wire>\n      <Wire id=\"17\" backingitemid=\"17,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"2\" />\n        <To name=\"signal_in\" target=\"10\" />\n      </Wire>\n      <Wire id=\"18\" backingitemid=\"18,0\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"2\" />\n        <To name=\"signal_in\" target=\"11\" />\n      </Wire>\n      <Wire id=\"19\" backingitemid=\"\" prefab=\"redwire\">\n        <From name=\"signal_out\" target=\"11\" />\n        <To name=\"signal_out1\" target=\"\" />\n      </Wire>\n    </CircuitBox>\n    <itemstats />\n  </Item>\n</Root>\n",
+      "meta": {
+        "relative": "Blueprints_simplified_blueprints/杂项/植物浇水计时器(手动通用版).txt",
+        "simplified": true,
+        "notification": true,
+        "componentMap": {
+          "0": 0,
+          "1": 1,
+          "2": 2,
+          "4": 3,
+          "8": 4,
+          "9": 5,
+          "10": 6,
+          "11": 7,
+          "12": 8,
+          "13": 9,
+          "17": 11,
+          "18": 10
+        },
+        "refinement": "manual_plant_static_table",
+        "manualPlant": true,
+        "plants": [
+          {
+            "name": "爆弹石榴",
+            "dry": "5.85",
+            "wet": "21.45",
+            "value": "#(5.85,21.45)#[0:距离爆弹石榴枯萎已不足0分钟，请及时浇水！][1:距离爆弹石榴枯萎已不足1分钟，请及时浇水！][2:距离爆弹石榴枯萎已不足2分钟，请及时浇水！][3:距离爆弹石榴枯萎已不足3分钟，请及时浇水！][4:距离爆弹石榴枯萎已不足4分钟，请及时浇水！][5:距离爆弹石榴枯萎已不足5分钟，请及时浇水！][6:距离爆弹石榴枯萎已不足6分钟，请及时浇水！]#"
+          },
+          {
+            "name": "盐木磷",
+            "dry": "8.424",
+            "wet": "18.824",
+            "value": "#(8.424,18.824)#[0:距离盐木磷枯萎已不足0分钟，请及时浇水！][1:距离盐木磷枯萎已不足1分钟，请及时浇水！][2:距离盐木磷枯萎已不足2分钟，请及时浇水！][3:距离盐木磷枯萎已不足3分钟，请及时浇水！][4:距离盐木磷枯萎已不足4分钟，请及时浇水！][5:距离盐木磷枯萎已不足5分钟，请及时浇水！][6:距离盐木磷枯萎已不足6分钟，请及时浇水！]#"
+          },
+          {
+            "name": "烟草芽",
+            "dry": "2.769",
+            "wet": "22.269",
+            "value": "#(2.769,22.269)#[0:距离烟草芽枯萎已不足0分钟，请及时浇水！][1:距离烟草芽枯萎已不足1分钟，请及时浇水！][2:距离烟草芽枯萎已不足2分钟，请及时浇水！][3:距离烟草芽枯萎已不足3分钟，请及时浇水！][4:距离烟草芽枯萎已不足4分钟，请及时浇水！][5:距离烟草芽枯萎已不足5分钟，请及时浇水！][6:距离烟草芽枯萎已不足6分钟，请及时浇水！]#"
+          },
+          {
+            "name": "香蕉",
+            "dry": "7.8",
+            "wet": "18.2",
+            "value": "#(7.8,18.2)#[0:距离香蕉枯萎已不足0分钟，请及时浇水！][1:距离香蕉枯萎已不足1分钟，请及时浇水！][2:距离香蕉枯萎已不足2分钟，请及时浇水！][3:距离香蕉枯萎已不足3分钟，请及时浇水！][4:距离香蕉枯萎已不足4分钟，请及时浇水！][5:距离香蕉枯萎已不足5分钟，请及时浇水！][6:距离香蕉枯萎已不足6分钟，请及时浇水！]#"
+          },
+          {
+            "name": "猛龙杀手",
+            "dry": "3.72",
+            "wet": "27.72",
+            "value": "#(3.72,27.72)#[0:距离猛龙杀手枯萎已不足0分钟，请及时浇水！][1:距离猛龙杀手枯萎已不足1分钟，请及时浇水！][2:距离猛龙杀手枯萎已不足2分钟，请及时浇水！][3:距离猛龙杀手枯萎已不足3分钟，请及时浇水！][4:距离猛龙杀手枯萎已不足4分钟，请及时浇水！][5:距离猛龙杀手枯萎已不足5分钟，请及时浇水！][6:距离猛龙杀手枯萎已不足6分钟，请及时浇水！]#"
+          }
+        ],
+        "extraRoles": [
+          [
+            0,
+            "1Hz计时"
+          ],
+          [
+            8,
+            "每秒消耗"
+          ],
+          [
+            11,
+            "剩余秒数"
+          ],
+          [
+            12,
+            "浇水后重置"
+          ],
+          [
+            2,
+            "植物参数与提示查表"
+          ]
+        ],
+        "extraTimingPairs": [
+          [
+            0,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            18,
+            17
+          ]
+        ],
+        "manualPlantFormat": "static-table"
+      },
+      "source": "library-refinement/manual_plant_static_table",
+      "sourceSha256": "25594668959f0f5fa516c75a9fefbd948132b988fdb60bb5695858566dc0bc62",
+      "predecessor": {
+        "source": "library-refinement/manual_plant",
+        "sourceSha256": "e53b50482314e3f297080f63551cb044e52edfae7d5a481cd2a38740e7258b69"
+      }
+    }
+  ],
+  "files": [
+    {
+      "filename": "Blueprints_saved_blueprints/backup/[WIP]新型温控反应堆 - 副本.txt",
+      "sha256": "c27c5172a6b0522e0e35ce16e95b6ead1c823dd4a68a7252929e6391d3fc8ffc"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/backup/[WIP]新型温控反应堆 - 副本.xml",
+      "sha256": "8213dff20232aea8e05a12470e331221136933ad2ab182950e0666de721dc1c8"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/backup/[WIP]新型温控反应堆.txt",
+      "sha256": "7bd9a0575a446cdcbf42ed80fe3a36fe478558a4183c3c24a102d61ea8cb10a8"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/backup/[WIP]新型温控反应堆2.txt",
+      "sha256": "fe86122dbf5cd8b4ded49306e5ff12d8595c490174f5211a71fc1ecf99507f47"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/backup/[WIP]理论最优温控反应堆.txt",
+      "sha256": "9093816bbb36b19afc12f8f36cdfab772600a023bace9dc4fe07220d02c711af"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/(WIP)反应堆燃料剩余时间计算.txt",
+      "sha256": "9db361bd8163d9d9fd90c12a414e44996678625f2b6e110481a593f5a693de6c"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/KB温控反应堆.txt",
+      "sha256": "2fd0c3dcfde24adab70e0c3979edc0b08ebe6df9d830573313b9167b4fd348e7"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/LK温控-省油双模反应堆.txt",
+      "sha256": "aedf5255ce25d223152d25ead460bb3a6a5e937d4453cf6950b79afc3928abfc"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/LK温控反应堆.txt",
+      "sha256": "4ee4543d38ec2949ad5ece388314d6387910fa413a29671794a0881e92f5c00a"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/反应堆燃料提示.txt",
+      "sha256": "0a9be2d25ac9ea6c52d50e3724e8970f62f176bc3f0b3c858d01bf0e18a0c976"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/理论最优温控反应堆.txt",
+      "sha256": "dd314c4be7f38787376449c098a7a7b4c4d1fab209c5118b959aea4c570277a4"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/省油公式堆.txt",
+      "sha256": "f164b1cb61cbe117f3a0bfd28dc6f5e9af8908ac7357cb50474d9aa71e9ccb34"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/官船改造/袋鼠号电网控制器.txt",
+      "sha256": "389ab94c9462b97a91d73f2c1bdb87d2dd586a1a02f614ff81d7b665b69ab077"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/(WIP)聊天栏输出器.txt",
+      "sha256": "c8109e493df3ff8fa4d31f1de050cb1ea1fbc698c2dce4298b941a4a95fa448c"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/植物浇水计时器(石榴爆弹专属).txt",
+      "sha256": "edab76badb5100fb3e4fe698a13069d97c025935c329d204b872c1b34a3bc966"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/植物浇水计时器.txt",
+      "sha256": "5dfaf17ebf4e0d65769f468f8a0cd28a061fccf2ec694194d47ac55ea1748130"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/气闸/自动气闸控制器.txt",
+      "sha256": "8563f3af7e340524207653e51a7a15563865b8d00d6ac6f4b6233633b4e2e769"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/电网/低压电网控制器.txt",
+      "sha256": "b0057695bfbb722d8c6424adaa957a249f1b830d15968172971df6a1f5d87963"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/压载舱植物处理.txt",
+      "sha256": "c7f40b9fc6c7278377382f2874361cd7d4e64b43952a728813bd6e2ac4be8d9d"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/气闸/标准对接舱口.txt",
+      "sha256": "6c1efcf2461e79433d223c32444c498fd5ab7212e0024457fde8a16a8ba74495"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/气闸/对接气闸与外海门控制.txt",
+      "sha256": "7815047f8a4a3cbd37ad72d89d0b24102054302faa5e471e940541e53bbe73c7"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/气闸/自动关门气闸.txt",
+      "sha256": "b1ded812e51cf189731334a01aa4761b02d1e09268278d76e579510ded052e65"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/倒计时.txt",
+      "sha256": "5f07cb480168b464da3232260082bf203ed3e4b32a1f0f1a118b0fb1c9817c26"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/低耐久闪灯.txt",
+      "sha256": "30078950dd622f8edad56068c6f34ea673f16fdcdc12cfa284eb9e1d681d4e23"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/基础省油反应堆.txt",
+      "sha256": "3e9fcf4a49f8062e30aa1079ad3174e2b9bbd878bf59eef4e92de5d7b01d0729"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/航行自适应超频反应堆.txt",
+      "sha256": "8b283d84a1174cb29934a1ca8c4d401d6a9eff1c6f98a2afcc3c97ce86be4b4f"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/超频反应堆.txt",
+      "sha256": "2cb0b31ac998296a0bd00654ea3979cc4ca215d56d04912a032b7cd84d0e7b5c"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/自动放电线圈.txt",
+      "sha256": "a3466f5b25e2a4d2378676e54575ce335e847c6321f8437d5767081d2c89d042"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/两路加法.txt",
+      "sha256": "a48826bcb401967f246540297573ba4f689557ff33d513b27631a4d485cd4b52"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/控制模板/云闪旧温控.txt",
+      "sha256": "f0df12be5a813ce1bea1a8114d5a3b7044bd9b1e223142355e9a662a86fc2892"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/控制模板/露卡温控.txt",
+      "sha256": "47254284660205f593ffccf2e2e421a11378e7c5d4b492ed041d90c32384dbc6"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/控制模板/KB自适应温控.txt",
+      "sha256": "19ba5e90e6241f2f8f0b8a52b1fec144425b0500f54ec05cf5d3498fd5859fb5"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/反应堆/控制模板/云闪新自适应温控.txt",
+      "sha256": "ad2db6bf3c284d7ba6cfb6e4613a795cd39284dec6d89c8e9f4715199c07ebc2"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/backup/[WIP]新型温控反应堆 - 副本.txt",
+      "sha256": "4b04826a24436daff88bd9ac34fecb6bd49d999ee36dde4a61d46554755e8169"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/backup/[WIP]理论最优温控反应堆.txt",
+      "sha256": "739b37edf307333005a5266cc8a071a268af78463700f0f3a4cb2b76e8a52c5b"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/理论最优温控反应堆.txt",
+      "sha256": "b06de1aed64e6c3b80d544062c4c0cedc2eee88579c2cbfa6d3f66368c13e9ee"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/(WIP)聊天栏输出器.txt",
+      "sha256": "4613ec91ce7633ba2e165997a158d27dbff1584d8ae9a4baae366c843f8ba65d"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/植物浇水计时器.txt",
+      "sha256": "d592d1e7f10628daef633c297255f5dc75b1b3aab591e1968d8745a5a12f245e"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/植物浇水计时器(石榴爆弹专属).txt",
+      "sha256": "80937b687750678a5ae5aaaa3afdfac0f5356f76025dec7403d0c6a964c85b5a"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/反应堆燃料提示.txt",
+      "sha256": "75701db90ca109a620bb6f3332df5a199b0d4114aa145b54f9daff1d1d927a49"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/(WIP)反应堆燃料剩余时间计算.txt",
+      "sha256": "faedb247e7e848c65e8f849008dcad3f1408709557892becde79bc5ddafe11b2"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/气闸/自动气闸控制器.txt",
+      "sha256": "2b3168fb40dad9784d7233ff9bfddd8ae1b2536c67f24f4be53a096a07fab56d"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/低耐久闪灯.txt",
+      "sha256": "87738193b53662c25751ec6e73a797ee2bf0783d00a5e4f98a10772ccdea8219"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/气闸/标准对接舱口.txt",
+      "sha256": "6f1aa7a12cfa78f304625679a53d00c791b2f04ec4ebe9137e76ef388082fe33"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/气闸/对接气闸与外海门控制.txt",
+      "sha256": "a0ec908ec199c5ae2975d255a05cbb8a53404505c8516dbda335985b6133b6e9"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/气闸/自动关门气闸.txt",
+      "sha256": "931a54a0fddcfa3d376b9c295ee883727dcd9a1fefd529867504d471a8f50be4"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/超频反应堆.txt",
+      "sha256": "3a6a8b6a998679a557220e84eb6a5cd8e59b5004c4298039a48410b882c7430b"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/航行自适应超频反应堆.txt",
+      "sha256": "a883d6b9bfc4010ea40c3e77233986b6ef15d36211b67b6a32df042499fcca02"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/航行自适应超频反应堆_标准引擎信号版.txt",
+      "sha256": "998969dd23b3a140ad527e22ac7e4adf38ecff25500e8db8144cb61aa27fd9d4"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/控制模板/标准省油.txt",
+      "sha256": "19099f863a71d07035cf83ef80835b1b62a5957a219c42c5212f1031f444068a"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/控制模板/标准温控.txt",
+      "sha256": "eadab658a5cea04aa68069aead981a03cb90b296bf19b6303887d43f2c87d982"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/控制模板/云闪旧温控.txt",
+      "sha256": "4e08661330a5b75f99a558234567e51133c4d7cce88d297355aeb3d004ae8bb9"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/控制模板/露卡温控.txt",
+      "sha256": "8e7210b36df475da08493c9a6846221bce161b492b049fd2f79b7a44db10cb32"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/控制模板/KB自适应温控.txt",
+      "sha256": "fc1d9978b3b88492da3814b258d76e16c4dc9bc75534af15f37191e6cb32afca"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/反应堆/控制模板/云闪新自适应温控.txt",
+      "sha256": "08fbbd8b4fd4a3341e6d2bde7360fd541bb7558c5f64f8bbc788151f83a5b33d"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/慢正弦负载.txt",
+      "sha256": "5665a926f054946d5b0ef130ee75e8cb19d4916b6cfc946fccdc99ff74ccf37d"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/快正弦负载.txt",
+      "sha256": "3dc4df454cbcda72ce4caa595fb33ce0718e003b82dfc9fd101c52724bd96c46"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/方波负载.txt",
+      "sha256": "7a3d838905e7ec42ea45b41a454c387b8770f29705082bdbe6516039fe0073f8"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/偏置正弦负载.txt",
+      "sha256": "36a0e24702b4acdecfd6bc719da768b7e499045e80e6f5ca6aa8aa174502b6b0"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/三角波负载.txt",
+      "sha256": "b26aa64119ed74e84ee2f5b804cc925dcedf6e55feac7f4f19c2f02699d0d41e"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/正锯齿负载.txt",
+      "sha256": "c80945688c1a64ecb288231046e8b0fa77b6e0b3ef0b64dc6e57410d728b2070"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/反锯齿负载.txt",
+      "sha256": "e5ef31ba592b38c63eb1aa4a7f907b6a28df4f4e6b4738f9088d14aa7ad83a16"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/负载模板/混合波负载.txt",
+      "sha256": "1cfdceab9946a8389fc87fdc5a1b6fb5c7589849b44ea137efae63122efc183c"
+    },
+    {
+      "filename": "Blueprints_saved_blueprints/杂项/自动气闸控制器.txt",
+      "sha256": "e767d1f744bac7d5a6b800c2c264349dc4f914f513aa7ec32ab404180a465956"
+    },
+    {
+      "filename": "Blueprints_simplified_blueprints/杂项/植物浇水计时器(手动通用版).txt",
+      "sha256": "eeda94b40275a02cde7c548832d71b7f23d2b29248a131fcbe1b66be5883c0f1"
+    }
+  ]
+}

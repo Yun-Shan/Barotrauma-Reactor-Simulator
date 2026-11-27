@@ -1,0 +1,1663 @@
+{
+  "generatedAt": "2026-11-13T04:37:10.223Z",
+  "node": "v26.5.0",
+  "mathBackend": "native",
+  "scope": {
+    "files": 21,
+    "uniqueBlueprints": 11,
+    "uniqueComponents": 80
+  },
+  "policy": {
+    "loadMode": "blueprints",
+    "stepHz": 60,
+    "preserved": [
+      "event count",
+      "frame",
+      "port",
+      "within-frame order",
+      "stepsTaken",
+      "power",
+      "strength",
+      "creationTime"
+    ],
+    "excluded": [
+      "producer identity after component renumbering"
+    ],
+    "doorAndBlinkValues": "exact strings",
+    "reactorValues": "exact except finite signal_out1 absolute decimal error < 0.0001 percentage points; this is NOT the simulator/DLL 1e-6 tolerance",
+    "simulatorToDLL": "Existing full-trace policy: numeric error < 1e-6, exact order and metadata",
+    "scheduling": "Preserve imported item and wire creation order. Reactor profiles inject T, P, L, H, then engine before the first component update. Other profiles deliberately stress arbitrary signals and are not claims about device emission order."
+  },
+  "inputProfiles": [
+    {
+      "name": "idle",
+      "frames": 1200,
+      "inputEvents": 0,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "name": "legacy-continuous",
+      "frames": 600,
+      "inputEvents": 6000,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "ffc6d320c232c7595de1c6bcb82fdaf050c7d500b4595ea543573ee378e39034"
+    },
+    {
+      "name": "legacy-pulses-and-idle",
+      "frames": 1200,
+      "inputEvents": 40,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "5094c3eb9978ef4e90addf883d78d0d623cf766a2a991c4cc9be2e977c767df5"
+    },
+    {
+      "name": "blink-dense-42",
+      "frames": 2400,
+      "seed": 42,
+      "inputEvents": 24170,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "a74aa0f5120408bb3317a430b7e89eba74f38ff99a9b5f3a0c42ac6451373736"
+    },
+    {
+      "name": "blink-sparse-3735928559",
+      "frames": 2400,
+      "seed": 3735928559,
+      "inputEvents": 4565,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "93c2f8e4f08e738c113ec5b9f3d4b64a4f08151672e7fe84aefec0602ea81963"
+    },
+    {
+      "name": "continuous-bool-123",
+      "frames": 1800,
+      "seed": 123,
+      "inputEvents": 18000,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "82bdb1883cd3855ca9233f7cb644321e5d2c1a514f1be6c6d38c4b633fc4b41f"
+    },
+    {
+      "name": "continuous-bool-1",
+      "frames": 1800,
+      "seed": 1,
+      "inputEvents": 18000,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "5eac064d6327c6b674597cba5fe4abadd54077f7afd8f1feda256186e6e8a3ae"
+    },
+    {
+      "name": "continuous-bool-305419896",
+      "frames": 1800,
+      "seed": 305419896,
+      "inputEvents": 18000,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "42dc42050f1a224428ab387cd4734ca74f356072fee20683c5a4e86c3bd424f6"
+    },
+    {
+      "name": "continuous-bool-3735928559",
+      "frames": 1800,
+      "seed": 3735928559,
+      "inputEvents": 18000,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "053df14fdcbb53f66db4a7fadfd1d9a74116b31cf5d73121dbc82ae47ba65311"
+    },
+    {
+      "name": "doors-steady-docking-delays-and-switch",
+      "frames": 5400,
+      "inputEvents": 27006,
+      "schedule": "Arbitrary input/idle stress profile, not a source-device schedule",
+      "sha256": "1ef73df1a13b4e26e05ac8d1633c04e7d1b8e556a6c49473d66ce86a10221e23"
+    },
+    {
+      "name": "reactor-boundaries-42",
+      "frames": 2400,
+      "seed": 42,
+      "inputEvents": 12000,
+      "schedule": {
+        "reactorIndex": 0,
+        "inputOrder": [
+          "temperature",
+          "power",
+          "load",
+          "allHeatPotential",
+          "engine"
+        ],
+        "engineAfterReactor": true
+      },
+      "sha256": "37887f6dfd5dfb8a70eaa58cc3e68c645ae7ac9fc1e9305e1f999012aaa38cc5"
+    },
+    {
+      "name": "reactor-random-123",
+      "frames": 6000,
+      "seed": 123,
+      "inputEvents": 30000,
+      "schedule": {
+        "reactorIndex": 0,
+        "inputOrder": [
+          "temperature",
+          "power",
+          "load",
+          "allHeatPotential",
+          "engine"
+        ],
+        "engineAfterReactor": true
+      },
+      "sha256": "11f6b9582e8a914e966a9923fa093014395b75701a9c44a572dc43101dc03fe8"
+    },
+    {
+      "name": "reactor-random-3735928559",
+      "frames": 6000,
+      "seed": 3735928559,
+      "inputEvents": 30000,
+      "schedule": {
+        "reactorIndex": 0,
+        "inputOrder": [
+          "temperature",
+          "power",
+          "load",
+          "allHeatPotential",
+          "engine"
+        ],
+        "engineAfterReactor": true
+      },
+      "sha256": "a5063c941025892f536b97cacc5e242eb0be4006e77473410bad24f2ffac619d"
+    },
+    {
+      "name": "reactor-engine-pauses-after-threshold-crossings",
+      "frames": 2400,
+      "seed": 57,
+      "inputEvents": 9606,
+      "schedule": {
+        "reactorIndex": 0,
+        "inputOrder": [
+          "temperature",
+          "power",
+          "load",
+          "allHeatPotential",
+          "engine"
+        ],
+        "engineAfterReactor": true
+      },
+      "sha256": "de368326377e61b3789a03a26131d35ad79abab1e896ae6e702abce9f18145ef"
+    }
+  ],
+  "sources": [
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Ballast\\ballast_flora_colored.txt",
+      "sha256": "c7f40b9fc6c7278377382f2874361cd7d4e64b43952a728813bd6e2ac4be8d9d",
+      "components": 5,
+      "wires": 11
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Doors\\default_docking_hatch.txt",
+      "sha256": "6c1efcf2461e79433d223c32444c498fd5ab7212e0024457fde8a16a8ba74495",
+      "components": 9,
+      "wires": 19
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Doors\\guard_drowner.txt",
+      "sha256": "7815047f8a4a3cbd37ad72d89d0b24102054302faa5e471e940541e53bbe73c7",
+      "components": 13,
+      "wires": 27
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Doors\\self_closing_airlock.txt",
+      "sha256": "b1ded812e51cf189731334a01aa4761b02d1e09268278d76e579510ded052e65",
+      "components": 6,
+      "wires": 13
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Misc\\countdown_timer.txt",
+      "sha256": "5f07cb480168b464da3232260082bf203ed3e4b32a1f0f1a118b0fb1c9817c26",
+      "components": 4,
+      "wires": 6
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Misc\\on_the_blink.txt",
+      "sha256": "30078950dd622f8edad56068c6f34ea673f16fdcdc12cfa284eb9e1d681d4e23",
+      "components": 6,
+      "wires": 26
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Reactor\\basic_reactor.txt",
+      "sha256": "3e9fcf4a49f8062e30aa1079ad3174e2b9bbd878bf59eef4e92de5d7b01d0729",
+      "components": 5,
+      "wires": 8
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Reactor\\overclock_auto_reactor.txt",
+      "sha256": "8b283d84a1174cb29934a1ca8c4d401d6a9eff1c6f98a2afcc3c97ce86be4b4f",
+      "components": 15,
+      "wires": 25
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Reactor\\overclock_reactor.txt",
+      "sha256": "2cb0b31ac998296a0bd00654ea3979cc4ca215d56d04912a032b7cd84d0e7b5c",
+      "components": 13,
+      "wires": 22
+    },
+    {
+      "group": "upstream-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\.cache\\blueprints\\Blueprints\\starter_blueprints\\Weapons\\auto_discharge_new_style.txt",
+      "sha256": "a3466f5b25e2a4d2378676e54575ce335e847c6321f8437d5767081d2c89d042",
+      "components": 3,
+      "wires": 5
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Ballast\\ballast_flora_colored.txt",
+      "sha256": "c7f40b9fc6c7278377382f2874361cd7d4e64b43952a728813bd6e2ac4be8d9d",
+      "components": 5,
+      "wires": 11
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Doors\\default_docking_hatch.txt",
+      "sha256": "6c1efcf2461e79433d223c32444c498fd5ab7212e0024457fde8a16a8ba74495",
+      "components": 9,
+      "wires": 19
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Doors\\guard_drowner.txt",
+      "sha256": "7815047f8a4a3cbd37ad72d89d0b24102054302faa5e471e940541e53bbe73c7",
+      "components": 13,
+      "wires": 27
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Doors\\self_closing_airlock.txt",
+      "sha256": "b1ded812e51cf189731334a01aa4761b02d1e09268278d76e579510ded052e65",
+      "components": 6,
+      "wires": 13
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Misc\\countdown_timer.txt",
+      "sha256": "5f07cb480168b464da3232260082bf203ed3e4b32a1f0f1a118b0fb1c9817c26",
+      "components": 4,
+      "wires": 6
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Misc\\on_the_blink.txt",
+      "sha256": "30078950dd622f8edad56068c6f34ea673f16fdcdc12cfa284eb9e1d681d4e23",
+      "components": 6,
+      "wires": 26
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Reactor\\basic_reactor.txt",
+      "sha256": "3e9fcf4a49f8062e30aa1079ad3174e2b9bbd878bf59eef4e92de5d7b01d0729",
+      "components": 5,
+      "wires": 8
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Reactor\\overclock_auto_reactor.txt",
+      "sha256": "8b283d84a1174cb29934a1ca8c4d401d6a9eff1c6f98a2afcc3c97ce86be4b4f",
+      "components": 15,
+      "wires": 25
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Reactor\\overclock_reactor.txt",
+      "sha256": "2cb0b31ac998296a0bd00654ea3979cc4ca215d56d04912a032b7cd84d0e7b5c",
+      "components": 13,
+      "wires": 22
+    },
+    {
+      "group": "local-saved-blueprint",
+      "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\LocalMods\\Blueprints_saved_blueprints\\Weapons\\auto_discharge_new_style.txt",
+      "sha256": "a3466f5b25e2a4d2378676e54575ce335e847c6321f8437d5767081d2c89d042",
+      "components": 3,
+      "wires": 5
+    },
+    {
+      "group": "simulator-example",
+      "filename": "F:\\Workspace\\WebStorm\\Barotrauma Reactor Simulator\\circuitbox\\examples\\adder.txt",
+      "sha256": "a48826bcb401967f246540297573ba4f689557ff33d513b27631a4d485cd4b52",
+      "components": 1,
+      "wires": 3
+    }
+  ],
+  "variants": [
+    {
+      "source": "on_the_blink.txt",
+      "output": "on_the_blink_5.txt",
+      "count": 5,
+      "kind": "blink",
+      "contract": "Same original configuration, arbitrary box input strings and gaps; retain component update order.",
+      "change": "Remove AND 1; square oscillator 2 drives Regex 0.set_output; Regex drives Demux 5.signal_in.",
+      "sourceSha256": "30078950dd622f8edad56068c6f34ea673f16fdcdc12cfa284eb9e1d681d4e23",
+      "outputSha256": "b54aea2a21c30eaedb827ce51d04a262b6c7cfc2f9ac22985af521d6d3e5aed1",
+      "originalComponents": 6,
+      "simplifiedComponents": 5,
+      "savedComponents": 1,
+      "originalWires": 26,
+      "simplifiedWires": 25,
+      "originalToSimplifiedIds": {
+        "0": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+      },
+      "simulatorChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "originalEvents": 1200,
+          "simplifiedEvents": 1200,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "originalEvents": 600,
+          "simplifiedEvents": 600,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "originalEvents": 1200,
+          "simplifiedEvents": 1200,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "blink-dense-42",
+          "frames": 2400,
+          "originalEvents": 2400,
+          "simplifiedEvents": 2400,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "blink-sparse-3735928559",
+          "frames": 2400,
+          "originalEvents": 2400,
+          "simplifiedEvents": 2400,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-123",
+          "frames": 1800,
+          "originalEvents": 1800,
+          "simplifiedEvents": 1800,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "outsideContractProbes": [],
+      "gameChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 23600,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 1200,
+          "simplifiedEvents": 1200,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "fullSignalEventsComparedToJS": 13000,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 600,
+          "simplifiedEvents": 600,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 23608,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 1200,
+          "simplifiedEvents": 1200,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "blink-dense-42",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 52034,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 2400,
+          "simplifiedEvents": 2400,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "blink-sparse-3735928559",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 48078,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 2400,
+          "simplifiedEvents": 2400,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-123",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 39000,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 1800,
+          "simplifiedEvents": 1800,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "source": "default_docking_hatch.txt",
+      "output": "default_docking_hatch_8_continuous_bool.txt",
+      "count": 8,
+      "kind": "door",
+      "contract": "signal_in1 and signal_in3 each send exactly one literal 0 or 1 before every update. Other ports retain their original role.",
+      "change": "Replace NOT 0 + AND 2 by Greater 2: signal_in1 > signal_in3, with FalseOutput=0.",
+      "sourceSha256": "6c1efcf2461e79433d223c32444c498fd5ab7212e0024457fde8a16a8ba74495",
+      "outputSha256": "09eb2ea5ee21a5795722660ea1f14572f1031b1396f99e664ef3c7b010284690",
+      "originalComponents": 9,
+      "simplifiedComponents": 8,
+      "savedComponents": 1,
+      "originalWires": 19,
+      "simplifiedWires": 18,
+      "originalToSimplifiedIds": {
+        "1": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7
+      },
+      "simulatorChecks": [
+        {
+          "profile": "continuous-bool-1",
+          "frames": 1800,
+          "originalEvents": 7165,
+          "simplifiedEvents": 7165,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-305419896",
+          "frames": 1800,
+          "originalEvents": 7165,
+          "simplifiedEvents": 7165,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-3735928559",
+          "frames": 1800,
+          "originalEvents": 7165,
+          "simplifiedEvents": 7165,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "doors-steady-docking-delays-and-switch",
+          "frames": 5400,
+          "originalEvents": 21565,
+          "simplifiedEvents": 21565,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "outsideContractProbes": [
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "originalEvents": 2365,
+          "simplifiedEvents": 2365,
+          "mismatches": 161,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": {
+            "index": 12,
+            "original": {
+              "frame": 5,
+              "port": "signal_out1",
+              "value": "0",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.08333333333333333
+            },
+            "simplified": {
+              "frame": 5,
+              "port": "signal_out1",
+              "value": "1",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.08333333333333333
+            }
+          }
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "originalEvents": 4765,
+          "simplifiedEvents": 3569,
+          "mismatches": 4758,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": {
+            "index": 6,
+            "original": {
+              "frame": 3,
+              "port": "signal_out1",
+              "value": "0",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.05
+            },
+            "simplified": {
+              "frame": 3,
+              "port": "signal_out2",
+              "value": "0",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.05
+            }
+          }
+        }
+      ],
+      "gameChecks": [
+        {
+          "profile": "continuous-bool-1",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 41260,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 7165,
+          "simplifiedEvents": 7165,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-305419896",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 41260,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 7165,
+          "simplifiedEvents": 7165,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-3735928559",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 41260,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 7165,
+          "simplifiedEvents": 7165,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "doors-steady-docking-delays-and-switch",
+          "frames": 5400,
+          "fullSignalEventsComparedToJS": 124066,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 21565,
+          "simplifiedEvents": 21565,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "source": "guard_drowner.txt",
+      "output": "guard_drowner_11_continuous_bool.txt",
+      "count": 11,
+      "kind": "door",
+      "contract": "signal_in2, signal_in3 and signal_in6 each send exactly one literal 0 or 1 before every update. Other ports retain their original role.",
+      "change": "Replace NOT 2 + AND 0 by dock > hatch, then NOT 3 + AND 1 by previous result > guard switch.",
+      "sourceSha256": "7815047f8a4a3cbd37ad72d89d0b24102054302faa5e471e940541e53bbe73c7",
+      "outputSha256": "42f427414c393a2ae3399d4dbc5c83e917b6ec3516b31da06c9dc04c44be9e08",
+      "originalComponents": 13,
+      "simplifiedComponents": 11,
+      "savedComponents": 2,
+      "originalWires": 27,
+      "simplifiedWires": 25,
+      "originalToSimplifiedIds": {
+        "0": 0,
+        "1": 1,
+        "4": 2,
+        "5": 3,
+        "6": 4,
+        "7": 5,
+        "8": 6,
+        "9": 7,
+        "10": 8,
+        "11": 9,
+        "12": 10
+      },
+      "simulatorChecks": [
+        {
+          "profile": "continuous-bool-1",
+          "frames": 1800,
+          "originalEvents": 4760,
+          "simplifiedEvents": 4760,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-305419896",
+          "frames": 1800,
+          "originalEvents": 4738,
+          "simplifiedEvents": 4738,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-3735928559",
+          "frames": 1800,
+          "originalEvents": 4805,
+          "simplifiedEvents": 4805,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "doors-steady-docking-delays-and-switch",
+          "frames": 5400,
+          "originalEvents": 11780,
+          "simplifiedEvents": 11780,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "outsideContractProbes": [
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "originalEvents": 1891,
+          "simplifiedEvents": 1977,
+          "mismatches": 1037,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": {
+            "index": 939,
+            "original": {
+              "frame": 362,
+              "port": "signal_out1",
+              "value": "-0.5",
+              "stepsTaken": 1,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 6.033333333333317
+            },
+            "simplified": {
+              "frame": 361,
+              "port": "signal_out2",
+              "value": "1",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 6.016666666666651
+            }
+          }
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "originalEvents": 12,
+          "simplifiedEvents": 12,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "gameChecks": [
+        {
+          "profile": "continuous-bool-1",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 26240,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4760,
+          "simplifiedEvents": 4760,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-305419896",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 26152,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4738,
+          "simplifiedEvents": 4738,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-3735928559",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 26420,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4805,
+          "simplifiedEvents": 4805,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "doors-steady-docking-delays-and-switch",
+          "frames": 5400,
+          "fullSignalEventsComparedToJS": 73076,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 11780,
+          "simplifiedEvents": 11780,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "source": "self_closing_airlock.txt",
+      "output": "self_closing_airlock_5_continuous_bool.txt",
+      "count": 5,
+      "kind": "door",
+      "contract": "signal_in2 and signal_in3 each send exactly one literal 0 or 1 before every update. Other ports retain their original role.",
+      "change": "Replace NOT 1 + AND 0 by dock > hatch, with FalseOutput empty.",
+      "sourceSha256": "b1ded812e51cf189731334a01aa4761b02d1e09268278d76e579510ded052e65",
+      "outputSha256": "edf81789a5a8e98bdc7866265f6177e9b8f23d1ed31276adfe38d19f01e38436",
+      "originalComponents": 6,
+      "simplifiedComponents": 5,
+      "savedComponents": 1,
+      "originalWires": 13,
+      "simplifiedWires": 12,
+      "originalToSimplifiedIds": {
+        "0": 0,
+        "2": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4
+      },
+      "simulatorChecks": [
+        {
+          "profile": "continuous-bool-1",
+          "frames": 1800,
+          "originalEvents": 2709,
+          "simplifiedEvents": 2709,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-305419896",
+          "frames": 1800,
+          "originalEvents": 2680,
+          "simplifiedEvents": 2680,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-3735928559",
+          "frames": 1800,
+          "originalEvents": 2742,
+          "simplifiedEvents": 2742,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "doors-steady-docking-delays-and-switch",
+          "frames": 5400,
+          "originalEvents": 7041,
+          "simplifiedEvents": 7041,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "outsideContractProbes": [
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "originalEvents": 1001,
+          "simplifiedEvents": 984,
+          "mismatches": 489,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": {
+            "index": 512,
+            "original": {
+              "frame": 364,
+              "port": "signal_out2",
+              "value": "1",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 6.06666666666665
+            },
+            "simplified": {
+              "frame": 365,
+              "port": "signal_out1",
+              "value": "-0.5",
+              "stepsTaken": 1,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 6.083333333333317
+            }
+          }
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "originalEvents": 6,
+          "simplifiedEvents": 6,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "gameChecks": [
+        {
+          "profile": "continuous-bool-1",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 12636,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 2709,
+          "simplifiedEvents": 2709,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-305419896",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 12520,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 2680,
+          "simplifiedEvents": 2680,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "continuous-bool-3735928559",
+          "frames": 1800,
+          "fullSignalEventsComparedToJS": 12768,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 2742,
+          "simplifiedEvents": 2742,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "doors-steady-docking-delays-and-switch",
+          "frames": 5400,
+          "fullSignalEventsComparedToJS": 35742,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 7041,
+          "simplifiedEvents": 7041,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "source": "overclock_reactor.txt",
+      "output": "overclock_reactor_12.txt",
+      "count": 12,
+      "kind": "reactor",
+      "contract": "Continuous finite inputs: load/power 0..20000, fuel 80..600, temperature 0..10000. Original ratio k=1.15; keep original clamps and update order.",
+      "change": "Remove Subtract 2; Adder 3 becomes Subtract: 2k*load - power. Memory 12 changes from k to 2k=2.3.",
+      "sourceSha256": "2cb0b31ac998296a0bd00654ea3979cc4ca215d56d04912a032b7cd84d0e7b5c",
+      "outputSha256": "88acae0391544c257716720fca6f58f6aba68903b8385485336723671f4ccf67",
+      "originalComponents": 13,
+      "simplifiedComponents": 12,
+      "savedComponents": 1,
+      "originalWires": 22,
+      "simplifiedWires": 20,
+      "originalToSimplifiedIds": {
+        "0": 0,
+        "1": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7,
+        "9": 8,
+        "10": 9,
+        "11": 10,
+        "12": 11
+      },
+      "simulatorChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "originalEvents": 0,
+          "simplifiedEvents": 0,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "originalEvents": 1060,
+          "simplifiedEvents": 1060,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "originalEvents": 3,
+          "simplifiedEvents": 3,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-boundaries-42",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-123",
+          "frames": 6000,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 223,
+          "maxAbsoluteError": 0.00001,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-3735928559",
+          "frames": 6000,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 255,
+          "maxAbsoluteError": 0.0000062,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-engine-pauses-after-threshold-crossings",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "outsideContractProbes": [
+        {
+          "profile": "load-beyond-clamp-domain",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "gameChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 7200,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 0,
+          "simplifiedEvents": 0,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "fullSignalEventsComparedToJS": 16822,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 1060,
+          "simplifiedEvents": 1060,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 7247,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 3,
+          "simplifiedEvents": 3,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-boundaries-42",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 69570,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-123",
+          "frames": 6000,
+          "fullSignalEventsComparedToJS": 173970,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 223,
+          "maxAbsoluteError": 0.00001,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-3735928559",
+          "frames": 6000,
+          "fullSignalEventsComparedToJS": 173970,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 255,
+          "maxAbsoluteError": 0.0000062,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-engine-pauses-after-threshold-crossings",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 69570,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "source": "overclock_auto_reactor.txt",
+      "output": "overclock_auto_reactor_14.txt",
+      "count": 14,
+      "kind": "reactor",
+      "contract": "Same reactor input ranges; engine -100..100. Retains Abs, Greater and threshold Memory, including their startup behavior.",
+      "change": "Same arithmetic fold; Greater 12 outputs 2.3/1.7 instead of 1.15/0.85.",
+      "sourceSha256": "8b283d84a1174cb29934a1ca8c4d401d6a9eff1c6f98a2afcc3c97ce86be4b4f",
+      "outputSha256": "e32f38551c2043a9d925f6229e2cc55540ced1490bdfd9e2c4ecc5b9c62f21a7",
+      "originalComponents": 15,
+      "simplifiedComponents": 14,
+      "savedComponents": 1,
+      "originalWires": 25,
+      "simplifiedWires": 23,
+      "originalToSimplifiedIds": {
+        "0": 0,
+        "1": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7,
+        "9": 8,
+        "10": 9,
+        "11": 10,
+        "12": 11,
+        "13": 12,
+        "14": 13
+      },
+      "simulatorChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "originalEvents": 0,
+          "simplifiedEvents": 0,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "originalEvents": 1060,
+          "simplifiedEvents": 1060,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "originalEvents": 3,
+          "simplifiedEvents": 3,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-boundaries-42",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-123",
+          "frames": 6000,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 235,
+          "maxAbsoluteError": 0.00001,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-3735928559",
+          "frames": 6000,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 257,
+          "maxAbsoluteError": 0.0000062,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-engine-pauses-after-threshold-crossings",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        }
+      ],
+      "outsideContractProbes": [
+        {
+          "profile": "load-beyond-clamp-domain",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "gameChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 9598,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 0,
+          "simplifiedEvents": 0,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "fullSignalEventsComparedToJS": 19166,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 1060,
+          "simplifiedEvents": 1060,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 9655,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 3,
+          "simplifiedEvents": 3,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-boundaries-42",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 79170,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-123",
+          "frames": 6000,
+          "fullSignalEventsComparedToJS": 197970,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 235,
+          "maxAbsoluteError": 0.00001,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-3735928559",
+          "frames": 6000,
+          "fullSignalEventsComparedToJS": 197970,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 257,
+          "maxAbsoluteError": 0.0000062,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-engine-pauses-after-threshold-crossings",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 74382,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        }
+      ]
+    },
+    {
+      "source": "overclock_auto_reactor.txt",
+      "output": "overclock_auto_reactor_12_decimal_engine.txt",
+      "count": 12,
+      "kind": "reactor",
+      "decimalEngine": true,
+      "contract": "Same reactor input ranges. Engine is canonical float32 signal text in -100..100, first frame 0, then may pause. Keep original ratio presets.",
+      "change": "Also replace Abs 14 + threshold Memory 13 + Greater 12 by a continuous Regex distinguishing abs(engine)>10, output 2.3/1.7.",
+      "sourceSha256": "8b283d84a1174cb29934a1ca8c4d401d6a9eff1c6f98a2afcc3c97ce86be4b4f",
+      "outputSha256": "9efb873cfa6ff2b367957224dd78ca171b0bfd6bffdebdd4e869f572d3905a32",
+      "originalComponents": 15,
+      "simplifiedComponents": 12,
+      "savedComponents": 3,
+      "originalWires": 25,
+      "simplifiedWires": 21,
+      "originalToSimplifiedIds": {
+        "0": 0,
+        "1": 1,
+        "3": 2,
+        "4": 3,
+        "5": 4,
+        "6": 5,
+        "7": 6,
+        "8": 7,
+        "9": 8,
+        "10": 9,
+        "11": 10,
+        "12": 11
+      },
+      "simulatorChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "originalEvents": 0,
+          "simplifiedEvents": 0,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "originalEvents": 1060,
+          "simplifiedEvents": 1060,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "originalEvents": 3,
+          "simplifiedEvents": 3,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-boundaries-42",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-123",
+          "frames": 6000,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 235,
+          "maxAbsoluteError": 0.00001,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-3735928559",
+          "frames": 6000,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 257,
+          "maxAbsoluteError": 0.0000062,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-engine-pauses-after-threshold-crossings",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        }
+      ],
+      "outsideContractProbes": [
+        {
+          "profile": "engine-starts-at-5",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 1,
+          "numericDifferences": 1,
+          "maxAbsoluteError": 6.25,
+          "firstMismatch": {
+            "index": 2,
+            "original": {
+              "frame": 3,
+              "port": "signal_out1",
+              "value": "45.833336",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.05
+            },
+            "simplified": {
+              "frame": 3,
+              "port": "signal_out1",
+              "value": "39.583336",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.05
+            }
+          }
+        },
+        {
+          "profile": "engine-rounding-near-10",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 2397,
+          "numericDifferences": 2397,
+          "maxAbsoluteError": 6.25,
+          "firstMismatch": {
+            "index": 4,
+            "original": {
+              "frame": 4,
+              "port": "signal_out1",
+              "value": "39.583336",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.06666666666666667
+            },
+            "simplified": {
+              "frame": 4,
+              "port": "signal_out1",
+              "value": "45.833336",
+              "stepsTaken": 2,
+              "power": 0,
+              "strength": 1,
+              "creationTime": 0.06666666666666667
+            }
+          }
+        },
+        {
+          "profile": "load-beyond-clamp-domain",
+          "frames": 2400,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        }
+      ],
+      "gameChecks": [
+        {
+          "profile": "idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 8399,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 0,
+          "simplifiedEvents": 0,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-continuous",
+          "frames": 600,
+          "fullSignalEventsComparedToJS": 17994,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 1060,
+          "simplifiedEvents": 1060,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "legacy-pulses-and-idle",
+          "frames": 1200,
+          "fullSignalEventsComparedToJS": 8451,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 3,
+          "simplifiedEvents": 3,
+          "mismatches": 0,
+          "numericDifferences": 0,
+          "maxAbsoluteError": 0,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-boundaries-42",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 74370,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-123",
+          "frames": 6000,
+          "fullSignalEventsComparedToJS": 185970,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 235,
+          "maxAbsoluteError": 0.00001,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-random-3735928559",
+          "frames": 6000,
+          "fullSignalEventsComparedToJS": 185970,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 11997,
+          "simplifiedEvents": 11997,
+          "mismatches": 0,
+          "numericDifferences": 257,
+          "maxAbsoluteError": 0.0000062,
+          "firstMismatch": null
+        },
+        {
+          "profile": "reactor-engine-pauses-after-threshold-crossings",
+          "frames": 2400,
+          "fullSignalEventsComparedToJS": 71976,
+          "numericToleranceMatchesForSimulator": 0,
+          "originalEvents": 4797,
+          "simplifiedEvents": 4797,
+          "mismatches": 0,
+          "numericDifferences": 24,
+          "maxAbsoluteError": 0.000006,
+          "firstMismatch": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "reducedUniqueBlueprints": 6,
+    "componentsSavedUsingMostReducedVariants": 9,
+    "conditionalContractsRequired": true,
+    "generatedVariants": 7,
+    "simulatorChecks": 39,
+    "simulatorFramesPerSide": 101400,
+    "maxFissionRateAbsoluteDifference": 0.00001,
+    "gameChecks": 39,
+    "gameFullSignalEventsCompared": 2332110
+  },
+  "gameDll": {
+    "filename": "F:\\Game\\Steam\\steamapps\\common\\Barotrauma\\DedicatedServer.dll",
+    "sha256": "d058bbde56286699aa3ffcdd95e87d4d1e430b184ecc3c4007ea442ee9518a46"
+  }
+}

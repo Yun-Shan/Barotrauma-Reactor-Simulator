@@ -1,0 +1,149 @@
+<Root>
+  <Item name="" identifier="circuitbox" ID="993" markedfordeconstruction="false" rect="-1152,360,32,32" NonInteractable="False" NonPlayerTeamInteractable="False" AllowSwapping="True" Rotation="0" ImpactTolerance="0" ImpactDamage="0" ImpactDamageProbability="1" Scale="0.5" SpriteColor="255,255,255,255" InventoryIconColor="255,255,255,255" ContainerColor="255,255,255,255" HasBeenInstantiatedOnce="True" InvulnerableToDamage="False" Tags="smallitem" DisplaySideBySideWhenLinked="False" DisallowedUpgrades="" SpriteDepth="0.8" HiddenInGame="False" conditionpercentage="100">
+    <Holdable Attached="True" DisallowAttachingOverTags="" DisallowAttachingOverSize="0,0" SpriteDepthWhenDropped="0.55" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5" CanBePicked="True" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgDetachWrench">
+      <requireditem items="deattachtool,wrench" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" excludedidentifiers="multitool" />
+    </Holdable>
+    <ConnectionPanel Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgRewireScrewdriver">
+      <requireditem items="screwdriver" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+      <input name="signal_in1">
+        <link w="1013" i="1" />
+      </input>
+      <input name="signal_in2">
+        <link w="1012" i="0" />
+      </input>
+      <input name="signal_in3">
+        <link w="1011" i="0" />
+      </input>
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <output name="signal_out1">
+        <link w="1015" i="0" />
+        <link w="1016" i="1" />
+        <link w="1017" i="0" />
+      </output>
+      <output name="signal_out2">
+        <link w="992" i="0" />
+      </output>
+      <output name="signal_out3">
+        <link w="1022" i="0" />
+      </output>
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+      <input name="signal_in0">
+        <link w="1014" i="0" />
+      </input>
+      <input name="signal_in9" />
+      <output name="signal_out0">
+        <link w="1018" i="0" />
+        <link w="1019" i="1" />
+        <link w="1020" i="0" />
+        <link w="1021" i="1" />
+      </output>
+      <output name="signal_out9" />
+    </ConnectionPanel>
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="994,995,996,997,998,1000,1003,1005,1006,1009,1004,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," ExtraStackSize="0" />
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="999;1007;1010;1008;1023;1024;1001;1002,,,,,,,,," ExtraStackSize="0" />
+    <CircuitBox Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgInteractSelect">
+      <InputNode pos="-1540,-514">
+        <ConnectionLabelOverride name="signal_in0" value="超压切换开关" />
+        <ConnectionLabelOverride name="signal_in1" value="电力分配器功率" />
+        <ConnectionLabelOverride name="signal_in2" value="电力分配器负载" />
+        <ConnectionLabelOverride name="signal_in3" value="低压电网负载" />
+        <ConnectionLabelOverride name="signal_in4" value="低压电网分配比例" />
+      </InputNode>
+      <OutputNode pos="1540,70">
+        <ConnectionLabelOverride name="signal_out0" value="恒压锁定" />
+        <ConnectionLabelOverride name="signal_out1" value="超压比例" />
+        <ConnectionLabelOverride name="signal_out2" value="电池输出开关" />
+        <ConnectionLabelOverride name="signal_out3" value="低压电网输出比例" />
+      </OutputNode>
+      <requireditem items="idcard" type="Picked" characterinventoryslottype="None" optional="false" ignoreineditor="true" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" msg="itemmsgunauthorizedaccess" />
+      <Component id="0" position="-353,182" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>100<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>0<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="1" position="-926,520" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>100<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="2" position="-976,-386" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="3" position="-976,-634" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>51<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="4" position="-488,-634" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="5" position="488,-386" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="6" position="0,-572" backingitemid="6,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="7" position="976,-386" backingitemid="7,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>105<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Component id="8" position="488,-634" backingitemid="8,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>2.499<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="9" position="-926,160" backingitemid="9,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RelayComponent<<<STRINGEND>>> IsOn=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>relaycomponent<<<STRINGEND>>> />
+      <Component id="10" position="-488,-386" backingitemid="10,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>1000<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="" prefab="wire">
+        <From name="signal_out" target="1" />
+        <To name="signal_out0" target="" />
+      </Wire>
+      <Wire id="1" backingitemid="1,0" prefab="wire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in1" target="4" />
+      </Wire>
+      <Wire id="2" backingitemid="2,0" prefab="wire">
+        <From name="signal_out" target="8" />
+        <To name="signal_in2" target="7" />
+      </Wire>
+      <Wire id="3" backingitemid="" prefab="bluewire">
+        <From name="signal_in3" target="" />
+        <To name="signal_in2" target="4" />
+      </Wire>
+      <Wire id="4" backingitemid="" prefab="wire">
+        <From name="signal_in0" target="" />
+        <To name="toggle" target="9" />
+      </Wire>
+      <Wire id="5" backingitemid="" prefab="wire">
+        <From name="state_out" target="9" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Wire id="6" backingitemid="6,0" prefab="wire">
+        <From name="state_out" target="9" />
+        <To name="signal_in" target="0" />
+      </Wire>
+      <Wire id="7" backingitemid="" prefab="wire">
+        <From name="signal_out" target="0" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Wire id="8" backingitemid="" prefab="bluewire">
+        <From name="signal_in2" target="" />
+        <To name="signal_in1" target="2" />
+      </Wire>
+      <Wire id="9" backingitemid="" prefab="redwire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in2" target="2" />
+      </Wire>
+      <Wire id="10" backingitemid="10,0" prefab="wire">
+        <From name="signal_out" target="2" />
+        <To name="signal_in2" target="5" />
+      </Wire>
+      <Wire id="11" backingitemid="11,0" prefab="wire">
+        <From name="signal_out" target="6" />
+        <To name="signal_in1" target="5" />
+      </Wire>
+      <Wire id="12" backingitemid="12,0" prefab="wire">
+        <From name="signal_out" target="5" />
+        <To name="signal_in1" target="7" />
+      </Wire>
+      <Wire id="13" backingitemid="13,0" prefab="wire">
+        <From name="signal_out" target="4" />
+        <To name="signal_in1" target="6" />
+      </Wire>
+      <Wire id="14" backingitemid="14,0" prefab="wire">
+        <From name="signal_out" target="10" />
+        <To name="signal_in2" target="6" />
+      </Wire>
+      <Wire id="15" backingitemid="" prefab="wire">
+        <From name="signal_out" target="7" />
+        <To name="signal_out3" target="" />
+      </Wire>
+      <Label id="0" color="#3296FA" position="-647,308" size="1126,700" header="恒压与超压切换" body="" />
+      <Label id="1" color="#56D368" position="0,-465" size="2420,518" header="计算低压电网分配比例" body="分配器按 5% 取档。" />
+      <Label id="2" color="#56D368" position="-1168,806" size="1020,48" header="袋鼠号电网控制器" body="按低压电网负载、主网电压及分配器功率计算分配比例，并根据超压状态控制电池。" />
+      <Label id="3" color="#3296FA" position="-200,806" size="820,48" header="使用与设置" body="分配器按5%档位输出，目标电压由对应常量设置。" />
+    </CircuitBox>
+    <itemstats />
+  </Item>
+</Root>

@@ -1,0 +1,55 @@
+{
+  "gameCommit": "f3a7e789eda4d6ad3e338e68af66b3814732591a",
+  "blueprintsCommit": "f2b209eaa7787e750b0bcd7af8ef29f7447c5b47",
+  "gameVersion": "1.15.33.2",
+  "files": [
+    {
+      "path": "Blueprints/Lua/utilities/utilities.lua",
+      "sha": "921a8150e2855b572128beb01d4a6b50987b9945"
+    },
+    {
+      "path": "Blueprints/Lua/load_blueprint.lua",
+      "sha": "c9bc0cbd9d221def6f049003d17b4b8c8ceec49b"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Ballast/ballast_flora_colored.txt",
+      "sha": "9ddcfd24b8077d3144e66f54653fbe1decd0147f"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Doors/default_docking_hatch.txt",
+      "sha": "7c829a855dab51caa6c82ae8b8899685a1ddb909"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Doors/guard_drowner.txt",
+      "sha": "b7cd1c210e4f8173926b9c03176851d2abc00bd0"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Doors/self_closing_airlock.txt",
+      "sha": "b05f989791a8fb7805355e7abbca6e5029dba011"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Misc/countdown_timer.txt",
+      "sha": "5509ae82b47aa7a9aa5e07dd54f262f696b0c01c"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Misc/on_the_blink.txt",
+      "sha": "da0510aab9269be50e07e81f67b9d15367e1a65a"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Reactor/basic_reactor.txt",
+      "sha": "4630d38825615d66f6eb7861fe1ecbc65c9f5181"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Reactor/overclock_auto_reactor.txt",
+      "sha": "9d9c6a24bd3e07c1bdb0652e0d071b57134ce646"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Reactor/overclock_reactor.txt",
+      "sha": "a0a6e5b52f671371ffa0a4002c52ab3e035d40b5"
+    },
+    {
+      "path": "Blueprints/starter_blueprints/Weapons/auto_discharge_new_style.txt",
+      "sha": "23c61840412fe79d95986dc34cf998dd070a88ea"
+    }
+  ]
+}

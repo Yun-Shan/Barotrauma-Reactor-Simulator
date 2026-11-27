@@ -1,0 +1,1112 @@
+{
+  "generatedAt": "2026-11-17T10:51:13.749Z",
+  "components": 12,
+  "checks": [
+    {
+      "id": "static-table-爆弹石榴",
+      "name": "static-table-爆弹石榴",
+      "phase": "early",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "爆弹石榴"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        5,
+        5
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-爆弹石榴",
+      "name": "static-table-爆弹石榴",
+      "phase": "late",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "爆弹石榴"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        7,
+        7
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-盐木磷",
+      "name": "static-table-盐木磷",
+      "phase": "early",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "盐木磷"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        4,
+        4
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-盐木磷",
+      "name": "static-table-盐木磷",
+      "phase": "late",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "盐木磷"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        6,
+        6
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-烟草芽",
+      "name": "static-table-烟草芽",
+      "phase": "early",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "烟草芽"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        3,
+        3
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-烟草芽",
+      "name": "static-table-烟草芽",
+      "phase": "late",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "烟草芽"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        5,
+        5
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-香蕉",
+      "name": "static-table-香蕉",
+      "phase": "early",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "香蕉"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        5,
+        5
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-香蕉",
+      "name": "static-table-香蕉",
+      "phase": "late",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "香蕉"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        7,
+        7
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-猛龙杀手",
+      "name": "static-table-猛龙杀手",
+      "phase": "early",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "猛龙杀手"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        2,
+        2
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    },
+    {
+      "id": "static-table-猛龙杀手",
+      "name": "static-table-猛龙杀手",
+      "phase": "late",
+      "frames": 12000,
+      "differingFrames": 2,
+      "valueDifferentFrames": 0,
+      "differingLastValueFrames": 2,
+      "maxConsecutiveLastValueDifference": 2,
+      "maxPositive": 0,
+      "maxNegative": 0,
+      "maxNumericDifference": 0,
+      "meanAbsoluteDifference": 0,
+      "first": {
+        "frame": 1,
+        "before": [
+          {
+            "frame": 1,
+            "port": "signal_out1",
+            "value": "猛龙杀手"
+          }
+        ],
+        "after": []
+      },
+      "chatMessages": [
+        4,
+        4
+      ],
+      "sameChatTextSequence": true,
+      "sameChatMeaningSequence": true,
+      "maxChatMeaningFrameShift": 0,
+      "maxChatFrameShift": 0,
+      "firstChatDifference": null
+    }
+  ],
+  "game": [
+    {
+      "name": "static-table-爆弹石榴",
+      "phase": "early",
+      "frames": 1800,
+      "events": 38860,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 23481,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 15379,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-爆弹石榴",
+      "phase": "late",
+      "frames": 1800,
+      "events": 38857,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 23479,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 15378,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-盐木磷",
+      "phase": "early",
+      "frames": 1800,
+      "events": 38860,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 23481,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 15379,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-盐木磷",
+      "phase": "late",
+      "frames": 1800,
+      "events": 38857,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 23479,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 15378,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-烟草芽",
+      "phase": "early",
+      "frames": 1800,
+      "events": 36154,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 21677,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 14477,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-烟草芽",
+      "phase": "late",
+      "frames": 1800,
+      "events": 36154,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 21677,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 14477,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-香蕉",
+      "phase": "early",
+      "frames": 1800,
+      "events": 38860,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 23481,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 15379,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-香蕉",
+      "phase": "late",
+      "frames": 1800,
+      "events": 38857,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 23479,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 15378,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-猛龙杀手",
+      "phase": "early",
+      "frames": 1800,
+      "events": 36154,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 21677,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 14477,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    },
+    {
+      "name": "static-table-猛龙杀手",
+      "phase": "late",
+      "frames": 1800,
+      "events": 36154,
+      "comparisons": [
+        {
+          "side": 0,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 21677,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        },
+        {
+          "side": 1,
+          "strict": true,
+          "absoluteTolerance": 0.000001,
+          "eventsCompared": 14477,
+          "numericToleranceMatches": 0,
+          "maxAcceptedAbsoluteError": 0
+        }
+      ],
+      "exactDLLPair": false,
+      "differingFrames": 2,
+      "maxNumericDifference": 0
+    }
+  ],
+  "configuration": {
+    "gameVersion": "1.13.5.0",
+    "floatFormatter": "Barotrauma.StringFormatter.Format",
+    "labelLengthLimit": 255,
+    "checks": [
+      {
+        "className": "OscillatorComponent",
+        "property": "OutputType",
+        "value": "Pulse",
+        "enteredText": "Pulse",
+        "rules": {
+          "type": "enum",
+          "values": [
+            "Pulse",
+            "Sawtooth",
+            "Sine",
+            "Square",
+            "Triangle"
+          ]
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "OscillatorComponent",
+        "property": "Frequency",
+        "value": "1",
+        "enteredText": "1.00",
+        "rules": {
+          "type": "float",
+          "min": -3.4028235e+38,
+          "max": 3.4028235e+38,
+          "decimals": 2
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "Output",
+        "value": "message",
+        "enteredText": "message",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": 200
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "UseCaptureGroup",
+        "value": "true",
+        "enteredText": "true",
+        "rules": {
+          "type": "bool"
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "OutputEmptyCaptureGroup",
+        "value": "false",
+        "enteredText": "false",
+        "rules": {
+          "type": "bool"
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "FalseOutput",
+        "value": "",
+        "enteredText": "",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "ContinuousOutput",
+        "value": "false",
+        "enteredText": "false",
+        "rules": {
+          "type": "bool"
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "Expression",
+        "value": "^(?:(?=(?:0(?:0)?)(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:[12345](?:[0123456789])?|0[123456789]|6(?:0)?|[789]))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:6[123456789]|[789][0123456789]|1(?:[01][0123456789]|20)))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:1(?:2[123456789]|[34567][0123456789]|80))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:1(?:8[123456789]|9[0123456789])|2(?:[0123][0123456789]|40)))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:2(?:4[123456789]|[56789][0123456789])|300))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:3(?:0[123456789]|[12345][0123456789]))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$",
+        "enteredText": "^(?:(?=(?:0(?:0)?)(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:[12345](?:[0123456789])?|0[123456789]|6(?:0)?|[789]))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:6[123456789]|[789][0123456789]|1(?:[01][0123456789]|20)))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:1(?:2[123456789]|[34567][0123456789]|80))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:1(?:8[123456789]|9[0123456789])|2(?:[0123][0123456789]|40)))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:2(?:4[123456789]|[56789][0123456789])|300))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:3(?:0[123456789]|[12345][0123456789]))(?:\\.\\d+)?#)[^#]*#\\([^#]*\\)#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "ConcatComponent",
+        "property": "Separator",
+        "value": "#(5.85,21.45)#[0:距离爆弹石榴枯萎已不足0分钟，请及时浇水！][1:距离爆弹石榴枯萎已不足1分钟，请及时浇水！][2:距离爆弹石榴枯萎已不足2分钟，请及时浇水！][3:距离爆弹石榴枯萎已不足3分钟，请及时浇水！][4:距离爆弹石榴枯萎已不足4分钟，请及时浇水！][5:距离爆弹石榴枯萎已不足5分钟，请及时浇水！][6:距离爆弹石榴枯萎已不足6分钟，请及时浇水！]#",
+        "enteredText": "#(5.85,21.45)#[0:距离爆弹石榴枯萎已不足0分钟，请及时浇水！][1:距离爆弹石榴枯萎已不足1分钟，请及时浇水！][2:距离爆弹石榴枯萎已不足2分钟，请及时浇水！][3:距离爆弹石榴枯萎已不足3分钟，请及时浇水！][4:距离爆弹石榴枯萎已不足4分钟，请及时浇水！][5:距离爆弹石榴枯萎已不足5分钟，请及时浇水！][6:距离爆弹石榴枯萎已不足6分钟，请及时浇水！]#",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "ConcatComponent",
+        "property": "TimeFrame",
+        "value": "0",
+        "enteredText": "0.00",
+        "rules": {
+          "type": "float",
+          "min": -3.4028235e+38,
+          "max": 3.4028235e+38,
+          "decimals": 2
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "WifiComponent",
+        "property": "LinkToChat",
+        "value": "true",
+        "enteredText": "true",
+        "rules": {
+          "type": "bool"
+        },
+        "conditional": true,
+        "condition": "AllowLinkingWifiToChat must not be disabled by server settings",
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "WifiComponent",
+        "property": "Channel",
+        "value": "0",
+        "enteredText": "0",
+        "rules": {
+          "type": "int",
+          "min": -2147483648,
+          "max": 2147483647
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "SignalCheckComponent",
+        "property": "Output",
+        "value": "",
+        "enteredText": "",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": 200
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "SignalCheckComponent",
+        "property": "FalseOutput",
+        "value": "",
+        "enteredText": "",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": 200
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "SignalCheckComponent",
+        "property": "TargetSignal",
+        "value": "1",
+        "enteredText": "1",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "SubtractComponent",
+        "property": "ClampMax",
+        "value": "19500",
+        "enteredText": "19500.0",
+        "rules": {
+          "type": "float",
+          "min": -999999,
+          "max": 999999,
+          "decimals": 1
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "SubtractComponent",
+        "property": "ClampMin",
+        "value": "-980499",
+        "enteredText": "-980499.0",
+        "rules": {
+          "type": "float",
+          "min": -999999,
+          "max": 999999,
+          "decimals": 1
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "SubtractComponent",
+        "property": "TimeFrame",
+        "value": "0",
+        "enteredText": "0.00",
+        "rules": {
+          "type": "float",
+          "min": -3.4028235e+38,
+          "max": 3.4028235e+38,
+          "decimals": 2
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "MemoryComponent",
+        "property": "Value",
+        "value": "19500",
+        "enteredText": "19500",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": 200
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "DivideComponent",
+        "property": "ClampMax",
+        "value": "999999",
+        "enteredText": "999999.0",
+        "rules": {
+          "type": "float",
+          "min": -999999,
+          "max": 999999,
+          "decimals": 1
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "DivideComponent",
+        "property": "ClampMin",
+        "value": "-999999",
+        "enteredText": "-999999.0",
+        "rules": {
+          "type": "float",
+          "min": -999999,
+          "max": 999999,
+          "decimals": 1
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "DivideComponent",
+        "property": "TimeFrame",
+        "value": "0",
+        "enteredText": "0.00",
+        "rules": {
+          "type": "float",
+          "min": -3.4028235e+38,
+          "max": 3.4028235e+38,
+          "decimals": 2
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "SignalCheckComponent",
+        "property": "Output",
+        "value": "19500",
+        "enteredText": "19500",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": 200
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "Expression",
+        "value": "(?<=#\\()[^,()]+(?=,([^()]+)\\))",
+        "enteredText": "(?<=#\\()[^,()]+(?=,([^()]+)\\))",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "Output",
+        "value": "0",
+        "enteredText": "0",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": 200
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "ContinuousOutput",
+        "value": "true",
+        "enteredText": "true",
+        "rules": {
+          "type": "bool"
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "RegExFindComponent",
+        "property": "Expression",
+        "value": "(?<=\\[0:距离).+?(?=枯萎已不足0分钟)",
+        "enteredText": "(?<=\\[0:距离).+?(?=枯萎已不足0分钟)",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "ConcatComponent",
+        "property": "Separator",
+        "value": "#(8.424,18.824)#[0:距离盐木磷枯萎已不足0分钟，请及时浇水！][1:距离盐木磷枯萎已不足1分钟，请及时浇水！][2:距离盐木磷枯萎已不足2分钟，请及时浇水！][3:距离盐木磷枯萎已不足3分钟，请及时浇水！][4:距离盐木磷枯萎已不足4分钟，请及时浇水！][5:距离盐木磷枯萎已不足5分钟，请及时浇水！][6:距离盐木磷枯萎已不足6分钟，请及时浇水！]#",
+        "enteredText": "#(8.424,18.824)#[0:距离盐木磷枯萎已不足0分钟，请及时浇水！][1:距离盐木磷枯萎已不足1分钟，请及时浇水！][2:距离盐木磷枯萎已不足2分钟，请及时浇水！][3:距离盐木磷枯萎已不足3分钟，请及时浇水！][4:距离盐木磷枯萎已不足4分钟，请及时浇水！][5:距离盐木磷枯萎已不足5分钟，请及时浇水！][6:距离盐木磷枯萎已不足6分钟，请及时浇水！]#",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "ConcatComponent",
+        "property": "Separator",
+        "value": "#(2.769,22.269)#[0:距离烟草芽枯萎已不足0分钟，请及时浇水！][1:距离烟草芽枯萎已不足1分钟，请及时浇水！][2:距离烟草芽枯萎已不足2分钟，请及时浇水！][3:距离烟草芽枯萎已不足3分钟，请及时浇水！][4:距离烟草芽枯萎已不足4分钟，请及时浇水！][5:距离烟草芽枯萎已不足5分钟，请及时浇水！][6:距离烟草芽枯萎已不足6分钟，请及时浇水！]#",
+        "enteredText": "#(2.769,22.269)#[0:距离烟草芽枯萎已不足0分钟，请及时浇水！][1:距离烟草芽枯萎已不足1分钟，请及时浇水！][2:距离烟草芽枯萎已不足2分钟，请及时浇水！][3:距离烟草芽枯萎已不足3分钟，请及时浇水！][4:距离烟草芽枯萎已不足4分钟，请及时浇水！][5:距离烟草芽枯萎已不足5分钟，请及时浇水！][6:距离烟草芽枯萎已不足6分钟，请及时浇水！]#",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "ConcatComponent",
+        "property": "Separator",
+        "value": "#(7.8,18.2)#[0:距离香蕉枯萎已不足0分钟，请及时浇水！][1:距离香蕉枯萎已不足1分钟，请及时浇水！][2:距离香蕉枯萎已不足2分钟，请及时浇水！][3:距离香蕉枯萎已不足3分钟，请及时浇水！][4:距离香蕉枯萎已不足4分钟，请及时浇水！][5:距离香蕉枯萎已不足5分钟，请及时浇水！][6:距离香蕉枯萎已不足6分钟，请及时浇水！]#",
+        "enteredText": "#(7.8,18.2)#[0:距离香蕉枯萎已不足0分钟，请及时浇水！][1:距离香蕉枯萎已不足1分钟，请及时浇水！][2:距离香蕉枯萎已不足2分钟，请及时浇水！][3:距离香蕉枯萎已不足3分钟，请及时浇水！][4:距离香蕉枯萎已不足4分钟，请及时浇水！][5:距离香蕉枯萎已不足5分钟，请及时浇水！][6:距离香蕉枯萎已不足6分钟，请及时浇水！]#",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      },
+      {
+        "className": "ConcatComponent",
+        "property": "Separator",
+        "value": "#(3.72,27.72)#[0:距离猛龙杀手枯萎已不足0分钟，请及时浇水！][1:距离猛龙杀手枯萎已不足1分钟，请及时浇水！][2:距离猛龙杀手枯萎已不足2分钟，请及时浇水！][3:距离猛龙杀手枯萎已不足3分钟，请及时浇水！][4:距离猛龙杀手枯萎已不足4分钟，请及时浇水！][5:距离猛龙杀手枯萎已不足5分钟，请及时浇水！][6:距离猛龙杀手枯萎已不足6分钟，请及时浇水！]#",
+        "enteredText": "#(3.72,27.72)#[0:距离猛龙杀手枯萎已不足0分钟，请及时浇水！][1:距离猛龙杀手枯萎已不足1分钟，请及时浇水！][2:距离猛龙杀手枯萎已不足2分钟，请及时浇水！][3:距离猛龙杀手枯萎已不足3分钟，请及时浇水！][4:距离猛龙杀手枯萎已不足4分钟，请及时浇水！][5:距离猛龙杀手枯萎已不足5分钟，请及时浇水！][6:距离猛龙杀手枯萎已不足6分钟，请及时浇水！]#",
+        "rules": {
+          "type": "string",
+          "attributeMaxLength": -1,
+          "setterLimit": null
+        },
+        "conditional": false,
+        "condition": null,
+        "legal": true,
+        "reasons": []
+      }
+    ]
+  },
+  "summary": {
+    "components": 12,
+    "profiles": 10,
+    "frames": 120000,
+    "maxNumericDifference": 0,
+    "longestFrames": 2,
+    "chatEqual": true,
+    "chatShift": 0,
+    "dllCases": 10,
+    "dllEvents": 377767,
+    "dllExact": true,
+    "illegal": 0
+  },
+  "status": "analysis candidate; formal manual blueprint stays at 17 components",
+  "senderChange": {
+    "before": "ConcatComponent",
+    "after": "RegExFindComponent"
+  },
+  "adoptedBy": "manual-plant-selection.json"
+}

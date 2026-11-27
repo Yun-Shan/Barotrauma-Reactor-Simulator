@@ -1,0 +1,33 @@
+<Root>
+  <Item identifier="circuitbox" ID="1">
+    <ConnectionPanel>
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <output name="signal_out1" />
+    </ConnectionPanel>
+    <CircuitBox>
+      <InputNode pos="-508,-37">
+        <ConnectionLabelOverride name="signal_in1" value="A" />
+        <ConnectionLabelOverride name="signal_in2" value="B" />
+      </InputNode>
+      <OutputNode pos="491,-53">
+        <ConnectionLabelOverride name="signal_out1" value="A + B" />
+      </OutputNode>
+      <Component id="0" position="-17,59" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="" prefab="redwire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in1" target="0" />
+      </Wire>
+      <Wire id="1" backingitemid="" prefab="bluewire">
+        <From name="signal_in2" target="" />
+        <To name="signal_in2" target="0" />
+      </Wire>
+      <Wire id="2" backingitemid="" prefab="greenwire">
+        <From name="signal_out" target="0" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Label id="0" color="#56D368" position="-17,83" size="468,228" header="两路数值相加" body="" />
+      <Label id="1" color="#56D368" position="-213,357" size="720,72" header="两路数值相加" body="输入1、2接两路数值，输出为两数之和。将成对更新的两路信号接入输入端。&#xA;可在加法器中设置结果上下限。" />
+    </CircuitBox>
+  </Item>
+</Root>

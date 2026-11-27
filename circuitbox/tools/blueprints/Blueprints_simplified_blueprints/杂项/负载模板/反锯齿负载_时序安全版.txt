@@ -1,0 +1,69 @@
+<Root>
+  <Item identifier="circuitbox" ID="1">
+    <ConnectionPanel>
+      <input name="signal_in0" />
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <input name="signal_in9" />
+      <output name="signal_out0" />
+      <output name="signal_out1" />
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+      <output name="signal_out9" />
+    </ConnectionPanel>
+    <CircuitBox>
+      <InputNode pos="-1524,21" />
+      <OutputNode pos="1481,-69">
+        <ConnectionLabelOverride name="signal_out0" value="负载百分比" />
+      </OutputNode>
+      <Component id="0" position="-1007,75" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>OscillatorComponent<<<STRINGEND>>> OutputType=<<<STRINGSTART>>>Sawtooth<<<STRINGEND>>> Frequency=<<<STRINGSTART>>>0.1<<<STRINGEND>>> item=<<<STRINGSTART>>>oscillator<<<STRINGEND>>> />
+      <Component id="1" position="-504,91" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>TrigonometricFunctionComponent<<<STRINGEND>>> UseRadians=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>sincomponent<<<STRINGEND>>> />
+      <Component id="2" position="-28,91" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>TrigonometricFunctionComponent<<<STRINGEND>>> UseRadians=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>asincomponent<<<STRINGEND>>> />
+      <Component id="3" position="459,-173" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>100<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="4" position="-28,-141" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>80<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="5" position="459,75" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="6" position="947,75" backingitemid="6,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SubtractComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>.02<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>0<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>100<<<STRINGEND>>> item=<<<STRINGSTART>>>subtractcomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="0,0" prefab="redwire">
+        <From name="signal_out" target="0" />
+        <To name="signal_in" target="1" />
+      </Wire>
+      <Wire id="1" backingitemid="1,0" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_in" target="2" />
+      </Wire>
+      <Wire id="2" backingitemid="2,0" prefab="redwire">
+        <From name="signal_out" target="2" />
+        <To name="signal_in1" target="5" />
+      </Wire>
+      <Wire id="3" backingitemid="3,0" prefab="redwire">
+        <From name="signal_out" target="4" />
+        <To name="signal_in2" target="5" />
+      </Wire>
+      <Wire id="4" backingitemid="4,0" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in1" target="6" />
+      </Wire>
+      <Wire id="5" backingitemid="5,0" prefab="redwire">
+        <From name="signal_out" target="5" />
+        <To name="signal_in2" target="6" />
+      </Wire>
+      <Wire id="6" backingitemid="" prefab="redwire">
+        <From name="signal_out" target="6" />
+        <To name="signal_out0" target="" />
+      </Wire>
+      <Label id="0" color="#56D368" position="-43,-25" size="2449,476" header="反锯齿整形与百分比输出" body="" />
+      <Label id="1" color="#56D368" position="-1078,385" size="1020,96" header="反锯齿负载" body="0.1Hz反锯齿，范围20～100%，保留三角函数整形。&#xA;输出 0 接引擎的 set_force 或水泵的 set_speed。&#xA;按可调设备的满负载功率换算百分比。" />
+    </CircuitBox>
+  </Item>
+</Root>

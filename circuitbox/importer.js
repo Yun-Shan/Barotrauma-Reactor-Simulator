@@ -6,24 +6,25 @@ const prefabAliases = Object.freeze({ oscillatorcomponent: 'oscillator', concate
 const editable = {
   ArithmeticComponent: ['ClampMin','ClampMax','TimeFrame'],
   AndComponent: ['TimeFrame','Output','FalseOutput'], OrComponent: ['TimeFrame','Output','FalseOutput'], XorComponent: ['TimeFrame','Output','FalseOutput'],
-  EqualsComponent: ['TimeFrame','Output','FalseOutput'], GreaterComponent: ['TimeFrame','Output','FalseOutput'],
+  EqualsComponent: ['TimeFrame','Output','FalseOutput','Value1','Value2'], GreaterComponent: ['TimeFrame','Output','FalseOutput','Value1','Value2'],
   NotComponent: ['ContinuousOutput'], MemoryComponent: ['Value'], ColorComponent: ['UseHSV'],
   ConcatComponent: ['TimeFrame','Separator'], ExponentiationComponent: ['Exponent'], ModuloComponent: ['Modulus'],
   FunctionComponent: [], TrigonometricFunctionComponent: ['UseRadians'], RelayComponent: ['IsOn'],
   DelayComponent: ['Delay','ResetWhenSignalReceived','ResetWhenDifferentSignalReceived'],
   SignalCheckComponent: ['Output','FalseOutput','TargetSignal'],
   RegExFindComponent: ['Output','FalseOutput','UseCaptureGroup','OutputEmptyCaptureGroup','ContinuousOutput','Expression'],
-  OscillatorComponent: ['OutputType','Frequency'], WifiComponent: ['Channel'],
+  OscillatorComponent: ['OutputType','Frequency'], WifiComponent: ['Channel','LinkToChat'],
   MultiplexerComponent: ['SelectedConnection','WrapAround','SkipEmptyConnections'], DemultiplexerComponent: ['SelectedConnection','WrapAround','SkipEmptyConnections']
 };
 const boxInputPorts = Object.freeze(Array.from({ length: 10 }, (_, i) => 'signal_in' + i));
 const boxOutputPorts = Object.freeze(Array.from({ length: 10 }, (_, i) => 'signal_out' + i));
-const booleanProperties = new Set(['ContinuousOutput','UseHSV','UseRadians','IsOn','ResetWhenSignalReceived','ResetWhenDifferentSignalReceived','UseCaptureGroup','OutputEmptyCaptureGroup','WrapAround','SkipEmptyConnections']);
+const booleanProperties = new Set(['ContinuousOutput','UseHSV','UseRadians','IsOn','ResetWhenSignalReceived','ResetWhenDifferentSignalReceived','UseCaptureGroup','OutputEmptyCaptureGroup','WrapAround','SkipEmptyConnections','LinkToChat']);
 
 // Blueprints constructs NEW items in file order, resolves I/O by sorted connector
-// index and only writes InGameEditable properties. This differs from loading the
+// index and writes allowed in-game properties (including conditional WiFi chat
+// linking). This differs from loading the
 // serialized XML directly, especially for older prefabs and non-editable fields.
-function importBlueprint(input) {
+function importBlueprint(input, options = {}) {
   const blueprint = typeof input === 'string' ? parseBlueprint(input) : input;
   const diagnostics = [], components = blueprint.components.map((component, id) => {
     const prefab = prefabAliases[component.prefab] || component.prefab, definition = catalog[prefab];
@@ -33,6 +34,10 @@ function importBlueprint(input) {
     const properties = {};
     if (!component.className || component.className === kind) for (const [key, value] of Object.entries(component.properties || {})) {
       if (!keys.includes(key)) continue;
+      // Item.GetInGameEditableProperties(false) also includes permitted
+      // ConditionallyEditable settings. LinkToChat is available unless the
+      // server explicitly disables AllowLinkingWifiToChat.
+      if (key === 'LinkToChat' && options.allowLinkingWifiToChat === false) continue;
       if (booleanProperties.has(key)) {
         const text = String(value).toLowerCase();
         if (!['true','false','1','0'].includes(text)) { diagnostics.push(`Component ${id}.${key}: boolean conversion failed in the mod`); continue; }

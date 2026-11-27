@@ -1,0 +1,235 @@
+<Root>
+  <Item name="" identifier="circuitbox" ID="383" markedfordeconstruction="false" rect="-112,264,32,32" NonInteractable="False" NonPlayerTeamInteractable="False" AllowSwapping="True" Rotation="0" ImpactTolerance="0" ImpactDamage="0" ImpactDamageProbability="1" Scale="0.5" SpriteColor="255,255,255,255" InventoryIconColor="255,255,255,255" ContainerColor="255,255,255,255" HasBeenInstantiatedOnce="True" InvulnerableToDamage="False" Tags="smallitem" DisplaySideBySideWhenLinked="False" DisallowedUpgrades="" SpriteDepth="0.8" HiddenInGame="False" conditionpercentage="100">
+    <Holdable Attached="True" DisallowAttachingOverTags="" DisallowAttachingOverSize="0,0" SpriteDepthWhenDropped="0.55" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5" CanBePicked="True" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgDetachWrench">
+      <requireditem items="wrench" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+    </Holdable>
+    <ConnectionPanel Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgRewireScrewdriver">
+      <requireditem items="screwdriver" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+      <input name="signal_in1">
+        <link w="415" i="1" />
+      </input>
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7">
+        <link w="416" i="1" />
+      </input>
+      <input name="signal_in8">
+        <link w="417" i="0" />
+      </input>
+      <output name="signal_out1">
+        <link w="412" i="0" />
+      </output>
+      <output name="signal_out2">
+        <link w="411" i="0" />
+      </output>
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+      <input name="signal_in0" />
+      <input name="signal_in9" />
+      <output name="signal_out0" />
+      <output name="signal_out9" />
+    </ConnectionPanel>
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="384,385,386,387,388,389,390,391,392,393,394,395,396,397,398,399,400,401,402,,,,597,403,,,404,405,406,407,422,546,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," ExtraStackSize="0" />
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="547;548;549;550;551;552;553;555;559;560;573;574;575,554,556;557;558,561;562;563;564;565;566;567;568;569;570;571;572,598,,,,," ExtraStackSize="0" />
+    <CircuitBox Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgInteractSelect">
+      <requireditem items="idcard" type="Picked" characterinventoryslottype="None" optional="false" ignoreineditor="true" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" msg="itemmsgunauthorizedaccess" />
+      <InputNode pos="-2265,435">
+        <ConnectionLabelOverride name="signal_in8" value="<<<STRINGSTART>>>切换植物类型<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in7" value="<<<STRINGSTART>>>重置倒计时<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_in1" value="<<<STRINGSTART>>>是否正在泡水<<<STRINGEND>>>" />
+      </InputNode>
+      <OutputNode pos="2096,504">
+        <ConnectionLabelOverride name="signal_out2" value="<<<STRINGSTART>>>剩余干枯时间(秒)<<<STRINGEND>>>" />
+        <ConnectionLabelOverride name="signal_out1" value="<<<STRINGSTART>>>当前植物名<<<STRINGEND>>>" />
+      </OutputNode>      <Component id="0" position="325,1379" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>OscillatorComponent<<<STRINGEND>>> OutputType=<<<STRINGSTART>>>Pulse<<<STRINGEND>>> Frequency=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>oscillator<<<STRINGEND>>> />
+      <Component id="1" position="888,103" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="2" position="532,97" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>60<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="3" position="891,375" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^(3[0-5]\d|[12]\d\d|\d\d?)(?:\.\d+)?$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />
+      <Component id="4" position="1259,139" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>FunctionComponent<<<STRINGEND>>> item=<<<STRINGSTART>>>ceilcomponent<<<STRINGEND>>> />
+      <Component id="5" position="886,-300" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>>枯萎已不足<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />
+      <Component id="6" position="877,-492" backingitemid="6,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>><<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />
+      <Component id="7" position="1227,-509" backingitemid="7,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>WifiComponent<<<STRINGEND>>> LinkToChat=<<<STRINGSTART>>>true<<<STRINGEND>>> Channel=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>wificomponent<<<STRINGEND>>> />
+      <Component id="8" position="542,-493" backingitemid="8,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>分钟，请及时浇水！<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="9" position="535,-103" backingitemid="9,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>距离<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="10" position="889,-113" backingitemid="10,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>><<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />
+      <Component id="11" position="528,359" backingitemid="11,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>0.03999999910593033<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Component id="12" position="468,892" backingitemid="12,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>19500<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="13" position="691,1351" backingitemid="13,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>8.424<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="14" position="1065,1356" backingitemid="14,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Component id="15" position="1065,1536" backingitemid="15,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>140.63396<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="16" position="947,918" backingitemid="16,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SubtractComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>subtractcomponent<<<STRINGEND>>> />
+      <Component id="17" position="1295,905" backingitemid="17,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="18" position="596,1596" backingitemid="18,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>0<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>1<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="19" position="1618,907" backingitemid="22,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>FunctionComponent<<<STRINGEND>>> item=<<<STRINGSTART>>>roundcomponent<<<STRINGEND>>> />
+      <Component id="20" position="-1349,982" backingitemid="23,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>[爆弹石榴,5.85,21.45],[盐木磷,8.424,18.824],[烟草芽,2.769,22.269],[香蕉,7.8,18.2],[猛龙杀手,3.72,27.72]<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="21" position="-1014,967" backingitemid="26,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>2<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^(\[[^]]+\]),(\[[^]]+\]),(\[[^]]+\]),(\[[^]]+\]),(\[[^]]+\])$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />
+      <Component id="22" position="-1724,727" backingitemid="27,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>false<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^[06789]$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />
+      <Component id="23" position="-428,789" backingitemid="28,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>0<<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^\[([^,]+)<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />
+      <Component id="24" position="-118,1202" backingitemid="29,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>true<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^\[[^,]+,([^,]+),(.+)\]$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />
+      <Component id="25" position="-472,1199" backingitemid="30,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>2<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="26" position="-1719,1067" backingitemid="31,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DemultiplexerComponent<<<STRINGEND>>> SelectedConnection=<<<STRINGSTART>>>2<<<STRINGEND>>> WrapAround=<<<STRINGSTART>>>true<<<STRINGEND>>> SkipEmptyConnections=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>demultiplexercomponent<<<STRINGEND>>> />      <Wire id="0" backingitemid="0,0" prefab="wire">
+        <From name="signal_out" target="0" />
+        <To name="signal_in" target="13" />
+      </Wire>
+      <Wire id="1" backingitemid="0,1" prefab="wire">
+        <From name="signal_out" target="13" />
+        <To name="signal_in2" target="14" />
+      </Wire>
+      <Wire id="2" backingitemid="0,2" prefab="wire">
+        <From name="signal_out" target="15" />
+        <To name="signal_in1" target="14" />
+      </Wire>
+      <Wire id="3" backingitemid="0,3" prefab="wire">
+        <From name="signal_out" target="14" />
+        <To name="signal_in" target="15" />
+      </Wire>
+      <Wire id="4" backingitemid="0,4" prefab="wire">
+        <From name="signal_out" target="12" />
+        <To name="signal_in1" target="16" />
+      </Wire>
+      <Wire id="5" backingitemid="0,5" prefab="wire">
+        <From name="signal_out" target="15" />
+        <To name="signal_in2" target="16" />
+      </Wire>
+      <Wire id="6" backingitemid="0,6" prefab="wire">
+        <From name="signal_out" target="16" />
+        <To name="signal_in1" target="17" />
+      </Wire>
+      <Wire id="7" backingitemid="1,0" prefab="greenwire">
+        <From name="signal_out" target="18" />
+        <To name="signal_in" target="15" />
+      </Wire>
+      <Wire id="8" backingitemid="" prefab="greenwire">
+        <From name="signal_in7" target="" />
+        <To name="signal_in" target="18" />
+      </Wire>
+      <Wire id="18" backingitemid="0,7" prefab="wire">
+        <From name="signal_out" target="20" />
+        <To name="signal_in" target="21" />
+      </Wire>
+      <Wire id="19" backingitemid="2,0" prefab="bluewire">
+        <From name="signal_out" target="21" />
+        <To name="signal_in" target="24" />
+      </Wire>
+      <Wire id="20" backingitemid="2,1" prefab="bluewire">
+        <From name="signal_out" target="21" />
+        <To name="signal_in" target="23" />
+      </Wire>
+      <Wire id="21" backingitemid="2,2" prefab="bluewire">
+        <From name="signal_out" target="25" />
+        <To name="set_output" target="24" />
+      </Wire>
+      <Wire id="22" backingitemid="" prefab="bluewire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in" target="25" />
+      </Wire>
+      <Wire id="23" backingitemid="" prefab="orangewire">
+        <From name="signal_out" target="23" />
+        <To name="signal_out1" target="" />
+      </Wire>
+      <Wire id="24" backingitemid="0,8" prefab="wire">
+        <From name="signal_out" target="24" />
+        <To name="set_output" target="13" />
+      </Wire>
+      <Wire id="25" backingitemid="0,9" prefab="wire">
+        <From name="signal_out" target="24" />
+        <To name="signal_in2" target="17" />
+      </Wire>
+      <Wire id="26" backingitemid="3,0" prefab="redwire">
+        <From name="signal_out" target="17" />
+        <To name="signal_in" target="3" />
+      </Wire>
+      <Wire id="27" backingitemid="3,1" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in1" target="1" />
+      </Wire>
+      <Wire id="28" backingitemid="3,2" prefab="redwire">
+        <From name="signal_out" target="2" />
+        <To name="signal_in2" target="1" />
+      </Wire>
+      <Wire id="29" backingitemid="3,3" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="signal_in" target="4" />
+      </Wire>
+      <Wire id="30" backingitemid="3,4" prefab="redwire">
+        <From name="signal_out" target="9" />
+        <To name="signal_in1" target="10" />
+      </Wire>
+      <Wire id="31" backingitemid="3,5" prefab="redwire">
+        <From name="signal_out" target="4" />
+        <To name="signal_in2" target="5" />
+      </Wire>
+      <Wire id="32" backingitemid="3,6" prefab="redwire">
+        <From name="signal_out" target="10" />
+        <To name="signal_in1" target="5" />
+      </Wire>
+      <Wire id="33" backingitemid="3,7" prefab="redwire">
+        <From name="signal_out" target="5" />
+        <To name="signal_in1" target="6" />
+      </Wire>
+      <Wire id="34" backingitemid="3,8" prefab="redwire">
+        <From name="signal_out" target="8" />
+        <To name="signal_in2" target="6" />
+      </Wire>
+      <Wire id="35" backingitemid="3,9" prefab="redwire">
+        <From name="signal_out" target="6" />
+        <To name="signal_in" target="7" />
+      </Wire>
+      <Wire id="36" backingitemid="3,10" prefab="redwire">
+        <From name="signal_out" target="23" />
+        <To name="signal_in" target="11" />
+      </Wire>
+      <Wire id="37" backingitemid="3,11" prefab="redwire">
+        <From name="signal_out" target="11" />
+        <To name="signal_in2" target="10" />
+      </Wire>
+      <Wire id="38" backingitemid="" prefab="wire">
+        <From name="signal_in8" target="" />
+        <To name="move_output" target="26" />
+      </Wire>
+      <Wire id="39" backingitemid="0,10" prefab="wire">
+        <From name="selected_output_out" target="26" />
+        <To name="set_output" target="21" />
+      </Wire>
+      <Wire id="40" backingitemid="0,11" prefab="wire">
+        <From name="selected_output_out" target="26" />
+        <To name="signal_in" target="22" />
+      </Wire>
+      <Wire id="41" backingitemid="0,12" prefab="wire">
+        <From name="signal_out" target="22" />
+        <To name="set_output" target="26" />
+      </Wire>
+      <Wire id="14" backingitemid="4,0" prefab="brownwire">
+        <From name="signal_out" target="17" />
+        <To name="signal_in" target="19" />
+      </Wire>
+      <Wire id="15" backingitemid="" prefab="brownwire">
+        <From name="signal_out" target="19" />
+        <To name="signal_out2" target="" />
+      </Wire>
+      <Label id="0" color="#3296FA" position="-1145,1380" size="595,57" header="<<<STRINGSTART>>>预设值说明<<<STRINGEND>>>" body="根据游戏文件中的值填写，并按各个植物的最大生命值的最小公倍数扩大" />
+      <Label id="1" color="#7ED3E0" position="712,1518" size="1125,549" header="<<<STRINGSTART>>>每秒增加生命值降低量<<<STRINGEND>>>" body="" />
+      <Label id="2" color="#7ED3E0" position="475,925" size="341,248" header="<<<STRINGSTART>>>最大生命值<<<STRINGEND>>>" body="和植物储存那边的预设值一样进行了等比放大" />
+      <Label id="3" color="#7ED3E0" position="594,1613" size="365,234" header="<<<STRINGSTART>>>生命值降低量重置为0<<<STRINGEND>>>" body="" />
+      <Label id="4" color="#7ED3E0" position="1288,921" size="1020,238" header="<<<STRINGSTART>>>计算当前生命值，并计算还能存活多少秒<<<STRINGEND>>>" body="" />
+      <Label id="6" color="#7ED3E0" position="3861,3939" size="437,186" header="<<<STRINGSTART>>>Description<<<STRINGEND>>>" body="植物浇水计时器 By 云闪" />
+      <Label id="7" color="#32D332" position="-303,401" size="726,284" header="<<<STRINGSTART>>>接线说明<<<STRINGEND>>>" body="放一个和最低的盆等高的水传感器，并将输入1接在水传感器上。&#xA;输入7和输入8都要接按钮(输入8的按钮可以只临时接，设完就拆)&#xA;最好多加文字显示器说明各按钮用途" />
+      <Label id="8" color="#7ED3E0" position="-1716,997" size="365,717" header="<<<STRINGSTART>>>循环选择器<<<STRINGEND>>>" body="在1-5中循环切换" />
+      <Label id="9" color="#7ED3E0" position="-1135,1065" size="746,422" header="<<<STRINGSTART>>>植物储存和选择<<<STRINGEND>>>" body="储存格式：[植物名,标准生命值减少量,泡水时生命值减少量]&#xA;内存：&#xA;[爆弹石榴,5.85,21.45],[盐木磷,8.424,18.824],[烟草芽,2.769,22.269],[香蕉,7.8,18.2],[猛龙杀手,3.72,27.72]&#xA;正则：&#xA;^(\[[^]]\]),(\[[^]]\]),(\[[^]]\]),(\[[^]]\]),(\[[^]]\])$&#xA;&#xA;特殊说明：迅猛龙杀手储存为猛龙杀手，因为5字不行(x)5个字会滚动不好看(√)" />
+      <Label id="10" color="#7ED3E0" position="-298,1210" size="700,246" header="<<<STRINGSTART>>>获取植物每秒生命值降低量<<<STRINGEND>>>" body="" />
+      <Label id="11" color="#7ED3E0" position="-421,803" size="338,213" header="<<<STRINGSTART>>>获取植物名<<<STRINGEND>>>" body="" />
+      <Label id="12" color="#7ED3E0" position="877,26" size="1114,1242" header="<<<STRINGSTART>>>接近枯萎时发出提示<<<STRINGEND>>>" body="如有需求可将第二个内存的&quot;距离&quot;改为&quot;距离XX舱内的&quot;" />
+      <Label id="13" color="#7ED3E0" position="894,414" size="321,256" header="<<<STRINGSTART>>>判断剩余枯萎时间<<<STRINGEND>>>" body="小于360视为接近枯萎" />
+      <Label id="14" color="#7ED3E0" position="529,402" size="337,279" header="<<<STRINGSTART>>>略微延迟植物名更新时间<<<STRINGEND>>>" body="避免某些情况下错误输出(快枯萎了，浇完水不点重置计时器去点切换植物，不延迟会导致多输出一个错误提示)" />
+      <Label id="15" color="#7ED3E0" position="2115,854" size="268,63" header="<<<STRINGSTART>>>植物浇水计时器模块<<<STRINGEND>>>" body="作者：云闪" />
+    </CircuitBox>
+    <itemstats />
+  </Item>
+</Root>

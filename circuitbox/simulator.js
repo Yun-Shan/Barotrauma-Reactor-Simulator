@@ -2,7 +2,7 @@
 
 const { Component } = require('./components.js');
 const catalog = require('./catalog.js');
-const { f, gameClamp } = require('./numeric.js');
+const { f, gameClamp, mathBackends, defaultMathBackend } = require('./numeric.js');
 const { parseBlueprint, writeBlueprint } = require('./blueprint.js');
 const STEP = 1 / 60;
 const addUnique = (array, item) => { if (!array.includes(item)) array.push(item); };
@@ -41,7 +41,7 @@ class CircuitWorld {
     if (a.kind !== 'output' || b.kind !== 'input') throw new Error('External connections require output -> input');
     const wire = { a, b }; a.wires.push(wire); b.wires.push(wire); return wire;
   }
-  step(inputs = []) {
+  step(inputs = [], hooks = {}) {
     this.frame++; this.time += STEP; this.operations = 0; this.outputs = []; this.trace = [];
     for (const input of inputs) {
       const sim = input.box === undefined ? this.simulators[0] : this.simulators.find(s => s.id === input.box);
@@ -50,7 +50,11 @@ class CircuitWorld {
       if (input.target === undefined || input.target === null) sim.input(input.port || input.name, input.value, input);
       else sim.receive(input.target, input.port || input.name, input.value, input);
     }
-    for (const sim of this.simulators) for (const component of sim.updateOrder) component.tick(this.deltaTime);
+    for (const sim of this.simulators) for (const component of sim.updateOrder) {
+      hooks.beforeComponent?.(sim, component);
+      component.tick(this.deltaTime);
+    }
+    hooks.afterComponents?.();
     // CoroutineManager.Update runs after all items. New iterators yield once on
     // their first visit; only the following visit sends the deferred signal.
     this.inCoroutinePass = true;
@@ -131,12 +135,14 @@ class CircuitWorld {
 class CircuitSimulator {
   constructor(blueprint, options = {}) {
     this.blueprint = typeof blueprint === 'string' ? parseBlueprint(blueprint, options) : blueprint;
-    if (options.loadMode === 'blueprints') this.blueprint = require('./importer.js').importBlueprint(this.blueprint);
+    if (options.loadMode === 'blueprints') this.blueprint = require('./importer.js').importBlueprint(this.blueprint, options);
     if (!this.blueprint?.components || !this.blueprint?.wires) throw new TypeError('Expected a circuit blueprint');
+    this.mathBackend = options.mathBackend ?? defaultMathBackend;
+    if (!Object.hasOwn(mathBackends, this.mathBackend)) throw new TypeError('Unknown math backend: ' + this.mathBackend);
     this.world = options.world || new CircuitWorld(options); this.id = options.id ?? `box${this.world.simulators.length}`;
     if (this.world.simulators.some(s => s.id === this.id)) throw new Error('Duplicate circuit box ID ' + this.id);
     this.box = { sourceId: this.id, lastRecipients: [] }; this.ports = new Map(); this.lastOutputs = Object.create(null); this.onOutput = options.onOutput;
-    const env = { simulator: this, position: options.position, regexOptions: options.regexOptions,
+    const env = { simulator: this, position: options.position, regexOptions: options.regexOptions, gameMath: mathBackends[this.mathBackend],
       newSignal: (value, opts) => this.world.signal(value, opts), send: (c, pin, signal) => this.world.send(c, this.port(c.id, pin), signal),
       connected: (c, pin) => { const port = this.port(c.id, pin); return port.wires.length > 0 || port.bridges.length > 0; },
       transmit: (c, signal) => this.world.transmit(c, signal) };
@@ -186,9 +192,9 @@ class CircuitSimulator {
     const component = this.getComponent(componentId);
     if (!component.setProperty(name, value)) throw new Error('Unknown property ' + name + ' on ' + component.prefab);
   }
-  step(inputs = []) {
+  step(inputs = [], hooks = {}) {
     if (!Array.isArray(inputs)) inputs = Object.entries(inputs).map(([port, value]) => ({ port, value }));
-    return this.world.step(inputs.map(event => ({ ...event, box: event.box ?? this.id }))).filter(e => e.box === this.id);
+    return this.world.step(inputs.map(event => ({ ...event, box: event.box ?? this.id })), hooks).filter(e => e.box === this.id);
   }
   run(frames, inputs = []) {
     if (!Number.isInteger(frames) || frames < 0) throw new TypeError('frames must be a nonnegative integer');

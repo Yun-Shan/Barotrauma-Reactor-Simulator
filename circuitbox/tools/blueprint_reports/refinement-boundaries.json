@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-11-17T08:23:58.716Z",
+  "sourceSha256": "f0f1c1624444096035ea97c859d80dce872dde146845b99b77ca9ec13b3a543c",
+  "checks": [
+    {
+      "id": "backup_shadowed_choice",
+      "phase": "early",
+      "frames": 1800,
+      "exact": true,
+      "outputEvents": 3000,
+      "fields": [
+        "frame",
+        "port",
+        "value",
+        "stepsTaken",
+        "power",
+        "strength",
+        "creationTime"
+      ]
+    },
+    {
+      "id": "backup_shadowed_choice",
+      "phase": "late",
+      "frames": 1800,
+      "exact": true,
+      "outputEvents": 2999,
+      "fields": [
+        "frame",
+        "port",
+        "value",
+        "stepsTaken",
+        "power",
+        "strength",
+        "creationTime"
+      ]
+    },
+    {
+      "id": "mixed_table_cubic",
+      "phase": "early",
+      "frames": 3600,
+      "exact": true,
+      "outputEvents": 3600,
+      "fields": [
+        "frame",
+        "port",
+        "value",
+        "stepsTaken",
+        "power",
+        "strength",
+        "creationTime"
+      ]
+    },
+    {
+      "id": "mixed_table_cubic",
+      "phase": "late",
+      "frames": 3600,
+      "exact": true,
+      "outputEvents": 3600,
+      "fields": [
+        "frame",
+        "port",
+        "value",
+        "stepsTaken",
+        "power",
+        "strength",
+        "creationTime"
+      ]
+    },
+    {
+      "id": "reactor_common_selector",
+      "phase": "early",
+      "frames": 1800,
+      "exact": true,
+      "outputEvents": 3299,
+      "fields": [
+        "frame",
+        "port",
+        "value",
+        "stepsTaken",
+        "power",
+        "strength",
+        "creationTime"
+      ]
+    },
+    {
+      "id": "reactor_common_selector",
+      "phase": "late",
+      "frames": 1800,
+      "exact": true,
+      "outputEvents": 3298,
+      "fields": [
+        "frame",
+        "port",
+        "value",
+        "stepsTaken",
+        "power",
+        "strength",
+        "creationTime"
+      ]
+    }
+  ]
+}

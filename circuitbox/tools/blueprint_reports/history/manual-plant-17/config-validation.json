@@ -1,0 +1,3890 @@
+{
+  "generatedAt": "2026-11-17T09:29:01.382Z",
+  "profile": "Installed DLL InGameEditable metadata + actual DLL float Format; pinned GUI source text filter, Enter/deselect and OnValueChanged inspection. No game process or GUI launched.",
+  "gameVersion": "1.13.5.0",
+  "floatFormatter": "Barotrauma.StringFormatter.Format",
+  "labelLengthLimit": 255,
+  "checks": [
+    {
+      "className": "DivideComponent",
+      "property": "ClampMax",
+      "value": "999999",
+      "enteredText": "999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMin",
+      "value": "0.1",
+      "enteredText": "0.1",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "16.66667",
+      "enteredText": "16.66667",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "ClampMax",
+      "value": "999999",
+      "enteredText": "999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "ClampMin",
+      "value": "-999999",
+      "enteredText": "-999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AdderComponent",
+      "property": "ClampMax",
+      "value": "999999",
+      "enteredText": "999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AdderComponent",
+      "property": "ClampMin",
+      "value": "-999999",
+      "enteredText": "-999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AdderComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMax",
+      "value": "999999",
+      "enteredText": "999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMin",
+      "value": "-999999",
+      "enteredText": "-999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "Output",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "XorComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "XorComponent",
+      "property": "Output",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "XorComponent",
+      "property": "FalseOutput",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "2",
+      "enteredText": "2",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplexerComponent",
+      "property": "SelectedConnection",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "int",
+        "min": -2147483648,
+        "max": 2147483647
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplexerComponent",
+      "property": "WrapAround",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplexerComponent",
+      "property": "SkipEmptyConnections",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "1.016667",
+      "enteredText": "1.016667",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "166.6667",
+      "enteredText": "166.6667",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "0.03333334",
+      "enteredText": "0.03333334",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMin",
+      "value": "-999999",
+      "enteredText": "-999999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "100",
+      "enteredText": "100",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "0.01666667",
+      "enteredText": "0.01666667",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "ClampMax",
+      "value": "5000",
+      "enteredText": "5000.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "ClampMin",
+      "value": "0",
+      "enteredText": "0.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMax",
+      "value": "16.700000762939453",
+      "enteredText": "16.7",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMin",
+      "value": "-16.700000762939453",
+      "enteredText": "-16.7",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "6000",
+      "enteredText": "6000",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "-0.9833333",
+      "enteredText": "-0.9833333",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "UseCaptureGroup",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "OutputEmptyCaptureGroup",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "2",
+      "enteredText": "2",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "ContinuousOutput",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^\\-.+",
+      "enteredText": "^\\-.+",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "Output",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "XorComponent",
+      "property": "Output",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "XorComponent",
+      "property": "FalseOutput",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "8500",
+      "enteredText": "8500",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "9910",
+      "enteredText": "9910",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "TargetSignal",
+      "value": "80",
+      "enteredText": "80",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "2",
+      "enteredText": "2",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "10000",
+      "enteredText": "10000",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(?:[1-4]?.{1,3}|5[0,1]..)$",
+      "enteredText": "^(?:[1-4]?.{1,3}|5[0,1]..)$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "85",
+      "enteredText": "85",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "99.1",
+      "enteredText": "99.1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "TargetSignal",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "ResetWhenSignalReceived",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "ResetWhenDifferentSignalReceived",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "1.2000000476837158",
+      "enteredText": "1.20",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "ResetWhenSignalReceived",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RelayComponent",
+      "property": "IsOn",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ExponentiationComponent",
+      "property": "Exponent",
+      "value": "0",
+      "enteredText": "0.0",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OrComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OrComponent",
+      "property": "Output",
+      "value": "-99999",
+      "enteredText": "-99999",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OrComponent",
+      "property": "FalseOutput",
+      "value": "7.1428571",
+      "enteredText": "7.1428571",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AdderComponent",
+      "property": "ClampMin",
+      "value": "0",
+      "enteredText": "0.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "ContinuousOutput",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^2\\d\\d\\d+(?:\\.\\d+)?$",
+      "enteredText": "^2\\d\\d\\d+(?:\\.\\d+)?$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ModuloComponent",
+      "property": "Modulus",
+      "value": "60",
+      "enteredText": "60.0",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": ":",
+      "enteredText": ":",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "60",
+      "enteredText": "60",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "反应堆剩余燃料：",
+      "enteredText": "反应堆剩余燃料：",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "0.1599999964237213",
+      "enteredText": "0.16",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "%",
+      "enteredText": "%",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "%  ->  ",
+      "enteredText": "%  ->  ",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "WifiComponent",
+      "property": "LinkToChat",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": true,
+      "condition": "AllowLinkingWifiToChat must not be disabled by server settings",
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "WifiComponent",
+      "property": "Channel",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "int",
+        "min": -2147483648,
+        "max": 2147483647
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OrComponent",
+      "property": "Output",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OrComponent",
+      "property": "FalseOutput",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "message",
+      "enteredText": "message",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "UseCaptureGroup",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(?:(?=(?:0(?:0)?)#)[^#]*#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:1(?:0)?|0[123456789]|[2345]))#)[^#]*#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:1[123456789]|20))#)[^#]*#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:(?:2[123456789]|30))#)[^#]*#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:3[123456789]|40))#)[^#]*#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:4[123456789]|50))#)[^#]*#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:5[123456789])#)[^#]*#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$",
+      "enteredText": "^(?:(?=(?:0(?:0)?)#)[^#]*#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:1(?:0)?|0[123456789]|[2345]))#)[^#]*#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:1[123456789]|20))#)[^#]*#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:(?:2[123456789]|30))#)[^#]*#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:3[123456789]|40))#)[^#]*#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:4[123456789]|50))#)[^#]*#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:5[123456789])#)[^#]*#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "#[0:反应堆燃料已不足00%，请注意补充燃料！][1:反应堆燃料已不足10%，请注意补充燃料！][2:反应堆燃料已不足20%，请注意补充燃料！][3:反应堆燃料已不足30%，请注意补充燃料！][4:反应堆燃料已不足40%，请注意补充燃料！][5:反应堆燃料已不足50%，请注意补充燃料！][6:反应堆燃料已不足60%，请注意补充燃料！]#",
+      "enteredText": "#[0:反应堆燃料已不足00%，请注意补充燃料！][1:反应堆燃料已不足10%，请注意补充燃料！][2:反应堆燃料已不足20%，请注意补充燃料！][3:反应堆燃料已不足30%，请注意补充燃料！][4:反应堆燃料已不足40%，请注意补充燃料！][5:反应堆燃料已不足50%，请注意补充燃料！][6:反应堆燃料已不足60%，请注意补充燃料！]#",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^-?(?:[6-9]|\\d\\d+)$",
+      "enteredText": "^-?(?:[6-9]|\\d\\d+)$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "0.03999999910593033",
+      "enteredText": "0.04",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "反应堆内的燃料不足4棒，请及时填充！",
+      "enteredText": "反应堆内的燃料不足4棒，请及时填充！",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(?:3[24689]|4[013568]|5[035]|60)0$",
+      "enteredText": "^(?:3[24689]|4[013568]|5[035]|60)0$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(?!-?0$)(.+)$",
+      "enteredText": "^(?!-?0$)(.+)$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMin",
+      "value": "-16.7",
+      "enteredText": "-16.7",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMax",
+      "value": "16.7",
+      "enteredText": "16.7",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "4500",
+      "enteredText": "4500",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "Output",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "0.6",
+      "enteredText": "0.6",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "0.04",
+      "enteredText": "0.04",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "ResetWhenDifferentSignalReceived",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "999999",
+      "enteredText": "999999",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "999999",
+      "enteredText": "999999",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "61",
+      "enteredText": "61",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "8600",
+      "enteredText": "8600",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "9904",
+      "enteredText": "9904",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "86",
+      "enteredText": "86",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "99.04",
+      "enteredText": "99.04",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(0|[1-9]\\d{0,2}|[1-4]\\d{3}|50[0-4]\\d)$",
+      "enteredText": "^(0|[1-9]\\d{0,2}|[1-4]\\d{3}|50[0-4]\\d)$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "999999",
+      "enteredText": "999999",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMin",
+      "value": "-50",
+      "enteredText": "-50.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMax",
+      "value": "50",
+      "enteredText": "50.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "20.000004",
+      "enteredText": "20.000004",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMax",
+      "value": "0",
+      "enteredText": "0.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMin",
+      "value": "0",
+      "enteredText": "0.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AndComponent",
+      "property": "TimeFrame",
+      "value": "0",
+      "enteredText": "0.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AndComponent",
+      "property": "Output",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AndComponent",
+      "property": "FalseOutput",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AdderComponent",
+      "property": "ClampMax",
+      "value": "5000",
+      "enteredText": "5000.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "10000",
+      "enteredText": "10000",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "Output",
+      "value": "1000",
+      "enteredText": "1000",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "-1000",
+      "enteredText": "-1000",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^-?(?:[0-6](?:\\.[0-9]+)?|[1-9](?:\\.[0-9]+)?E-[0-9]+)$",
+      "enteredText": "^-?(?:[0-6](?:\\.[0-9]+)?|[1-9](?:\\.[0-9]+)?E-[0-9]+)$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(?:[5-9][0-9]{3}|[1-9][0-9]{4,})$",
+      "enteredText": "^(?:[5-9][0-9]{3}|[1-9][0-9]{4,})$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "2",
+      "enteredText": "2",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMax",
+      "value": "50",
+      "enteredText": "50.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "50",
+      "enteredText": "50",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMax",
+      "value": "100",
+      "enteredText": "100.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "75",
+      "enteredText": "75",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMax",
+      "value": "1",
+      "enteredText": "1.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(1|0\\.(?:83[4-9][0-9]*|8[4-9][0-9]*|9[0-9]*))$",
+      "enteredText": "^(1|0\\.(?:83[4-9][0-9]*|8[4-9][0-9]*|9[0-9]*))$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "0.834",
+      "enteredText": "0.834",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMin",
+      "value": "-999",
+      "enteredText": "-999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMax",
+      "value": "999",
+      "enteredText": "999.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "Output",
+      "value": "1150",
+      "enteredText": "1150",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "-1150",
+      "enteredText": "-1150",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^\\-?(?:\\d\\d?|1[0,1]\\d)(\\..+)?$",
+      "enteredText": "^\\-?(?:\\d\\d?|1[0,1]\\d)(\\..+)?$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "9909",
+      "enteredText": "9909",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMin",
+      "value": "1",
+      "enteredText": "1.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMin",
+      "value": "-1",
+      "enteredText": "-1.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^\\-(?:[1-9]+|0(?!$)|0.+)",
+      "enteredText": "^\\-(?:[1-9]+|0(?!$)|0.+)",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AdderComponent",
+      "property": "ClampMin",
+      "value": "1",
+      "enteredText": "1.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMin",
+      "value": "0.10000000149011612",
+      "enteredText": "0.1",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "ClampMax",
+      "value": "2500",
+      "enteredText": "2500.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "ClampMax",
+      "value": "100",
+      "enteredText": "100.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplyComponent",
+      "property": "ClampMin",
+      "value": "15",
+      "enteredText": "15.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "1.0625",
+      "enteredText": "1.0625",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMax",
+      "value": "80",
+      "enteredText": "80.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "Output",
+      "value": "2.3",
+      "enteredText": "2.3",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "1.7",
+      "enteredText": "1.7",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "10",
+      "enteredText": "10",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "2.3",
+      "enteredText": "2.3",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "FalseOutput",
+      "value": "1.7",
+      "enteredText": "1.7",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^[+-]?(?:(?:[1-9][0-9]{2,}|[2-9][0-9]|1[1-9])(?:\\.[0-9]*)?|10\\.[0-9]*[1-9][0-9]*)$",
+      "enteredText": "^[+-]?(?:(?:[1-9][0-9]{2,}|[2-9][0-9]|1[1-9])(?:\\.[0-9]*)?|10\\.[0-9]*[1-9][0-9]*)$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "2.3",
+      "enteredText": "2.3",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "a",
+      "enteredText": "a",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "OutputEmptyCaptureGroup",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^@[^@]+(?<a>.*)$",
+      "enteredText": "^@[^@]+(?<a>.*)$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OrComponent",
+      "property": "Output",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "@",
+      "enteredText": "@",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^@(?<a>[^@]+)",
+      "enteredText": "^@(?<a>[^@]+)",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "OutputType",
+      "value": "Pulse",
+      "enteredText": "Pulse",
+      "rules": {
+        "type": "enum",
+        "values": [
+          "Pulse",
+          "Sawtooth",
+          "Sine",
+          "Square",
+          "Triangle"
+        ]
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "0.8999999761581421",
+      "enteredText": "0.90",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "WifiComponent",
+      "property": "Channel",
+      "value": "5001",
+      "enteredText": "5001",
+      "rules": {
+        "type": "int",
+        "min": -2147483648,
+        "max": 2147483647
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^([0-9]|1[0-9])(?:\\.[0-9]*)?$",
+      "enteredText": "^([0-9]|1[0-9])(?:\\.[0-9]*)?$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "OutputType",
+      "value": "Square",
+      "enteredText": "Square",
+      "rules": {
+        "type": "enum",
+        "values": [
+          "Pulse",
+          "Sawtooth",
+          "Sine",
+          "Square",
+          "Triangle"
+        ]
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "1",
+      "enteredText": "1.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplexerComponent",
+      "property": "SelectedConnection",
+      "value": "9",
+      "enteredText": "9",
+      "rules": {
+        "type": "int",
+        "min": -2147483648,
+        "max": 2147483647
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "200",
+      "enteredText": "200.00",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DemultiplexerComponent",
+      "property": "SelectedConnection",
+      "value": "6",
+      "enteredText": "6",
+      "rules": {
+        "type": "int",
+        "min": -2147483648,
+        "max": 2147483647
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DemultiplexerComponent",
+      "property": "WrapAround",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DemultiplexerComponent",
+      "property": "SkipEmptyConnections",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(?:(?=(?:0(?:0)?)(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:[12345](?:[0123456789])?|0[123456789]|6(?:0)?|[789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:6[123456789]|[789][0123456789]|1(?:[01][0123456789]|20)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:1(?:2[123456789]|[34567][0123456789]|80))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:1(?:8[123456789]|9[0123456789])|2(?:[0123][0123456789]|40)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:2(?:4[123456789]|[56789][0123456789])|300))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:3(?:0[123456789]|[12345][0123456789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$",
+      "enteredText": "^(?:(?=(?:0(?:0)?)(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){0}\\[0:|(?=(?:(?:[12345](?:[0123456789])?|0[123456789]|6(?:0)?|[789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){1}\\[1:|(?=(?:(?:6[123456789]|[789][0123456789]|1(?:[01][0123456789]|20)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){2}\\[2:|(?=(?:1(?:2[123456789]|[34567][0123456789]|80))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){3}\\[3:|(?=(?:(?:1(?:8[123456789]|9[0123456789])|2(?:[0123][0123456789]|40)))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){4}\\[4:|(?=(?:(?:2(?:4[123456789]|[56789][0123456789])|300))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){5}\\[5:|(?=(?:3(?:0[123456789]|[12345][0123456789]))(?:\\.\\d+)?#)[^#]*#(?:\\[[^]]*\\]){6}\\[6:)(?<message>[^]]*)\\](?:\\[[^]]*\\])*#[^#]*$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "#[0:0分钟，请及时浇水！][1:1分钟，请及时浇水！][2:2分钟，请及时浇水！][3:3分钟，请及时浇水！][4:4分钟，请及时浇水！][5:5分钟，请及时浇水！][6:6分钟，请及时浇水！]#",
+      "enteredText": "#[0:0分钟，请及时浇水！][1:1分钟，请及时浇水！][2:2分钟，请及时浇水！][3:3分钟，请及时浇水！][4:4分钟，请及时浇水！][5:5分钟，请及时浇水！][6:6分钟，请及时浇水！]#",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "枯萎已不足",
+      "enteredText": "枯萎已不足",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "距离",
+      "enteredText": "距离",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "8.424",
+      "enteredText": "8.424",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "TargetSignal",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMax",
+      "value": "19500",
+      "enteredText": "19500.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMin",
+      "value": "-980499",
+      "enteredText": "-980499.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "19500",
+      "enteredText": "19500",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "19500",
+      "enteredText": "19500",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "[盐木磷,8.424,18.824]",
+      "enteredText": "[盐木磷,8.424,18.824]",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^\\[([^,]+)",
+      "enteredText": "^\\[([^,]+)",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "[^,\\[\\]]+(?=,([^,\\[\\]]+)\\]$)",
+      "enteredText": "[^,\\[\\]]+(?=,([^,\\[\\]]+)\\]$)",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "#[0:距离爆弹石榴枯萎已不足0分钟，请及时浇水！][1:距离爆弹石榴枯萎已不足1分钟，请及时浇水！][2:距离爆弹石榴枯萎已不足2分钟，请及时浇水！][3:距离爆弹石榴枯萎已不足3分钟，请及时浇水！][4:距离爆弹石榴枯萎已不足4分钟，请及时浇水！][5:距离爆弹石榴枯萎已不足5分钟，请及时浇水！][6:距离爆弹石榴枯萎已不足6分钟，请及时浇水！]#",
+      "enteredText": "#[0:距离爆弹石榴枯萎已不足0分钟，请及时浇水！][1:距离爆弹石榴枯萎已不足1分钟，请及时浇水！][2:距离爆弹石榴枯萎已不足2分钟，请及时浇水！][3:距离爆弹石榴枯萎已不足3分钟，请及时浇水！][4:距离爆弹石榴枯萎已不足4分钟，请及时浇水！][5:距离爆弹石榴枯萎已不足5分钟，请及时浇水！][6:距离爆弹石榴枯萎已不足6分钟，请及时浇水！]#",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "5.85",
+      "enteredText": "5.85",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "21.45",
+      "enteredText": "21.45",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "TargetSignal",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "19359.365",
+      "enteredText": "19359.365",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "[爆弹石榴,5.85,21.45],[盐木磷,8.424,18.824],[烟草芽,2.769,22.269],[香蕉,7.8,18.2],[猛龙杀手,3.72,27.72]",
+      "enteredText": "[爆弹石榴,5.85,21.45],[盐木磷,8.424,18.824],[烟草芽,2.769,22.269],[香蕉,7.8,18.2],[猛龙杀手,3.72,27.72]",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\])$",
+      "enteredText": "^(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\]),(\\[[^]]+\\])$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^[06789]$",
+      "enteredText": "^[06789]$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DemultiplexerComponent",
+      "property": "SelectedConnection",
+      "value": "2",
+      "enteredText": "2",
+      "rules": {
+        "type": "int",
+        "min": -2147483648,
+        "max": 2147483647
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DemultiplexerComponent",
+      "property": "SkipEmptyConnections",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "OutputType",
+      "value": "Sine",
+      "enteredText": "Sine",
+      "rules": {
+        "type": "enum",
+        "values": [
+          "Pulse",
+          "Sawtooth",
+          "Sine",
+          "Square",
+          "Triangle"
+        ]
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "0.15",
+      "enteredText": "0.15",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "TrigonometricFunctionComponent",
+      "property": "UseRadians",
+      "value": "true",
+      "enteredText": "true",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "25.464790894703256",
+      "enteredText": "25.464790894703256",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AdderComponent",
+      "property": "ClampMax",
+      "value": "100",
+      "enteredText": "100.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "40",
+      "enteredText": "40",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "OutputType",
+      "value": "Sawtooth",
+      "enteredText": "Sawtooth",
+      "rules": {
+        "type": "enum",
+        "values": [
+          "Pulse",
+          "Sawtooth",
+          "Sine",
+          "Square",
+          "Triangle"
+        ]
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "0.1",
+      "enteredText": "0.10",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "80",
+      "enteredText": "80",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMin",
+      "value": "0",
+      "enteredText": "0.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SubtractComponent",
+      "property": "ClampMax",
+      "value": "100",
+      "enteredText": "100.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "0.06",
+      "enteredText": "0.06",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "Output",
+      "value": "60",
+      "enteredText": "60",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "GreaterComponent",
+      "property": "FalseOutput",
+      "value": "20",
+      "enteredText": "20",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "20",
+      "enteredText": "20",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "0.02",
+      "enteredText": "0.02",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "#[0:0][1:1][3:3]#",
+      "enteredText": "#[0:0][1:1][3:3]#",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^(?:(?=0\\.(?:7[5-9]|[89])[0-9]*#)[^#]*#\\[[^]]*\\]\\[[^]]*\\]\\[3:|(?=0\\.(?:2[5-9]|[3-9])[0-9]*#)[^#]*#\\[[^]]*\\]\\[1:|[^#]*#\\[0:)(?<slot>[013])\\](?:\\[[^]]*\\])*#[^#]*$",
+      "enteredText": "^(?:(?=0\\.(?:7[5-9]|[89])[0-9]*#)[^#]*#\\[[^]]*\\]\\[[^]]*\\]\\[3:|(?=0\\.(?:2[5-9]|[3-9])[0-9]*#)[^#]*#\\[[^]]*\\]\\[1:|[^#]*#\\[0:)(?<slot>[013])\\](?:\\[[^]]*\\])*#[^#]*$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Output",
+      "value": "slot",
+      "enteredText": "slot",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "3",
+      "enteredText": "3",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MemoryComponent",
+      "property": "Value",
+      "value": "0.3",
+      "enteredText": "0.3",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "OscillatorComponent",
+      "property": "Frequency",
+      "value": "0.4",
+      "enteredText": "0.40",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ExponentiationComponent",
+      "property": "Exponent",
+      "value": "2",
+      "enteredText": "2.0",
+      "rules": {
+        "type": "float",
+        "min": -3.4028235e+38,
+        "max": 3.4028235e+38,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplexerComponent",
+      "property": "WrapAround",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "MultiplexerComponent",
+      "property": "SkipEmptyConnections",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "8",
+      "enteredText": "8.00",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "NotComponent",
+      "property": "ContinuousOutput",
+      "value": "false",
+      "enteredText": "false",
+      "rules": {
+        "type": "bool"
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AndComponent",
+      "property": "Output",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "AndComponent",
+      "property": "FalseOutput",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "Output",
+      "value": "1",
+      "enteredText": "1",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "0.6000000238418579",
+      "enteredText": "0.60",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "1",
+      "enteredText": "1.00",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "FalseOutput",
+      "value": "0",
+      "enteredText": "0",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": 200
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "ConcatComponent",
+      "property": "Separator",
+      "value": "",
+      "enteredText": "",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "RegExFindComponent",
+      "property": "Expression",
+      "value": "^00[01]$",
+      "enteredText": "^00[01]$",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    },
+    {
+      "className": "SignalCheckComponent",
+      "property": "TargetSignal",
+      "value": "01",
+      "enteredText": "01",
+      "rules": {
+        "type": "string",
+        "attributeMaxLength": -1,
+        "setterLimit": null
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": true,
+      "reasons": []
+    }
+  ],
+  "rejectedExamples": [
+    {
+      "className": "AdderComponent",
+      "property": "ClampMax",
+      "value": "3.4028235E+38",
+      "enteredText": "340282346638528859811704183484516925440.0",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": false,
+      "reasons": [
+        "Outside InGameEditable range"
+      ]
+    },
+    {
+      "className": "DivideComponent",
+      "property": "ClampMin",
+      "value": "0.834",
+      "enteredText": "0.8",
+      "rules": {
+        "type": "float",
+        "min": -999999,
+        "max": 999999,
+        "decimals": 1
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": false,
+      "reasons": [
+        "Enter/deselect reformats to a different float"
+      ]
+    },
+    {
+      "className": "DelayComponent",
+      "property": "Delay",
+      "value": "0.033333335",
+      "enteredText": "0.03",
+      "rules": {
+        "type": "float",
+        "min": 0,
+        "max": 60,
+        "decimals": 2
+      },
+      "conditional": false,
+      "condition": null,
+      "legal": false,
+      "reasons": [
+        "Enter/deselect reformats to a different float"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "filename": "backup\\[WIP]新型温控反应堆 - 副本.txt",
+      "sha256": "4b04826a24436daff88bd9ac34fecb6bd49d999ee36dde4a61d46554755e8169",
+      "components": 29,
+      "propertySettings": 73
+    },
+    {
+      "filename": "backup\\[WIP]理论最优温控反应堆.txt",
+      "sha256": "739b37edf307333005a5266cc8a071a268af78463700f0f3a4cb2b76e8a52c5b",
+      "components": 30,
+      "propertySettings": 81
+    },
+    {
+      "filename": "反应堆\\(WIP)反应堆燃料剩余时间计算.txt",
+      "sha256": "faedb247e7e848c65e8f849008dcad3f1408709557892becde79bc5ddafe11b2",
+      "components": 24,
+      "propertySettings": 50
+    },
+    {
+      "filename": "反应堆\\反应堆燃料提示.txt",
+      "sha256": "75701db90ca109a620bb6f3332df5a199b0d4114aa145b54f9daff1d1d927a49",
+      "components": 20,
+      "propertySettings": 54
+    },
+    {
+      "filename": "反应堆\\控制模板\\KB自适应温控.txt",
+      "sha256": "fc1d9978b3b88492da3814b258d76e16c4dc9bc75534af15f37191e6cb32afca",
+      "components": 26,
+      "propertySettings": 76
+    },
+    {
+      "filename": "反应堆\\控制模板\\云闪新自适应温控.txt",
+      "sha256": "08fbbd8b4fd4a3341e6d2bde7360fd541bb7558c5f64f8bbc788151f83a5b33d",
+      "components": 25,
+      "propertySettings": 72
+    },
+    {
+      "filename": "反应堆\\控制模板\\云闪旧温控.txt",
+      "sha256": "d96cafe8552ab7a459457ef69e666d08fd544b18d688b90861f65392bc86aac7",
+      "components": 16,
+      "propertySettings": 46
+    },
+    {
+      "filename": "反应堆\\控制模板\\标准温控.txt",
+      "sha256": "eadab658a5cea04aa68069aead981a03cb90b296bf19b6303887d43f2c87d982",
+      "components": 6,
+      "propertySettings": 14
+    },
+    {
+      "filename": "反应堆\\控制模板\\标准省油.txt",
+      "sha256": "19099f863a71d07035cf83ef80835b1b62a5957a219c42c5212f1031f444068a",
+      "components": 5,
+      "propertySettings": 11
+    },
+    {
+      "filename": "反应堆\\控制模板\\露卡温控.txt",
+      "sha256": "8e7210b36df475da08493c9a6846221bce161b492b049fd2f79b7a44db10cb32",
+      "components": 13,
+      "propertySettings": 48
+    },
+    {
+      "filename": "反应堆\\理论最优温控反应堆.txt",
+      "sha256": "b06de1aed64e6c3b80d544062c4c0cedc2eee88579c2cbfa6d3f66368c13e9ee",
+      "components": 37,
+      "propertySettings": 101
+    },
+    {
+      "filename": "反应堆\\航行自适应超频反应堆.txt",
+      "sha256": "a883d6b9bfc4010ea40c3e77233986b6ef15d36211b67b6a32df042499fcca02",
+      "components": 14,
+      "propertySettings": 33
+    },
+    {
+      "filename": "反应堆\\航行自适应超频反应堆_标准引擎信号版.txt",
+      "sha256": "998969dd23b3a140ad527e22ac7e4adf38ecff25500e8db8144cb61aa27fd9d4",
+      "components": 12,
+      "propertySettings": 35
+    },
+    {
+      "filename": "反应堆\\超频反应堆.txt",
+      "sha256": "3a6a8b6a998679a557220e84eb6a5cd8e59b5004c4298039a48410b882c7430b",
+      "components": 12,
+      "propertySettings": 30
+    },
+    {
+      "filename": "杂项\\(WIP)聊天栏输出器.txt",
+      "sha256": "4613ec91ce7633ba2e165997a158d27dbff1584d8ae9a4baae366c843f8ba65d",
+      "components": 9,
+      "propertySettings": 27
+    },
+    {
+      "filename": "杂项\\低耐久闪灯.txt",
+      "sha256": "87738193b53662c25751ec6e73a797ee2bf0783d00a5e4f98a10772ccdea8219",
+      "components": 5,
+      "propertySettings": 16
+    },
+    {
+      "filename": "杂项\\植物浇水计时器(手动通用版).txt",
+      "sha256": "e8ac70e2e12f93b87145ebdf30316c2b41ad0b329ed7e8eced93b754069b8b18",
+      "components": 17,
+      "propertySettings": 46
+    },
+    {
+      "filename": "杂项\\植物浇水计时器(石榴爆弹专属).txt",
+      "sha256": "80937b687750678a5ae5aaaa3afdfac0f5356f76025dec7403d0c6a964c85b5a",
+      "components": 11,
+      "propertySettings": 28
+    },
+    {
+      "filename": "杂项\\植物浇水计时器.txt",
+      "sha256": "d592d1e7f10628daef633c297255f5dc75b1b3aab591e1968d8745a5a12f245e",
+      "components": 20,
+      "propertySettings": 61
+    },
+    {
+      "filename": "杂项\\负载模板\\三角波负载.txt",
+      "sha256": "b26aa64119ed74e84ee2f5b804cc925dcedf6e55feac7f4f19c2f02699d0d41e",
+      "components": 6,
+      "propertySettings": 11
+    },
+    {
+      "filename": "杂项\\负载模板\\偏置正弦负载.txt",
+      "sha256": "36a0e24702b4acdecfd6bc719da768b7e499045e80e6f5ca6aa8aa174502b6b0",
+      "components": 5,
+      "propertySettings": 10
+    },
+    {
+      "filename": "杂项\\负载模板\\反锯齿负载.txt",
+      "sha256": "e5ef31ba592b38c63eb1aa4a7f907b6a28df4f4e6b4738f9088d14aa7ad83a16",
+      "components": 7,
+      "propertySettings": 12
+    },
+    {
+      "filename": "杂项\\负载模板\\快正弦负载.txt",
+      "sha256": "3dc4df454cbcda72ce4caa595fb33ce0718e003b82dfc9fd101c52724bd96c46",
+      "components": 4,
+      "propertySettings": 9
+    },
+    {
+      "filename": "杂项\\负载模板\\慢正弦负载.txt",
+      "sha256": "5665a926f054946d5b0ef130ee75e8cb19d4916b6cfc946fccdc99ff74ccf37d",
+      "components": 4,
+      "propertySettings": 9
+    },
+    {
+      "filename": "杂项\\负载模板\\方波负载.txt",
+      "sha256": "7a3d838905e7ec42ea45b41a454c387b8770f29705082bdbe6516039fe0073f8",
+      "components": 2,
+      "propertySettings": 5
+    },
+    {
+      "filename": "杂项\\负载模板\\正锯齿负载.txt",
+      "sha256": "c80945688c1a64ecb288231046e8b0fa77b6e0b3ef0b64dc6e57410d728b2070",
+      "components": 7,
+      "propertySettings": 12
+    },
+    {
+      "filename": "杂项\\负载模板\\混合波负载.txt",
+      "sha256": "647cba99bfeda3ecac34e05a997f37a0ae526fcffd6deeed979ddf8e0f8eecce",
+      "components": 26,
+      "propertySettings": 63
+    },
+    {
+      "filename": "气闸\\对接气闸与外海门控制.txt",
+      "sha256": "a0ec908ec199c5ae2975d255a05cbb8a53404505c8516dbda335985b6133b6e9",
+      "components": 11,
+      "propertySettings": 31
+    },
+    {
+      "filename": "气闸\\标准对接舱口.txt",
+      "sha256": "352014929878e330de021e6a75c98e7af770ca3e7ccf998935d104914e711101",
+      "components": 8,
+      "propertySettings": 22
+    },
+    {
+      "filename": "气闸\\自动关门气闸.txt",
+      "sha256": "931a54a0fddcfa3d376b9c295ee883727dcd9a1fefd529867504d471a8f50be4",
+      "components": 5,
+      "propertySettings": 13
+    },
+    {
+      "filename": "气闸\\自动气闸控制器.txt",
+      "sha256": "bc4d20750977dfe5025d7706557da6b9a388dbb5bd4268ba707f84ce791de74f",
+      "components": 14,
+      "propertySettings": 34
+    }
+  ],
+  "gameDllSha256": "d058bbde56286699aa3ffcdd95e87d4d1e430b184ecc3c4007ea442ee9518a46",
+  "gameCoreDllSha256": "48d637d505a2af5136feaafa871e5057e1f280a56f502d08e52f372816efe606",
+  "checkerSourceSha256": "1cffbd95c6baa0de5b3355418623c59a75b1b84aa5b10e3e259c4b4b21805df3",
+  "sources": [
+    {
+      "file": "Barotrauma/BarotraumaClient/ClientSource/GUI/GUINumberInput.cs",
+      "gitBlobSha": "c953565f5bdb726acabef85dd17c0c007b3a9c73",
+      "url": "https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaClient/ClientSource/GUI/GUINumberInput.cs"
+    },
+    {
+      "file": "Barotrauma/BarotraumaClient/ClientSource/GUI/GUITextBox.cs",
+      "gitBlobSha": "af12c0da5c7a1f7e4e7a026abf131c68609651a0",
+      "url": "https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaClient/ClientSource/GUI/GUITextBox.cs"
+    },
+    {
+      "file": "Barotrauma/BarotraumaClient/ClientSource/Serialization/SerializableEntityEditor.cs",
+      "gitBlobSha": "bf90e8c542d5a59d1c8a0a5a66e494ffb4914275",
+      "url": "https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaClient/ClientSource/Serialization/SerializableEntityEditor.cs"
+    },
+    {
+      "file": "Barotrauma/BarotraumaShared/SharedSource/Serialization/Editable/Editable.cs",
+      "gitBlobSha": "701ed116cba60a637e7bb80bfc0c8607c3c99179",
+      "url": "https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaShared/SharedSource/Serialization/Editable/Editable.cs"
+    },
+    {
+      "file": "Barotrauma/BarotraumaShared/SharedSource/Serialization/Editable/ConditionallyEditable.cs",
+      "gitBlobSha": "d93e0bc970cedeff8855a25986943c8bee6ec6bb",
+      "url": "https://github.com/FakeFishGames/Barotrauma/blob/5332d91fe05e051db61360136b317389b5f5e3f3/Barotrauma/BarotraumaShared/SharedSource/Serialization/Editable/ConditionallyEditable.cs"
+    }
+  ],
+  "summary": {
+    "files": 31,
+    "componentInstances": 430,
+    "propertySettings": 1133,
+    "distinctSettings": 237,
+    "illegalSettings": 0
+  }
+}

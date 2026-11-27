@@ -105,20 +105,17 @@ signal.in.fissionRate = (50 * needTemperature + 5000) / signal.out.allHeatPotent
     },
     {
       name: "云闪优化温控公式-旧(最大功率5000kw)",
-      code: `let maxPower = 5000;
-signal.in.turbineOutput = 100;
-if (!memory.lastTemperature) memory.lastTemperature = 0;
-let temperatureDiff = Math.abs(memory.lastTemperature - signal.out.temperature);
-let currentTemperature = signal.out.temperature / 100;
-let needTemperature = Math.min((signal.out.load / maxPower) * 50, 50);
-let needFissionRate = (50 * needTemperature + 5000) / signal.out.allHeatPotential;
-if (currentTemperature >= 50 || temperatureDiff * 0.07 > Math.abs(needTemperature - currentTemperature)) {
-  signal.in.fissionRate = needFissionRate;
-} else {
-  const c = needTemperature > currentTemperature ? 5500 : 4500;
-  signal.in.fissionRate = (50 * currentTemperature + c) / signal.out.allHeatPotential;
-}
-memory.lastTemperature = signal.out.temperature;
+      code: `signal.in.turbineOutput = 100;
+const temperature = signal.out.temperature;
+const needTemperature = Math.min(signal.out.load, 5000);
+const error = needTemperature - temperature;
+// 比较使用线控的整数温度单位，保持严格大于。首帧的延迟组件还未输出上一帧读数。
+const temperatureChange = Math.abs((memory.lastTemperature ?? temperature) - temperature);
+const target = temperature >= 5000 || temperatureChange * 7 > Math.abs(error)
+  ? needTemperature
+  : temperature + (error > 0 ? 1000 : -1000);
+signal.in.fissionRate = (target + 10000) / (2 * signal.out.allHeatPotential);
+memory.lastTemperature = temperature;
 `,
     },
     {

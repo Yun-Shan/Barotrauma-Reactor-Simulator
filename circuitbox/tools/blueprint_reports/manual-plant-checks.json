@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-11-17T11:14:38.588Z",
+  "testCommand": "node --require ./circuitbox/tests/helpers/regex-warmup.cjs --test --test-concurrency=1 tests/*.test.cjs circuitbox/tests/*.test.cjs",
+  "tests": {
+    "total": 92,
+    "passed": 92,
+    "failed": 0,
+    "logSha256": "841ad16ffcd4681ccd41f74f3fb5492e9e68c9b503eeac37c0660cdc9956bdf1",
+    "interpreterWarmed": true
+  },
+  "warmupSha256": "fad860ed55ab405292093151a65a793243abf4776f8520d4cef7263c2cf1a29e",
+  "unchangedOtherFiles": 64,
+  "unchangedOriginals": 34,
+  "coreSourcesUnchanged": true,
+  "coreSourceHashes": {
+    "blueprint-timing.cjs": "fb763ca4b7b590c2ab32f3b537998a3b0d72000e30a5f224411ba07bc7164baa",
+    "GameOracle.cs": "9d68c7214950c06f429d39cd7f47714245cdde71b267e0309c7f8c60e9263b36",
+    "../simulator.js": "e71dc09c2ed0b1bd3e1a03a0b8c5aec445af732700b73c64a0529d7067cb6487",
+    "../components.js": "e97306a5c0346030a0c8af2d57f3d8a3fd6031438f8d9d801a0cde39097a608e"
+  },
+  "mathBackend": "native",
+  "components": 12,
+  "blueprintSha256": "eeda94b40275a02cde7c548832d71b7f23d2b29248a131fcbe1b66be5883c0f1",
+  "parameterLabels": [
+    {
+      "name": "爆弹石榴",
+      "length": 190,
+      "sha256": "ae70947fbe7543066cf5a45ee28b0eea50e5f1212018f7ab94d464fb96724c72"
+    },
+    {
+      "name": "盐木磷",
+      "length": 185,
+      "sha256": "f3959524de836e8e85c57ea1c7077facc2c0823c64be199750710135a06ea3ef"
+    },
+    {
+      "name": "烟草芽",
+      "length": 185,
+      "sha256": "892a958c98845dc56b4cbd05c77e188628c1b0aedb33d050cd7fff3ddd4304db"
+    },
+    {
+      "name": "香蕉",
+      "length": 174,
+      "sha256": "b837153bccdf7ba157c96629b09eb29b44d32b15c01400d5fe254d747b9977f0"
+    },
+    {
+      "name": "猛龙杀手",
+      "length": 190,
+      "sha256": "af984414580a1f147b8aa8880c87860371c038b9412ee6c932a7651bf9503a04"
+    }
+  ]
+}

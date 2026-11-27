@@ -1,0 +1,271 @@
+<Root>
+  <Item name="" identifier="circuitbox" ID="637" markedfordeconstruction="false" rect="-320,-184,32,32" NonInteractable="False" NonPlayerTeamInteractable="False" AllowSwapping="True" Rotation="0" Scale="0.5" SpriteColor="255,255,255,255" InventoryIconColor="255,255,255,255" ContainerColor="255,255,255,255" InvulnerableToDamage="False" Tags="smallitem" DisplaySideBySideWhenLinked="False" DisallowedUpgrades="" SpriteDepth="0.8" HiddenInGame="False" conditionpercentage="100">
+    <Holdable Attached="True" SpriteDepthWhenDropped="0.55" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5" CanBePicked="True" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgDetachWrench">
+      <requireditem items="wrench" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+    </Holdable>
+    <ConnectionPanel Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgRewireScrewdriver">
+      <requireditem items="screwdriver" type="Equipped" characterinventoryslottype="None" optional="false" ignoreineditor="false" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" />
+      <input name="signal_in1" />
+      <input name="signal_in2" />
+      <input name="signal_in3" />
+      <input name="signal_in4" />
+      <input name="signal_in5" />
+      <input name="signal_in6" />
+      <input name="signal_in7" />
+      <input name="signal_in8" />
+      <output name="signal_out1" />
+      <output name="signal_out2" />
+      <output name="signal_out3" />
+      <output name="signal_out4" />
+      <output name="signal_out5" />
+      <output name="signal_out6" />
+      <output name="signal_out7" />
+      <output name="signal_out8" />
+    </ConnectionPanel>
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="638,639,640,641,642,643,644,645,646,647,648,649,650,661,662,663,664,665,666,667,668,669,670,671,672,673,674,675,676,677,678,679,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," ExtraStackSize="0" />
+    <ItemContainer QuickUseMovesItemsInside="False" ContainableRestrictions="" AutoFill="True" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="" contained="680;681;682;683;684;687;688;689;690;691;692;693;694;695;696;697;698;699;700;701;702;703;704;705;706;707;708;709;710;711;712;713,685;686,714;715;716;717;718;719;720;721;722,,,,,,," ExtraStackSize="0" />
+    <CircuitBox Locked="False" PickingTime="0" CanBePicked="False" LockGuiFramePosition="False" GuiFrameOffset="0,0" AllowInGameEditing="True" Msg="ItemMsgInteractSelect">
+      <requireditem items="idcard" type="Picked" characterinventoryslottype="None" optional="false" ignoreineditor="true" excludebroken="true" requireempty="false" excludefullcondition="false" targetslot="-1" allowvariants="true" rotation="0" setactive="false" msg="itemmsgunauthorizedaccess" />
+      <InputNode pos="-1945,150">
+        <ConnectionLabelOverride name="signal_in1" value="<<<STRINGSTART>>>反应堆剩余燃料百分比<<<STRINGEND>>>" />
+      </InputNode>
+      <OutputNode pos="3142,468" />
+      <Component id="0" position="14,542" backingitemid="0,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="1" position="-920,340" backingitemid="1,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>SignalCheckComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>0<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>1<<<STRINGEND>>> TargetSignal=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>signalcheckcomponent<<<STRINGEND>>> />
+      <Component id="2" position="-1241,545" backingitemid="2,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>0<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Component id="3" position="-3,-93" backingitemid="3,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>1.2000000476837158<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>true<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Component id="4" position="4,333" backingitemid="4,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>OrComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>orcomponent<<<STRINGEND>>> />
+      <Component id="5" position="-510,87" backingitemid="5,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RelayComponent<<<STRINGEND>>> IsOn=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>relaycomponent<<<STRINGEND>>> />
+      <Component id="6" position="1062,-1166" backingitemid="6,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RelayComponent<<<STRINGEND>>> IsOn=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>relaycomponent<<<STRINGEND>>> />
+      <Component id="7" position="1091,-209" backingitemid="7,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ExponentiationComponent<<<STRINGEND>>> Exponent=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>powcomponent<<<STRINGEND>>> />
+      <Component id="8" position="1481,-755" backingitemid="8,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Component id="9" position="693,-246" backingitemid="9,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RelayComponent<<<STRINGEND>>> IsOn=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>relaycomponent<<<STRINGEND>>> />
+      <Component id="10" position="1472,-933" backingitemid="10,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>0.5<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Component id="11" position="1475,-1112" backingitemid="11,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="12" position="1506,-239" backingitemid="12,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>OrComponent<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> Output=<<<STRINGSTART>>>-99999<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>7.1428571<<<STRINGEND>>> item=<<<STRINGSTART>>>orcomponent<<<STRINGEND>>> />
+      <Component id="13" position="1829,-256" backingitemid="13,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>0<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Component id="14" position="1827,-441" backingitemid="14,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="15" position="2223,-979" backingitemid="15,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="16" position="1883,-766" backingitemid="16,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="17" position="2219,-768" backingitemid="17,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>AdderComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>addercomponent<<<STRINGEND>>> />
+      <Component id="18" position="1885,-961" backingitemid="18,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="19" position="1065,-858" backingitemid="19,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RelayComponent<<<STRINGEND>>> IsOn=<<<STRINGSTART>>>true<<<STRINGEND>>> item=<<<STRINGSTART>>>relaycomponent<<<STRINGEND>>> />
+      <Component id="20" position="761,-790" backingitemid="20,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>RegExFindComponent<<<STRINGEND>>> Output=<<<STRINGSTART>>>1<<<STRINGEND>>> UseCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> OutputEmptyCaptureGroup=<<<STRINGSTART>>>false<<<STRINGEND>>> FalseOutput=<<<STRINGSTART>>>0<<<STRINGEND>>> ContinuousOutput=<<<STRINGSTART>>>true<<<STRINGEND>>> Expression=<<<STRINGSTART>>>^2\d\d\d+$<<<STRINGEND>>> item=<<<STRINGSTART>>>regexcomponent<<<STRINGEND>>> />
+      <Component id="21" position="2114,-1409" backingitemid="21,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MultiplyComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>multiplycomponent<<<STRINGEND>>> />
+      <Component id="22" position="3002,-1783" backingitemid="22,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>><<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="23" position="2121,-1603" backingitemid="23,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="24" position="2108,-1782" backingitemid="24,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ModuloComponent<<<STRINGEND>>> Modulus=<<<STRINGSTART>>>10<<<STRINGEND>>> item=<<<STRINGSTART>>>modulocomponent<<<STRINGEND>>> />
+      <Component id="25" position="2422,-1602" backingitemid="25,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>FunctionComponent<<<STRINGEND>>> item=<<<STRINGSTART>>>floorcomponent<<<STRINGEND>>> />
+      <Component id="26" position="2696,-1765" backingitemid="26,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>ConcatComponent<<<STRINGEND>>> Separator=<<<STRINGSTART>>>:<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>concatcomponent<<<STRINGEND>>> />
+      <Component id="27" position="1814,-1619" backingitemid="27,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>60<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="28" position="1809,-1414" backingitemid="28,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DivideComponent<<<STRINGEND>>> ClampMax=<<<STRINGSTART>>>999999<<<STRINGEND>>> ClampMin=<<<STRINGSTART>>>-999999<<<STRINGEND>>> TimeFrame=<<<STRINGSTART>>>0<<<STRINGEND>>> item=<<<STRINGSTART>>>dividecomponent<<<STRINGEND>>> />
+      <Component id="29" position="1518,-1411" backingitemid="29,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>MemoryComponent<<<STRINGEND>>> Value=<<<STRINGSTART>>>100<<<STRINGEND>>> item=<<<STRINGSTART>>>memorycomponent<<<STRINGEND>>> />
+      <Component id="30" position="2134,-445" backingitemid="30,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>DelayComponent<<<STRINGEND>>> Delay=<<<STRINGSTART>>>0<<<STRINGEND>>> ResetWhenSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> ResetWhenDifferentSignalReceived=<<<STRINGSTART>>>false<<<STRINGEND>>> item=<<<STRINGSTART>>>delaycomponent<<<STRINGEND>>> />
+      <Component id="31" position="2407,-1782" backingitemid="31,0" usedresource="fpgacircuit" Class=<<<STRINGSTART>>>FunctionComponent<<<STRINGEND>>> item=<<<STRINGSTART>>>roundcomponent<<<STRINGEND>>> />
+      <Wire id="0" backingitemid="0,0" prefab="redwire">
+        <From name="signal_out" target="2" />
+        <To name="set_targetsignal" target="1" />
+      </Wire>
+      <Wire id="1" backingitemid="0,1" prefab="redwire">
+        <From name="signal_out" target="1" />
+        <To name="set_state" target="5" />
+      </Wire>
+      <Wire id="2" backingitemid="0,2" prefab="redwire">
+        <From name="signal_out" target="2" />
+        <To name="signal_in" target="0" />
+      </Wire>
+      <Wire id="3" backingitemid="0,3" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in2" target="4" />
+      </Wire>
+      <Wire id="4" backingitemid="0,4" prefab="redwire">
+        <From name="signal_out" target="4" />
+        <To name="lock_state" target="0" />
+      </Wire>
+      <Wire id="5" backingitemid="" prefab="wire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in" target="2" />
+      </Wire>
+      <Wire id="6" backingitemid="" prefab="wire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in" target="1" />
+      </Wire>
+      <Wire id="7" backingitemid="" prefab="wire">
+        <From name="signal_in1" target="" />
+        <To name="signal_in1" target="5" />
+      </Wire>
+      <Wire id="8" backingitemid="1,0" prefab="wire">
+        <From name="signal_out1" target="5" />
+        <To name="lock_state" target="0" />
+      </Wire>
+      <Wire id="9" backingitemid="1,1" prefab="wire">
+        <From name="signal_out1" target="5" />
+        <To name="signal_in" target="3" />
+      </Wire>
+      <Wire id="10" backingitemid="0,5" prefab="redwire">
+        <From name="signal_out" target="13" />
+        <To name="signal_in" target="14" />
+      </Wire>
+      <Wire id="11" backingitemid="0,6" prefab="redwire">
+        <From name="signal_out" target="14" />
+        <To name="signal_in2" target="13" />
+      </Wire>
+      <Wire id="12" backingitemid="0,7" prefab="redwire">
+        <From name="signal_out" target="12" />
+        <To name="signal_in1" target="13" />
+      </Wire>
+      <Wire id="13" backingitemid="0,8" prefab="redwire">
+        <From name="signal_out" target="7" />
+        <To name="signal_in1" target="12" />
+      </Wire>
+      <Wire id="14" backingitemid="0,9" prefab="redwire">
+        <From name="signal_out" target="8" />
+        <To name="signal_in" target="10" />
+      </Wire>
+      <Wire id="15" backingitemid="0,10" prefab="redwire">
+        <From name="signal_out" target="10" />
+        <To name="signal_in" target="11" />
+      </Wire>
+      <Wire id="16" backingitemid="0,11" prefab="redwire">
+        <From name="signal_out" target="11" />
+        <To name="signal_in2" target="8" />
+      </Wire>
+      <Wire id="17" backingitemid="0,12" prefab="redwire">
+        <From name="signal_out" target="15" />
+        <To name="signal_in1" target="16" />
+      </Wire>
+      <Wire id="18" backingitemid="0,13" prefab="redwire">
+        <From name="signal_out" target="11" />
+        <To name="signal_in2" target="16" />
+      </Wire>
+      <Wire id="19" backingitemid="0,14" prefab="redwire">
+        <From name="signal_out" target="16" />
+        <To name="signal_in2" target="17" />
+      </Wire>
+      <Wire id="20" backingitemid="0,15" prefab="redwire">
+        <From name="signal_out" target="3" />
+        <To name="signal_in1" target="9" />
+      </Wire>
+      <Wire id="21" backingitemid="0,16" prefab="redwire">
+        <From name="signal_out1" target="9" />
+        <To name="signal_in" target="7" />
+      </Wire>
+      <Wire id="22" backingitemid="0,17" prefab="redwire">
+        <From name="signal_out" target="17" />
+        <To name="signal_in1" target="18" />
+      </Wire>
+      <Wire id="23" backingitemid="0,18" prefab="redwire">
+        <From name="signal_out" target="8" />
+        <To name="signal_in2" target="18" />
+      </Wire>
+      <Wire id="24" backingitemid="0,19" prefab="redwire">
+        <From name="signal_out" target="18" />
+        <To name="signal_in" target="15" />
+      </Wire>
+      <Wire id="25" backingitemid="0,20" prefab="redwire">
+        <From name="signal_out1" target="9" />
+        <To name="signal_in1" target="19" />
+      </Wire>
+      <Wire id="26" backingitemid="0,21" prefab="redwire">
+        <From name="signal_out" target="7" />
+        <To name="signal_in2" target="19" />
+      </Wire>
+      <Wire id="27" backingitemid="0,22" prefab="redwire">
+        <From name="signal_out2" target="19" />
+        <To name="signal_in1" target="8" />
+      </Wire>
+      <Wire id="28" backingitemid="0,23" prefab="redwire">
+        <From name="signal_out" target="20" />
+        <To name="set_state" target="19" />
+      </Wire>
+      <Wire id="29" backingitemid="0,24" prefab="redwire">
+        <From name="signal_out" target="14" />
+        <To name="signal_in" target="20" />
+      </Wire>
+      <Wire id="30" backingitemid="0,25" prefab="redwire">
+        <From name="signal_out1" target="19" />
+        <To name="signal_in2" target="21" />
+      </Wire>
+      <Wire id="31" backingitemid="0,26" prefab="redwire">
+        <From name="signal_out" target="21" />
+        <To name="signal_in1" target="23" />
+      </Wire>
+      <Wire id="32" backingitemid="0,27" prefab="redwire">
+        <From name="signal_out" target="21" />
+        <To name="signal_in" target="24" />
+      </Wire>
+      <Wire id="33" backingitemid="0,28" prefab="redwire">
+        <From name="signal_out" target="27" />
+        <To name="signal_in2" target="23" />
+      </Wire>
+      <Wire id="34" backingitemid="0,29" prefab="redwire">
+        <From name="signal_out" target="23" />
+        <To name="signal_in" target="25" />
+      </Wire>
+      <Wire id="35" backingitemid="0,30" prefab="redwire">
+        <From name="signal_out" target="25" />
+        <To name="signal_in1" target="26" />
+      </Wire>
+      <Wire id="36" backingitemid="0,31" prefab="redwire">
+        <From name="signal_out" target="26" />
+        <To name="signal_in" target="22" />
+      </Wire>
+      <Wire id="37" backingitemid="2,0" prefab="redwire">
+        <From name="signal_out" target="20" />
+        <To name="set_state" target="6" />
+      </Wire>
+      <Wire id="38" backingitemid="2,1" prefab="redwire">
+        <From name="signal_out1" target="6" />
+        <To name="signal_in1" target="17" />
+      </Wire>
+      <Wire id="39" backingitemid="2,2" prefab="redwire">
+        <From name="signal_out" target="15" />
+        <To name="signal_in1" target="28" />
+      </Wire>
+      <Wire id="40" backingitemid="2,3" prefab="redwire">
+        <From name="signal_out" target="28" />
+        <To name="signal_in1" target="21" />
+      </Wire>
+      <Wire id="41" backingitemid="2,4" prefab="redwire">
+        <From name="signal_out" target="29" />
+        <To name="signal_in2" target="28" />
+      </Wire>
+      <Wire id="42" backingitemid="2,5" prefab="redwire">
+        <From name="signal_out" target="14" />
+        <To name="signal_in" target="30" />
+      </Wire>
+      <Wire id="43" backingitemid="2,6" prefab="redwire">
+        <From name="signal_out" target="30" />
+        <To name="signal_in1" target="6" />
+      </Wire>
+      <Wire id="44" backingitemid="2,7" prefab="redwire">
+        <From name="signal_out" target="31" />
+        <To name="signal_in2" target="26" />
+      </Wire>
+      <Wire id="45" backingitemid="2,8" prefab="redwire">
+        <From name="signal_out" target="24" />
+        <To name="signal_in" target="31" />
+      </Wire>
+      <Label id="0" color="#7ED3E0" position="-979,-850" size="1536,842" header="<<<STRINGSTART>>>备用背景板<<<STRINGEND>>>" body="" />
+      <Label id="1" color="#7ED3E0" position="-783,-1062" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="2" color="#7ED3E0" position="-743,-674" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="3" color="#7ED3E0" position="-452,-1106" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="4" color="#7ED3E0" position="-1287,-694" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="5" color="#7ED3E0" position="-1383,-1018" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="6" color="#7ED3E0" position="-1093,-1086" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="7" color="#7ED3E0" position="-406,-655" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="8" color="#7ED3E0" position="-1563,-631" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="9" color="#7ED3E0" position="-1022,-634" size="256,256" header="<<<STRINGSTART>>>label<<<STRINGEND>>>" body="" />
+      <Label id="10" color="#7ED3E0" position="6,460" size="329,475" header="<<<STRINGSTART>>>最旧<<<STRINGEND>>>" body="通过锁定内存的方式保证一段时间的最旧" />
+      <Label id="11" color="#7ED3E0" position="-4,-76" size="320,212" header="<<<STRINGSTART>>>最新<<<STRINGEND>>>" body="" />
+      <Label id="12" color="#7ED3E0" position="1826,-290" size="976,493" header="<<<STRINGSTART>>>计时器<<<STRINGEND>>>" body="0.071428571是一个magic value，能够使振荡器输出1hz脉冲时累加器恰好能够最多累加到1.0000001(测试出来最接近1的值)，由于这游戏小数计算太垃圾，因此填写的值扩大了100倍&#xA;这个值看上去似乎是1/14，但是不知道具体原因，延迟组件是为了避免后续计算拿到0" />
+      <Label id="13" color="#7ED3E0" position="1486,-903" size="341,609" header="<<<STRINGSTART>>>采样计数<<<STRINGEND>>>" body="使用延迟组件让累加值延迟一帧更新到内存" />
+      <Label id="14" color="#7ED3E0" position="2056,-833" size="683,472" header="<<<STRINGSTART>>>均值计算<<<STRINGEND>>>" body="平均每百分比耐久可以使用的时长，这个计算的前提是基于正常掉百分比都是1点1点掉，换燃料之类的导致的变化会随着采样点增加降低影响" />
+      <Label id="15" color="#7ED3E0" position="914,-970" size="632,696" header="<<<STRINGSTART>>>过滤异常值<<<STRINGEND>>>" body="如果累加到超过20秒(等效值需要根据上面的或组件计算)则可能进入了不消耗燃料的状态(例如对接到站点，或者大停电)，这时关闭继电器避免影响均值计算" />
+      <Label id="16" color="#7ED3E0" position="2267,-1588" size="1827,615" header="<<<STRINGSTART>>>(大致)可用时间计算<<<STRINGEND>>>" body="" />
+      <Label id="17" color="#7ED3E0" position="2742,-999" size="662,8" header="<<<STRINGSTART>>>如果因为各种波动导致均值误差，可手动修改当前均值<<<STRINGEND>>>" body="" />
+      <Label id="18" color="#FF00FF" position="1040,406" size="1520,8" header="<<<STRINGSTART>>>燃料预计剩余时间计算器，由于组件过多且精准度不够令人满意，暂时放这里备用吧<<<STRINGEND>>>" body="" />
+    </CircuitBox>
+    <itemstats />
+  </Item>
+</Root>

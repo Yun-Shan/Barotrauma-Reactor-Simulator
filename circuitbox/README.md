@@ -1,6 +1,6 @@
 # 电路盒模拟器
 
-纯 JavaScript 实现，提供 CommonJS 库和命令行入口，无 npm 依赖。支持本机 Barotrauma **1.13.5.0 / Windows x64** 的全部 **35 种**原版 `circuitboxcomponent` 组件，以及 Max112358/Barotrauma-Blueprints 的新旧 `.txt` 格式。
+纯 JavaScript 实现，提供 CommonJS 库和命令行入口，无 npm 依赖。支持 Barotrauma **1.15.33.2 / Windows x64** 的 **35 种**原版 `circuitboxcomponent`，以及 Max112358/Barotrauma-Blueprints 的新旧 `.txt` 格式。等于和大于组件支持固定值 `Value1`、`Value2`，七种比较、布尔及匹配组件支持 `set_falseoutput`。
 
 实现与源码调度分析见 [ANALYSIS.md](ANALYSIS.md)。实际对照数量、游戏 DLL SHA-256 和上游提交记录在本地 `verification.json` 中；它记录已执行的检查，不代表穷举了所有电路和字符串。
 
@@ -57,7 +57,11 @@ writeBlueprintFile('edited.txt', sim.toBlueprint());
 
 模拟 Blueprints 模组写入时使用 `loadMode: 'blueprints'`，命令行 `run` 已默认使用此模式。它按文件顺序创建新组件、应用旧 prefab 别名、只写入模组允许编辑的属性，并按当前盒子的连接器编号连线；旧文件里保存的 8 个端口会映射到当前原版的 `0..9` 共 10 个端口。也可先调用 `importBlueprint(blueprint)` 查看实际导入图及 `importDiagnostics`。省略此选项会直接运行传入的图和属性，便于构造测试电路或自定义端口。
 
+Wi-Fi 的 `LinkToChat` 属于 `ConditionallyEditable`，游戏允许时会一起导入。服务器关闭 `AllowLinkingWifiToChat` 时，在构造器或 `importBlueprint` 的选项中传入 `allowLinkingWifiToChat: false`，按相同限制保留新组件的默认值。组件配置校验器也检查这项条件，而非把它误判为不可编辑属性。
+
 `new CircuitSimulator(blueprint, { updateOrder: [组件ID...], startTime: 0, position: {x:0,y:0} })` 可指定物品更新顺序、世界时钟起点及电路盒世界位置。组件定义中的 `worldPosition` 可覆盖世界位置；蓝图中的 `position` 仅为编辑器布局。
+
+外部设备也有更新位置。`step(inputs, { beforeComponent(sim, component), afterComponents() })` 可在指定组件更新之前、或全部组件更新之后更新反应堆并同步注入信号；协程仍在这些操作之后执行。测试辅助模块 [tools/blueprint-timing.cjs](tools/blueprint-timing.cjs) 提供反应堆位置、源码信号发送顺序、延迟探测和 JS 参照 FIFO，避免把所有外部信号都假定为帧首输入。普通 `step(inputs)` 保持原先的帧首注入行为。
 
 多个盒子可通过同一个 `CircuitWorld` 通信，WiFi 也在该世界中共享接收者。调用 `world.step()` 统一推进，避免分别调用各盒子的 `step()` 导致重复计时：
 
@@ -90,9 +94,9 @@ world.step([{ box: 'a', port: 'signal_in1', value: '42' }]);
 
 三角函数和普通计算复用仓库的 `game-math.js`，由 JavaScript 原生数学函数计算，保留原有转换常量和 float32 舍入顺序。正弦振荡器使用共享模块的 `sinDouble`，保留游戏的 float32 相位和角度、double 正弦结果。其他运行时、操作系统或游戏版本应重新运行 DLL 对照。WiFi 的频道、距离、队伍和干扰状态影响电路信号；游戏聊天窗口和电力网络属于外部环境。电路盒不允许连接电力端子，继电器的负载/功率输出在这种环境中为零。
 
-与C#实现一致的 UCRT 数学内核保留在 [ucrt-math.js](ucrt-math.js)，仅供参考。模拟器、公开入口、测试和验证工具均不导入该文件；实际计算继续使用 `game-math.js`。
+默认继续使用 `game-math.js`。正常导入、构造模拟器和蓝图验证均不会加载 [ucrt-math.js](ucrt-math.js)。此前的 UCRT 对照实验保留在独立工具和 [实验报告](tools/blueprint_reports/history/math-backend-comparison.json) 中；只有显式指定实验后端才会加载它，当前蓝图验收报告使用 `native` 后端。
 
-数值验收使用绝对容差：有限数值信号的绝对误差 `< 1e-6` 即通过，等于 `1e-6` 不通过。比较直接使用十进制信号文本，避免浮点相减把边界误判为容差内，或丢失大整数的差异。空字符串、普通文本、复合字符串及 NaN/Infinity 要求原样相同；事件数量、顺序、帧号、端口和元数据要求精确一致。容差仅用于对照验收，电路内的 Equals、SignalCheck、正则匹配等仍按游戏自己的规则执行。报告同时记录按容差接受的事件数及最大误差。
+常规组件和蓝图信号对照的绝对误差须小于 `1e-6`。在用负载模板另记录完整信号是否通过这项严格检查，并单独核对盒外负载输出，绝对误差须小于 `0.0001` 个百分点。比较直接使用十进制信号文本。文本、事件数量、顺序、帧号、端口和元数据均要求精确一致。验收容差只用于报告，电路内各条件仍按游戏的比较规则执行。
 
 正则使用 .NET 风格的 UTF-16 匹配，包括 Unicode 分类与区段、命名/编号/重复捕获、平衡组、条件、原子组和后顾。50ms 超时及连续三次超过 1ms 的保护与游戏采用相同策略；这些基于实际耗时的结果会受运行时和机器速度影响，不能保证 `TIMEOUT` 在两个运行时中同时发生。可通过 `regexOptions` 设置测试用超时或操作数上限。
 
@@ -100,7 +104,11 @@ world.step([{ box: 'a', port: 'signal_in1', value: '42' }]);
 
 ## 验证
 
-普通单元测试仅依赖仓库内文件和 Node.js。`tools/`、测试缓存及 JSON 报告属于本地开发辅助文件，已被 Git 忽略；下面的完整 DLL 验证和性能测量命令需要工作目录中保留这些本地工具。
+蓝图分为 [原始目录](tools/blueprints/Blueprints_saved_blueprints) 和 [简化目录](tools/blueprints/Blueprints_simplified_blueprints)，按原有用途分类。用途、外部接线、参数、分组和放置顺序直接写在游戏内标签中。
+
+目录整理、几何依据、去重和验证记录见 [整理与验证](tools/blueprint_reports/整理与验证.md)。原始 DLL 对照及各轮减件数据位于 `tools/blueprint_reports/history`，当前文件的哈希、功能图及标签范围记录在 [organization.json](tools/blueprint_reports/organization.json)。
+
+普通单元测试仅依赖仓库内文件和 Node.js。大部分 `tools/`、测试缓存及根级 JSON 报告属于本地开发辅助文件，已被 Git 忽略；蓝图成果、生成脚本和配置检查脚本例外。下面的完整 DLL 验证和性能测量命令需要工作目录中保留这些本地工具。
 
 ```powershell
 node --test tests/*.test.cjs circuitbox/tests/*.test.cjs
