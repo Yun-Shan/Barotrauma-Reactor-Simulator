@@ -191,14 +191,14 @@
     {
       "line": 15,
       "title": "哨站模块库",
-      "summary": "模块库新增两份「船坞」(Shipyard)、四份普通农场样式和两份「殖民地」(Colony)农场变体。普通、采矿、研究、军事与城市哨站的模块总量分别从 7、8、8、8、10 改为 13、13、14、13、16。",
+      "summary": "模块库新增两份「船厂/船坞」(Shipyard)、四份普通农场样式和两份「聚居地/殖民地」(Colony)农场变体。普通、采矿、研究、军事与城市哨站的模块总量分别从 7、8、8、8、10 改为 13、13、14、13、16。",
       "evidence": [
         {
-          "title": "「船坞」(Shipyard)模块样本",
+          "title": "「船厂/船坞」(Shipyard)模块样本",
           "target": "../content-new/Map/Outposts/ShipyardModule_01.sub"
         },
         {
-          "title": "「殖民地」(Colony)农场样本",
+          "title": "「聚居地/殖民地」(Colony)农场样本",
           "target": "../content-new/Map/Outposts/FarmingModule_01_Colony.sub"
         },
         {
@@ -412,7 +412,7 @@
         }
       ],
       "details": [
-        "两种新版「殖民地」(Colony)工程模块的「机械师工作站」(Mechanic's Workstation)、「电工工作站」(Electrician's Workstation)、「潜艇商人工作站」(Submarine Merchant Workstation)和「潜艇升级师工作站」(Submarine Upgrader Workstation)也采用该限制。"
+        "两种新版「聚居地/殖民地」(Colony)工程模块的「机械师工作站」(Mechanic's Workstation)、「电工工作站」(Electrician's Workstation)、「潜艇商人工作站」(Submarine Merchant Workstation)和「潜艇升级师工作站」(Submarine Upgrader Workstation)也采用该限制。"
       ],
       "releaseSection": "Outposts",
       "steamAnnouncement": false,
@@ -492,7 +492,7 @@
     {
       "line": 24,
       "title": "本体和 DLC 的前哨站边界",
-      "summary": "本体包含访问、对接、NPC 防御和衰落规则。扩展包在其上增加夺取或拥有哨站、建设模块、经营与抵御进攻。设备目录连同本体「船坞」(Shipyard)换装的区别见基座专题。",
+      "summary": "本体包含访问、对接、NPC 防御和衰落规则。扩展包在其上增加夺取或拥有哨站、建设模块、经营与抵御进攻。设备目录连同本体「船厂/船坞」(Shipyard)换装的区别见基座专题。",
       "evidence": [
         {
           "title": "开发者的 DLC 说明",
@@ -1102,11 +1102,11 @@
     },
     {
       "line": 53,
-      "title": "「矿骡」(Mule) 运输艇",
+      "title": "「搬山/矿骡」(Mule) 运输艇",
       "summary": "原版模板为一级「运输型」(Transport)，基价 6,000 马克，货舱任务容量 12，建议 2–4 人。公告的「起始潜艇」对应它属于低级船只池。",
       "evidence": [
         {
-          "title": "本机 「矿骡」(Mule) 布局和元数据",
+          "title": "本机 「搬山/矿骡」(Mule) 布局和元数据",
           "target": "../content-new/Submarines/Mule.sub"
         }
       ],
@@ -1180,7 +1180,7 @@
     {
       "line": 56,
       "title": "「为设备补充燃料」(Refuel Devices)",
-      "summary": "新增按 `refuelableitem` 标签筛选的「为设备补充燃料」(Refuel Devices)。新设备「酒精发电机」(Ethanol Power Generator)可由此补给。机器人换下的「燃料棒」(Fuel Rod)、「氧气罐」(Oxygen Tank)或弹药可交给新增的收纳逻辑。",
+      "summary": "新增按 `refuelableitem` 标签筛选的「为设备补充燃料」(Refuel Devices)。新设备「酒精发电机」(Ethanol Power Generator)可由此补给。机器人换下的「铀燃料棒/燃料棒」(Fuel Rod)、「氧气罐」(Oxygen Tank)或弹药可交给新增的收纳逻辑。",
       "evidence": [
         {
           "title": "收纳取出的物品",
@@ -1191,7 +1191,7 @@
       "steamAnnouncement": true,
       "readingTopic": {
         "file": "03-供电与船载设备.md",
-        "heading": "「反应堆」(Nuclear Reactor)",
+        "heading": "「核反应堆/反应堆」(Nuclear Reactor)",
         "anchor": "反应堆nuclear-reactor"
       },
       "origin": {
@@ -1203,7 +1203,7 @@
     {
       "line": 57,
       "title": "「酒精发电机」(Ethanol Power Generator)",
-      "summary": "新增「酒精发电机」(Ethanol Power Generator)，使用一个「酒精」(Ethanol)槽，发电上限 400 kW，面板新增三路读数和禁用供电输入。",
+      "summary": "新增「酒精发电机」(Ethanol Power Generator)，使用一个「医用酒精/酒精」(Ethanol)槽，发电上限 400 kW，面板新增三路读数和禁用供电输入。",
       "evidence": [
         {
           "title": "发电功率与单个燃料槽",
@@ -1318,7 +1318,7 @@
     },
     {
       "line": 61,
-      "title": "「潜水服柜」(Diving Suit Locker)和三槽「氧气罐置物架」(Oxygen Tank Shelf)补氧",
+      "title": "「潜水服锁柜/潜水服柜」(Diving Suit Locker)和三槽「氧气罐置物架」(Oxygen Tank Shelf)补氧",
       "summary": "两种设备由受电触发补气改为由新增的 `Vent` 接收有效氧流后补气。潜水服柜相关电压条件由 >0.01 改成 >0.1。两者从进气口取气时各新增固定耗氧值 10，旧船可自动建立与「制氧机」(Oxygen Generator)的关联。",
       "evidence": [
         {
@@ -1670,7 +1670,7 @@
     {
       "line": 74,
       "title": "载入画面提示",
-      "summary": "新增载入提示，涉及多根「燃料棒」(Fuel Rod)与自动控制、哨站偷窃结算，以及「WiFi组件」(Wifi Component)与「无线电聊天」(Radio chat)的接线。",
+      "summary": "新增载入提示，涉及多根「铀燃料棒/燃料棒」(Fuel Rod)与自动控制、哨站偷窃结算，以及「WiFi组件」(Wifi Component)与「无线电聊天」(Radio chat)的接线。",
       "evidence": [
         {
           "title": "前两则提示",
@@ -1937,7 +1937,7 @@
     {
       "line": 83,
       "title": "机器人与「广谱抗生素」(Broad-spectrum Antibiotics)",
-      "summary": "AI 不再把「广谱抗生素」(Broad-spectrum Antibiotics)当「画皮感染」(Husk infection)的治疗选择。旧模板对这个状态的机器人用药适用度为 30，新版删除。玩家施药仍按状态效果各自的条件处理。这条更新描述的是机器人的处方逻辑。",
+      "summary": "AI 不再把「广谱抗生素」(Broad-spectrum Antibiotics)当「画皮寄生虫感染/画皮感染」(Husk infection)的治疗选择。旧模板对这个状态的机器人用药适用度为 30，新版删除。玩家施药仍按状态效果各自的条件处理。这条更新描述的是机器人的处方逻辑。",
       "evidence": [
         {
           "title": "抗生素现行医疗定义",
@@ -1963,8 +1963,8 @@
     },
     {
       "line": 84,
-      "title": "「眩晕」(Vertigo)与「精神坚韧」(Mental Fortitude)",
-      "summary": "「产生幻觉」(Hallucinating)更名为「眩晕」(Vertigo)，「精神抗性」(Psychosis resistance)更名为「精神坚韧」(Mental Fortitude)。抗性由仅有「精神病」(Psychosis)增加至也覆盖「眩晕」(Vertigo)和「独目哨兵的凝视」(Watcher's Gaze)，新覆盖项的最大抗性为 75%。",
+      "title": "「产生幻觉/眩晕」(Vertigo)与「精神抗性/精神坚韧」(Mental Fortitude)",
+      "summary": "「产生幻觉/眩晕」(Vertigo)的旧英文名为 Hallucinating。「精神抗性/精神坚韧」(Mental Fortitude)的旧英文名为 Psychosis resistance。抗性由仅有「精神病」(Psychosis)增加至也覆盖「产生幻觉/眩晕」(Vertigo)和「独目哨兵的凝视」(Watcher's Gaze)，新覆盖项的最大抗性为 75%。",
       "evidence": [
         {
           "title": "旧抗性",
@@ -1995,7 +1995,7 @@
     {
       "line": 85,
       "title": "「稳稳当当」(Steady Tune)",
-      "summary": "「稳稳当当」(Steady Tune)所施加的 `psychosisimmunity` 由只免疫「精神病」(Psychosis)扩展为也免疫「眩晕」(Vertigo)和「独目哨兵的凝视」(Watcher's Gaze)。",
+      "summary": "「稳稳当当」(Steady Tune)所施加的 `psychosisimmunity` 由只免疫「精神病」(Psychosis)扩展为也免疫「产生幻觉/眩晕」(Vertigo)和「独目哨兵的凝视」(Watcher's Gaze)。",
       "evidence": [
         {
           "title": "旧免疫覆盖",
@@ -2021,8 +2021,8 @@
     },
     {
       "line": 86,
-      "title": "「舰长的烟斗」(Captain's Pipe)、「雪茄」(Cigar)",
-      "summary": "「舰长的烟斗」(Captain's Pipe)每秒新增 5 点「独目哨兵的凝视」(Watcher's Gaze)减量，可在 10 秒内无产物解构。「雪茄」(Cigar)的「精神病」(Psychosis)每秒减量由 6 降至 5，新增两种戒断各每秒减 4 点，配方多需 1 份「绷带」(Bandage)，一般容器的堆叠上限由 1 提到 8。两者持续使用时按秒扣 4 点耐久并施加效果，满耐久约 25 秒，抽半份约 12.5 秒。两者的使用效果也新增 `CanGiveMedicalSkill=false`。",
+      "title": "「船长的烟斗/舰长的烟斗」(Captain's Pipe)、「雪茄」(Cigar)",
+      "summary": "「船长的烟斗/舰长的烟斗」(Captain's Pipe)每秒新增 5 点「独目哨兵的凝视」(Watcher's Gaze)减量，可在 10 秒内无产物解构。「雪茄」(Cigar)的「精神病」(Psychosis)每秒减量由 6 降至 5，新增两种戒断各每秒减 4 点，配方多需 1 份「绷带」(Bandage)，一般容器的堆叠上限由 1 提到 8。两者持续使用时按秒扣 4 点耐久并施加效果，满耐久约 25 秒，抽半份约 12.5 秒。两者的使用效果也新增 `CanGiveMedicalSkill=false`。",
       "evidence": [
         {
           "title": "旧烟斗",
@@ -2119,7 +2119,7 @@
     {
       "line": 89,
       "title": "宠物经济和解构",
-      "summary": "「宠物食物」(Pet Food)基价 120 → 20 马克。六份角色模板新增 `DeconstructTimeMultiplier=0.5`，包括「花生」(Peanut)、「橙仔」(Orange Boy)、「巨蟾」(Psilotoad)、「克苏鲁」(Cthulhu)的 `Balloon`、「脊刺」(Spineling)及「爬行者」(Crawler)幼体 `Crawler_hatchling`。解构耗时采用新增的物种倍率。",
+      "summary": "「宠物食物」(Pet Food)基价 120 → 20 马克。六份角色模板新增 `DeconstructTimeMultiplier=0.5`，包括「花生」(Peanut)、「橙仔」(Orange Boy)、「巨蟾」(Psilotoad)、「克苏鲁」(Cthulhu)的 `Balloon`、「脊刺」(Spineling)及「藻鬃爬行者/爬行者」(Crawler)幼体 `Crawler_hatchling`。解构耗时采用新增的物种倍率。",
       "evidence": [
         {
           "title": "本机饲料定义",
@@ -3360,8 +3360,8 @@
     },
     {
       "line": 140,
-      "title": "「反应堆」(Nuclear Reactor)空堆发电",
-      "summary": "失去可用燃料后的温度加成不再继续让空堆发电。旧版加成与新版裂变／温度／功率更新顺序见「反应堆」(Nuclear Reactor)详解。",
+      "title": "「核反应堆/反应堆」(Nuclear Reactor)空堆发电",
+      "summary": "失去可用燃料后的温度加成不再继续让空堆发电。旧版加成与新版裂变／温度／功率更新顺序见「核反应堆/反应堆」(Nuclear Reactor)详解。",
       "evidence": [
         {
           "title": "旧版温度额外加热",
@@ -3376,7 +3376,7 @@
       "steamAnnouncement": true,
       "readingTopic": {
         "file": "03-供电与船载设备.md",
-        "heading": "「反应堆」(Nuclear Reactor)",
+        "heading": "「核反应堆/反应堆」(Nuclear Reactor)",
         "anchor": "反应堆nuclear-reactor"
       },
       "origin": {
@@ -3387,11 +3387,11 @@
     },
     {
       "line": 141,
-      "title": "「罐装轨道炮弹」(Canister Railgun Shell)",
-      "summary": "一枚原版「罐装轨道炮弹」(Canister Railgun Shell)内置 11 个 `railguncanistershellpellet`。旧船炮实际只处理 1 枚。这次修好整盒弹丸的发射路径，并把补装配方的旧弹盒耐久上限从 1.0 改为 0。",
+      "title": "「轨道炮罐装弹/罐装轨道炮弹」(Canister Railgun Shell)",
+      "summary": "一枚原版「轨道炮罐装弹/罐装轨道炮弹」(Canister Railgun Shell)内置 11 个 `railguncanistershellpellet`。旧船炮实际只处理 1 枚。这次修好整盒弹丸的发射路径，并把补装配方的旧弹盒耐久上限从 1.0 改为 0。",
       "evidence": [
         {
-          "title": "「罐装轨道炮弹」(Canister Railgun Shell)的弹丸数量",
+          "title": "「轨道炮罐装弹/罐装轨道炮弹」(Canister Railgun Shell)的弹丸数量",
           "target": "../content-new/Items/Weapons/railgun.xml:524"
         },
         {
@@ -3539,7 +3539,7 @@
     {
       "line": 146,
       "title": "机器人「操作反应堆」(Operate Reactor)",
-      "summary": "由直接丢下旧「燃料棒」(Fuel Rod)改为尝试将空棒与移出的多余燃料收纳。自主开机任务降低优先级的条件移除自动控温已启用这一要求，电源已开启且裂变率 >1 时降为 0。",
+      "summary": "由直接丢下旧「铀燃料棒/燃料棒」(Fuel Rod)改为尝试将空棒与移出的多余燃料收纳。自主开机任务降低优先级的条件移除自动控温已启用这一要求，电源已开启且裂变率 >1 时降为 0。",
       "evidence": [
         {
           "title": "AI 开机任务优先级",
@@ -3550,7 +3550,7 @@
       "steamAnnouncement": true,
       "readingTopic": {
         "file": "03-供电与船载设备.md",
-        "heading": "「反应堆」(Nuclear Reactor)",
+        "heading": "「核反应堆/反应堆」(Nuclear Reactor)",
         "anchor": "反应堆nuclear-reactor"
       },
       "origin": {
@@ -3685,7 +3685,7 @@
     {
       "line": 152,
       "title": "开局自动生成物品",
-      "summary": "新战役的配给生成改正了候选标识或类型错配的情况，指定「燃料棒」(Fuel Rod)时不会用无关的玩偶当替代。受影响的时点是最初的自动配备。",
+      "summary": "新战役的配给生成改正了候选标识或类型错配的情况，指定「铀燃料棒/燃料棒」(Fuel Rod)时不会用无关的玩偶当替代。受影响的时点是最初的自动配备。",
       "evidence": [
         {
           "title": "初始物资条目",
@@ -3834,8 +3834,8 @@
     },
     {
       "line": 158,
-      "title": "沉船尸体与「行李袋」(Duffel Bag)",
-      "summary": "带回玩家艇的沉船尸体在回合结算时可清理，身上物品会落到应有的「行李袋」(Duffel Bag)，随后再由保存和载入处理。此前尸体被当作仍存续的实体，其物品没能正确保存。",
+      "title": "沉船尸体与「遗物袋/行李袋」(Duffel Bag)",
+      "summary": "带回玩家艇的沉船尸体在回合结算时可清理，身上物品会落到应有的「遗物袋/行李袋」(Duffel Bag)，随后再由保存和载入处理。此前尸体被当作仍存续的实体，其物品没能正确保存。",
       "evidence": [
         {
           "title": "角色清理入口",
@@ -3912,7 +3912,7 @@
     {
       "line": 161,
       "title": "特殊 NPC 入队后的耳机",
-      "summary": "通过事件雇用 「阿蒂·杜立德」(Artie Dolittle)、「猪鼻子舰长」(Captain Hognose) 等角色后，他们的无线电耳机会随队伍重新设置，能听到新队伍的频道。",
+      "summary": "通过事件雇用 「阿蒂·杜立德」(Artie Dolittle)、「鹰勾船长/猪鼻子舰长」(Captain Hognose) 等角色后，他们的无线电耳机会随队伍重新设置，能听到新队伍的频道。",
       "evidence": [
         {
           "title": "新船员耳机修复条目",
@@ -3965,8 +3965,8 @@
     },
     {
       "line": 163,
-      "title": "「木星分离派」(Jovian Separatists)的「快速裂变加速器」(Rapid Fissile Accelerator)",
-      "summary": "「快速裂变加速器」(Rapid Fissile Accelerator)在「木星分离派」(Jovian Separatists)前哨站的购买资格得到修正。「商店」(Store)改用适用于当件商品和当前地点的派系检查声望。",
+      "title": "「木星分离主义分子/木星分离派」(Jovian Separatists)的「快速裂变加速器」(Rapid Fissile Accelerator)",
+      "summary": "「快速裂变加速器」(Rapid Fissile Accelerator)在「木星分离主义分子/木星分离派」(Jovian Separatists)前哨站的购买资格得到修正。「商店」(Store)改用适用于当件商品和当前地点的派系检查声望。",
       "evidence": [
         {
           "title": "派系资格判定",
@@ -4220,7 +4220,7 @@
     {
       "line": 173,
       "title": "哨站旁避开指定危险生成",
-      "summary": "「压载植物」(Ballast Flora)的普通孢子及七个 `web` 物件的允许两端生成配置改为禁止。普通生成筛选排除距起点或终点通道线段不到关卡宽度 20% 的候选。「渊洋」(The Great Sea)的「压电水晶」(Piezo Crystal)走固定数量矿物分支，新增两端筛选，覆盖起点高度以上最左和最右各 25% 范围。",
+      "summary": "「压载植物群/压载植物」(Ballast Flora)的普通孢子及七个 `web` 物件的允许两端生成配置改为禁止。普通生成筛选排除距起点或终点通道线段不到关卡宽度 20% 的候选。「渊洋」(The Great Sea)的「压电水晶」(Piezo Crystal)走固定数量矿物分支，新增两端筛选，覆盖起点高度以上最左和最右各 25% 范围。",
       "evidence": [
         {
           "title": "旧关卡模板",
@@ -4679,7 +4679,7 @@
     {
       "line": 190,
       "title": "「R-29“大块头”」(R-29 \"Big Rig\") 的舱室供氧",
-      "summary": "同一「制氧机」(Oxygen Generator)的普通排放口由 15 个增为 18 个。新增排放口分别位于「指挥室」(Command room)、「制氧机」(Oxygen generator compartment)舱和「医疗舱」(Medbay)，关联 ID 依次为 `425`、`1582`、`611`。 「R-29“大块头”」(R-29 \"Big Rig\") 布局与供氧配额",
+      "summary": "同一「制氧机」(Oxygen Generator)的普通排放口由 15 个增为 18 个。新增排放口分别位于「指挥室」(Command room)、「制氧舱/制氧机」(Oxygen generator compartment)舱和「医疗舱」(Medbay)，关联 ID 依次为 `425`、`1582`、`611`。 「R-29“大块头”」(R-29 \"Big Rig\") 布局与供氧配额",
       "evidence": [
         {
           "title": "旧 R-29 船体 XML 压缩资源",
@@ -4786,7 +4786,7 @@
       ],
       "details": [
         "Sleight of Hand 的钱款目标指向该玩家钱包，避免取用战役共用银行资金。",
-        "「画皮教会」(The Church of Husk)事件 的一处循环可以退出，避免反复进入同一步。",
+        "「画皮教派/画皮教会」(The Church of Husk)事件 的一处循环可以退出，避免反复进入同一步。",
         "Young Cultist 的抽搐教徒需要作为可交互角色，否则对应事件动作无法推进。",
         "会说话的香蕉 属于剧情道具。机器人整理不会中途把它当普通杂物收走。",
         "Terrorism 101、Propaganda、「雅科夫·苏布拉」(Jacov Subra) 暗杀 只应选择满足交互条件的对象，让脚本选中的目标确实能操作。",
@@ -5208,8 +5208,8 @@
     },
     {
       "line": 208,
-      "title": "「人物编辑器」(Character Editor)重载精灵",
-      "summary": "素材重载可能已释放旧纹理，「人物编辑器」(Character Editor)绘制时需要检查该纹理的有效性。修复同时覆盖在编辑器外触发精灵重载的情形。",
+      "title": "「角色编辑器/人物编辑器」(Character Editor)重载精灵",
+      "summary": "素材重载可能已释放旧纹理，「角色编辑器/人物编辑器」(Character Editor)绘制时需要检查该纹理的有效性。修复同时覆盖在编辑器外触发精灵重载的情形。",
       "evidence": [
         {
           "title": "编辑器处理重载纹理",

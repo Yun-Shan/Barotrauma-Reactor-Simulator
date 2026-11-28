@@ -8,15 +8,15 @@
 
 ## 反应堆、供氧、状态设备
 
-[「反应堆」(Nuclear Reactor)](https://barotraumagame.com/wiki/Nuclear_Reactor) · [「水管阀门」(Pipe Valve)](https://barotraumagame.com/wiki/Pipe_Valve) · [「制氧机」(Oxygen Generator)](https://barotraumagame.com/wiki/Oxygen_Generator) · [「放电线圈」(Electrical Discharge Coil)](https://barotraumagame.com/wiki/Electrical_Discharge_Coil) · [「手持式物品搜寻器」(Handheld Itemfinder)](https://barotraumagame.com/wiki/Handheld_Itemfinder)
+[「核反应堆/反应堆」(Nuclear Reactor)](https://barotraumagame.com/wiki/Nuclear_Reactor) · [「水管阀门」(Pipe Valve)](https://barotraumagame.com/wiki/Pipe_Valve) · [「制氧机」(Oxygen Generator)](https://barotraumagame.com/wiki/Oxygen_Generator) · [「电磁线圈/放电线圈」(Electrical Discharge Coil)](https://barotraumagame.com/wiki/Electrical_Discharge_Coil) · [「手持式物品搜寻器」(Handheld Itemfinder)](https://barotraumagame.com/wiki/Handheld_Itemfinder)
 
 ## 模板换装、容器和命令
 
-[「船坞」(Shipyard)](https://barotraumagame.com/wiki/Shipyard) · [容器](https://barotraumagame.com/wiki/Containers) · [指令](https://barotraumagame.com/wiki/Orders)
+[「船厂/船坞」(Shipyard)](https://barotraumagame.com/wiki/Shipyard) · [容器](https://barotraumagame.com/wiki/Containers) · [指令](https://barotraumagame.com/wiki/Orders)
 
 ## 炮塔与弹药
 
-[「脉冲激光」(Pulse Laser)](https://barotraumagame.com/wiki/Pulse_Laser) · [「EMP脉冲燃料盒」(EMP Pulse Fuel Box)](https://barotraumagame.com/wiki/EMP_Pulse_Fuel_Box) · [「过载脉冲激光燃料盒」(Overcharged Pulse Laser Fuel Box)](https://barotraumagame.com/wiki/Overcharged_Pulse_Laser_Fuel_Box) · [「罐装轨道炮弹」(Canister Railgun Shell)](https://barotraumagame.com/wiki/Canister_Railgun_Shell)
+[「脉冲激光」(Pulse Laser)](https://barotraumagame.com/wiki/Pulse_Laser) · [「EMP脉冲燃料盒」(EMP Pulse Fuel Box)](https://barotraumagame.com/wiki/EMP_Pulse_Fuel_Box) · [「过载脉冲激光燃料盒」(Overcharged Pulse Laser Fuel Box)](https://barotraumagame.com/wiki/Overcharged_Pulse_Laser_Fuel_Box) · [「轨道炮罐装弹/罐装轨道炮弹」(Canister Railgun Shell)](https://barotraumagame.com/wiki/Canister_Railgun_Shell)
 
 ## 植物和种植设备
 
@@ -28,7 +28,7 @@
 
 ## 装备、加工及义肢
 
-[「潜水服」(Diving Suit)](https://barotraumagame.com/wiki/Diving_Suit) · [「雪茄」(Cigar)](https://barotraumagame.com/wiki/Cigar) · [「舰长的烟斗」(Captain's Pipe)](https://barotraumagame.com/wiki/Captain%27s_Pipe) · [「爆弹石榴精华」(Pomegrenade Extract)](https://barotraumagame.com/wiki/Pomegrenade_Extract) · [「骨锯」(Bone Saw)](https://barotraumagame.com/wiki/Bone_Saw)
+[「潜水服」(Diving Suit)](https://barotraumagame.com/wiki/Diving_Suit) · [「雪茄」(Cigar)](https://barotraumagame.com/wiki/Cigar) · [「船长的烟斗/舰长的烟斗」(Captain's Pipe)](https://barotraumagame.com/wiki/Captain%27s_Pipe) · [「爆弹石榴精华」(Pomegrenade Extract)](https://barotraumagame.com/wiki/Pomegrenade_Extract) · [「骨锯」(Bone Saw)](https://barotraumagame.com/wiki/Bone_Saw)
 
 ## 怪物、宠物和掉落
 
@@ -36,7 +36,7 @@
 
 ## 潜艇、前哨站及任务
 
-[战役资料](https://barotraumagame.com/wiki/Campaign) · [任务](https://barotraumagame.com/wiki/Missions) · [随机事件](https://barotraumagame.com/wiki/Random_Events) · [「方位角级」(Azimuth)](https://barotraumagame.com/wiki/Azimuth) · [「提丰级」(Typhon)](https://barotraumagame.com/wiki/Typhon) · [「女武神级」(Herja)](https://barotraumagame.com/wiki/Herja) · [「矿骡」(Mule)](https://barotraumagame.com/wiki/Mule_%28Submarine%29)
+[战役资料](https://barotraumagame.com/wiki/Campaign) · [任务](https://barotraumagame.com/wiki/Missions) · [随机事件](https://barotraumagame.com/wiki/Random_Events) · [「方位角级」(Azimuth)](https://barotraumagame.com/wiki/Azimuth) · [「提丰级」(Typhon)](https://barotraumagame.com/wiki/Typhon) · [「女武神级」(Herja)](https://barotraumagame.com/wiki/Herja) · [「搬山/矿骡」(Mule)](https://barotraumagame.com/wiki/Mule_%28Submarine%29)
 
 ## 内容模组和更新入口
 

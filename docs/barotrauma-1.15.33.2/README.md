@@ -28,4 +28,4 @@
 
 两份资源逐文件计算 SHA-256，再按定义标识、XML 字段及解压后的船体结构核对。新快照与当前安装目录的 `Content` 逐文件一致。数据索引收录 **416** 个有实际内容差异的资源文件，并记录跨文件移动的定义。程序差异使用发布提交及它的直接父提交。Steam 公告存档有 **222** 条，本机与公开日志多一条 NPC 工作站限制，共 **223** 条。两份日志的标题均为 `v1.15.30.0`，本机版本取可执行文件的数字版本。 [公开发布提交](https://github.com/FakeFishGames/Barotrauma/commit/f3a7e789eda4d6ad3e338e68af66b3814732591a) · [直接父提交](https://github.com/FakeFishGames/Barotrauma/commit/5332d91fe05e051db61360136b317389b5f5e3f3) · [公开日志](https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L1-L24)
 
-游戏专有名词按 `「官方简中」(游戏原文)` 书写，可在两套原版的简中和英文资源核对。Wiki 用于发现相关分类和可能遗漏的条目。结论以资源和源码的静态复核为依据。 [原版简中词条](./content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml) · [原版英文词条](./content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml)
+游戏专有名词按 `「官方简中」(游戏原文)` 书写。两版简中译名有变化时写作 `「旧译名/新译名」(游戏原文)`，可在两套原版的简中和英文资源核对。Wiki 用于发现相关分类和可能遗漏的条目。结论以资源和源码的静态复核为依据。 [原版简中词条](./content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml) · [原版英文词条](./content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml)
