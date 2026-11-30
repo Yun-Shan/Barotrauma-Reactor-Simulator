@@ -952,8 +952,8 @@
       "steamAnnouncement": true,
       "readingTopic": {
         "file": "04-种植与自动监测.md",
-        "heading": "浇水、施肥和盐度",
-        "anchor": "浇水施肥和盐度"
+        "heading": "生长与资源用量",
+        "anchor": "生长与资源用量"
       },
       "origin": {
         "path": "Barotrauma/BarotraumaShared/changelog.txt",

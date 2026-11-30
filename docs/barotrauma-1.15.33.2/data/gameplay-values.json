@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "baselineVersion": "1.13.5.0",
   "targetVersion": "1.15.33.2",
-  "count": 100,
+  "count": 101,
   "entries": [
     {
       "topic": "electrical",
@@ -2243,6 +2243,834 @@
         ]
       },
       "readingTopic": "04-种植与自动监测.md"
+    },
+    {
+      "topic": "gardening",
+      "id": "medicinal_plant_product_world_anchor",
+      "old": {
+        "medicinalPlantProductsFromPlanter": [],
+        "generalPlantProductSpawnSpace": "world_coordinates_without_submarine_argument"
+      },
+      "new": {
+        "medicinalPlantProductsFromPlanter": [
+          "fiberplant",
+          "elastinplant",
+          "aquaticpoppy",
+          "yeastshroom",
+          "slimebacteria"
+        ],
+        "generalPlantProductSpawnSpace": "world_coordinates_without_submarine_argument",
+        "assignedSubmarineForUncollectedIndoorMedicinalProduct": null,
+        "currentHullCanBeKnownWithoutSubmarineOwner": true,
+        "attachedDuringInitialization": true,
+        "activeItemPhysicsBodyAfterAttachment": false,
+        "uncollectedProductFollowsSubmarine": false,
+        "sameSimulationStepConsumesSpawnQueueBeforeSubmarinePhysics": true,
+        "networkSpawnSubmarineIdWhenUnowned": 0,
+        "savedAsPartOfSubmarineWhenUnowned": false
+      },
+      "source": {
+        "old": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml",
+            "line": 3
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 604
+          }
+        ],
+        "new": [
+          {
+            "kind": "resource",
+            "path": "Items/Materials/medmaterials.xml",
+            "line": 33
+          },
+          {
+            "kind": "resource",
+            "path": "Items/Gardening/plantproducts.xml",
+            "line": 98
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 323
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+            "line": 968
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/EntitySpawner.cs",
+            "line": 41
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/EntitySpawner.cs",
+            "line": 109
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1356
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1510
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 2095
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 1189
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 1269
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 1820
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/Entity.cs",
+            "line": 53
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 2933
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/MapEntity.cs",
+            "line": 753
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Screens/GameScreen.cs",
+            "line": 299
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaServer/ServerSource/Items/Item.cs",
+            "line": 294
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/Items/Item.cs",
+            "line": 2423
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/Items/Item.cs",
+            "line": 2592
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/Submarine.cs",
+            "line": 2244
+          },
+          {
+            "kind": "resource",
+            "path": "Map/StructurePrefabs.xml",
+            "line": 1095
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 98
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/Structure.cs",
+            "line": 805
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/GameSession/GameModes/SinglePlayerCampaign.cs",
+            "line": 431
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaServer/ServerSource/GameSession/GameModes/MultiPlayerCampaign.cs",
+            "line": 449
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/SubmarineInfo.cs",
+            "line": 387
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/GameSession/GameSession.cs",
+            "line": 651
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/GameSession/GameSession.cs",
+            "line": 670
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 4524
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 5064
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 1841
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Timing.cs",
+            "line": 20
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1314
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/MapEntity.cs",
+            "line": 252
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/Hull.cs",
+            "line": 1281
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Map/Submarine.cs",
+            "line": 876
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/DockingPort.cs",
+            "line": 327
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/DockingPort.cs",
+            "line": 1164
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaClient/ClientSource/Items/Item.cs",
+            "line": 2540
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 2096
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 2098
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1405
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1512
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 1190
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 1201
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaServer/ServerSource/Items/Item.cs",
+            "line": 297
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+            "line": 1548
+          },
+          {
+            "kind": "code",
+            "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+            "line": 1834
+          }
+        ]
+      },
+      "readingTopic": "04-种植与自动监测.md",
+      "scope": {
+        "conditions": [
+          "vanilla_medicinal_product",
+          "spawned_inside_a_hull",
+          "no_collection_or_transfer_after_spawning"
+        ],
+        "exceptionOutsideHull": "The structure fallback assigns its owner only if the rounded product center misses every Hull and the product has no existing submarine owner.",
+        "shippedAssemblyStaticEvidence": [
+          {
+            "file": "Barotrauma.dll",
+            "moduleVersionId": "9961892f-aefd-4ba0-98db-4733f7ee47ce",
+            "sha256": "1f84417676afcd4092902aa8e120a6c6306b2bd52812b1f1a85739f262549acb",
+            "evidenceId": "ev_6d7c9d885a53a9b3159186bc77dcbc3cb240b617a2687c1a46f86fc90613bf3f",
+            "methods": [
+              {
+                "method": "Barotrauma.Item.ReadSpawnData",
+                "token": "0x06001ae6"
+              },
+              {
+                "method": "Barotrauma.Item.FindHull",
+                "token": "0x06001bc9"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Growable.TryGenerateProduct",
+                "token": "0x060059ed"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Growable.<TryGenerateProduct>g__SpawnItem|272_1",
+                "token": "0x06005a03"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Holdable.AttachToWall",
+                "token": "0x06005a7d"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Holdable.CheckAttachTargets",
+                "token": "0x06005a7f"
+              }
+            ]
+          },
+          {
+            "file": "DedicatedServer.dll",
+            "moduleVersionId": "305f3eae-6af3-4401-91d5-f1ba1388a089",
+            "sha256": "8b39b613abc8de1f53248f085d36b9646af79e6a1f7028e3491354d6d7a82a02",
+            "evidenceId": "ev_625898b8cb2cd2960912ba7930c523986593f4109b0dcc09f1431b123939c5b2",
+            "methods": [
+              {
+                "method": "Barotrauma.Item.WriteSpawnData",
+                "token": "0x0600086b"
+              },
+              {
+                "method": "Barotrauma.Item.FindHull",
+                "token": "0x06000951"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Growable.TryGenerateProduct",
+                "token": "0x06003f85"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Growable.<TryGenerateProduct>g__SpawnItem|265_1",
+                "token": "0x06003f9b"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Holdable.AttachToWall",
+                "token": "0x06004010"
+              },
+              {
+                "method": "Barotrauma.Items.Components.Holdable.CheckAttachTargets",
+                "token": "0x06004012"
+              }
+            ]
+          }
+        ],
+        "componentTest": {
+          "assembly": "DedicatedServer.dll",
+          "execution": "isolated_dotnet_process",
+          "entryPoint": "Growable.TryGenerateProduct and EntitySpawner.ProcessAll",
+          "fixture": "simulated_cabin_with_mature_vines",
+          "forcedProductSpawnChanceInTestOnly": 1.0,
+          "submarineDisplacementPixels": [
+            200,
+            0
+          ],
+          "stockProductLeftCabin": true,
+          "explicitSubmarineControlRemainedInCabin": true,
+          "ownedControlUsesExistingLocalCoordinateSpawnOverload": true,
+          "byPlanter": {
+            "smallplanter": {
+              "medicinalProducts": [
+                {
+                  "item": "fiberplant",
+                  "spawnWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.5,
+                    2079.5
+                  ]
+                },
+                {
+                  "item": "elastinplant",
+                  "spawnWorldPosition": [
+                    1064.0,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1064.0,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1264.0,
+                    2079.5
+                  ]
+                },
+                {
+                  "item": "aquaticpoppy",
+                  "spawnWorldPosition": [
+                    1063.0,
+                    2080.0
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.0,
+                    2080.0
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.0,
+                    2080.0
+                  ]
+                },
+                {
+                  "item": "yeastshroom",
+                  "spawnWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.5,
+                    2079.5
+                  ]
+                },
+                {
+                  "item": "slimebacteria",
+                  "spawnWorldPosition": [
+                    1063.0,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.0,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.0,
+                    2079.5
+                  ]
+                }
+              ],
+              "dynamicControl": {
+                "item": "saltbulb",
+                "spawnWorldPosition": [
+                  1063.0,
+                  2079.5
+                ],
+                "afterMovingWorldPosition": [
+                  1263.0,
+                  2079.5
+                ]
+              }
+            },
+            "largeplanter": {
+              "medicinalProducts": [
+                {
+                  "item": "fiberplant",
+                  "spawnWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.5,
+                    2079.5
+                  ]
+                },
+                {
+                  "item": "elastinplant",
+                  "spawnWorldPosition": [
+                    1064.0,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1064.0,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1264.0,
+                    2079.5
+                  ]
+                },
+                {
+                  "item": "aquaticpoppy",
+                  "spawnWorldPosition": [
+                    1063.0,
+                    2080.0
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.0,
+                    2080.0
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.0,
+                    2080.0
+                  ]
+                },
+                {
+                  "item": "yeastshroom",
+                  "spawnWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.5,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.5,
+                    2079.5
+                  ]
+                },
+                {
+                  "item": "slimebacteria",
+                  "spawnWorldPosition": [
+                    1063.0,
+                    2079.5
+                  ],
+                  "afterMovingStockWorldPosition": [
+                    1063.0,
+                    2079.5
+                  ],
+                  "afterMovingWithExplicitSubmarineWorldPosition": [
+                    1263.0,
+                    2079.5
+                  ]
+                }
+              ],
+              "dynamicControl": {
+                "item": "saltbulb",
+                "spawnWorldPosition": [
+                  1063.0,
+                  2079.5
+                ],
+                "afterMovingWorldPosition": [
+                  1263.0,
+                  2079.5
+                ]
+              }
+            }
+          }
+        },
+        "attachmentGeometryTest": {
+          "assembly": "DedicatedServer.dll",
+          "execution": "isolated_dotnet_process_with_constructed_hull_bounds",
+          "item": "fiberplant",
+          "planter": "smallplanter",
+          "nominalProductSpawnChanceForcedForTestOnly": 1.0,
+          "backgroundStructureIdentifier": "FF_Wall_B",
+          "entryPoint": "Growable.TryGenerateProduct",
+          "cases": {
+            "insideHullWithEligibleBackground": [
+              {
+                "submarineHorizontalDisplacementPixels": 0,
+                "productWorldHorizontalDisplacementPixels": 0,
+                "productHorizontalDisplacementRelativeToPlanterPixels": 0,
+                "positionCoveredByHullAtMeasurement": true,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": false,
+                "selectedAttachmentStructureIdentifier": "FF_Wall_B"
+              },
+              {
+                "submarineHorizontalDisplacementPixels": 24,
+                "productWorldHorizontalDisplacementPixels": 0,
+                "productHorizontalDisplacementRelativeToPlanterPixels": -24,
+                "positionCoveredByHullAtMeasurement": true,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": false,
+                "selectedAttachmentStructureIdentifier": "FF_Wall_B"
+              },
+              {
+                "submarineHorizontalDisplacementPixels": 200,
+                "productWorldHorizontalDisplacementPixels": 0,
+                "productHorizontalDisplacementRelativeToPlanterPixels": -200,
+                "positionCoveredByHullAtMeasurement": false,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": false,
+                "selectedAttachmentStructureIdentifier": "FF_Wall_B"
+              }
+            ],
+            "outsideHullWithEligibleBackground": [
+              {
+                "submarineHorizontalDisplacementPixels": 0,
+                "productWorldHorizontalDisplacementPixels": 0,
+                "productHorizontalDisplacementRelativeToPlanterPixels": 0,
+                "positionCoveredByHullAtMeasurement": false,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": true,
+                "selectedAttachmentStructureIdentifier": "FF_Wall_B"
+              },
+              {
+                "submarineHorizontalDisplacementPixels": 24,
+                "productWorldHorizontalDisplacementPixels": 24,
+                "productHorizontalDisplacementRelativeToPlanterPixels": 0,
+                "positionCoveredByHullAtMeasurement": false,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": true,
+                "selectedAttachmentStructureIdentifier": "FF_Wall_B"
+              },
+              {
+                "submarineHorizontalDisplacementPixels": 200,
+                "productWorldHorizontalDisplacementPixels": 200,
+                "productHorizontalDisplacementRelativeToPlanterPixels": 0,
+                "positionCoveredByHullAtMeasurement": false,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": true,
+                "selectedAttachmentStructureIdentifier": "FF_Wall_B"
+              }
+            ],
+            "outsideHullWithoutEligibleBackground": [
+              {
+                "submarineHorizontalDisplacementPixels": 0,
+                "productWorldHorizontalDisplacementPixels": 0,
+                "productHorizontalDisplacementRelativeToPlanterPixels": 0,
+                "positionCoveredByHullAtMeasurement": false,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": false,
+                "selectedAttachmentStructureIdentifier": null
+              },
+              {
+                "submarineHorizontalDisplacementPixels": 24,
+                "productWorldHorizontalDisplacementPixels": 0,
+                "productHorizontalDisplacementRelativeToPlanterPixels": -24,
+                "positionCoveredByHullAtMeasurement": false,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": false,
+                "selectedAttachmentStructureIdentifier": null
+              },
+              {
+                "submarineHorizontalDisplacementPixels": 200,
+                "productWorldHorizontalDisplacementPixels": 0,
+                "productHorizontalDisplacementRelativeToPlanterPixels": -200,
+                "positionCoveredByHullAtMeasurement": false,
+                "attachedFlag": true,
+                "ownedByPlanterSubmarine": false,
+                "selectedAttachmentStructureIdentifier": null
+              }
+            ]
+          }
+        },
+        "campaignRoundTransition": {
+          "evidenceType": "official_source_trace",
+          "appliesTo": [
+            "single_player_campaign",
+            "multiplayer_campaign"
+          ],
+          "condition": "uncollected_product_at_successful_outpost_departure_with_same_player_submarine",
+          "shipSnapshotFiltersBySubmarineOwner": true,
+          "ownerlessProductSurvivesAsPartOfPlayerShip": false,
+          "alreadyOwnedAttachedProductReloadsWithSubmarineAndSavedAttachment": true
+        },
+        "frameTimingAndRounding": {
+          "authority": [
+            "single_player",
+            "multiplayer_server"
+          ],
+          "fixedSimulationUpdatesPerSecond": 60,
+          "ordinaryPhysicsStepBetweenQueueingAndConstruction": false,
+          "hullAndBackgroundLookupsInOneItemConstruction": true,
+          "submarinePositionCanChangeExplicitlyDuringItemUpdate": {
+            "example": "DockingPort.Lock"
+          },
+          "integerItemRectangleCenterUsedForFirstHullLookup": true,
+          "clientCreationWithSubmarineIdZeroCanStillUseStructureFallback": true,
+          "coordinateProbe": {
+            "assembly": "DedicatedServer.dll",
+            "item": "elastinplant",
+            "planter": "smallplanter",
+            "backgroundStructureIdentifier": "FF_Wall_B",
+            "testSpace": "constructed_cabin_with_hull_left_edge_at_vine",
+            "olderWorldCoordinateCase": "explicit_translation_between_queue_and_construction_to_isolate_coordinate_error",
+            "cases": [
+              {
+                "scenario": "integer",
+                "hullLeftLocalX": 40,
+                "captureSubmarineX": 1024,
+                "subXWhenChecking": 1024,
+                "sourceVineWorldX": 1064,
+                "nominalVineLocalX": 40,
+                "roundedCenterWorldX": 1064,
+                "roundedCenterLocalXAtHullLookup": 40,
+                "hullFound": true,
+                "selectedStructure": "FF_Wall_B",
+                "attachedFlag": true,
+                "ownedBySubmarine": false,
+                "productLocalXAfterAttachment": 40,
+                "productOffsetFromVineAfterAttachmentPixels": 0,
+                "productDisplacementWhenSubmarineMoves200Pixels": 0
+              },
+              {
+                "scenario": "half_pixel",
+                "hullLeftLocalX": 40,
+                "captureSubmarineX": 1024.5,
+                "subXWhenChecking": 1024.5,
+                "sourceVineWorldX": 1064.5,
+                "nominalVineLocalX": 40,
+                "roundedCenterWorldX": 1064,
+                "roundedCenterLocalXAtHullLookup": 39.5,
+                "hullFound": false,
+                "selectedStructure": "FF_Wall_B",
+                "attachedFlag": true,
+                "ownedBySubmarine": true,
+                "productLocalXAfterAttachment": 39,
+                "productOffsetFromVineAfterAttachmentPixels": -1,
+                "productDisplacementWhenSubmarineMoves200Pixels": 200
+              },
+              {
+                "scenario": "older_world_coordinate",
+                "hullLeftLocalX": 40,
+                "captureSubmarineX": 1024,
+                "subXWhenChecking": 1048,
+                "sourceVineWorldX": 1064,
+                "nominalVineLocalX": 40,
+                "roundedCenterWorldX": 1064,
+                "roundedCenterLocalXAtHullLookup": 16,
+                "hullFound": false,
+                "selectedStructure": "FF_Wall_B",
+                "attachedFlag": true,
+                "ownedBySubmarine": true,
+                "productLocalXAfterAttachment": 16,
+                "productOffsetFromVineAfterAttachmentPixels": -24,
+                "productDisplacementWhenSubmarineMoves200Pixels": 200
+              }
+            ]
+          }
+        },
+        "conditionsApplyTo": "unbound_product_generated_inside_a_hull",
+        "automaticBindingAtSpawn": {
+          "scope": "fresh_unmodified_medicinal_planter_product_spawned_with_world_coordinates",
+          "onlyAutomaticOwnershipBranchForStockSpawn": true,
+          "initialSubmarineMustBeNull": true,
+          "hullLookupUsesRoundedProductRectangleCenter": true,
+          "mustMissEveryHull": true,
+          "hullEdgesCountAsInside": true,
+          "attachmentTargetMustIncludeSamePoint": true,
+          "targetMustAllowAttachItems": true,
+          "targetMustHaveNoPhysicsBodies": true,
+          "matchingStructureSelection": "lowest_sprite_depth",
+          "assignedSubmarine": "selected_structure_owner",
+          "requiresSelectedStructureOwnedByTargetVesselToFollowIt": true
+        },
+        "indoorOwnershipInitialization": {
+          "currentHullAndItemSubmarineAreSeparateFields": true,
+          "worldOnlySpawnSubmarineArgument": null,
+          "firstHullLookupRunsBeforeBodyCreation": true,
+          "itemOwnerAssignmentGate": {
+            "requiresExistingEnabledBody": true,
+            "requiresDynamicBodyOrNullSubmarine": true
+          },
+          "assignedHullOnFirstLookupDoesNotAssignOwnerWithoutBody": true,
+          "newPhysicsBodyReceivesOriginalSubmarineArgument": true,
+          "successfulHullLookupSkipsStructureOwnershipFallback": true,
+          "regularTransformUpdatesRequireAnEnabledBody": true,
+          "serverUsesItemSubmarineIdOrZero": true,
+          "codeLocations": {
+            "produceWorldPositionQueue": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Growable.cs",
+              "line": 968
+            },
+            "worldOnlySpawnInfo": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/EntitySpawner.cs",
+              "line": 41
+            },
+            "constructItemFromSpawnInfo": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Networking/EntitySpawner.cs",
+              "line": 109
+            },
+            "initialFindHullCall": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+              "line": 1356
+            },
+            "assignCurrentHull": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+              "line": 2095
+            },
+            "gateForAssigningSubmarine": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+              "line": 2096
+            },
+            "copySubmarineFromHull": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+              "line": 2098
+            },
+            "createPhysicsBody": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+              "line": 1405
+            },
+            "setBodySubmarineFromOriginalConstructorArgument": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+              "line": 1512
+            },
+            "disableAttachedPhysicsBody": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+              "line": 1190
+            },
+            "clearItemBodyReference": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+              "line": 1201
+            },
+            "structureFallbackChecksBothFields": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+              "line": 1269
+            },
+            "serverWriteSubmarineId": {
+              "path": "Barotrauma/BarotraumaServer/ServerSource/Items/Item.cs",
+              "line": 297
+            },
+            "initializeItemComponents": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Item.cs",
+              "line": 1548
+            },
+            "attachByDefaultOnMapLoaded": {
+              "path": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Holdable/Holdable.cs",
+              "line": 1834
+            }
+          }
+        }
+      }
     },
     {
       "topic": "customization",
