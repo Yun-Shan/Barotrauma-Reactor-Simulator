@@ -1,0 +1,1343 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="资源对照采用 1.13.5.0 和 1.15.33.2 两份原版快照。可按路径查询 416 个变更文件和对应的逐字段记录。">
+  <meta name="theme-color" content="#08171e">
+  <title>版本、来源与数据 · 潜渊症更新档案</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  
+  
+  
+  
+  
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container masthead">
+      <a class="brand" href="../index.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 14a10 10 0 1 1 20 0M6 14a6 6 0 1 1 12 0M9 19a7 7 0 0 0 6 0"/><circle cx="12" cy="14" r="1.7" fill="currentColor" stroke="none"/></svg><span>潜渊症 · 更新档案</span></a>
+      <nav class="site-nav" aria-label="网站导航"><a href="../index.html">概览</a><a href="../topics/overview.html" aria-current="page">玩法图解</a><a href="../changelog.html">完整更新</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+  <div class="container topic-layout">
+    <aside class="topic-sidebar">
+    <nav aria-label="玩法图解目录" class="topic-menu desktop-menu"><div class="menu-group"><p>出航与整备</p><ul><li><a href="../topics/overview.html">玩法速览</a></li><li><a href="../topics/campaign.html">战役、任务与前哨站</a></li><li><a href="../topics/equipment.html">设备基座与容器分类</a></li><li><a href="../topics/combat.html">战斗、医疗与装备</a></li></ul></div><div class="menu-group"><p>船上工程</p><ul><li><a href="../topics/circuits.html">电路与信号</a></li><li><a href="../topics/power.html">供电与船载设备</a></li></ul></div><div class="menu-group"><p>种植与采收</p><ul><li><a href="../topics/farming.html">种植与自动监测</a></li><li><a href="../topics/sites.html">舱外种植选址</a></li><li><a href="../topics/vessels.html">潜艇种植标注图</a></li></ul></div><div class="menu-group"><p>扩展与联机</p><ul><li><a href="../topics/harbor.html">港以为家扩展包</a></li><li><a href="../topics/network.html">联机、性能与界面</a></li><li><a href="../topics/modding.html">源码与模组接口</a></li></ul></div><div class="menu-group"><p>查阅资料</p><ul><li><a href="../topics/wiki.html">Wiki 条目索引</a></li><li><a href="../topics/sources.html" aria-current="page">版本、来源与数据</a></li></ul></div></nav>
+    <details class="topic-menu mobile-menu"><summary>切换图解<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="玩法图解目录"><div class="menu-group"><p>出航与整备</p><ul><li><a href="../topics/overview.html">玩法速览</a></li><li><a href="../topics/campaign.html">战役、任务与前哨站</a></li><li><a href="../topics/equipment.html">设备基座与容器分类</a></li><li><a href="../topics/combat.html">战斗、医疗与装备</a></li></ul></div><div class="menu-group"><p>船上工程</p><ul><li><a href="../topics/circuits.html">电路与信号</a></li><li><a href="../topics/power.html">供电与船载设备</a></li></ul></div><div class="menu-group"><p>种植与采收</p><ul><li><a href="../topics/farming.html">种植与自动监测</a></li><li><a href="../topics/sites.html">舱外种植选址</a></li><li><a href="../topics/vessels.html">潜艇种植标注图</a></li></ul></div><div class="menu-group"><p>扩展与联机</p><ul><li><a href="../topics/harbor.html">港以为家扩展包</a></li><li><a href="../topics/network.html">联机、性能与界面</a></li><li><a href="../topics/modding.html">源码与模组接口</a></li></ul></div><div class="menu-group"><p>查阅资料</p><ul><li><a href="../topics/wiki.html">Wiki 条目索引</a></li><li><a href="../topics/sources.html" aria-current="page">版本、来源与数据</a></li></ul></div></nav></details>
+  </aside>
+    <article class="topic-content">
+      <header class="topic-heading"><h1>版本、来源与数据</h1><p>资源对照采用 1.13.5.0 和 1.15.33.2 两份原版快照。可按路径查询 416 个变更文件和对应的逐字段记录。</p></header>
+      <nav class="section-index" aria-label="本页索引"><strong>本页索引</strong><ul><li><a href="#%E6%9B%B4%E6%96%B0%E8%AF%B4%E6%98%8E">版本记录与专题入口</a></li><li><a href="#%E6%9C%BA%E5%99%A8%E6%95%B0%E6%8D%AE">数据文件与字段说明</a></li><li><a href="#%E7%89%88%E6%9C%AC%E4%B8%8E%E8%AF%81%E6%8D%AE">版本与证据</a></li><li><a href="#resource-index">变更文件索引</a></li><li><a href="#page-sources">出处</a></li></ul></nav>
+      <div class="chart-grid"><section class="panel "><h2>原版日志按专题统计</h2><div class="horizontal-chart">
+    <ul class="bars"><li><a class="bar-row" href="../topics/network.html"><span class="bar-label">联机与性能</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:98.33333333333333%"></span></span><span class="bar-value">59 条</span></a></li><li><a class="bar-row" href="../topics/combat.html"><span class="bar-label">战斗与装备</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:78.33333333333333%"></span></span><span class="bar-value">47 条</span></a></li><li><a class="bar-row" href="../topics/campaign.html"><span class="bar-label">战役与前哨站</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:75%"></span></span><span class="bar-value">45 条</span></a></li><li><a class="bar-row" href="../topics/modding.html"><span class="bar-label">源码与模组</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:56.666666666666664%"></span></span><span class="bar-value">34 条</span></a></li><li><a class="bar-row" href="../topics/power.html"><span class="bar-label">供电与设备</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:33.33333333333333%"></span></span><span class="bar-value">20 条</span></a></li><li><a class="bar-row" href="../topics/farming.html"><span class="bar-label">种植与监测</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:15%"></span></span><span class="bar-value">9 条</span></a></li><li><a class="bar-row" href="../topics/circuits.html"><span class="bar-label">电路与信号</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:8.333333333333332%"></span></span><span class="bar-value">5 条</span></a></li><li><a class="bar-row" href="../topics/equipment.html"><span class="bar-label">设备与容器</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill " style="--amount:6.666666666666667%"></span></span><span class="bar-value">4 条</span></a></li></ul>
+    <div class="bar-axis" aria-hidden="true"><span></span><div><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span></div></div>
+  </div></section><section class="panel "><h2>两份原版快照的资源文件差异</h2><div class="horizontal-chart">
+    <ul class="bars"><li><a class="bar-row" href="#resource-index-added"><span class="bar-label">新增</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill amber" style="--amount:23.384615384615383%"></span></span><span class="bar-value">76 个文件</span></a></li><li><a class="bar-row" href="#resource-index-modified"><span class="bar-label">修改</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill teal" style="--amount:100%"></span></span><span class="bar-value">325 个文件</span></a></li><li><a class="bar-row" href="#resource-index-removed"><span class="bar-label">移除</span><span class="bar-lane" aria-hidden="true"><span class="bar-fill amber" style="--amount:4.615384615384616%"></span></span><span class="bar-value">15 个文件</span></a></li></ul>
+    
+  </div><p class="chart-note">每个有实际内容差异的文件计一次。一个文件可以包含多项游戏改动。</p></section></div>
+      <div class="document"><section class="document-section"><h2 id="更新说明">版本记录与专题入口</h2><p>这次本体更新于 2026 年 11 月 26 日发布。本机 Steam 构建 <strong>26920098</strong>，<code>Barotrauma.exe</code> 的数字版本为 <strong>1.15.33.2</strong>。旧原版资源的版本为 <strong>1.13.5.0</strong>。 <sup class="citation-ref"><a href="#ref-intro-sources-1" aria-label="版本记录，出处 1">[1]</a></sup></p>
+<p><a href="../changelog.html">完整更新 · 223 条中文译文</a> · <a href="../index.html#guide-directory">按玩法查阅专题</a></p></section><section class="document-section"><h2 id="机器数据">数据文件与字段说明</h2><div class="reference-links"><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/index.json">数据总索引</a><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/gameplay-values.json">玩法数值</a><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/resources.json">资源差异</a><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/changelog.json">逐条日志</a><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/code-files.json">源码变更</a></div><details class="reading-notes"><summary>JSON 字段、缺省值与船体行号<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="reading-body"><p>从 <a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/index.json">data/index.json</a> 读取版本、计数和各数据集的相对路径。常用入口有 <a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/gameplay-values.json">关键玩法数值</a>、<a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/resources.json">资源文件变化</a>和 <a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/changelog.json">223 条更新日志的专题归属</a>。逐字段记录按物品、角色与任务、世界与界面、本地化和各类船体分开。公开程序改动另见 <a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/code-files.json">源码文件和提交行范围</a>。<code>origin</code> 保留日志出处，<code>evidence</code> 可定位到发布版本的源码、原版 XML 或船体资源。</p>
+<p>每条字段记录以 <code>element</code> 和 <code>field</code> 标识对象，<code>old</code>、<code>new</code> 带值及起始行。<code>null</code> 侧表示文件或节点不存在。<code>missingAttribute: true</code> 表示节点存在但未写该属性，游戏仍可能采用默认值。普通数字和布尔量在 <code>value</code> 中以 JSON 原生类型给出，<code>raw</code> 保存转换前的文本。信号文本保留字符串。<code>.sub</code> 的行号来自解压后的 XML。</p>
+</div></details></section><section class="document-section"><h2 id="版本与证据">版本与证据</h2><p>两份日志的标题都是 v1.15.30.0，本站采用本机程序版本 1.15.33.2。Steam 公告有 222 条，公开日志和本机日志多一条 NPC 工作站权限改动，共 223 条。</p><p>原版资源逐文件比对 SHA-256，再核对 XML 字段与解压后的船体。程序改动对照发布提交及其父提交。游戏专名按两版简中资源核对，改名写作“旧译(新译)”。</p></section><section class="document-section resource-index" id="resource-index" data-filter-list>
+    <h2>资源文件索引</h2>
+    <div class="filter-controls" data-controls data-unit="个文件" hidden>
+    <div class="filter-toolbar" role="search">
+      <label class="search-field"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg><span class="sr-only">搜索有变化的原版文件</span><input type="search" data-query placeholder="搜索文件路径" autocomplete="off"></label>
+      <label class="select-field"><span class="sr-only">按变更状态筛选</span><select data-group name="state"><option value="">全部状态</option><option value="added">新增</option><option value="modified">修改</option><option value="removed">移除</option></select><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+    </div>
+  </div>
+    <p class="gallery-result" role="status" data-result>416 个文件</p>
+    <p class="empty-state" data-empty hidden>没有匹配的资源文件。</p>
+    <details class="resource-section" id="resource-index-added" data-filter-group>
+      <summary>新增文件 <span>76</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="table-scroll" role="region" aria-label="新增文件列表，可横向滚动" tabindex="0"><table>
+        <thead><tr><th scope="col">原版资源路径</th><th scope="col">逐字段数据</th></tr></thead>
+        <tbody><tr data-item data-category="added">
+          <td><code>Effects/monochromeshader.xnb</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Effects/monochromeshader_opengl.xnb</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/CreatureLoot/monsterloot_edible.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/EthanolPowerGenerator.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_ethanolPowerGeneratorLoop.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap1.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap10.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap11.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap12.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap13.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap2.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap3.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap4.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap5.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap6.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap7.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap8.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap9.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap_EMP_1.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap_EMP_2.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap_EMP_3.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap_EMP_4.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Electricity/MACHINERY_zap_EMP_5.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Gardening/PlantsItems.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Gardening/PlantsItems2.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Genetic/MACHINERY_researchStationLoop.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Jobgear/OTHER_prostheticsInstall.ogg</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Jobgear/prosthetics.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Reactor/device_schematics.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Workstations/workstations.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Items/Workstations/Workstations.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/EnemySubmarines/Dugong_NPC.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/EnemySubmarines/Humpback_NPC.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/EnemySubmarines/Orca_NPC.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/OutpostExterior01.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/Art/IapetusStatue.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/Checkpoint_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/CivBunksModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/CivBunksModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/DockingPort_extension.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/DockingPort_extension_large.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/FallbackOutpost.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/FarmingModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/FarmingModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/FarmingModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/FarmingModule_02_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/FarmingModule_03.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/FarmingModule_04.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/NewIapetus.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/NewIapetus_Shuttle.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/ShipyardModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/ShipyardModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/StorageModule_04.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/TurretModuleBottom_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/TurretModuleBottom_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/TurretModuleBottom_Large_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/TurretModuleLeft_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/TurretModuleLeft_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/TurretModuleRight_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/TurretModuleRight_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Map/Outposts/Uusi-Turcu.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Submarines/Mule.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/BrazilianPortuguese/BrazilianPortugueseDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/CastilianSpanish/CastilianSpanishDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/English/EnglishDLCCompanionUpdateFinal.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/French/FrenchDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/German/GermanDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/Japanese/JapaneseDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/Korean/KoreanDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/LatinamericanSpanish/LatinamericanSpanishDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/Polish/PolishDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/Russian/RussianDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/TraditionalChinese/TraditionalChineseDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>Texts/Turkish/TurkishDLCCompanionUpdate.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="added">
+          <td><code>VanillaIcon.png</code></td>
+          <td>—</td>
+        </tr></tbody>
+      </table></div>
+    </details><details class="resource-section" id="resource-index-modified" data-filter-group>
+      <summary>修改文件 <span>325</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="table-scroll" role="region" aria-label="修改文件列表，可横向滚动" tabindex="0"><table>
+        <thead><tr><th scope="col">原版资源路径</th><th scope="col">逐字段数据</th></tr></thead>
+        <tbody><tr data-item data-category="modified">
+          <td><code>Afflictions.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Ancient/Ancient.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Balloon/Balloon.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Bonethresher/Ragdolls/BonethresherDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Crawler/Crawler.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Crawler/Ragdolls/CrawlerDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Crawlerbroodmother/Crawlerbroodmother.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Crawlerhusk/Crawlerhusk.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Crawlerhusk/Ragdolls/CrawlerhuskDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Cyborgworm/Ragdolls/CyborgwormDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Defensebot/Ragdolls/DefensebotDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Endworm/Endworm.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Fractalguardian2/Ragdolls/Fractalguardian2DefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Fractalguardian_emp/Fractalguardian_emp.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Fractalguardian_emp/Ragdolls/Fractalguardian_empDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Hammerhead/Hammerhead.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Hammerhead/Ragdolls/HammerheadDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Hammerheadgold/Hammerheadgold.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Hammerheadgold/Ragdolls/HammerheadgoldDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Hammerheadspawn/Hammerheadspawn.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Human/Human.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Human/names.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Human/Ragdolls/HumanDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Humanhusk/Humanhusk.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Humanhusk/Spinelingspine.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Husk/Husk.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Husk_chimera/Husk_chimera.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Husk_chimera/Ragdolls/Husk_chimeraDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Husk_prowler/Husk_prowler.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Huskcontainer/Huskcontainer.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Leucocyte/Leucocyte.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Mantis/Mantis.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Moloch/Moloch.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Molochbaby/Ragdolls/MolochbabyDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Molochblack/Molochblack.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Mudraptor/Mudraptor.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Mudraptor/Ragdolls/MudraptorDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Mudraptor_unarmored/Mudraptor_unarmored.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Orangeboy/Orangeboy.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Peanut/Animations/PeanutRun.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Peanut/Animations/PeanutWalk.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Peanut/Peanut.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Peanut/Ragdolls/PeanutDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Portalguardian/Portalguardian.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Portalguardian/Ragdolls/PortalguardianDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Psilotoad/Psilotoad.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Spineling/Spineling.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Swarmfeeder/Swarmfeeder.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Tigerthresher/Tigerthresher.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Variants/Crawler_hatchling/Crawler_hatchling.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Variants/Mudraptor_hatchling/Mudraptor_hatchling.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Characters/Variants/Mudraptor_pet/Mudraptor_pet.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>ContainerTags.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>ContentPackages/Vanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Effects/postprocess.xnb</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Effects/postprocess_opengl.xnb</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Events/ChainingEvents.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Events/EventSets.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Events/FactionEvents.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Events/MainStoryEvents.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Events/MissionEvents.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Events/OutpostEvents.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Events/TraitorEvents.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Alien/alienitems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Assemblies/WeakPipeHorizontal.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Assemblies/WeakPipeVertical.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Button/button.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Button/button.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Command/command.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Command/navigatorLights.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Containers/containers.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Containers/containers2.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/CreatureLoot/creatureloot.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Diving/divinggear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Door/doors.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Electricity/lights.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Electricity/PowerDistributor.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Electricity/poweritems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Electricity/signalitems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Engine/engine.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Fabricators/fabricators.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Gardening/gardeningtools.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Gardening/growableplants.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Gardening/GrowablePlants_Temp.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Gardening/plantproducts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Genetic/genetic.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/idcard.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/InventoryIconAtlas2.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Assistant/assistant_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Assistant/assistant_talent_items.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Captain/captain_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Captain/captain_talent_items.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Clown/clown.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Commoner/commoner_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Cultist/cultist_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Engineer/engineer_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Engineer/engineer_talent_items.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Mechanic/mechanic_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Mechanic/mechanic_talent_items.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Medic/medic_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Medic/medic_talent_items.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/misc.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/MiscJobGear.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Security/securityofficer_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Security/securityofficer_talent_items.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Jobgear/Watchman/watchman_gear.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Labels/labels.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Legacy/legacycommand.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Legacy/legacyrailgun.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Materials/materials.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Materials/medmaterials.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Materials/Minerals.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Materials/minerals.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Medical/buffs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Medical/medical.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Medical/poisons.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Misc/blueprints.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Misc/misc.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Misc/traitor_items.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/OxygenGenerator/oxygengenerator.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/OxygenGenerator/oxygengenerator.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Pets/PetEggs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Pets/PetItems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Reactor/reactor.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/SearchLight/searchlight.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Shipwrecks/wreckeditems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Tools/tools.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Tools/tools.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/chaingun.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/coilgun.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/depthcharge.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/explosives.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/flakcannon.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/pulselaser.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/railgun.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/turrethardpoint.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Items/Weapons/weapons.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Jobs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Lights/Electricity.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/alienNames.txt</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/BeaconStations/BeaconStation_Hissihiss.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Biomes/AphoticPlateau/AphoticPlateau.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Biomes/ColdCaverns/ColdCaverns.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Biomes/Common/CommonLevelObjects.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Biomes/EndBiome/EndBiome.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Biomes/EuropanRidge/EuropanRidge.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Biomes/HydrothermalWastes/HydrothermalWastes.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Biomes/TheGreatSea/TheGreatSea.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/cityNames.txt</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/EnemySubmarines/DugongPirate.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/EnemySubmarines/HumpbackPirate.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/EnemySubmarines/Typhon2Pirate.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/factions.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/locationNames.txt</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/LocationPortraits/MainMenu1.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/locationTypes.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/MapAtlas.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/MapGenerationParameters.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_A1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_A2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_A3.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_G1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_G2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_G3.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_G4.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_G5.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Admin_G6.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/AdminModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/AdminModule_01L.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/AdminModule_01R.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/AdminModule_02_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/AdminModule_02L.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/AdminModule_02R.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/ArmoryModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Art/Event_pic4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Art/Storage.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/ClownDistrict_Colony_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/ClownDistrict_Module_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Crew_A1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Crew_A2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Crew_A3.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/CrewModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/CrewModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/CrewModule_03.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/CrewModule_G1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/CrewModule_G2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/CrewModule_G3.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/CrewModule_G4.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Docking_A1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Docking_A2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Docking_C1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Docking_G1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Docking_G2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/DockingModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/DockingModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/DockingModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/DockingModule_02_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/DockingModule_03.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_A1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_A2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_A3.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_A4.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_G1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_G2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_G3.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Engineering_G4.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/EngineeringModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/EngineeringModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/EngineeringModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/EngineeringModule_02_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Husk_G1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Husk_G2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/HuskDistrict_Colony_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/HuskDistrict_Module_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/HuskDistrict_Module_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MedicalModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MedicalModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MedicalModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MedicalModule_02_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MedicalModule_G1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MedicalModule_G2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MilCrewModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MineModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MineModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MineModule_03.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/MineModule_04.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/NightclubModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/OutpostGenerationParameters.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/OutpostItems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/items-and-equipment.json">items-and-equipment.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/OutpostStructurePrefabs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Research_R1.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Research_R2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/ResearchModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/ResearchModule_02_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/ResidentialModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/Security_MIL2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/SecurityModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/SecurityModule_01_Colony.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/SecurityModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/StorageModule_01.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/StorageModule_02.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/StorageModule_03.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/test_HallwayModuleHorizontal.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Outposts/test_HallwayModuleVertical.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-outpost.json">ships-outpost.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Pirates/PirateItems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/RuinConfig.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/StructurePrefabs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Thalamus/thalamusitems.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Map/Wrecks/R-29_Wrecked.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Missions.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>NPCConversations/English/NpcConversations_English.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>NPCPrefabs/CombatMissionNpcs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>NPCPrefabs/OutpostNpcs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>NPCPrefabs/SpecialNpcs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Orders.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Particles/DecalPrefabs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Particles/ParticleAtlas.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Particles/ParticlePrefabs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>randomevents_campaign.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>SkillSettings.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Sounds/sounds.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Azimuth.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Barsuk.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Berilia.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Camel.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Dugong.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Herja.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Humpback.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Kastrull.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Orca.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Orca2.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/R-29.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Remora.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Typhon.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Wallaby.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Submarines/Winterhalter.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-player.json">ships-player.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Talents/Captain/AfflictionsCaptain.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Talents/Captain/TalentsCaptain.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Talents/Doctor/AfflictionsDoctor.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Talents/Mechanic/TalentsMechanic.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Talents/Security/TalentsSecurity.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/BrazilianPortuguese/BrazilianPortugueseVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/BrazilianPortuguese/BrazilianPortugueseVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/BrazilianPortuguese/BrazilianPortugueseVanillaFactions.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/CastilianSpanish/CastilianSpanishVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/CastilianSpanish/CastilianSpanishVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Credits.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/English/EnglishVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/English/EnglishVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/English/EnglishVanillaEndgame.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/English/EnglishVanillaNew.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/French/FrenchVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/French/FrenchVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/German/GermanVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/German/GermanVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Japanese/JapaneseVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Japanese/JapaneseVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Korean/KoreanVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Korean/KoreanVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/LatinamericanSpanish/LatinamericanSpanishVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/LatinamericanSpanish/LatinamericanSpanishVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Polish/PolishVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Polish/PolishVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Polish/PolishVanillaFactions.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Russian/RussianVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Russian/RussianVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/SimplifiedChinese/SimplifiedChineseVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/SimplifiedChinese/SimplifiedChineseVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/SimplifiedChinese/SimplifiedChineseVanillaFactions.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/TraditionalChinese/TraditionalChineseVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/TraditionalChinese/TraditionalChineseVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/TraditionalChinese/TraditionalChineseVanillaEndgame.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Turkish/TurkishVanilla.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Turkish/TurkishVanillaEditorTexts.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Turkish/TurkishVanillaEndgame.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Texts/Turkish/TurkishVanillaFactions.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/localization.json">localization.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Tutorials/CampaignStartOutpost.sub</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/ships-other.json">ships-other.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Tutorials/TutorialEvents.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>UI/CampaignUIAtlas2.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>UI/SettingsMenuAtlas.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>UI/style.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr><tr data-item data-category="modified">
+          <td><code>UI/TalentsIcons4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>UI/UIAtlasFrames.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="modified">
+          <td><code>Upgrades/UpgradeModules.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/world-and-ui.json">world-and-ui.json</a></td>
+        </tr></tbody>
+      </table></div>
+    </details><details class="resource-section" id="resource-index-removed" data-filter-group>
+      <summary>移除文件 <span>15</span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="table-scroll" role="region" aria-label="移除文件列表，可横向滚动" tabindex="0"><table>
+        <thead><tr><th scope="col">原版资源路径</th><th scope="col">逐字段数据</th></tr></thead>
+        <tbody><tr data-item data-category="removed">
+          <td><code>Characters/PetEggs.xml</code></td>
+          <td><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/characters-and-campaign.json">characters-and-campaign.json</a></td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/AlienRuins4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/Colony3.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/Colony4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/HabitationOutpost3.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/HabitationOutpost4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/NaturalFormations4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampMilitary3.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampMilitary4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampMining2.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampMining3.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampMining4.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampResearchFacility2.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampResearchFacility3.png</code></td>
+          <td>—</td>
+        </tr><tr data-item data-category="removed">
+          <td><code>Map/LocationPortraits/WorkCampResearchFacility4.png</code></td>
+          <td>—</td>
+        </tr></tbody>
+      </table></div>
+    </details>
+  </section>
+        <details class="page-sources" id="page-sources"><summary>本页出处<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><details class="citations"><summary>逐艇选址数据与叠箱坐标<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="source-items"><li><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/exterior-medicinal-growing.json">机读选址数据</a></li><li><a href="https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2/data/exterior-medicinal-stacks.json">机读叠箱容量与坐标</a></li></ul></details><details class="citations"><summary>版本记录<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+       <ol class="citation-groups"><li id="ref-intro-sources-1"><ul class="source-items"><li><a href="https://store.steampowered.com/news/app/602960/view/719048701512778979?l=schinese">Steam 发布公告</a></li><li><span class="evidence-path" title="E:/Game/SteamLibrary/steamapps/common/Barotrauma/Barotrauma.exe" aria-label="本机可执行文件（本地证据 E:/Game/SteamLibrary/steamapps/common/Barotrauma/Barotrauma.exe）">本机可执行文件</span><code>E:/Game/SteamLibrary/steamapps/common/Barotrauma/Barotrauma.exe</code></li><li><span class="evidence-path" title="content-old/ContentPackages/Vanilla.xml#L3" aria-label="旧原版清单（本地证据 content-old/ContentPackages/Vanilla.xml#L3）">旧原版清单</span><code>content-old/ContentPackages/Vanilla.xml#L3</code></li><li><span class="evidence-path" title="content-new/ContentPackages/Vanilla.xml#L3" aria-label="新原版清单（本地证据 content-new/ContentPackages/Vanilla.xml#L3）">新原版清单</span><code>content-new/ContentPackages/Vanilla.xml#L3</code></li></ul></li></ol>
+       
+       <a class="source-return" href="#main">返回正文</a></details><details class="citations"><summary>版本与证据<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+       <ol class="citation-groups"><li id="ref-版本与证据-1"><ul class="source-items"><li><a href="https://github.com/FakeFishGames/Barotrauma/commit/f3a7e789eda4d6ad3e338e68af66b3814732591a">公开发布提交</a></li><li><a href="https://github.com/FakeFishGames/Barotrauma/commit/5332d91fe05e051db61360136b317389b5f5e3f3">直接父提交</a></li><li><a href="https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L1-L24">公开日志</a></li></ul></li><li id="ref-版本与证据-2"><ul class="source-items"><li><span class="evidence-path" title="content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml" aria-label="原版简中词条（本地证据 content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml）">原版简中词条</span><code>content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml</code></li><li><span class="evidence-path" title="content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml" aria-label="原版英文词条（本地证据 content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml）">原版英文词条</span><code>content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml</code></li></ul></li></ol>
+       <ul class="source-items"><li><span class="evidence-path" title="content-old/" aria-label="content-old（本地证据 content-old/）">content-old</span><code>content-old/</code></li><li><span class="evidence-path" title="content-new/" aria-label="content-new（本地证据 content-new/）">content-new</span><code>content-new/</code></li></ul>
+       <a class="source-return" href="#%E7%89%88%E6%9C%AC%E4%B8%8E%E8%AF%81%E6%8D%AE">返回正文</a></details></details></div>
+    </article>
+  </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 14a10 10 0 1 1 20 0M6 14a6 6 0 1 1 12 0M9 19a7 7 0 0 0 6 0"/><circle cx="12" cy="14" r="1.7" fill="currentColor" stroke="none"/></svg> 潜渊症 · 更新档案</span>
+      <nav aria-label="资料链接">
+        <a href="../topics/sources.html">版本、来源与数据</a>
+        <a href="https://store.steampowered.com/news/app/602960/view/719048701512778979?l=schinese">Steam 发布公告</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="按艇名查找舱外种植点。每张图列出各层箱心坐标，并标出共用喷口和药材可拾取的范围。">
+  <meta name="theme-color" content="#08171e">
+  <title>潜艇种植标注图 · 潜渊症更新档案</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  
+  
+  
+  
+  
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container masthead">
+      <a class="brand" href="../index.html"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 14a10 10 0 1 1 20 0M6 14a6 6 0 1 1 12 0M9 19a7 7 0 0 0 6 0"/><circle cx="12" cy="14" r="1.7" fill="currentColor" stroke="none"/></svg><span>潜渊症 · 更新档案</span></a>
+      <nav class="site-nav" aria-label="网站导航"><a href="../index.html">概览</a><a href="../topics/overview.html" aria-current="page">玩法图解</a><a href="../changelog.html">完整更新</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+  <div class="container topic-layout">
+    <aside class="topic-sidebar">
+    <nav aria-label="玩法图解目录" class="topic-menu desktop-menu"><div class="menu-group"><p>出航与整备</p><ul><li><a href="../topics/overview.html">玩法速览</a></li><li><a href="../topics/campaign.html">战役、任务与前哨站</a></li><li><a href="../topics/equipment.html">设备基座与容器分类</a></li><li><a href="../topics/combat.html">战斗、医疗与装备</a></li></ul></div><div class="menu-group"><p>船上工程</p><ul><li><a href="../topics/circuits.html">电路与信号</a></li><li><a href="../topics/power.html">供电与船载设备</a></li></ul></div><div class="menu-group"><p>种植与采收</p><ul><li><a href="../topics/farming.html">种植与自动监测</a></li><li><a href="../topics/sites.html">舱外种植选址</a></li><li><a href="../topics/vessels.html" aria-current="page">潜艇种植标注图</a></li></ul></div><div class="menu-group"><p>扩展与联机</p><ul><li><a href="../topics/harbor.html">港以为家扩展包</a></li><li><a href="../topics/network.html">联机、性能与界面</a></li><li><a href="../topics/modding.html">源码与模组接口</a></li></ul></div><div class="menu-group"><p>查阅资料</p><ul><li><a href="../topics/wiki.html">Wiki 条目索引</a></li><li><a href="../topics/sources.html">版本、来源与数据</a></li></ul></div></nav>
+    <details class="topic-menu mobile-menu"><summary>切换图解<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><nav aria-label="玩法图解目录"><div class="menu-group"><p>出航与整备</p><ul><li><a href="../topics/overview.html">玩法速览</a></li><li><a href="../topics/campaign.html">战役、任务与前哨站</a></li><li><a href="../topics/equipment.html">设备基座与容器分类</a></li><li><a href="../topics/combat.html">战斗、医疗与装备</a></li></ul></div><div class="menu-group"><p>船上工程</p><ul><li><a href="../topics/circuits.html">电路与信号</a></li><li><a href="../topics/power.html">供电与船载设备</a></li></ul></div><div class="menu-group"><p>种植与采收</p><ul><li><a href="../topics/farming.html">种植与自动监测</a></li><li><a href="../topics/sites.html">舱外种植选址</a></li><li><a href="../topics/vessels.html" aria-current="page">潜艇种植标注图</a></li></ul></div><div class="menu-group"><p>扩展与联机</p><ul><li><a href="../topics/harbor.html">港以为家扩展包</a></li><li><a href="../topics/network.html">联机、性能与界面</a></li><li><a href="../topics/modding.html">源码与模组接口</a></li></ul></div><div class="menu-group"><p>查阅资料</p><ul><li><a href="../topics/wiki.html">Wiki 条目索引</a></li><li><a href="../topics/sources.html">版本、来源与数据</a></li></ul></div></nav></details>
+  </aside>
+    <article class="topic-content gallery-page">
+      <header class="topic-heading"><h1>潜艇种植标注图</h1><p>按艇名查找舱外种植点。每张图列出各层箱心坐标，并标出共用喷口和药材可拾取的范围。</p><a class="text-link" href="../topics/sites.html">选址与共喷容量 <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></header>
+      
+      <p class="chart-note">原装外门 10 艘，切墙 7 艘。已验证箱数含原箱。</p>
+      <div class="document"><details class="reading-notes"><summary>图例、坐标原点与采收范围<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="reading-body"><p>每张图左侧是游戏内置的全艇预览，虚线框对应右侧的放大图。青色区域是最大方案中所有小号种植箱的贴图覆盖范围，彩线标出每层的箱心，青色圆点标出原箱。橙色实心菱形是全组共用的肥料喷口。需要微调喷口的图另用橙色空心圆标出原喷口。</p>
+<p>灰白十字标出外门或切口中心，原箱和喷口的坐标都从这里量。逐层表以原箱中心为零，给出每层高度、箱心的左右偏移和箱数，连续区间每 1 个游戏单位摆一箱。图上的总数包含原箱。</p>
+<p>放大图的蓝色虚线标出舱室判定边界，棕色区域是开口时仍有碰撞的墙，紫色斜线是关门或焊回后恢复碰撞的范围。带「摆」「喷」的小标牌指角色中心位置，橙色菱形仍指共用喷口。贴着蓝线的箱缘与舱室边界相切。 <a href="../topics/sites.html#%E8%88%B1%E5%AE%A4%E8%BE%B9%E7%95%8C%E8%88%B9%E5%A3%B3%E4%B8%8E%E6%93%8D%E4%BD%9C%E7%AB%99%E4%BD%8D">墙体、站位与产物附着的逐艇复核</a></p>
+<p>黄绿点标的是药材产物入队时的参考坐标。这五种药材的种植槽在箱顶中心，满株产物的入队坐标也只高出槽 <strong>1–2</strong> 个游戏单位。满株贴图的可见上缘在槽上约 <strong>28–37.4</strong> 单位。 <a href="../topics/sites.html#%E6%A0%B8%E9%AA%8C%E8%8C%83%E5%9B%B4%E5%92%8C%E5%9D%90%E6%A0%87">产物坐标取整与满株复跑</a></p>
+<p>草绿色虚线圈出五种药材的满株贴图范围，粉色线圈出生成后可用鼠标对准的产物交互框。两条线各自合并整组箱位，拾取时角色还得通过距离和视线检查。鮣鱼级 与座头鲸级 的「收」标记是封墙后的采收位置，「开」标记是原切口打开时的采收位置。浅蓝虚线标出绕行路线或贴底采收带。 <a href="../topics/sites.html#%E5%B0%81%E5%A2%99%E5%90%8E%E7%9A%84%E9%87%87%E6%94%B6">封墙后能否采收</a></p>
+<p>摆箱前按逐艇表关好隔离门。补肥时从同一外门或切口伸出喷口，贴边落点以图下的游戏坐标为准。 <a href="../topics/sites.html">逐艇选址、关门与补肥步骤</a></p>
+<p>底图来自本机原版潜艇 <code>.sub</code> 文件的 <code>previewimage</code>。图中位置用船体资源里的设备地标对齐预览像素，右侧沿用同一张底图。 <sup class="citation-ref"><a href="#ref-intro-vessels-1" aria-label="图例、坐标原点与采收范围，出处 1">[1]</a></sup></p>
+</div></details><section class="gallery" data-filter-list aria-label="潜艇预览图">
+    <div class="filter-controls" data-controls data-unit="艘潜艇" hidden>
+    <div class="filter-toolbar" role="search">
+      <label class="search-field"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg><span class="sr-only">按潜艇中英文名搜索</span><input type="search" data-query placeholder="搜索潜艇" autocomplete="off"></label>
+      <label class="select-field"><span class="sr-only">按开口类型筛选</span><select data-group name="opening"><option value="">全部潜艇</option><option value="door">原装外门</option><option value="cut">切穿墙段</option></select><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+    </div>
+  </div>
+    <p class="gallery-result" role="status" data-result hidden>17 艘潜艇</p>
+    <p class="empty-state" data-empty hidden>没有匹配的潜艇。可用中文艇名或英文原名搜索。</p>
+    <section class="gallery-section" data-filter-group>
+      <h2 id="使用原装外门">使用原装外门</h2>
+      <div class="vessel-gallery">
+        <article class="vessel-card" id="方位角级azimuth" data-item data-category="door" data-search="Azimuth">
+            <div class="vessel-info"><div><h3>方位角级</h3><p>Azimuth</p></div><strong>已验证 65 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/azimuth.png" data-diagram-link data-caption="「方位角级」(Azimuth)的 65 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看方位角级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/azimuth.png" width="1280" height="921" loading="lazy" decoding="async" alt="「方位角级」(Azimuth)的 65 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="野獾级barsuk" data-item data-category="door" data-search="Barsuk">
+            <div class="vessel-info"><div><h3>野獾级</h3><p>Barsuk</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/barsuk.png" data-diagram-link data-caption="「野獾级」(Barsuk)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看野獾级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/barsuk.png" width="1280" height="885" loading="lazy" decoding="async" alt="「野獾级」(Barsuk)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="儒艮级dugong" data-item data-category="door" data-search="Dugong">
+            <div class="vessel-info"><div><h3>儒艮级</h3><p>Dugong</p></div><strong>已验证 16 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/dugong.png" data-diagram-link data-caption="「儒艮级」(Dugong)的 16 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看儒艮级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/dugong.png" width="1280" height="921" loading="lazy" decoding="async" alt="「儒艮级」(Dugong)的 16 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="女武神级herja" data-item data-category="door" data-search="Herja">
+            <div class="vessel-info"><div><h3>女武神级</h3><p>Herja</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/herja.png" data-diagram-link data-caption="「女武神级」(Herja)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看女武神级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/herja.png" width="1280" height="885" loading="lazy" decoding="async" alt="「女武神级」(Herja)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="卡斯特罗级kastrull" data-item data-category="door" data-search="Kastrull">
+            <div class="vessel-info"><div><h3>卡斯特罗级</h3><p>Kastrull</p></div><strong>已验证 29 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/kastrull.png" data-diagram-link data-caption="「卡斯特罗级」(Kastrull)的 29 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看卡斯特罗级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/kastrull.png" width="1280" height="885" loading="lazy" decoding="async" alt="「卡斯特罗级」(Kastrull)的 29 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="矿骡mule" data-item data-category="door" data-search="Mule">
+            <div class="vessel-info"><div><h3>矿骡</h3><p>Mule</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/mule.png" data-diagram-link data-caption="「矿骡」(Mule)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看矿骡标注图">
+              <span class="vessel-image"><img src="../assets/vessels/mule.png" width="1280" height="885" loading="lazy" decoding="async" alt="「矿骡」(Mule)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="提丰级typhon" data-item data-category="door" data-search="Typhon">
+            <div class="vessel-info"><div><h3>提丰级</h3><p>Typhon</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/typhon.png" data-diagram-link data-caption="「提丰级」(Typhon)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看提丰级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/typhon.png" width="1280" height="885" loading="lazy" decoding="async" alt="「提丰级」(Typhon)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="提丰级ii型typhon-2" data-item data-category="door" data-search="Typhon 2">
+            <div class="vessel-info"><div><h3>提丰级II型</h3><p>Typhon 2</p></div><strong>已验证 21 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/typhon2.png" data-diagram-link data-caption="「提丰级II型」(Typhon 2)的 21 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看提丰级II型标注图">
+              <span class="vessel-image"><img src="../assets/vessels/typhon2.png" width="1280" height="885" loading="lazy" decoding="async" alt="「提丰级II型」(Typhon 2)的 21 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="袋鼠级wallaby" data-item data-category="door" data-search="Wallaby">
+            <div class="vessel-info"><div><h3>袋鼠级</h3><p>Wallaby</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/wallaby.png" data-diagram-link data-caption="「袋鼠级」(Wallaby)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看袋鼠级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/wallaby.png" width="1280" height="885" loading="lazy" decoding="async" alt="「袋鼠级」(Wallaby)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="御冬级winterhalter" data-item data-category="door" data-search="Winterhalter">
+            <div class="vessel-info"><div><h3>御冬级</h3><p>Winterhalter</p></div><strong>已验证 40 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/winterhalter.png" data-diagram-link data-caption="「御冬级」(Winterhalter)的 40 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看御冬级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/winterhalter.png" width="1280" height="885" loading="lazy" decoding="async" alt="「御冬级」(Winterhalter)的 40 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article>
+      </div>
+    </section><section class="gallery-section" data-filter-group>
+      <h2 id="切穿一节墙">切穿一节墙</h2>
+      <div class="vessel-gallery">
+        <article class="vessel-card" id="海鞘级berilia" data-item data-category="cut" data-search="Berilia">
+            <div class="vessel-info"><div><h3>海鞘级</h3><p>Berilia</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/berilia.png" data-diagram-link data-caption="「海鞘级」(Berilia)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看海鞘级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/berilia.png" width="1280" height="885" loading="lazy" decoding="async" alt="「海鞘级」(Berilia)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="骆驼级camel" data-item data-category="cut" data-search="Camel">
+            <div class="vessel-info"><div><h3>骆驼级</h3><p>Camel</p></div><strong>已验证 14 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/camel.png" data-diagram-link data-caption="「骆驼级」(Camel)的 14 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看骆驼级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/camel.png" width="1280" height="993" loading="lazy" decoding="async" alt="「骆驼级」(Camel)的 14 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="座头鲸级humpback" data-item data-category="cut" data-search="Humpback">
+            <div class="vessel-info"><div><h3>座头鲸级</h3><p>Humpback</p></div><strong>已验证 47 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/humpback.png" data-diagram-link data-caption="「座头鲸级」(Humpback)的 47 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看座头鲸级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/humpback.png" width="1280" height="1275" loading="lazy" decoding="async" alt="「座头鲸级」(Humpback)的 47 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="逆戟鲸级orca" data-item data-category="cut" data-search="Orca">
+            <div class="vessel-info"><div><h3>逆戟鲸级</h3><p>Orca</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/orca.png" data-diagram-link data-caption="「逆戟鲸级」(Orca)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看逆戟鲸级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/orca.png" width="1280" height="885" loading="lazy" decoding="async" alt="「逆戟鲸级」(Orca)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="逆戟鲸级ii型orca-2" data-item data-category="cut" data-search="Orca 2">
+            <div class="vessel-info"><div><h3>逆戟鲸级II型</h3><p>Orca 2</p></div><strong>已验证 64 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/orca2.png" data-diagram-link data-caption="「逆戟鲸级II型」(Orca 2)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看逆戟鲸级II型标注图">
+              <span class="vessel-image"><img src="../assets/vessels/orca2.png" width="1280" height="885" loading="lazy" decoding="async" alt="「逆戟鲸级II型」(Orca 2)的 64 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="r-29大块头r-29-big-rig" data-item data-category="cut" data-search="R-29 &quot;Big Rig&quot;">
+            <div class="vessel-info"><div><h3>R-29“大块头”</h3><p>R-29 &quot;Big Rig&quot;</p></div><strong>已验证 31 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/r-29.png" data-diagram-link data-caption="「R-29“大块头”」(R-29 &quot;Big Rig&quot;)的 31 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看R-29“大块头”标注图">
+              <span class="vessel-image"><img src="../assets/vessels/r-29.png" width="1280" height="885" loading="lazy" decoding="async" alt="「R-29“大块头”」(R-29 &quot;Big Rig&quot;)的 31 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article><article class="vessel-card" id="鮣鱼级remora" data-item data-category="cut" data-search="Remora">
+            <div class="vessel-info"><div><h3>鮣鱼级</h3><p>Remora</p></div><strong>已验证 61 箱</strong></div>
+            <a class="vessel-link" href="../assets/vessels/remora.png" data-diagram-link data-caption="「鮣鱼级」(Remora)的 61 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框" aria-label="放大查看鮣鱼级标注图">
+              <span class="vessel-image"><img src="../assets/vessels/remora.png" width="1280" height="1040" loading="lazy" decoding="async" alt="「鮣鱼级」(Remora)的 61 箱摆放范围、逐层高度、共用喷口、满株贴图和产物拾取框"></span>
+              <span class="view-diagram"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> 查看完整图</span>
+            </a>
+          </article>
+      </div>
+    </section>
+  </section>
+        <details class="page-sources" id="page-sources"><summary>本页出处<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><details class="citations"><summary>图例、坐标原点与采收范围<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+       <ol class="citation-groups"><li id="ref-intro-vessels-1"><ul class="source-items"><li><a href="https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Map/SubmarineInfo.cs#L12-L24">游戏读取预览图的位置</a></li><li><a href="https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaClient/ClientSource/Screens/SubEditorScreen.cs#L6882-L6912">预览投影方式</a></li></ul></li></ol>
+       
+       <a class="source-return" href="#main">返回正文</a></details></details></div>
+    </article>
+  </div>
+  <dialog class="diagram-dialog" aria-labelledby="diagram-title">
+    <div class="diagram-top">
+      <strong id="diagram-title" data-diagram-title>图片预览</strong>
+      <div class="diagram-actions">
+        <button type="button" data-zoom aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> <span>原始尺寸</span></button>
+        <a data-open-image target="_blank" rel="noopener">打开原图</a>
+        <form method="dialog"><button type="submit" class="icon-button" aria-label="关闭图片预览"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form>
+      </div>
+    </div>
+    <div class="diagram-viewport" tabindex="0" role="region" aria-label="图片，可在原始尺寸下滚动"><img alt=""></div>
+  </dialog></main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 14a10 10 0 1 1 20 0M6 14a6 6 0 1 1 12 0M9 19a7 7 0 0 0 6 0"/><circle cx="12" cy="14" r="1.7" fill="currentColor" stroke="none"/></svg> 潜渊症 · 更新档案</span>
+      <nav aria-label="资料链接">
+        <a href="../topics/sources.html">版本、来源与数据</a>
+        <a href="https://store.steampowered.com/news/app/602960/view/719048701512778979?l=schinese">Steam 发布公告</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

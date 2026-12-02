@@ -1,0 +1,104 @@
+.game-screen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.game-screen {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.game-screen-image {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100px;
+  background: #081418;
+  cursor: zoom-in;
+}
+
+.game-screen-image img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(45vh, 360px);
+  object-fit: contain;
+}
+
+.game-screen-image:focus-visible {
+  outline-offset: -3px;
+}
+
+.game-screen-zoom {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 1px 7px;
+  border: 1px solid #4c6466;
+  border-radius: 4px;
+  color: #e5f4f3;
+  background: #081418eb;
+  font: 600 12px/1.6 var(--font);
+}
+
+.game-screen figcaption {
+  display: grid;
+  gap: 3px;
+  padding: 10px 13px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .89rem;
+  line-height: 1.5;
+}
+
+.game-screen figcaption strong,
+.screen-picker legend {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.screen-picker {
+  min-width: 0;
+  margin: 16px 0;
+  padding: 0;
+  border: 0;
+}
+
+.screen-picker legend {
+  margin-bottom: 8px;
+  padding: 0;
+}
+
+.screen-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.screen-option { display: contents; }
+.screen-option label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: .91rem;
+  cursor: pointer;
+}
+
+.screen-option input { margin: 0; accent-color: var(--teal); }
+.screen-option label:has(input:checked) { border-color: var(--teal); background: var(--surface-raised); }
+.screen-option label:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.screen-variant { order: 1; min-width: 0; flex-basis: 100%; }
+.screen-variant .game-screen-grid { margin: 2px 0 0; }
+.screen-option:has(input:not(:checked)) > .screen-variant { display: none; }
