@@ -156,8 +156,6 @@ export function guideVisuals(key, { values, ships }, base) {
       ], base),
       '种植': sectionLinks([
         ['farming', '新版植物参数', '十种作物的水肥与光照'],
-        ['sites', '同一个喷口能同时补肥的箱数', '各艇共用喷口的箱数'],
-        ['vessels', '', '17 艘潜艇的摆箱标注图'],
       ], base),
       '战斗、医疗和物品': sectionLinks([
         ['combat', 'prosthetic-items', '五种本体义肢的价格与效果'],
@@ -249,23 +247,6 @@ export function guideVisuals(key, { values, ships }, base) {
     };
     case 'harbor': return {
       '前哨站归属与扩建': workShift(),
-    };
-    case 'sites': return {
-      '舱室边界、船壳与操作站位': matrix('舱外箱位的三个条件', ['船体结构', '对摆箱和采收的影响'], [
-        ['舱室（Hull）', '箱体要完全落在舱室矩形之外'],
-        ['船壳碰撞体', '开口和封墙决定角色能否游过、喷口能否瞄准'],
-        ['艇体背景板', '产物落点要有同艇可附着的背景板，才能随艇移动'],
-      ]),
-      '封墙后的采收': matrix('鮣鱼级与座头鲸级的封墙采收路线', ['艇型与箱数', '封墙后的工程舱或夹层', '已核验的采收路线'], [
-        ['鮣鱼级 · 61 箱', '两层船壳之间仍可从外海进入', '从外海绕过小艇，游入夹层'],
-        ['座头鲸级 · 47 箱', '工程舱仍有水', '在工程舱贴底游动，可从舱内收全'],
-        ['座头鲸级 · 47 箱', '工程舱已排干', '重新切开第 2 节墙，进水后采收'],
-      ]),
-      '核验范围和坐标': panel('各艇最大箱组的组件复验', figures([
-        { label: '原版潜艇', value: ships.length, unit: ' 艘' },
-        { label: '养到满株', value: 4180, unit: ' 株' },
-        { label: '产出附着与随艇移动', value: 55152, unit: ' 次' },
-      ]) + '<p class="chart-note">复验用原版组件与船体几何重放站位。实际游动、手持动画和鼠标瞄准仍以游戏画面为准。</p>'),
     };
     default: return {};
   }

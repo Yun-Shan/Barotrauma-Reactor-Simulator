@@ -1,6 +1,8 @@
 # 「潜渊症」(Barotrauma) 1.15.33.2 「免费伙伴更新」(DLC Companion Update)
 
-这次本体更新于 2026 年 11 月 26 日发布。本机 Steam 构建 **26920098**，`Barotrauma.exe` 的数字版本为 **1.15.33.2**。旧原版资源的版本为 **1.13.5.0**。 [Steam 发布公告](https://store.steampowered.com/news/app/602960/view/719048701512778979?l=schinese) · [本机可执行文件](<E:/Game/SteamLibrary/steamapps/common/Barotrauma/Barotrauma.exe>) · [旧原版清单](./content-old/ContentPackages/Vanilla.xml#L3) · [新原版清单](./content-new/ContentPackages/Vanilla.xml#L3)
+本目录整理 **1.15.33.2** 首发的改动。当前版本及覆盖首发结论的变化见 [1.15.36.0 热修详解](../barotrauma-1.15.36.0/README.md)。主题页已按最新证据修订。
+
+这次本体更新于 2026 年 11 月 26 日发布。本机 Steam 构建 **26920098**，`Barotrauma.exe` 的数字版本为 **1.15.33.2**。旧原版资源的版本为 **1.13.5.0**。 [Steam 发布公告](https://store.steampowered.com/news/app/602960/view/719048701512778979?l=schinese) · 首发可执行文件的历史版本记录 · [旧原版清单](./content-old/ContentPackages/Vanilla.xml#L3) · [新原版清单](./content-new/ContentPackages/Vanilla.xml#L3)
 
 ## 更新说明
 
@@ -15,8 +17,6 @@
 - [联机、性能与界面](09-联机性能与界面.md)说明进场、同步、可见性及客户端体验修复。
 - [Wiki 查阅索引](10-Wiki查阅索引.md)按主题保留查漏时使用的条目入口。
 - [港以为家扩展包 (Home & Harbor Expansion)](11-港以为家扩展包.md)说明扩展包的前哨站经营、科研、剧情与新增装备。
-- [战役潜艇舱外药用种植选址](12-战役潜艇舱外药用种植选址.md)给出 17 艘可购原版艇的摆放、舱门隔离与补肥站位，以及叠箱共喷容量和产出稳定性。 [机读选址数据](data/exterior-medicinal-growing.json) · [机读叠箱容量与坐标](data/exterior-medicinal-stacks.json)
-- [战役潜艇舱外种植预览图](13-战役潜艇舱外种植预览图.md)在 17 艘艇的内置预览图上标出最大叠箱方案的摆放范围、各层高度、箱数和共用喷口。
 
 ## 机器数据
 
@@ -28,6 +28,6 @@
 
 本地资源引用通过本目录下的 [content-old](./content-old/) 和 [content-new](./content-new/) 访问两套原版资源。Git 忽略这两个本地目录链接。JSON 中的资源路径相对于所在的 JSON 文件，末尾的 `:行号` 标记出处。
 
-两份资源逐文件计算 SHA-256，再按定义标识、XML 字段及解压后的船体结构核对。新快照与当前安装目录的 `Content` 逐文件一致。数据索引收录 **416** 个有实际内容差异的资源文件，并记录跨文件移动的定义。程序差异使用发布提交及它的直接父提交。Steam 公告存档有 **222** 条，本机与公开日志多一条 NPC 工作站限制，共 **223** 条。两份日志的标题均为 `v1.15.30.0`，本机版本取可执行文件的数字版本。 [公开发布提交](https://github.com/FakeFishGames/Barotrauma/commit/f3a7e789eda4d6ad3e338e68af66b3814732591a) · [直接父提交](https://github.com/FakeFishGames/Barotrauma/commit/5332d91fe05e051db61360136b317389b5f5e3f3) · [公开日志](https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L1-L24)
+两份资源逐文件计算 SHA-256，再按定义标识、XML 字段及解压后的船体结构核对。新快照取自首发时的安装资源。当前安装的 **1.15.36.0** 与该快照相比有 **54** 个同路径文件变化。数据索引收录 **416** 个有实际内容差异的资源文件，并记录跨文件移动的定义。程序差异使用发布提交及它的直接父提交。Steam 公告存档有 **222** 条，本机与公开日志多一条 NPC 工作站限制，共 **223** 条。两份日志的标题均为 `v1.15.30.0`，本机版本取可执行文件的数字版本。 [公开发布提交](https://github.com/FakeFishGames/Barotrauma/commit/f3a7e789eda4d6ad3e338e68af66b3814732591a) · [直接父提交](https://github.com/FakeFishGames/Barotrauma/commit/5332d91fe05e051db61360136b317389b5f5e3f3) · [公开日志](https://github.com/FakeFishGames/Barotrauma/blob/f3a7e789eda4d6ad3e338e68af66b3814732591a/Barotrauma/BarotraumaShared/changelog.txt#L1-L24)
 
-游戏专有名词按 `「官方简中」(游戏原文)` 书写。两版简中译名有变化时写作 `「旧译名/新译名」(游戏原文)`，可在两套原版的简中和英文资源核对。Wiki 用于发现相关分类和可能遗漏的条目。结论以资源和源码的静态复核为依据。 [原版简中词条](./content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml) · [原版英文词条](./content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml)
+游戏专有名词按 `「官方简中」(游戏原文)` 书写。译名变化有单独的机读对照，可在原版简中与英文资源中核对。Wiki 用于发现相关分类和可能遗漏的条目。结论以资源和源码的静态复核为依据。 [原版简中词条](./content-new/Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml) · [原版英文词条](./content-new/Texts/English/EnglishDLCCompanionUpdateFinal.xml)

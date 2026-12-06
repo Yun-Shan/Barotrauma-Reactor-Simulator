@@ -78,11 +78,11 @@ export function pulseAmmoTable(values, base) {
 export function prostheticsTable(config, base) {
   const { prices, woodenLegMovementModifier, hookAimSwayModifier, bikeHornArmExclusive } = config;
   const inventory = [
-    ['woodenleg', '木腿', '腿', prices.woodenLeg, `每条使陆上移动倍率降低 ${Math.abs(woodenLegMovementModifier).toFixed(2)}`],
-    ['prostheticbasicleg', '赛博腿', '腿', prices.cyberneticLeg, '陆上移动倍率与健康原生腿相同'],
-    ['hook', '钩子', '臂', prices.hook, `这只手持物时，瞄准摇晃强度增加 ${hookAimSwayModifier.toFixed(2)}`],
-    ['prostheticbasicarm', '赛博臂', '臂', prices.cyberneticArm, '持物时额外瞄准摇晃为 0'],
-    ['prostheticbikehornarm', '自行车喇叭臂', '臂', prices.bikeHornArm, `同侧手持槽固定装备喇叭，每 ${bikeHornArmExclusive.linkedItemReloadSeconds} 秒可响一次`],
+    ['woodenleg', '「木腿」(Peg Leg)', '腿', prices.woodenLeg, `每条使陆上移动倍率降低 ${Math.abs(woodenLegMovementModifier).toFixed(2)}`],
+    ['prostheticbasicleg', '「赛博腿」(Cybernetic Leg)', '腿', prices.cyberneticLeg, '陆上移动倍率与健康原生腿相同'],
+    ['hook', '「钩子」(Hook Arm)', '臂', prices.hook, `这只手持物时，瞄准摇晃强度增加 ${hookAimSwayModifier.toFixed(2)}`],
+    ['prostheticbasicarm', '「赛博臂」(Cybernetic Arm)', '臂', prices.cyberneticArm, '持物时额外瞄准摇晃为 0'],
+    ['prostheticbikehornarm', '「小丑喇叭臂」(Bike Horn Arm)', '臂', prices.bikeHornArm, `同侧手持槽固定装备喇叭，每 ${bikeHornArmExclusive.linkedItemReloadSeconds} 秒可响一次`],
   ];
   const items = inventory.map(([id, name, slot, price, effect]) => ({ id, name, slot, price, effect, width: 64, height: 64 }));
   return `<section id="prosthetic-items" class="item-reference prosthetic-reference"><h4>五种新增义肢的槽位、基价与效果</h4>

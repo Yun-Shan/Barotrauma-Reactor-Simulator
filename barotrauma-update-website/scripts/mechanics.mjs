@@ -1,4 +1,4 @@
-import { cropNames } from './catalog.mjs';
+import { cropLabel, cropNames } from './catalog.mjs';
 import { escape, panel, topicUrl } from './render.mjs';
 import { gardeningRecipes } from './farming-visuals.mjs';
 import { cropScreens } from './screens.mjs';
@@ -96,16 +96,6 @@ function light() {
     ${note('图中只有一盏同艇的生长灯。无遮挡时，照度从灯旁的 100 均匀降到距离 500 处的 0。取各藤格的平均位置测光，未长藤则取槽位。')}</div>`, 'mx-panel');
 }
 
-function products(base) {
-  const lanes = [['舱室内（有无背景板均同）','留在原地',false],['舱室外，同艇可附着背景板上','随艇移动',true],['舱室外，没有背景板','留在原地',false]];
-  return panel('潜艇移动后的箱体与未采集药材', `<div data-mx="attachment" class="mx-moving" data-moved="true">
-    <div class="mx-key mx-boat-key"><span><i></i>种植箱</span><span><i></i>未采集产物</span></div>
-    <div class="mx-tracks">${lanes.map(([condition,result,attached])=>`<div class="mx-track-row"><span>${condition}</span><div class="mx-track" aria-hidden="true"><i class="mx-box"></i><i class="mx-fruit ${attached?'mx-bound':''}"></i></div><b>${result}</b></div>`).join('')}</div>
-    ${controls('<button type="button" data-mx-move>回到生成时</button><span data-mx-position aria-live="polite">船已右移 200 像素</span>')}
-    ${note('离站时，只有已归属玩家艇的未采集产物会随艇保存，下一回合继续附着。联机以服务端的归属为准。')}<p><a href="${topicUrl('sites', base)}">各艘原版潜艇的舱外摆箱与补肥位置</a></p>
-    </div>`, 'mx-panel');
-}
-
 function fruitMix() {
   return `<p>爆弹石榴满株有 24 格，第 8 格就开始计时。长满后每 11 轮有 2.2% 的机会结果。抽中后，健康越高越容易出普通果。</p>` + panel('已经结果时，普通与突变爆弹石榴的概率', legend('普通爆弹石榴','突变爆弹石榴') + `<div class="mx-stack-rows">${[['旧版',95],['新版 · 低健康端',70],['新版 · 健康 50%',84],['新版 · 满健康',98]].map(([name,val])=>`<div><span>${name}</span><i aria-hidden="true" style="--share:${val}%"></i><b>${val}% / ${100-val}%</b></div>`).join('')}</div>`, 'mx-panel');
 }
@@ -113,12 +103,12 @@ function fruitMix() {
 function cropProfile(crops, base) {
   const records = crops.records.map(({id, new: item}) => ({
     id, name:cropNames[id], water:item.waterPercent, fertilizer:item.fertilizerPercent, light:item.light ?? [0,100],
-    health:item.fullyGrownHealth, vines:item.fullyGrownHealth/item.healthPerVine, seconds:item.approxDefaultSecondsPerUninterruptedGrowthAttempt,
+    health:item.fullyGrownHealth, vines:item.maxVineTiles, seconds:item.approxDefaultSecondsPerUninterruptedGrowthAttempt,
   }));
   const first = records[0];
   const metrics = [['水位','water','%'],['肥量','fertilizer','%'],['照度','light','']];
   return panel('各作物的养护条件与生长参数', `<div data-mx="crop">
-    ${controls(`<label>作物 <select data-mx-crop>${records.map(row=>`<option data-profile="${escape(JSON.stringify(row))}">${escape(row.name)}</option>`).join('')}</select></label>`)}
+    ${controls(`<label>作物 <select data-mx-crop>${records.map(row=>`<option value="${escape(row.name)}" data-profile="${escape(JSON.stringify(row))}">${escape(cropLabel(row.id))}</option>`).join('')}</select></label>`)}
     <nav class="farm-jumps" aria-label="当前作物的详细参数"><span>查详细参数</span>
       <a href="#table-生长与资源用量" data-farm-jump="growth">生长耗时</a>
       <a href="#table-环境区间与健康变化" data-farm-jump="environment">适宜环境与伤害</a>
@@ -134,7 +124,7 @@ function farming({crops, values}, base) {
   const original = crops.records.filter(record=>record.old.growable !== false);
   return {
     '新版植物参数': cropProfile(crops, base),
-    '旧版的水就是植株生命': table('五种原有作物的水分、肥料与健康', ['项目','旧版','新版'], [['浇水','直接增加植株生命','给箱体补水。实际加进的淡水会稀释盐分'],['施肥','有肥时养护间隔由约 1 秒缩至 0.5 秒','须满足作物的肥量要求，区间内多施不会加快长藤'],['健康上限','每种作物固定','按藤格数增长，未长藤时也有 1 格的上限']]),
+    '旧版的水就是植株生命': table('五种原有作物的水分、肥料与健康', ['项目','旧版','新版'], [['浇水','直接增加植株生命','给箱体补水。实际加进的淡水会稀释盐分'],['施肥','有肥时养护间隔由约 1 秒缩至 0.5 秒','须满足作物的肥量要求，区间内多施不会加快长藤'],['健康上限','每种作物固定','初始 100，每格按作物参数增加生命上限']]),
     '新版先结算生命再分别处理结果与长藤': table('爆弹石榴一轮养护的健康变化', ['环境（每轮 1 游戏秒）','盐度影响','水、肥、光照','本轮健康变化'], [
       ['无盐，水 8%、肥 5%、照度 2','0','−0.15、−0.10、−0.01','−0.26'],
       ['无盐，水肥光合适','0','恢复 +0.25','+0.25'],
@@ -142,21 +132,13 @@ function farming({crops, values}, base) {
     ], '先按盐度调整健康，再扣越界伤害。缺水缺光的活株只要藤格够多，仍会累计结果时间。长藤还要看结果扣肥后，剩余肥量是否合适。'),
     '箱体怎样累计与补跑': table('默认养护间隔下的补算轮数', ['累计游戏时间','本次结算','结算后余量'], [['1.0 秒','0 轮','1.0 秒'],['3.4 秒','3 轮','0.4 秒'],['≥ 50 秒','49 轮','1.0 秒']], '旧版一次最多结算一轮便清空计时。新版保留余量，只要剩余时间严格超过 1 秒，就再结算一轮。最多计入 50 秒，暂停模拟或关闭存档期间不计时。'),
     '长藤速度怎样比较': table('五种原有作物的长藤周期与健康上限', ['作物','旧无肥周期','旧有肥周期','新合格周期','生长系数（旧 → 新）','旧健康上限 → 新满株上限'], original.map(({id,old,new:next})=>[
-      cropNames[id],old.approxSecondsPerGrowthAttemptWithoutFertilizer+' 秒',old.approxSecondsPerGrowthAttemptWithContinuousFertilizer+' 秒',next.approxDefaultSecondsPerUninterruptedGrowthAttempt+' 秒',old.growthSpeed+' → '+next.growthSpeed,old.fullyGrownHealth+' → '+next.fullyGrownHealth,
+      cropLabel(id),old.approxSecondsPerGrowthAttemptWithoutFertilizer+' 秒',old.approxSecondsPerGrowthAttemptWithContinuousFertilizer+' 秒',next.approxDefaultSecondsPerUninterruptedGrowthAttempt+' 秒',old.growthSpeed+' → '+next.growthSpeed,old.fullyGrownHealth+' → '+next.fullyGrownHealth,
     ]), '周期均为游戏时间。旧值为近似值。新版条件越界就暂停计时，重新达标后接着累积。每次长几格取决于空间和随机分枝。'),
     '生长进度决定何时结果生命影响产物类型': fruitMix(),
     '光源与遮挡': light(),
-    '近满水箱里的药用材料': `<p>两格药材一轮耗水 1.8 单位，100 单位满箱一轮后就剩 98.2%。下轮开始前若没补回 99%，药材就会掉健康、暂停长藤。<code>water_%</code> 会取整，显示 99 时实际水位仍可能不够。</p>`,
-    '航行时药用产物会留在原地': products(base),
-    '药用植物的产出附着与采集': table('药材从主茎到结果', ['植株阶段','每次抽取生成产物的概率','产物位置'], [
-      ['仅主茎（1 格）','0%，已开始计时','没有可用分枝'],
-      ['水生酵母菌、史莱姆变形细菌（2 / 3 格）','约 0.133%','非主茎藤格'],
-      ['五种药材各自长满（2 / 2 或 3 / 3 格）','0.2%','随机选一个非主茎藤格'],
-    ], '只计本轮养护后仍存活的植株，每满 11 个合格轮次抽一次，每次成功生成一件。'),
     '种植箱与自动照料': `<p>断电只停监测。植株仍能长藤、结果，船员和机器人也能照料。如果生长灯一并熄灭，需要光照的作物仍会受影响。</p>` + gardeningRecipes(values),
     '浇水施肥和盐度': table('箱体的淡水、海水与肥料', ['来源','每游戏秒增加','附带效果'], [['喷壶 · 淡水','10 单位水','按实际加水量稀释盐分'],['箱体浸水 · 海水','33 单位水','盐度增加 0.025 个百分点，上限 3.5%'],['使用肥料','10 单位肥','肥料耐久减少 10']], '50 单位水、盐度 1.75% 的箱子，加进 10 单位淡水后盐度约为 1.46%。满箱无法再加水，继续喷洒也不会稀释盐分。'),
-    '检查清空与机器人照料': table('园艺命令的补水门槛', ['作物','适宜水位','开始补水','完成补水'], [['烟草藤','40–60%','低于 50%','高于 55%'],['五种药用作物','99–100%','低于 99.5%','高于 99.75%']], '开始线取适宜区间的中点，完成线取从下限到上限的 75% 处。喷壶分步加水，最后一次喷洒可能使实际水位略高于完成线。'),
-    '同时有过湿和盐度时的恢复判断': `<p>以爆弹石榴为例，健康上限 210、盐度 2%、水位高出上限 5 个百分点时，过湿预计损失 20.7 点，盐害另损失约 40 点。当前只有 55 点健康，估算撑不到恢复。按原版单槽箱、肥量和光照合适、水位降至下限再补水计算。若补入淡水稀释了盐分，实际盐害可能更低。</p>`,
+    '检查清空与机器人照料': table('园艺命令的补水门槛', ['作物','适宜水位','开始补水','完成补水'], [['烟草藤','40–60%','低于 50%','高于 55%'],['五种药用作物','95–100%','低于 97.5%','高于 98.75%']], '开始线取适宜区间的中点，完成线取从下限到上限的 75% 处。喷壶分步加水，最后一次喷洒可能使实际水位略高于完成线。'),
   };
 }
 

@@ -1,4 +1,4 @@
-import { cropNames, openingTypes, resourceStates, topics } from './catalog.mjs';
+import { cropLabel, resourceStates, topics } from './catalog.mjs';
 import { bars, compare, count, escape, panel, topicUrl } from './render.mjs';
 import { pulseAmmoTable } from './item-tables.mjs';
 import { referenceTable } from './reference-table.mjs';
@@ -45,42 +45,18 @@ function rangeCell([low, high], unit) {
 function medicinalRanges(crops) {
   const medicinal = crops.records.filter(crop => crop.old.growable === false);
   return panel('新增药用作物的种植条件', `
-    <p>五种药材都需要 99–100% 水位。肥量按箱体容量计，照度范围为 0–100。</p>
+    <p>五种药材当前都需要 95–100% 水位，首发下限为 99%。肥量按箱体容量计，照度范围为 0–100。</p>
     <table class="comparison"><caption class="sr-only">水位达标时，各药材的适宜肥量和照度</caption>
       <thead><tr><th scope="col">药用作物</th><th scope="col">肥量</th><th scope="col">照度</th></tr></thead>
-      <tbody>${medicinal.map(({ id, new: crop }) => `<tr><th scope="row">${escape(cropNames[id])}</th>
+      <tbody>${medicinal.map(({ id, new: crop }) => `<tr><th scope="row">${escape(cropLabel(id))}</th>
         ${rangeCell(crop.fertilizerPercent, '%')}${rangeCell(crop.light ?? [0, 100], '')}</tr>`).join('')}</tbody>
     </table>
     <a class="text-link" href="#环境区间与健康变化">十种作物的环境区间和越界伤害</a>`);
 }
 
-function vesselBars(ships, base) {
-  const sorted = [...ships].sort((left, right) => right.maximum - left.maximum || left.localizedName.localeCompare(right.localizedName, 'zh-CN'));
-  const maximum = sorted[0].maximum;
-  return panel('各艇同一喷口能覆盖的种植箱数', `
-    <p>两列都含原箱。调整喷口后，取同一开口旁同时通过施肥与产物附着检查的最大箱组。</p>
-    <p class="chart-note"><span class="legend teal"></span> 原喷口（箱） <span class="legend amber"></span> 调整后的喷口（箱）</p>
-    <div class="vessel-bar-columns">
-      ${Object.entries(openingTypes).map(([group, label]) => `<section><h4>${label}</h4><ul class="vessel-bars">
-        ${sorted.filter((ship) => ship.group === group).map((ship) => `<li>
-          <a href="${topicUrl('vessels', base)}#${encodeURIComponent(ship.anchor)}">
-            <span>${escape(ship.localizedName)}</span>
-            <span class="vessel-pair" aria-hidden="true">
-              <span style="--amount:${ship.marked / maximum * 100}%"></span>
-              <span style="--amount:${ship.maximum / maximum * 100}%"></span>
-            </span>
-            <strong><span class="sr-only">原喷口</span>${ship.marked}<span aria-hidden="true"> → </span><span class="sr-only">箱，调整后</span>${ship.maximum}<span class="sr-only">箱</span></strong>
-          </a>
-        </li>`).join('')}
-      </ul></section>`).join('')}
-    </div>
-    <p class="chart-note">箱宽 64 单位。两端箱心相距 63 时，共用喷口只有 1 单位的横向余量，不含端点。</p>`, 'vessel-bar-panel');
-}
-
 export function topicVisuals(key, model, base) {
   const { resources, topicCounts } = model;
   const perTopic = {
-    vessels: () => note(`原装外门 ${model.ships.filter(ship => ship.group === 'door').length} 艘，切墙 ${model.ships.filter(ship => ship.group === 'cut').length} 艘。已验证箱数含原箱。`),
     sources: () => grid(topicEntryCounts(topicCounts, base), chartTable('两份原版快照的资源文件差异', Object.entries(resourceStates).map(([state, label]) => ({
       label, value: resources.counts[state], color: state === 'modified' ? 'teal' : 'amber', href: `#resource-index-${state}`,
     })), { unit: ' 个文件' }, '每个有实际内容差异的文件计一次。一个文件可以包含多项游戏改动。')),
@@ -97,19 +73,6 @@ export function sectionVisuals(key, model, base) {
       <dl class="port-matrix">${smallPlanter.outputs.map(port => `<div><dt><code>${escape(port)}</code></dt><dd>${escape(planterReadings[port])}</dd></div>`).join('')}</dl>
       ${note(`小号和大型种植箱的额定功率均为 ${smallPlanter.powerKw} kW，最低电压为 ${smallPlanter.minimumVoltage}。断电时五路信号停发，手动浇水和施肥仍可进行。`)}`),
   };
-  if (key === 'sites') {
-    const chartFor = (group) => chartTable(`${openingTypes[group]} · 关门后仍连通的舱室面积占比`, model.ships
-      .filter((ship) => ship.group === group)
-      .sort((a, b) => a.exposedAreaPercent - b.exposedAreaPercent)
-      .map((ship) => ({ label: ship.localizedName, value: ship.exposedAreaPercent, href: `${topicUrl('vessels', base)}#${encodeURIComponent(ship.anchor)}` })),
-      { maximum: 25, ticks: ['0%', '5%', '10%', '15%', '20%', '25%'], unit: '%' },
-      '先关逐艇表指定的隔离门，再按仍与开口相通的舱室矩形面积估算，占全艇舱室总面积的比例。估算计入水传感器直接打开的排水通路。');
-    return {
-      '可以用原装外门': chartFor('door'),
-      '需要切穿一段墙': chartFor('cut'),
-      '同一个喷口能同时补肥的箱数': vesselBars(model.ships, base),
-    };
-  }
   if (key === 'power') {
     return {
       '脉冲激光pulse-laser弹药和充放电': pulseAmmoTable(values, base),

@@ -1,0 +1,5048 @@
+{
+  "baselineVersion": "1.15.33.2",
+  "targetVersion": "1.15.36.0",
+  "scope": "Changed Simplified Chinese named game entries, matched to English by text tag",
+  "count": 630,
+  "entries": [
+    {
+      "key": "afflictionname.acidreaction",
+      "old": "酸抗弱化",
+      "new": "木卫二精酿效果",
+      "english": "Europabrew's effects",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.downwiththeship",
+      "old": "与舰休戚",
+      "new": "与舰共存亡",
+      "english": "Down with the Ship",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.drunk",
+      "old": "酒精中毒",
+      "new": "醉酒",
+      "english": "Drunk",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.excellentmorale",
+      "old": "亢进士气",
+      "new": "士气极佳",
+      "english": "Excellent Morale",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.hallucinating",
+      "old": "眩晕",
+      "new": "头晕目眩",
+      "english": "Vertigo",
+      "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
+      "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
+    },
+    {
+      "key": "afflictionname.haste",
+      "old": "极速",
+      "new": "亢奋",
+      "english": "Hyperactivity",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.husksymbiosis",
+      "old": "画皮共生体",
+      "new": "画皮共生",
+      "english": "Husk symbiosis",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "afflictionname.implacable",
+      "old": "破釜沉舟",
+      "new": "不屈不挠",
+      "english": "Implacable",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.pressureresistance",
+      "old": "压力适应",
+      "new": "压力抗性",
+      "english": "Pressure resistance",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.skillfulmelodies",
+      "old": "驾轻就熟",
+      "new": "娴熟旋律",
+      "english": "Skillful Melodies",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "charactername.ignatiusmay",
+      "old": "伊格纳修斯·梅",
+      "new": "伊格内修斯·梅",
+      "english": "Ignatius May",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "charactername.jestmaster",
+      "old": "恶作剧大师",
+      "new": "弄臣导师",
+      "english": "Jestmaster",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "charactername.prophetofsierpinsk",
+      "old": "艾福·格兰博士",
+      "new": "阿夫·格兰博士",
+      "english": "Dr. af Grann",
+      "oldSource": "SimplifiedChineseVanillaEndgame.xml",
+      "newSource": "SimplifiedChineseVanillaEndgame.xml"
+    },
+    {
+      "key": "charactername.securityinstructor",
+      "old": "佩雷兹士官",
+      "new": "佩雷兹军官",
+      "english": "Ofc. Pérez",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "charactername.sootman",
+      "old": "烟熏人",
+      "new": "烟鬼",
+      "english": "Sootman",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "charactername.victoriapetran",
+      "old": "维多利亚·培德兰",
+      "new": "维多利亚·佩特兰",
+      "english": "Victoria Petran",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.acoscomponent",
+      "old": "角A余弦组件",
+      "new": "反余弦组件",
+      "english": "Acos Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.aliendoor",
+      "old": "异星门扉",
+      "new": "异星门",
+      "english": "Alien Door",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.alienhatchwbuttons",
+      "old": "带按键的异星舱门",
+      "new": "带按键的异星舱口",
+      "english": "Alien Hatch with Buttons",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.arrowdown",
+      "old": "向下箭头",
+      "new": "下箭头",
+      "english": "Arrow Down",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.arrowleft",
+      "old": "向左箭头",
+      "new": "左箭头",
+      "english": "Arrow Left",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.arrowright",
+      "old": "向右箭头",
+      "new": "右箭头",
+      "english": "Arrow Right",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.arrowup",
+      "old": "向上箭头",
+      "new": "上箭头",
+      "english": "Arrow Up",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.asincomponent",
+      "old": "角A正弦组件",
+      "new": "反正弦组件",
+      "english": "Asin Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.atancomponent",
+      "old": "角A正切组件",
+      "new": "反正切组件",
+      "english": "Atan Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.batterycell",
+      "old": "蓄电池",
+      "new": "电池",
+      "english": "Battery Cell",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.bgorangepanels",
+      "old": "后墙橙色面板",
+      "new": "橙色面板背景墙",
+      "english": "Back Wall Orange Panels",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.bgorangepanelwindow",
+      "old": "后墙橙色面板窗口",
+      "new": "橙色面板带窗背景墙",
+      "english": "Back Wall Orange Panels Window",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.bgpanels",
+      "old": "后墙板块",
+      "new": "面板背景墙",
+      "english": "Back Wall Panels",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.bgpanelswindow",
+      "old": "后墙窗户",
+      "new": "带窗背景墙",
+      "english": "Back Wall Window",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.bilgepump",
+      "old": "淤水泵",
+      "new": "舱底水泵",
+      "english": "Bilge Pump",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.bluejumpsuit",
+      "old": "蓝色消防服",
+      "new": "蓝色连体服",
+      "english": "Blue Jumpsuit",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.bluejumpsuit2",
+      "old": "机械师的连身裤",
+      "new": "机械师的连体服",
+      "english": "Mechanic's Jumpsuit",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.bookofchalices1",
+      "old": "圣餐之书：三重蜕变",
+      "new": "《圣杯之书：三种蜕变》",
+      "english": "Book of Chalices: The Three Metamorphoses",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.bookofchalices2",
+      "old": "圣杯之书：化身浪潮的先驱",
+      "new": "《圣杯之书：论成为潮汐先驱》",
+      "english": "Book of Chalices: On Becoming a Herald of the Tide",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.bwbc",
+      "old": "后墙压舱C",
+      "new": "压载背景墙C",
+      "english": "Back Wall Ballast C",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.cabinslabel",
+      "old": "客舱标签",
+      "new": "舱室标签",
+      "english": "Cabins Label",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.cableholderhorizontal",
+      "old": "电缆架 水平",
+      "new": "水平线缆架",
+      "english": "Cable Holder Horizontal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.cableholdervertical",
+      "old": "电缆架 垂直",
+      "new": "垂直线缆架",
+      "english": "Cable Holder Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.captainscap1",
+      "old": "老水手帽",
+      "new": "老兵帽",
+      "english": "Veteran's Cap",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.captainscap2",
+      "old": "叛徒之帽",
+      "new": "叛逆者之帽",
+      "english": "Renegade's Hat",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.captainsuniform1",
+      "old": "老水手夹克",
+      "new": "老兵夹克",
+      "english": "Veteran's Jacket",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.captainsuniform2",
+      "old": "叛徒夹克",
+      "new": "叛逆者夹克",
+      "english": "Renegade's Jacket",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.ceilcomponent",
+      "old": "上整组件",
+      "new": "向上取整组件",
+      "english": "Ceil Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.chaingunbolt",
+      "old": "连射炮爆矢",
+      "new": "连射炮弹丸",
+      "english": "Chaingun Bolt",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.chemicalcratedamaged",
+      "old": "泄露的化学品箱",
+      "new": "泄漏的化学品箱",
+      "english": "Leaking Chemical Crate",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.circuitbox",
+      "old": "配电箱",
+      "new": "电路盒",
+      "english": "Circuit Box",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.cleanbgwall",
+      "old": "后墙清洁",
+      "new": "干净背景墙",
+      "english": "Back Wall Clean",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.clownexosuit",
+      "old": "乐子3000",
+      "new": "乐子人3000",
+      "english": "Funbringer 3000",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.coilgunbolt",
+      "old": "电磁炮爆矢",
+      "new": "电磁炮弹丸",
+      "english": "Coilgun Bolt",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.coilgunboltexplosive",
+      "old": "爆破电磁炮爆矢",
+      "new": "爆破电磁炮弹丸",
+      "english": "Exploding Coilgun Bolt",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.coilgunboltpiercing",
+      "old": "穿甲电磁炮爆矢",
+      "new": "穿甲电磁炮弹丸",
+      "english": "Piercing Coilgun Bolt",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.commandlabel",
+      "old": "舰桥标签",
+      "new": "指挥标签",
+      "english": "Command Label",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.concatcomponent",
+      "old": "连接组件",
+      "new": "拼接组件",
+      "english": "Concatenation Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.crackedwall1",
+      "old": "开裂墙体装饰",
+      "new": "破裂墙贴花",
+      "english": "Cracked Wall Decal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.cultistrobes",
+      "old": "异教徒长袍",
+      "new": "邪教徒长袍",
+      "english": "Cultist Robes",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.cymbals",
+      "old": "摄魂钹",
+      "new": "摄魂矿大镲",
+      "english": "Dementonite Cymbals",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.decobarrier1",
+      "old": "保护性屏障",
+      "new": "防护栏",
+      "english": "Protective Barrier",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.decopanel1",
+      "old": "装饰板",
+      "new": "装饰面板",
+      "english": "Decorative Panel",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.decorativelabel",
+      "old": "装饰性的标签。",
+      "new": "装饰性标签。",
+      "english": "A decorative label.",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.decowire1",
+      "old": "装饰线",
+      "new": "装饰线缆",
+      "english": "Decorative Wire",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.deliriumineantidote",
+      "old": "谵妄解药",
+      "new": "谵妄毒剂解药",
+      "english": "Deliriumine Antidote",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.demultiplexercomponent",
+      "old": "输出选择器元件",
+      "new": "输出选择器组件",
+      "english": "Output Selector Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.depletedfuelbolt",
+      "old": "贫化燃料爆矢",
+      "new": "贫化燃料弹丸",
+      "english": "Depleted Fuel Bolt",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.door",
+      "old": "手动门",
+      "new": "自定义门",
+      "english": "Custom Door",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.exta_front",
+      "old": "潜艇船首A",
+      "new": "潜艇首部件A",
+      "english": "Submarine Bow A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.exta_tail",
+      "old": "尾翼旧A",
+      "new": "旧尾鳍A",
+      "english": "Tail Fin Old A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_b",
+      "old": "后墙压舱A1",
+      "new": "压载背景墙A1",
+      "english": "Back Wall Ballast A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_bp",
+      "old": "后墙压舱A2",
+      "new": "压载背景墙A2",
+      "english": "Back Wall Ballast A2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_c1",
+      "old": "后墙C1",
+      "new": "背景墙C1",
+      "english": "Back Wall C1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_c2",
+      "old": "后墙C2",
+      "new": "背景墙C2",
+      "english": "Back Wall C2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_c3",
+      "old": "后墙C3",
+      "new": "背景墙C3",
+      "english": "Back Wall C3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_d1",
+      "old": "后墙D1",
+      "new": "背景墙D1",
+      "english": "Back Wall D1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_d2",
+      "old": "后墙D2",
+      "new": "背景墙D2",
+      "english": "Back Wall D2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_d3",
+      "old": "后墙D3",
+      "new": "背景墙D3",
+      "english": "Back Wall D3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_e",
+      "old": "后墙E",
+      "new": "背景墙E",
+      "english": "Back Wall E",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_e2",
+      "old": "后墙E2",
+      "new": "背景墙E2",
+      "english": "Back Wall E2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_g1",
+      "old": "后墙G1",
+      "new": "背景墙G1",
+      "english": "Back Wall G1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_g2",
+      "old": "后墙 G2",
+      "new": "背景墙G2",
+      "english": "Back Wall G2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_g3",
+      "old": "后墙G3",
+      "new": "背景墙G3",
+      "english": "Back Wall G3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_h1",
+      "old": "后墙 H1",
+      "new": "背景墙H1",
+      "english": "Back Wall H1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_i1",
+      "old": "前哨站墙1",
+      "new": "哨站墙1",
+      "english": "Outpost Wall 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_i2",
+      "old": "前哨站墙2",
+      "new": "哨站墙2",
+      "english": "Outpost Wall 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_wall_i3",
+      "old": "前哨站墙3",
+      "new": "哨站墙3",
+      "english": "Outpost Wall 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ff_x_wall_cables",
+      "old": "带电缆的大型水平内墙",
+      "new": "大型水平带缆内墙",
+      "english": "Large Horizontal Inside Wall With Cables",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabelt01",
+      "old": "长尾翼饰带1",
+      "new": "鳍翼带1",
+      "english": "Fin Wing Belt 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabelt02",
+      "old": "长尾翼饰带2",
+      "new": "鳍翼带2",
+      "english": "Fin Wing Belt 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabelt03",
+      "old": "长尾翼饰带3",
+      "new": "鳍翼带3",
+      "english": "Fin Wing Belt 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabelt04",
+      "old": "长尾翼饰带4",
+      "new": "鳍翼带4",
+      "english": "Fin Wing Belt 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabelt05",
+      "old": "长尾翼饰带5",
+      "new": "鳍翼带5",
+      "english": "Fin Wing Belt 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabelt06",
+      "old": "长尾翼饰带6",
+      "new": "鳍翼带6",
+      "english": "Fin Wing Belt 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge01",
+      "old": "长尾翼边缘1",
+      "new": "鳍翼边缘1",
+      "english": "Fin Wing Edge 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge02",
+      "old": "长尾翼边缘2",
+      "new": "鳍翼边缘2",
+      "english": "Fin Wing Edge 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge03",
+      "old": "长尾翼边缘3",
+      "new": "鳍翼边缘3",
+      "english": "Fin Wing Edge 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge04",
+      "old": "长尾翼边缘4",
+      "new": "鳍翼边缘4",
+      "english": "Fin Wing Edge 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge05",
+      "old": "长尾翼边缘5",
+      "new": "鳍翼边缘5",
+      "english": "Fin Wing Edge 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge06",
+      "old": "长尾翼边缘6",
+      "new": "鳍翼边缘6",
+      "english": "Fin Wing Edge 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge07",
+      "old": "长尾翼边缘7",
+      "new": "鳍翼边缘7",
+      "english": "Fin Wing Edge 7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyedge08",
+      "old": "长尾翼边缘8",
+      "new": "鳍翼边缘8",
+      "english": "Fin Wing Edge 8",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside01",
+      "old": "长尾翼内侧1",
+      "new": "鳍翼内侧1",
+      "english": "Fin Wing Inside 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside02",
+      "old": "长尾翼内侧2",
+      "new": "鳍翼内侧2",
+      "english": "Fin Wing Inside 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside03",
+      "old": "长尾翼内侧3",
+      "new": "鳍翼内侧3",
+      "english": "Fin Wing Inside 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside04",
+      "old": "长尾翼内侧4",
+      "new": "鳍翼内侧4",
+      "english": "Fin Wing Inside 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside05",
+      "old": "长尾翼内侧5",
+      "new": "鳍翼内侧5",
+      "english": "Fin Wing Inside 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside06",
+      "old": "长尾翼内侧6",
+      "new": "鳍翼内侧6",
+      "english": "Fin Wing Inside 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside08",
+      "old": "长尾翼内侧8",
+      "new": "鳍翼内侧8",
+      "english": "Fin Wing Inside 8",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside11",
+      "old": "长尾翼内侧9",
+      "new": "鳍翼内侧9",
+      "english": "Fin Wing Inside 9",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside12",
+      "old": "长尾翼内侧10",
+      "new": "鳍翼内侧10",
+      "english": "Fin Wing Inside 10",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside13",
+      "old": "长尾翼内侧11",
+      "new": "鳍翼内侧11",
+      "english": "Fin Wing Inside 11",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside14",
+      "old": "长尾翼内侧12",
+      "new": "鳍翼内侧12",
+      "english": "Fin Wing Inside 12",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside15",
+      "old": "长尾翼内侧13",
+      "new": "鳍翼内侧13",
+      "english": "Fin Wing Inside 13",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finabodyinside16",
+      "old": "长尾翼内侧14",
+      "new": "鳍翼内侧14",
+      "english": "Fin Wing Inside 14",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner01",
+      "old": "长尾翼转角1",
+      "new": "鳍翼角1",
+      "english": "Fin Wing Corner 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner02",
+      "old": "长尾翼转角2",
+      "new": "鳍翼角2",
+      "english": "Fin Wing Corner 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner03",
+      "old": "长尾翼转角3",
+      "new": "鳍翼角3",
+      "english": "Fin Wing Corner 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner04",
+      "old": "长尾翼转角4",
+      "new": "鳍翼角4",
+      "english": "Fin Wing Corner 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner05",
+      "old": "长尾翼转角5",
+      "new": "鳍翼角5",
+      "english": "Fin Wing Corner 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner06",
+      "old": "长尾翼转角6",
+      "new": "鳍翼角6",
+      "english": "Fin Wing Corner 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner07",
+      "old": "长尾翼转角7",
+      "new": "鳍翼角7",
+      "english": "Fin Wing Corner 7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner08",
+      "old": "长尾翼转角8",
+      "new": "鳍翼角8",
+      "english": "Fin Wing Corner 8",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner09",
+      "old": "长尾翼转角9",
+      "new": "鳍翼角9",
+      "english": "Fin Wing Corner 9",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner11",
+      "old": "长尾翼转角10",
+      "new": "鳍翼角10",
+      "english": "Fin Wing Corner 10",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner12",
+      "old": "长尾翼转角11",
+      "new": "鳍翼角11",
+      "english": "Fin Wing Corner 11",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner13",
+      "old": "长尾翼转角12",
+      "new": "鳍翼角12",
+      "english": "Fin Wing Corner 12",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner14",
+      "old": "长尾翼转角13",
+      "new": "鳍翼角13",
+      "english": "Fin Wing Corner 13",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finacorner15",
+      "old": "长尾翼转角14",
+      "new": "鳍翼角14",
+      "english": "Fin Wing Corner 14",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco01",
+      "old": "尾翼装饰 1",
+      "new": "鳍装饰1",
+      "english": "Fin Deco 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco02",
+      "old": "尾翼装饰 2",
+      "new": "鳍装饰2",
+      "english": "Fin Deco 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco03",
+      "old": "尾翼装饰 3",
+      "new": "鳍装饰3",
+      "english": "Fin Deco 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco04",
+      "old": "尾翼装饰 4",
+      "new": "鳍装饰4",
+      "english": "Fin Deco 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco05",
+      "old": "尾翼装饰 5",
+      "new": "鳍装饰5",
+      "english": "Fin Deco 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco06",
+      "old": "尾翼装饰 6",
+      "new": "鳍装饰6",
+      "english": "Fin Deco 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco07",
+      "old": "尾翼装饰 7",
+      "new": "鳍装饰7",
+      "english": "Fin Deco 7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco08",
+      "old": "尾翼装饰 8",
+      "new": "鳍装饰8",
+      "english": "Fin Deco 8",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco09",
+      "old": "尾翼装饰 9",
+      "new": "鳍装饰9",
+      "english": "Fin Deco 9",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finadeco10",
+      "old": "尾翼装饰 10",
+      "new": "鳍装饰10",
+      "english": "Fin Deco 10",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finapatch01",
+      "old": "尾翼贴片1",
+      "new": "鳍补丁1",
+      "english": "Fin Patch 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finapatch02",
+      "old": "尾翼贴片2",
+      "new": "鳍补丁2",
+      "english": "Fin Patch 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finapatch03",
+      "old": "尾翼贴片3",
+      "new": "鳍补丁3",
+      "english": "Fin Patch 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finapatch04",
+      "old": "尾翼贴片4",
+      "new": "鳍补丁4",
+      "english": "Fin Patch 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finapatch05",
+      "old": "尾翼贴片5",
+      "new": "鳍补丁5",
+      "english": "Fin Patch 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart01",
+      "old": "长尾翼G 2",
+      "new": "鳍翼G2",
+      "english": "Fin Wing G 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart02",
+      "old": "长尾翼G 1",
+      "new": "鳍翼G1",
+      "english": "Fin Wing G 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart03",
+      "old": "长尾翼E 2",
+      "new": "鳍翼E2",
+      "english": "Fin Wing E 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart04",
+      "old": "长尾翼E 1",
+      "new": "鳍翼E1",
+      "english": "Fin Wing E 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart05",
+      "old": "长尾翼D 2",
+      "new": "鳍翼D2",
+      "english": "Fin Wing D 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart06",
+      "old": "长尾翼D 1",
+      "new": "鳍翼D1",
+      "english": "Fin Wing D 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart07",
+      "old": "长尾翼F 2",
+      "new": "鳍翼F2",
+      "english": "Fin Wing F 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart08",
+      "old": "长尾翼F 1",
+      "new": "鳍翼F1",
+      "english": "Fin Wing F 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart09",
+      "old": "弯长尾翼A 1",
+      "new": "鳍翼曲段A1",
+      "english": "Fin Wing Curve A 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart10",
+      "old": "弯长尾翼A 2",
+      "new": "鳍翼曲段A2",
+      "english": "Fin Wing Curve A 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart11",
+      "old": "长尾翼E 4",
+      "new": "鳍翼E4",
+      "english": "Fin Wing E 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart12",
+      "old": "长尾翼E 3",
+      "new": "鳍翼E3",
+      "english": "Fin Wing E 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart13",
+      "old": "长尾翼D 5",
+      "new": "鳍翼D5",
+      "english": "Fin Wing D 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart14",
+      "old": "长尾翼D 6",
+      "new": "鳍翼D6",
+      "english": "Fin Wing D 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart15",
+      "old": "长尾翼D 3",
+      "new": "鳍翼D3",
+      "english": "Fin Wing D 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart16",
+      "old": "长尾翼D 4",
+      "new": "鳍翼D4",
+      "english": "Fin Wing D 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart17",
+      "old": "长尾翼部分1",
+      "new": "鳍翼部件1",
+      "english": "Fin Wing Part 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart18",
+      "old": "长尾翼部分2",
+      "new": "鳍翼部件2",
+      "english": "Fin Wing Part 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart19",
+      "old": "尾翼贴纸2",
+      "new": "鳍贴花2",
+      "english": "Fin Decal 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart20",
+      "old": "尾翼贴纸1",
+      "new": "鳍贴花1",
+      "english": "Fin Decal 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart21",
+      "old": "长尾翼部分3",
+      "new": "鳍翼部件3",
+      "english": "Fin Wing Part 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart22",
+      "old": "尾翼特殊部分1",
+      "new": "鳍特殊部件1",
+      "english": "Fin Special Part 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart23",
+      "old": "尾翼特殊部分2",
+      "new": "鳍特殊部件2",
+      "english": "Fin Special Part 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart24",
+      "old": "尾翼特殊部分3",
+      "new": "鳍特殊部件3",
+      "english": "Fin Special Part 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart25",
+      "old": "尾翼特殊部分4",
+      "new": "鳍特殊部件4",
+      "english": "Fin Special Part 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart26",
+      "old": "尾翼特殊部分5",
+      "new": "鳍特殊部件5",
+      "english": "Fin Special Part 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart27",
+      "old": "尾翼特殊部分6",
+      "new": "鳍特殊部件6",
+      "english": "Fin Special Part 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart28",
+      "old": "尾翼墙1",
+      "new": "鳍墙1",
+      "english": "Fin Wall 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart29",
+      "old": "尾翼墙2",
+      "new": "鳍墙2",
+      "english": "Fin Wall 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart30",
+      "old": "尾翼墙3",
+      "new": "鳍墙3",
+      "english": "Fin Wall 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart31",
+      "old": "尾翼墙4",
+      "new": "鳍墙4",
+      "english": "Fin Wall 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart32",
+      "old": "尾翼墙5",
+      "new": "鳍墙5",
+      "english": "Fin Wall 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart33",
+      "old": "尾翼墙6",
+      "new": "鳍墙6",
+      "english": "Fin Wall 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart34",
+      "old": "长尾翼A 1",
+      "new": "鳍翼A1",
+      "english": "Fin Wing A 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart35",
+      "old": "长尾翼A 2",
+      "new": "鳍翼A2",
+      "english": "Fin Wing A 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart36",
+      "old": "长尾翼B 3",
+      "new": "鳍翼B3",
+      "english": "Fin Wing B 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart37",
+      "old": "长尾翼部分4",
+      "new": "鳍翼部件4",
+      "english": "Fin Wing Part 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart38",
+      "old": "长尾翼B 2",
+      "new": "鳍翼B2",
+      "english": "Fin Wing B 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart39",
+      "old": "长尾翼B 1",
+      "new": "鳍翼B1",
+      "english": "Fin Wing B 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart40",
+      "old": "长尾翼A 4",
+      "new": "鳍翼A4",
+      "english": "Fin Wing A 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart41",
+      "old": "长尾翼A 3",
+      "new": "鳍翼A3",
+      "english": "Fin Wing A 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart42",
+      "old": "长尾翼A 5",
+      "new": "鳍翼A5",
+      "english": "Fin Wing A 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart43",
+      "old": "长尾翼C 3",
+      "new": "鳍翼C3",
+      "english": "Fin Wing C 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart44",
+      "old": "长尾翼C 4",
+      "new": "鳍翼C4",
+      "english": "Fin Wing C 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart45",
+      "old": "长尾翼C 2",
+      "new": "鳍翼C2",
+      "english": "Fin Wing C 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart46",
+      "old": "长尾翼C 1",
+      "new": "鳍翼C1",
+      "english": "Fin Wing C 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart47",
+      "old": "长尾翼部分5",
+      "new": "鳍翼部件5",
+      "english": "Fin Wing Part 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart48",
+      "old": "长尾翼部分6",
+      "new": "鳍翼部件6",
+      "english": "Fin Wing Part 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart49",
+      "old": "长尾翼部分7",
+      "new": "鳍翼部件7",
+      "english": "Fin Wing Part 7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart50",
+      "old": "长尾翼部分8",
+      "new": "鳍翼部件8",
+      "english": "Fin Wing Part 8",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart52",
+      "old": "长尾翼部分9",
+      "new": "鳍翼部件9",
+      "english": "Fin Wing Part 9",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart53",
+      "old": "弯长尾翼B 1",
+      "new": "鳍翼曲段B1",
+      "english": "Fin Wing Curve B 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart54",
+      "old": "弯长尾翼B 2",
+      "new": "鳍翼曲段B2",
+      "english": "Fin Wing Curve B 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart55",
+      "old": "弯长尾翼C 1",
+      "new": "鳍翼曲段C1",
+      "english": "Fin Wing Curve C 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart56",
+      "old": "弯长尾翼C 2",
+      "new": "鳍翼曲段C2",
+      "english": "Fin Wing Curve C 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart57",
+      "old": "长尾翼部分10",
+      "new": "鳍翼部件10",
+      "english": "Fin Wing Part 10",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart58",
+      "old": "长尾翼部分11",
+      "new": "鳍翼部件11",
+      "english": "Fin Wing Part 11",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart59",
+      "old": "长尾翼部分12",
+      "new": "鳍翼部件12",
+      "english": "Fin Wing Part 12",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart60",
+      "old": "长尾翼部分13",
+      "new": "鳍翼部件13",
+      "english": "Fin Wing Part 13",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart61",
+      "old": "长尾翼部分14",
+      "new": "鳍翼部件14",
+      "english": "Fin Wing Part 14",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart62",
+      "old": "长尾翼部分15",
+      "new": "鳍翼部件15",
+      "english": "Fin Wing Part 15",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart63",
+      "old": "长尾翼部分16",
+      "new": "鳍翼部件16",
+      "english": "Fin Wing Part 16",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart64",
+      "old": "长尾翼部分17",
+      "new": "鳍翼部件17",
+      "english": "Fin Wing Part 17",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart65",
+      "old": "长尾翼部分18",
+      "new": "鳍翼部件18",
+      "english": "Fin Wing Part 18",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart66",
+      "old": "长尾翼部分19",
+      "new": "鳍翼部件19",
+      "english": "Fin Wing Part 19",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart67",
+      "old": "长尾翼C 5",
+      "new": "鳍翼C5",
+      "english": "Fin Wing C 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart68",
+      "old": "长尾翼C 6",
+      "new": "鳍翼C6",
+      "english": "Fin Wing C 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart69",
+      "old": "长尾翼部分20",
+      "new": "鳍翼部件20",
+      "english": "Fin Wing Part 20",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart70",
+      "old": "长尾翼部分21",
+      "new": "鳍翼部件21",
+      "english": "Fin Wing Part 21",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart71",
+      "old": "长尾翼部分22",
+      "new": "鳍翼部件22",
+      "english": "Fin Wing Part 22",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart72",
+      "old": "尾翼装饰 11",
+      "new": "鳍装饰11",
+      "english": "Fin Deco 11",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finawingpart73",
+      "old": "长尾翼部分23",
+      "new": "鳍翼部件23",
+      "english": "Fin Wing Part 23",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.finbodyinside07",
+      "old": "长尾翼内侧7",
+      "new": "鳍翼内侧7",
+      "english": "Fin Wing Inside 7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.floorcomponent",
+      "old": "下整组件",
+      "new": "向下取整组件",
+      "english": "Floor Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.frontfchaina1",
+      "old": "前链1",
+      "new": "前链条1",
+      "english": "Front Chain 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.frontfchaina2",
+      "old": "前链2",
+      "new": "前链条2",
+      "english": "Front Chain 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.fulguriumbatterycell",
+      "old": "雷素蓄电池",
+      "new": "雷素电池",
+      "english": "Fulgurium Battery Cell",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.gap",
+      "old": "缝隙",
+      "new": "缺口",
+      "english": "Gap",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.hammerheadribs",
+      "old": "锤头煞肋排",
+      "new": "锤头煞肋骨",
+      "english": "Hammerhead Ribs",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.hatch",
+      "old": "手动舱口",
+      "new": "自定义舱口",
+      "english": "Custom Hatch",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.hatchwbuttons",
+      "old": "按键舱门",
+      "new": "按键舱口",
+      "english": "Hatch with Buttons",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.honkmotherianscriptures1",
+      "old": "小丑圣经：欢乐九章(I-III)",
+      "new": "小丑圣母圣经：欢乐九柱（I-III）",
+      "english": "Honkmotherian Scriptures: The Nine Pillars of Fun (I-III)",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.honkmotherianscriptures2",
+      "old": "小丑圣经：欢乐九章(IV-VI)",
+      "new": "小丑圣母圣经：欢乐九柱（IV-VI）",
+      "english": "Honkmotherian Scriptures: The Nine Pillars of Fun (IV-VI)",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.honkmotherianscriptures3",
+      "old": "小丑圣经：欢乐九章(VII-IX)",
+      "new": "小丑圣母圣经：欢乐九柱（VII-IX）",
+      "english": "Honkmotherian Scriptures: The Nine Pillars of Fun (VII-IX)",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.horizontalresizablewindow",
+      "old": "可调整的水平窗口",
+      "new": "可缩放水平窗口",
+      "english": "Window Horizontal Resizable",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.hull",
+      "old": "船壳",
+      "new": "船体",
+      "english": "Hull",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.huskcontainerspawner",
+      "old": "画皮寄生虫储存箱",
+      "new": "画皮化储物容器",
+      "english": "Huskified Storage Container",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.huskstinger",
+      "old": "画皮寄生虫蛰针",
+      "new": "画皮寄生虫蜇针",
+      "english": "Husk Stinger",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.icerock01",
+      "old": "隧道冰岩1",
+      "new": "隧道冰块1",
+      "english": "Tunnel Ice Rock 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.icerock02",
+      "old": "隧道冰岩2",
+      "new": "隧道冰块2",
+      "english": "Tunnel Ice Rock 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.icerock03",
+      "old": "隧道冰岩3",
+      "new": "隧道冰块3",
+      "english": "Tunnel Ice Rock 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.icerock04",
+      "old": "隧道冰岩4",
+      "new": "隧道冰块4",
+      "english": "Tunnel Ice Rock 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.icewall90",
+      "old": "隧道冰墙 90",
+      "new": "隧道冰墙90",
+      "english": "Tunnel Ice Wall 90",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.icewallcracked",
+      "old": "隧道冰墙 开裂",
+      "new": "破裂隧道冰墙",
+      "english": "Tunnel Ice Wall Cracked",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.icewallcracked90",
+      "old": "隧道冰壁 开裂 90",
+      "new": "破裂隧道冰墙90",
+      "english": "Tunnel Ice Wall Cracked 90",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwalll90cables",
+      "old": "带有电缆的大型垂直内墙",
+      "new": "大型垂直带缆内墙",
+      "english": "Large Vertical Inside Wall With Cables",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwalllcaph1",
+      "old": "大型内墙帽 H1",
+      "new": "大型内墙端盖H1",
+      "english": "Large Inside Wall Cap H1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwalllcaph2",
+      "old": "大型内墙帽 H2",
+      "new": "大型内墙端盖H2",
+      "english": "Large Inside Wall Cap H2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwalllcaph3",
+      "old": "大型内墙帽 H3",
+      "new": "大型内墙端盖H3",
+      "english": "Large Inside Wall Cap H3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwalllcapy1",
+      "old": "大型内墙帽V1",
+      "new": "大型内墙端盖V1",
+      "english": "Large Inside Wall Cap V1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwalllcapy2",
+      "old": "大型内墙帽V2",
+      "new": "大型内墙端盖V2",
+      "english": "Large Inside Wall Cap V2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwalllcapy4",
+      "old": "大型内墙帽V4",
+      "new": "大型内墙端盖V4",
+      "english": "Large Inside Wall Cap V4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwallltieh1",
+      "old": "大型内墙结 H1",
+      "new": "大型内墙连接件H1",
+      "english": "Large Inside Wall Tie H1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwallltieh2",
+      "old": "大型内墙结 H2",
+      "new": "大型内墙连接件H2",
+      "english": "Large Inside Wall Tie H2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwallltieh3",
+      "old": "大型内墙结H3",
+      "new": "大型内墙连接件H3",
+      "english": "Large Inside Wall Tie H3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwallltiev1",
+      "old": "大型内墙结V1",
+      "new": "大型内墙连接件V1",
+      "english": "Large Inside Wall Tie V1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwallltiev2",
+      "old": "大型内墙结V2",
+      "new": "大型内墙连接件V2",
+      "english": "Large Inside Wall Tie V2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.inwallltiev3",
+      "old": "大型内墙结V3",
+      "new": "大型内墙连接件V3",
+      "english": "Large Inside Wall Tie V3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsarroverticala",
+      "old": "标签 箭头 垂直 A",
+      "new": "垂直箭头标签A",
+      "english": "Label Arrow Vertical A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsarroverticalb",
+      "old": "标签 箭头 垂直 B",
+      "new": "垂直箭头标签B",
+      "english": "Label Arrow Vertical B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsarrowdiagonala",
+      "old": "标签 箭头 对角 A",
+      "new": "斜向箭头标签A",
+      "english": "Label Arrow Diagonal A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsarrowdiagonalb",
+      "old": "标签 箭头 对角 B",
+      "new": "斜向箭头标签B",
+      "english": "Label Arrow Diagonal B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsarrowhorizontala",
+      "old": "标签 箭头 水平 A",
+      "new": "水平箭头标签A",
+      "english": "Label Arrow Horizontal A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsarrowhorizontalb",
+      "old": "标签 箭头 水平 B",
+      "new": "水平箭头标签B",
+      "english": "Label Arrow Horizontal B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitlettera",
+      "old": "标签字母A 粗糙",
+      "new": "粗糙字母标签A",
+      "english": "Label Letter A Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterb",
+      "old": "标签字母B 粗糙",
+      "new": "粗糙字母标签B",
+      "english": "Label Letter B Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterc",
+      "old": "标签字母C 粗糙",
+      "new": "粗糙字母标签C",
+      "english": "Label Letter C Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterd",
+      "old": "标签字母D 粗糙",
+      "new": "粗糙字母标签D",
+      "english": "Label Letter D Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitlettere",
+      "old": "标签字母E 粗糙",
+      "new": "粗糙字母标签E",
+      "english": "Label Letter E Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterf",
+      "old": "标签字母F 粗糙",
+      "new": "粗糙字母标签F",
+      "english": "Label Letter F Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterg",
+      "old": "标签字母G 粗糙",
+      "new": "粗糙字母标签G",
+      "english": "Label Letter G Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterh",
+      "old": "标签字母H 粗糙",
+      "new": "粗糙字母标签H",
+      "english": "Label Letter H Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletteri",
+      "old": "标签字母 I 粗糙",
+      "new": "粗糙字母标签I",
+      "english": "Label Letter I Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterj",
+      "old": "标签字母 J 粗糙",
+      "new": "粗糙字母标签J",
+      "english": "Label Letter J Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterk",
+      "old": "标签字母K 粗糙",
+      "new": "粗糙字母标签K",
+      "english": "Label Letter K Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterl",
+      "old": "标签字母L 粗糙",
+      "new": "粗糙字母标签L",
+      "english": "Label Letter L Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterm",
+      "old": "标签字母M 粗糙",
+      "new": "粗糙字母标签M",
+      "english": "Label Letter M Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitlettern",
+      "old": "标签字母 N 粗糙",
+      "new": "粗糙字母标签N",
+      "english": "Label Letter N Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitlettero",
+      "old": "标签字母O 粗糙",
+      "new": "粗糙字母标签O",
+      "english": "Label Letter O Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterp",
+      "old": "标签字母 P 粗糙",
+      "new": "粗糙字母标签P",
+      "english": "Label Letter P Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterq",
+      "old": "标签字母Q 粗糙",
+      "new": "粗糙字母标签Q",
+      "english": "Label Letter Q Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterr",
+      "old": "标签字母R 粗糙",
+      "new": "粗糙字母标签R",
+      "english": "Label Letter R Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletters",
+      "old": "标签字母S 粗糙",
+      "new": "粗糙字母标签S",
+      "english": "Label Letter S Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitlettert",
+      "old": "标签字母 T 粗糙",
+      "new": "粗糙字母标签T",
+      "english": "Label Letter T Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletteru",
+      "old": "标签字母 U 粗糙",
+      "new": "粗糙字母标签U",
+      "english": "Label Letter U Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterv",
+      "old": "标签字母V 粗糙",
+      "new": "粗糙字母标签V",
+      "english": "Label Letter V Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterw",
+      "old": "标签字母W 粗糙",
+      "new": "粗糙字母标签W",
+      "english": "Label Letter W Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterx",
+      "old": "标签字母 X 粗糙",
+      "new": "粗糙字母标签X",
+      "english": "Label Letter X Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitlettery",
+      "old": "标签字母 Y 粗糙",
+      "new": "粗糙字母标签Y",
+      "english": "Label Letter Y Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitletterz",
+      "old": "标签字母Z 粗糙",
+      "new": "粗糙字母标签Z",
+      "english": "Label Letter Z Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber0",
+      "old": "标签数字0 粗糙",
+      "new": "粗糙数字标签0",
+      "english": "Label Number 0 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber1",
+      "old": "标签数字1 粗糙",
+      "new": "粗糙数字标签1",
+      "english": "Label Number 1 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber2",
+      "old": "标签数字2 粗糙",
+      "new": "粗糙数字标签2",
+      "english": "Label Number 2 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber3",
+      "old": "标签数字3 粗糙",
+      "new": "粗糙数字标签3",
+      "english": "Label Number 3 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber4",
+      "old": "标签数字4 粗糙",
+      "new": "粗糙数字标签4",
+      "english": "Label Number 4 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber5",
+      "old": "标签数字5 粗糙",
+      "new": "粗糙数字标签5",
+      "english": "Label Number 5 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber6",
+      "old": "标签数字6 粗糙",
+      "new": "粗糙数字标签6",
+      "english": "Label Number 6 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber7",
+      "old": "标签数字7 粗糙",
+      "new": "粗糙数字标签7",
+      "english": "Label Number 7 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber8",
+      "old": "标签数字8 粗糙",
+      "new": "粗糙数字标签8",
+      "english": "Label Number 8 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelscaptureitnumber9",
+      "old": "标签数字9 粗糙",
+      "new": "粗糙数字标签9",
+      "english": "Label Number 9 Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconairlock",
+      "old": "标签 图标 气闸",
+      "new": "气闸图标标签",
+      "english": "Label Icon Airlock",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconballast",
+      "old": "标签 图标 压舱",
+      "new": "压载图标标签",
+      "english": "Label Icon Ballast",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconcargo",
+      "old": "标签 图标 货物",
+      "new": "货物图标标签",
+      "english": "Label Icon Cargo",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsicondiving",
+      "old": "标签 图标 潜水",
+      "new": "潜水图标标签",
+      "english": "Label Icon Diving",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsicondocking",
+      "old": "标签 图标 停靠",
+      "new": "对接图标标签",
+      "english": "Label Icon Docking",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconelectricity",
+      "old": "标签 图标 电力",
+      "new": "电力图标标签",
+      "english": "Label Icon Electricity",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconengine",
+      "old": "标签 图标 引擎",
+      "new": "引擎图标标签",
+      "english": "Label Icon Engine",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconengineering",
+      "old": "标签 图标 工程",
+      "new": "工程图标标签",
+      "english": "Label Icon Engineering",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconexit",
+      "old": "标签 图标 出口",
+      "new": "出口图标标签",
+      "english": "Label Icon Exit",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconmedical",
+      "old": "标签 图标 医疗",
+      "new": "医疗图标标签",
+      "english": "Label Icon Medical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconreactor",
+      "old": "标签 图标 反应堆",
+      "new": "反应堆图标标签",
+      "english": "Label Icon Reactor",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconsecurity",
+      "old": "标签 图标 安保",
+      "new": "安保图标标签",
+      "english": "Label Icon Security",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconsteering",
+      "old": "标签 图标 舰桥",
+      "new": "操舵图标标签",
+      "english": "Label Icon Steering",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsiconweapons",
+      "old": "标签 图标 武器",
+      "new": "武器图标标签",
+      "english": "Label Icon Weapons",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelslettera",
+      "old": "标签字母A",
+      "new": "字母标签A",
+      "english": "Label Letter A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterb",
+      "old": "标签字母B",
+      "new": "字母标签B",
+      "english": "Label Letter B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterc",
+      "old": "标签字母C",
+      "new": "字母标签C",
+      "english": "Label Letter C",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterd",
+      "old": "标签字母D",
+      "new": "字母标签D",
+      "english": "Label Letter D",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelslettere",
+      "old": "标签字母E",
+      "new": "字母标签E",
+      "english": "Label Letter E",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterf",
+      "old": "标签字母F",
+      "new": "字母标签F",
+      "english": "Label Letter F",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterg",
+      "old": "标签字母G",
+      "new": "字母标签G",
+      "english": "Label Letter G",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterh",
+      "old": "标签字母H",
+      "new": "字母标签H",
+      "english": "Label Letter H",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletteri",
+      "old": "标签字母I",
+      "new": "字母标签I",
+      "english": "Label Letter I",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterj",
+      "old": "标签字母J",
+      "new": "字母标签J",
+      "english": "Label Letter J",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterk",
+      "old": "标签字母K",
+      "new": "字母标签K",
+      "english": "Label Letter K",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterl",
+      "old": "标签字母L",
+      "new": "字母标签L",
+      "english": "Label Letter L",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterm",
+      "old": "标签字母M",
+      "new": "字母标签M",
+      "english": "Label Letter M",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelslettern",
+      "old": "标签字母N",
+      "new": "字母标签N",
+      "english": "Label Letter N",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelslettero",
+      "old": "标签字母O",
+      "new": "字母标签O",
+      "english": "Label Letter O",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterp",
+      "old": "标签字母P",
+      "new": "字母标签P",
+      "english": "Label Letter P",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterq",
+      "old": "标签字母Q",
+      "new": "字母标签Q",
+      "english": "Label Letter Q",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterr",
+      "old": "标签字母R",
+      "new": "字母标签R",
+      "english": "Label Letter R",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletters",
+      "old": "标签字母S",
+      "new": "字母标签S",
+      "english": "Label Letter S",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelslettert",
+      "old": "标签字母T",
+      "new": "字母标签T",
+      "english": "Label Letter T",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletteru",
+      "old": "标签字母U",
+      "new": "字母标签U",
+      "english": "Label Letter U",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterv",
+      "old": "标签字母V",
+      "new": "字母标签V",
+      "english": "Label Letter V",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterw",
+      "old": "标签字母W",
+      "new": "字母标签W",
+      "english": "Label Letter W",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterx",
+      "old": "标签字母X",
+      "new": "字母标签X",
+      "english": "Label Letter X",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelslettery",
+      "old": "标签字母Y",
+      "new": "字母标签Y",
+      "english": "Label Letter Y",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsletterz",
+      "old": "标签字母Z",
+      "new": "字母标签Z",
+      "english": "Label Letter Z",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber0",
+      "old": "标签数字0",
+      "new": "数字标签0",
+      "english": "Label Number 0",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber1",
+      "old": "标签数字1",
+      "new": "数字标签1",
+      "english": "Label Number 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber2",
+      "old": "标签数字2",
+      "new": "数字标签2",
+      "english": "Label Number 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber3",
+      "old": "标签数字3",
+      "new": "数字标签3",
+      "english": "Label Number 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber4",
+      "old": "标签数字4",
+      "new": "数字标签4",
+      "english": "Label Number 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber5",
+      "old": "标签数字5",
+      "new": "数字标签5",
+      "english": "Label Number 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber6",
+      "old": "标签数字6",
+      "new": "数字标签6",
+      "english": "Label Number 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber7",
+      "old": "标签数字7",
+      "new": "数字标签7",
+      "english": "Label Number 7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber8",
+      "old": "标签数字8",
+      "new": "数字标签8",
+      "english": "Label Number 8",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.labelsnumber9",
+      "old": "标签数字9",
+      "new": "数字标签9",
+      "english": "Label Number 9",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.largehorizontalback",
+      "old": "水平背部 大型",
+      "new": "大型水平背景",
+      "english": "Large Horizontal Back",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.largeplatform",
+      "old": "平台 大型",
+      "new": "大型平台",
+      "english": "Platform Large",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.largeverticalback",
+      "old": "垂直背部 大型",
+      "new": "大型垂直背景",
+      "english": "Large Vertical Back",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.largeverticalback2",
+      "old": "垂直背部 大型2",
+      "new": "大型垂直背景2",
+      "english": "Large Vertical Back 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.leftwall",
+      "old": "左侧基本墙面",
+      "new": "基础左墙",
+      "english": "Basic Wall Left",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.leftwallheavy",
+      "old": "左侧重型墙体",
+      "new": "重型左墙",
+      "english": "Heavy Wall Left",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.loosepanel",
+      "old": "松动的界面",
+      "new": "松动的面板",
+      "english": "Loose Panel",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.medbaywall1",
+      "old": "医务室墙 1",
+      "new": "医疗舱墙1",
+      "english": "Medbay Wall 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.medcabinet",
+      "old": "医药存放箱",
+      "new": "医药柜",
+      "english": "Medicine Cabinet",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.metalcrate",
+      "old": "金属箱",
+      "new": "金属货箱",
+      "english": "Metal Crate",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.molotovcoctail",
+      "old": "莫洛托夫鸡尾酒",
+      "new": "燃烧瓶",
+      "english": "Molotov Cocktail",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.monsterscums",
+      "old": "凶恶怪物",
+      "new": "怪物污渍",
+      "english": "Monster Scum",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.morbusineantidote",
+      "old": "窒死毒剂解毒剂",
+      "new": "窒死毒剂解药",
+      "english": "Morbusine Antidote",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.multiplexercomponent",
+      "old": "输入选择器元件",
+      "new": "输入选择器组件",
+      "english": "Input Selector Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.op_boxcart",
+      "old": "金属车",
+      "new": "金属推车",
+      "english": "Metal Cart",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_cafeteriabench",
+      "old": "食堂长椅",
+      "new": "食堂长凳",
+      "english": "Cafeteria Bench",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_cafeteriacart",
+      "old": "自助餐车",
+      "new": "食堂推车",
+      "english": "Cafeteria Cart",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_cafeteriachair",
+      "old": "咖啡厅椅子",
+      "new": "餐椅",
+      "english": "Cafeteria Chair",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_cafeteriawindow",
+      "old": "食堂酒吧",
+      "new": "食堂吧台",
+      "english": "Cafeteria Bar",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_clownball2",
+      "old": "巨大的球",
+      "new": "巨球",
+      "english": "Giant Ball",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_clownfence",
+      "old": "剧院栅栏",
+      "new": "剧院围栏",
+      "english": "Theater Fence",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_clownjukebox",
+      "old": "自动唱机",
+      "new": "自动点唱机",
+      "english": "Jukebox",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_clownmarquee",
+      "old": "华盖",
+      "new": "招牌",
+      "english": "Marquee",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_clownshow1",
+      "old": "演出标志",
+      "new": "演出横幅",
+      "english": "Show Banner",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_clownsign1",
+      "old": "剧院标志",
+      "new": "剧院标牌",
+      "english": "Theater Sign",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_freezer",
+      "old": "冰箱",
+      "new": "冰柜",
+      "english": "Freezer",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_gardenproducebox",
+      "old": "蔬菜盒",
+      "new": "农产品箱",
+      "english": "Produce Boxes",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_hologramdisplay1",
+      "old": "全息展示",
+      "new": "全息显示器",
+      "english": "Hologram Display",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.op_huskcloak",
+      "old": "邪教斗篷",
+      "new": "邪教徒斗篷",
+      "english": "Cultist Cloak",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_huskincubator",
+      "old": "婴儿恒温箱",
+      "new": "婴儿培养箱",
+      "english": "Infant Incubator",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_husklabel",
+      "old": "禁止入内标志",
+      "new": "禁止进入标志",
+      "english": "No Entry Sign",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_husklabel1",
+      "old": "褪色的姓名牌",
+      "new": "褪色名牌",
+      "english": "Faded Name Tag",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_huskphoto1",
+      "old": "模糊的图片",
+      "new": "模糊图片",
+      "english": "Obscure Picture",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_huskposter1",
+      "old": "药物海报",
+      "new": "药品海报",
+      "english": "Pharmaceutical Poster",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_huskscribble",
+      "old": "神秘物品",
+      "new": "神秘胡言",
+      "english": "Occult Gibberish",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_husksign",
+      "old": "纸板标志",
+      "new": "纸板标牌",
+      "english": "Cardboard Sign",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_husktable",
+      "old": "尸检台",
+      "new": "解剖台",
+      "english": "Autopsy Table",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_janitorcart",
+      "old": "清洁车",
+      "new": "清洁推车",
+      "english": "Janitor Cart",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_metalchair",
+      "old": "金属椅子",
+      "new": "金属椅",
+      "english": "Metal Chairs",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_painting1",
+      "old": "装裱画",
+      "new": "带框画",
+      "english": "Framed Painting",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_raptorhead",
+      "old": "迅猛龙头战利品",
+      "new": "迅猛龙头展示",
+      "english": "Raptor Head Display",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_researchcontainmenttank1",
+      "old": "研究收容箱",
+      "new": "研究收容罐",
+      "english": "Research Containment Tank",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.op_sepsandbag",
+      "old": "分离主义装饰",
+      "new": "分离派装饰",
+      "english": "Separatist Decoration",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_shower",
+      "old": "淋浴套装",
+      "new": "淋浴设备",
+      "english": "Shower Set",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_sworddisplay",
+      "old": "刀剑展示",
+      "new": "剑展示",
+      "english": "Sword Display",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_washingmachine",
+      "old": "洗涤机",
+      "new": "洗衣机",
+      "english": "Washing Machine",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_weaponstoragelarge",
+      "old": "武器展示柜 大型",
+      "new": "大型武器展示柜",
+      "english": "Large Weapons Display Case",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_weaponstoragemedium",
+      "old": "武器展示柜 中型",
+      "new": "中型武器展示柜",
+      "english": "Medium Weapons Display Case",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_weaponstoragesmall",
+      "old": "武器展示柜 小型",
+      "new": "小型武器展示柜",
+      "english": "Small Weapons Display Case",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_airlock1",
+      "old": "前哨站气闸墙",
+      "new": "哨站气闸墙",
+      "english": "Outpost Airlock Wall",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_barracks1",
+      "old": "前哨站兵营背景1",
+      "new": "哨站兵营背景1",
+      "english": "Outpost Barracks Background 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_barracks2",
+      "old": "前哨站兵营背景2",
+      "new": "哨站兵营背景2",
+      "english": "Outpost Barracks Background 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_barracks3",
+      "old": "前哨站兵营背景3",
+      "new": "哨站兵营背景3",
+      "english": "Outpost Barracks Background 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_dorm1",
+      "old": "前哨站宿舍背景",
+      "new": "哨站宿舍背景",
+      "english": "Outpost Dorm Background",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_generic1",
+      "old": "通用前哨站墙1",
+      "new": "通用哨站墙1",
+      "english": "Generic Outpost Wall 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_generic2",
+      "old": "通用前哨站墙2",
+      "new": "通用哨站墙2",
+      "english": "Generic Outpost Wall 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_generic3",
+      "old": "通用前哨站墙3",
+      "new": "通用哨站墙3",
+      "english": "Generic Outpost Wall 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_generic4",
+      "old": "通用前哨站墙4",
+      "new": "通用哨站墙4",
+      "english": "Generic Outpost Wall 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_generic5",
+      "old": "通用前哨站墙5",
+      "new": "通用哨站墙5",
+      "english": "Generic Outpost Wall 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_generic6",
+      "old": "通用前哨站墙6",
+      "new": "通用哨站墙6",
+      "english": "Generic Outpost Wall 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_generic7",
+      "old": "通用前哨站墙7",
+      "new": "通用哨站墙7",
+      "english": "Generic Outpost Wall 7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_manageroffice1",
+      "old": "前哨站经理办公室背景1",
+      "new": "哨站管理员办公室背景1",
+      "english": "Outpost Manager's Office Background 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_manageroffice2",
+      "old": "前哨站经理办公室背景2",
+      "new": "哨站管理员办公室背景2",
+      "english": "Outpost Manager's Office Background 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_manageroffice3",
+      "old": "前哨站经理办公室背景3",
+      "new": "哨站管理员办公室背景3",
+      "english": "Outpost Manager's Office Background 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_messhall1",
+      "old": "前哨站食堂背景",
+      "new": "哨站食堂背景",
+      "english": "Outpost Mess Hall Background",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_researchlab1",
+      "old": "前哨站研究实验室背景 1",
+      "new": "哨站研究实验室背景1",
+      "english": "Outpost Research Lab Background 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_researchlab2",
+      "old": "前哨站研究实验室背景 2",
+      "new": "哨站研究实验室背景2",
+      "english": "Outpost Research Lab Background 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_services1",
+      "old": "前哨站服务区背景 1",
+      "new": "哨站服务区背景1",
+      "english": "Outpost Services Background 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_services2",
+      "old": "前哨站服务区背景 2",
+      "new": "哨站服务区背景2",
+      "english": "Outpost Services Background 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_shop2",
+      "old": "前哨站商店墙2",
+      "new": "哨站商店墙2",
+      "english": "Outpost Shop Wall 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_shop3",
+      "old": "前哨站商店墙3",
+      "new": "哨站商店墙3",
+      "english": "Outpost Shop Wall 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_shop4",
+      "old": "前哨站商店墙4",
+      "new": "哨站商店墙4",
+      "english": "Outpost Shop Wall 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_tunnel1",
+      "old": "前哨站隧道背景 1",
+      "new": "哨站隧道背景1",
+      "english": "Outpost Tunnel Background 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_tunnel2",
+      "old": "前哨站隧道背景 2",
+      "new": "哨站隧道背景2",
+      "english": "Outpost Tunnel Background 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_tunnel4",
+      "old": "前哨站隧道背景 4",
+      "new": "哨站隧道背景4",
+      "english": "Outpost Tunnel Background 4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_tunnel5",
+      "old": "前哨站隧道背景 5",
+      "new": "哨站隧道背景5",
+      "english": "Outpost Tunnel Background 5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbg_tunnel6",
+      "old": "前哨站隧道背景 6",
+      "new": "哨站隧道背景6",
+      "english": "Outpost Tunnel Background 6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbgmaintenancebaya1",
+      "old": "前哨站维修点背景 1",
+      "new": "哨站维护舱背景1",
+      "english": "Outpost Maintenance Bay Background 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbgmaintenancebaya2",
+      "old": "前哨站维修点背景 2",
+      "new": "哨站维护舱背景2",
+      "english": "Outpost Maintenance Bay Background 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbgmaintenancebaya3",
+      "old": "前哨站维修点背景 3",
+      "new": "哨站维护舱背景3",
+      "english": "Outpost Maintenance Bay Background 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbgshopa1",
+      "old": "前哨站商店墙1",
+      "new": "哨站商店墙1",
+      "english": "Outpost Shop Wall 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opbgsocialcentera1",
+      "old": "前哨站公共空间墙",
+      "new": "哨站社交中心墙",
+      "english": "Outpost Social Center Wall",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_computer",
+      "old": "电脑终端",
+      "new": "计算机终端",
+      "english": "Computer Terminal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_construction_barrier",
+      "old": "建筑障碍物",
+      "new": "施工围栏",
+      "english": "Construction Barrier",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_debris1",
+      "old": "采矿碎石1",
+      "new": "采矿碎屑1",
+      "english": "Mining Debris 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_debris2",
+      "old": "采矿碎石2",
+      "new": "采矿碎屑2",
+      "english": "Mining Debris 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_debris3",
+      "old": "采矿碎石3",
+      "new": "采矿碎屑3",
+      "english": "Mining Debris 3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_hospitalbed",
+      "old": "医院床",
+      "new": "病床",
+      "english": "Hospital Bed",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_hrbench",
+      "old": "长椅",
+      "new": "长凳",
+      "english": "Bench",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_hrblinds",
+      "old": "办公室百叶窗 高",
+      "new": "高办公室百叶窗",
+      "english": "Tall Office Window Blinds",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_hrnewspaperrack",
+      "old": "报刊架",
+      "new": "报纸架",
+      "english": "Newspaper Rack",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_hrticketdispenser",
+      "old": "出票机",
+      "new": "取票机",
+      "english": "Ticket Dispenser",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_hrwindow2",
+      "old": "办公室窗户 高",
+      "new": "高办公室窗户",
+      "english": "Tall Office Window",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_instructionsign",
+      "old": "指示牌",
+      "new": "指示标志",
+      "english": "Instruction Sign",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_ladder",
+      "old": "梯子",
+      "new": "梯凳",
+      "english": "Step Ladder",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_monitor",
+      "old": "监控器",
+      "new": "显示器",
+      "english": "Monitor",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_officedisplay1",
+      "old": "装饰性奖杯",
+      "new": "装饰奖杯",
+      "english": "Decorative Trophy",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_officeshelf1",
+      "old": "办公室架子",
+      "new": "办公室货架",
+      "english": "Office Shelf",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_researchdecal1",
+      "old": "实验室贴纸",
+      "new": "实验室贴花",
+      "english": "Lab Decal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_shelflarge",
+      "old": "书架 大型",
+      "new": "大货架",
+      "english": "Large Shelf",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_shelfmedium",
+      "old": "书架 中型",
+      "new": "中货架",
+      "english": "Medium Shelf",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_shelfsmall",
+      "old": "书架 小型",
+      "new": "小货架",
+      "english": "Small Shelf",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_shopsuit1",
+      "old": "潜水服展示",
+      "new": "潜水服展柜",
+      "english": "Diving Suit Display",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.opdeco_trolley1",
+      "old": "采矿小车1",
+      "new": "采矿推车1",
+      "english": "Mining Trolley 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_trolley2",
+      "old": "采矿小车2",
+      "new": "采矿推车2",
+      "english": "Mining Trolley 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.opdeco_weaponstoragesuit1",
+      "old": "装备展示柜",
+      "new": "服装展示柜",
+      "english": "Outfit Display Case",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.orangejumpsuit",
+      "old": "橙色消防服",
+      "new": "橙色连体服",
+      "english": "Orange Jumpsuit",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.orangejumpsuit2",
+      "old": "工程师的连身裤",
+      "new": "工程师的连体服",
+      "english": "Engineer's Jumpsuit",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.outpostpump",
+      "old": "哨站泵",
+      "new": "哨站水泵",
+      "english": "Outpost Pump",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.partybanner",
+      "old": "派对旗帜",
+      "new": "派对横幅",
+      "english": "Party Banner",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.physicoriumbolt",
+      "old": "刚素爆矢",
+      "new": "刚素弹丸",
+      "english": "Physicorium Bolt",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.pipesbackground",
+      "old": "后墙管子",
+      "new": "管道背景墙",
+      "english": "Back Wall Pipes",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.piratebandana",
+      "old": "分裂派头巾",
+      "new": "分离派头巾",
+      "english": "Separatist Bandana",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.piratebodyarmor",
+      "old": "分裂派防弹衣",
+      "new": "分离派防弹衣",
+      "english": "Separatist Body Armor",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.piratecaptainhat",
+      "old": "分裂派船长帽",
+      "new": "分离派舰长帽",
+      "english": "Separatist Captain Hat",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.pirateclothes",
+      "old": "分裂派装束",
+      "new": "分离派服装",
+      "english": "Separatist Costume",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.piratehelmet",
+      "old": "分裂派头盔",
+      "new": "分离派头盔",
+      "english": "Separatist Helmet",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.piratesubdeco",
+      "old": "分裂派潜艇装饰",
+      "new": "分离派潜艇装饰",
+      "english": "Separatist Submarine Decoration",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.piratesubexterior",
+      "old": "分裂派潜艇外观部分",
+      "new": "分离派潜艇外部部件",
+      "english": "Separatist Submarine Exterior Part",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.platform",
+      "old": "平台 基础",
+      "new": "基础平台",
+      "english": "Platform Basic",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.prostheticbikehornarm",
+      "old": "自行车喇叭臂",
+      "new": "小丑喇叭臂",
+      "english": "Bike Horn Arm",
+      "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
+      "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
+    },
+    {
+      "key": "entityname.pulselaserammobox_emp_blueprint",
+      "old": "制作蓝图：EMP脉冲燃料盒",
+      "new": "制造蓝图：EMP脉冲燃料盒",
+      "english": "Crafting blueprint: EMP Pulse Fuel Box",
+      "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
+      "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
+    },
+    {
+      "key": "entityname.pulselaserammobox_overcharge_blueprint",
+      "old": "制作蓝图：过载脉冲激光燃料盒",
+      "new": "制造蓝图：过载脉冲激光燃料盒",
+      "english": "Crafting blueprint: Overcharged Pulse Laser Fuel Box",
+      "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
+      "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
+    },
+    {
+      "key": "entityname.pulselaserbolt",
+      "old": "脉冲激光爆矢",
+      "new": "脉冲激光弹丸",
+      "english": "Pulse Laser Bolt",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.pump",
+      "old": "泵",
+      "new": "水泵",
+      "english": "Pump",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.relaycomponent",
+      "old": "继电组件",
+      "new": "继电器组件",
+      "english": "Relay Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.rightwall",
+      "old": "右侧基本墙面",
+      "new": "基础右墙",
+      "english": "Basic Wall Right",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.rightwallheavy",
+      "old": "右侧重型墙体",
+      "new": "重型右墙",
+      "english": "Heavy Wall Right",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.riotshield",
+      "old": "防爆盾牌",
+      "new": "防暴盾牌",
+      "english": "Riot Shield",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.roughbgwall",
+      "old": "后墙粗糙",
+      "new": "粗糙背景墙",
+      "english": "Back Wall Rough",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinback",
+      "old": "废墟背景墙 基础",
+      "new": "基础遗迹背景墙",
+      "english": "Ruin Back Wall Basic",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinprop",
+      "old": "废墟装饰",
+      "new": "遗迹道具",
+      "english": "Ruin Prop",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallheavyhorizontal",
+      "old": "废墟墙 重型 水平",
+      "new": "遗迹重型水平墙",
+      "english": "Ruin Wall Heavy Horizontal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallheavyvertical",
+      "old": "废墟墙 重型 垂直",
+      "new": "遗迹重型垂直墙",
+      "english": "Ruin Wall Heavy Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallhorizontal",
+      "old": "废墟墙 水平",
+      "new": "遗迹水平墙",
+      "english": "Ruin Wall Horizontal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallhorizontalsmall",
+      "old": "废墟墙 小型 水平",
+      "new": "遗迹小型水平墙",
+      "english": "Ruin Wall Small Horizontal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallvertical",
+      "old": "废墟墙 垂直",
+      "new": "遗迹垂直墙",
+      "english": "Ruin Wall Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallverticalsmall",
+      "old": "废墟墙 小型 垂直",
+      "new": "遗迹小型垂直墙",
+      "english": "Ruin Wall Small Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.saltbulb",
+      "old": "盐木鳞",
+      "new": "盐球",
+      "english": "Salt Bulb",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.saltvineseed",
+      "old": "盐木鳞种子",
+      "new": "盐藤种子",
+      "english": "Salt Vine Seed",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.securemetalcrate",
+      "old": "保险金属箱",
+      "new": "保险金属货箱",
+      "english": "Secure Metal Crate",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.shelf",
+      "old": "架子",
+      "new": "货架",
+      "english": "Shelf",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shella16degb",
+      "old": "外壳A 16度 B",
+      "new": "外壳A 16度B",
+      "english": "Shell A 16 Degrees B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shella90degcurve",
+      "old": "外壳A 90度曲",
+      "new": "外壳A 90度曲段",
+      "english": "Shell A 90 Degrees Curve",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellaboard0dega",
+      "old": "横向金属条 小",
+      "new": "水平小金属条",
+      "english": "Metal Strip Horizontal Small",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellaboard0degb",
+      "old": "横向金属条 大",
+      "new": "水平大金属条",
+      "english": "Metal Strip Horizontal Large",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellaboard90dega",
+      "old": "垂直金属条 小",
+      "new": "垂直小金属条",
+      "english": "Metal Strip Vertical Small",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellaboard90degb",
+      "old": "垂直金属条 大",
+      "new": "垂直大金属条",
+      "english": "Metal Strip Vertical Large",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellacap0dega",
+      "old": "外壳A顶盖水平圆形",
+      "new": "外壳A水平圆形端盖",
+      "english": "Shell A Cap Horizontal Round",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellacap0degb",
+      "old": "外壳A顶盖水平方形",
+      "new": "外壳A水平方形端盖",
+      "english": "Shell A Cap Horizontal Square",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellacap90dega",
+      "old": "外壳A顶盖垂直圆形",
+      "new": "外壳A垂直圆形端盖",
+      "english": "Shell A Cap Vertical Round",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellacap90degb",
+      "old": "外壳A顶盖垂直方形",
+      "new": "外壳A垂直方形端盖",
+      "english": "Shell A Cap Vertical Square",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellacombo11",
+      "old": "外壳A 组合1 1",
+      "new": "外壳A组合1-1",
+      "english": "Shell A Combo 1 1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shellacombo12",
+      "old": "外壳A 组合1 2",
+      "new": "外壳A组合1-2",
+      "english": "Shell A Combo 1 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.shuttlebattery",
+      "old": "穿梭艇蓄电池",
+      "new": "摆渡艇蓄电池",
+      "english": "Shuttle Battery",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.shuttleengine",
+      "old": "穿梭艇引擎",
+      "new": "摆渡艇引擎",
+      "english": "Shuttle Engine",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.shuttlenavterminal",
+      "old": "穿梭艇导航终端",
+      "new": "摆渡艇导航终端",
+      "english": "Shuttle Navigation Terminal",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.shuttleoxygenerator",
+      "old": "穿梭艇制氧机",
+      "new": "摆渡艇制氧机",
+      "english": "Shuttle Oxygen Generator",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.sign",
+      "old": "指示牌",
+      "new": "标志",
+      "english": "Sign",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.slopeback",
+      "old": "斜坡 向后",
+      "new": "后向斜坡",
+      "english": "Slope Backwards",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.slopeforward",
+      "old": "斜坡 向前",
+      "new": "前向斜坡",
+      "english": "Slope Forwards",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.smallhorizontalback",
+      "old": "水平背部 小型",
+      "new": "小型水平背景",
+      "english": "Small Horizontal Back",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.smallpump",
+      "old": "小型泵",
+      "new": "小型水泵",
+      "english": "Small Pump",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.smallverticalback",
+      "old": "垂直背部 小型",
+      "new": "小型垂直背景",
+      "english": "Small Vertical Back",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.smallverticalback2",
+      "old": "垂直背部 小型2",
+      "new": "小型垂直背景2",
+      "english": "Small Vertical Back 2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellafina",
+      "old": "摆渡艇尾翼A",
+      "new": "摆渡艇鳍A",
+      "english": "Shuttle Fin A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellafinb",
+      "old": "摆渡艇尾翼B",
+      "new": "摆渡艇鳍B",
+      "english": "Shuttle Fin B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellafinc",
+      "old": "摆渡艇尾翼C",
+      "new": "摆渡艇鳍C",
+      "english": "Shuttle Fin C",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellafind",
+      "old": "摆渡艇尾翼D",
+      "new": "摆渡艇鳍D",
+      "english": "Shuttle Fin D",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellagromita",
+      "old": "摆渡艇索环A",
+      "new": "摆渡艇护环A",
+      "english": "Shuttle Gromit A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellagromitb",
+      "old": "摆渡艇索环B",
+      "new": "摆渡艇护环B",
+      "english": "Shuttle Gromit B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellagromitc",
+      "old": "摆渡艇索环C",
+      "new": "摆渡艇护环C",
+      "english": "Shuttle Gromit C",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sshellagromitd",
+      "old": "摆渡艇索环D",
+      "new": "摆渡艇护环D",
+      "english": "Shuttle Gromit D",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.stairslong",
+      "old": "楼梯 长",
+      "new": "长楼梯",
+      "english": "Stairs Long",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.stairsshort",
+      "old": "楼梯 短",
+      "new": "短楼梯",
+      "english": "Stairs Short",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.steel",
+      "old": "钢筋",
+      "new": "钢条",
+      "english": "Steel Bar",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.subfrontb",
+      "old": "潜艇船首B",
+      "new": "潜艇首部件B",
+      "english": "Submarine Bow B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontc",
+      "old": "潜艇船首C",
+      "new": "潜艇首部件C",
+      "english": "Submarine Bow C",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontd",
+      "old": "潜艇船首D",
+      "new": "潜艇首部件D",
+      "english": "Submarine Bow D",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfronte",
+      "old": "潜艇船首E",
+      "new": "潜艇首部件E",
+      "english": "Submarine Bow E",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontg1p1",
+      "old": "潜艇船首F顶部",
+      "new": "潜艇首部件F顶部",
+      "english": "Submarine Bow F Top",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontg1p2",
+      "old": "潜艇船首F中心",
+      "new": "潜艇首部件F中部",
+      "english": "Submarine Bow F Center",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontg1p3",
+      "old": "潜艇船首F底部",
+      "new": "潜艇首部件F底部",
+      "english": "Submarine Bow F Bottom",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontg2p1",
+      "old": "潜艇船首G顶部",
+      "new": "潜艇首部件G顶部",
+      "english": "Submarine Bow G Top",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontg2p2",
+      "old": "潜艇船首G中心",
+      "new": "潜艇首部件G中部",
+      "english": "Submarine Bow G Center",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.subfrontg2p3",
+      "old": "潜艇船首G底部",
+      "new": "潜艇首部件G底部",
+      "english": "Submarine Bow G Bottom",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.sufforinantidote",
+      "old": "升天解药",
+      "new": "升天毒剂解药",
+      "english": "Sufforin Antidote",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.suppliescabinet",
+      "old": "物资柜",
+      "new": "补给柜",
+      "english": "Supplies Cabinet",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.swimbladder",
+      "old": "自愈囊泡",
+      "new": "鱼鳔",
+      "english": "Swim Bladder",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.tailfina",
+      "old": "尾翼A",
+      "new": "尾鳍A",
+      "english": "Tail Fin A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinb",
+      "old": "尾翼B",
+      "new": "尾鳍B",
+      "english": "Tail Fin B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinc",
+      "old": "尾翼C",
+      "new": "尾鳍C",
+      "english": "Tail Fin C",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfind",
+      "old": "尾翼D",
+      "new": "尾鳍D",
+      "english": "Tail Fin D",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfind2p1",
+      "old": "尾翼D2 P1",
+      "new": "尾鳍D2 P1",
+      "english": "Tail Fin D2 P1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfind2p2",
+      "old": "尾翼D2 P2",
+      "new": "尾鳍D2 P2",
+      "english": "Tail Fin D2 P2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfind2p3",
+      "old": "尾翼D2 P3",
+      "new": "尾鳍D2 P3",
+      "english": "Tail Fin D2 P3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfind3p1",
+      "old": "尾翼D3 P1",
+      "new": "尾鳍D3 P1",
+      "english": "Tail Fin D3 P1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfind3p2",
+      "old": "尾翼D3 P2",
+      "new": "尾鳍D3 P2",
+      "english": "Tail Fin D3 P2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfind3p3",
+      "old": "尾翼D3 P3",
+      "new": "尾鳍D3 P3",
+      "english": "Tail Fin D3 P3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinep1",
+      "old": "尾翼E P1",
+      "new": "尾鳍E P1",
+      "english": "Tail Fin E P1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinep2",
+      "old": "尾翼E P2",
+      "new": "尾鳍E P2",
+      "english": "Tail Fin E P2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinf1",
+      "old": "尾翼F1",
+      "new": "尾鳍F1",
+      "english": "Tail Fin F1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinf2",
+      "old": "尾翼F2",
+      "new": "尾鳍F2",
+      "english": "Tail Fin F2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinf3",
+      "old": "尾翼F3",
+      "new": "尾鳍F3",
+      "english": "Tail Fin F3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinf4",
+      "old": "尾翼F4",
+      "new": "尾鳍F4",
+      "english": "Tail Fin F4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tailfinfp3",
+      "old": "尾翼E P3",
+      "new": "尾鳍E P3",
+      "english": "Tail Fin E P3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.target",
+      "old": "目标",
+      "new": "靶子",
+      "english": "Target",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tobaccovineseed",
+      "old": "烟草芽种子",
+      "new": "烟草藤种子",
+      "english": "Tobacco Vine Seed",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.topwall",
+      "old": "顶部基本墙面",
+      "new": "基础顶墙",
+      "english": "Basic Wall Top",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.topwallheavy",
+      "old": "顶部重型墙体",
+      "new": "重型顶墙",
+      "english": "Heavy Wall Top",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.topwindow",
+      "old": "顶部窗口",
+      "new": "顶部窗户",
+      "english": "Window Top",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.tormsdalereport",
+      "old": "托姆斯戴尔报告",
+      "new": "托姆斯代尔报告",
+      "english": "Tormsdale Report",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.toxinsvent",
+      "old": "毒素排放口",
+      "new": "毒素通风口",
+      "english": "Toxins Vent",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.vent",
+      "old": "氧气排放口",
+      "new": "通风口",
+      "english": "Vent",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.ventbendducta1",
+      "old": "通风管弯曲A1",
+      "new": "通风弯管A1",
+      "english": "Vent Bend Duct A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventbendducta2",
+      "old": "通风管弯曲A2",
+      "new": "通风弯管A2",
+      "english": "Vent Bend Duct A2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectora1",
+      "old": "通风管连接器A1",
+      "new": "通风连接件A1",
+      "english": "Vent Connector A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectora2",
+      "old": "通风管连接器A2",
+      "new": "通风连接件A2",
+      "english": "Vent Connector A2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectora3",
+      "old": "通风管连接器A3",
+      "new": "通风连接件A3",
+      "english": "Vent Connector A3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectora4",
+      "old": "通风管连接器A4",
+      "new": "通风连接件A4",
+      "english": "Vent Connector A4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectora5",
+      "old": "通风管连接器A5",
+      "new": "通风连接件A5",
+      "english": "Vent Connector A5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectora6",
+      "old": "通风管连接器A6",
+      "new": "通风连接件A6",
+      "english": "Vent Connector A6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectora7",
+      "old": "通风管连接器A7",
+      "new": "通风连接件A7",
+      "english": "Vent Connector A7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectorcapa1",
+      "old": "通风管连接器盖A1",
+      "new": "通风连接件端盖A1",
+      "english": "Vent Connector Cap A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventconnectorcapa2",
+      "old": "通风管连接器盖A2",
+      "new": "通风连接件端盖A2",
+      "english": "Vent Connector Cap A2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventducta190deg",
+      "old": "通风管A1 垂直",
+      "new": "垂直通风管A1",
+      "english": "Vent Duct A1 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventducta290deg",
+      "old": "通风管A2 垂直",
+      "new": "垂直通风管A2",
+      "english": "Vent Duct A2 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventductb190deg",
+      "old": "通风管B1 垂直",
+      "new": "垂直通风管B1",
+      "english": "Vent Duct B1 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventductb290deg",
+      "old": "通风管B2 垂直",
+      "new": "垂直通风管B2",
+      "english": "Vent Duct B2 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventductbendb1",
+      "old": "通风管弯曲B1",
+      "new": "通风弯管B1",
+      "english": "Vent Duct Bend B1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventductbendb2",
+      "old": "通风管弯曲B2",
+      "new": "通风弯管B2",
+      "english": "Vent Duct Bend B2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventductreducerb",
+      "old": "通风管减压器B",
+      "new": "通风管缩径件B",
+      "english": "Vent Duct Reducer B",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventductreducerb90deg",
+      "old": "通风管减压器B 垂直",
+      "new": "垂直通风管缩径件B",
+      "english": "Vent Duct Reducer B Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventlargeductreducera",
+      "old": "通风管减压器A 大型",
+      "new": "大型通风管缩径件A",
+      "english": "Vent Large Duct Reducer A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventlargeductreducera1",
+      "old": "通风管减速器A1 中型",
+      "new": "中型通风管缩径件A1",
+      "english": "Vent Medium Duct Reducer A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventlargeductreducera2",
+      "old": "通风管减速器A2 中型",
+      "new": "中型通风管缩径件A2",
+      "english": "Vent Medium Duct Reducer A2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventlargepipebenda1",
+      "old": "通风管A1 大型 弯管",
+      "new": "大型通风管弯头A1",
+      "english": "Vent Large Pipe Bend A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventmediumpipebenda1",
+      "old": "通风管A1 中型 弯管",
+      "new": "中型通风管弯头A1",
+      "english": "Vent Medium Pipe Bend A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea1",
+      "old": "通风管A1",
+      "new": "通风管道A1",
+      "english": "Vent Pipe A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea190deg",
+      "old": "通风管A1 垂直",
+      "new": "垂直通风管道A1",
+      "english": "Vent Pipe A1 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea2",
+      "old": "通风管A2",
+      "new": "通风管道A2",
+      "english": "Vent Pipe A2",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea290deg",
+      "old": "通风管A2 垂直",
+      "new": "垂直通风管道A2",
+      "english": "Vent Pipe A2 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea3",
+      "old": "通风管A3",
+      "new": "通风管道A3",
+      "english": "Vent Pipe A3",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea390deg",
+      "old": "通风管A3 垂直",
+      "new": "垂直通风管道A3",
+      "english": "Vent Pipe A3 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea4",
+      "old": "通风管A4",
+      "new": "通风管道A4",
+      "english": "Vent Pipe A4",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea490deg",
+      "old": "通风管A4 垂直",
+      "new": "垂直通风管道A4",
+      "english": "Vent Pipe A4 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea5",
+      "old": "通风管A5",
+      "new": "通风管道A5",
+      "english": "Vent Pipe A5",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea590deg",
+      "old": "通风管A5 垂直",
+      "new": "垂直通风管道A5",
+      "english": "Vent Pipe A5 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea6",
+      "old": "通风管A6",
+      "new": "通风管道A6",
+      "english": "Vent Pipe A6",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea690deg",
+      "old": "通风管A6 垂直",
+      "new": "垂直通风管道A6",
+      "english": "Vent Pipe A6 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea7",
+      "old": "通风管A7",
+      "new": "通风管道A7",
+      "english": "Vent Pipe A7",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea790deg",
+      "old": "通风管A7 垂直",
+      "new": "垂直通风管道A7",
+      "english": "Vent Pipe A7 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea8",
+      "old": "通风管A8",
+      "new": "通风管道A8",
+      "english": "Vent Pipe A8",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea890deg",
+      "old": "通风管A8 垂直",
+      "new": "垂直通风管道A8",
+      "english": "Vent Pipe A8 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea9",
+      "old": "通风管A9",
+      "new": "通风管道A9",
+      "english": "Vent Pipe A9",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipea990deg",
+      "old": "通风管A9 垂直",
+      "new": "垂直通风管道A9",
+      "english": "Vent Pipe A9 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipecapa1",
+      "old": "通风管盖A1",
+      "new": "通风管道端盖A1",
+      "english": "Vent Pipe Cap A1",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventpipecapa190deg",
+      "old": "通风管盖A1 垂直",
+      "new": "垂直通风管道端盖A1",
+      "english": "Vent Pipe Cap A1 Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ventsmallductreducera",
+      "old": "通风管减速器A 小型",
+      "new": "小型通风管缩径件A",
+      "english": "Vent Small Duct Reducer A",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.verticalresizablewindow",
+      "old": "可调整的垂直窗口",
+      "new": "可缩放垂直窗口",
+      "english": "Window Vertical Resizable",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.verticalwindow",
+      "old": "垂直窗口",
+      "new": "垂直窗户",
+      "english": "Window Vertical",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.weldingfueltank",
+      "old": "焊接油箱",
+      "new": "焊接燃料罐",
+      "english": "Welding Fuel Tank",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.windoweddoor",
+      "old": "手动带窗门",
+      "new": "自定义带窗门",
+      "english": "Custom Windowed Door",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.windowglass",
+      "old": "窗户玻璃",
+      "new": "窗玻璃",
+      "english": "Window Glass",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.wreckdecal",
+      "old": "残骸贴纸",
+      "new": "残骸贴花",
+      "english": "Wreck Decal",
+      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.zealotrobes",
+      "old": "狂热者长袍",
+      "new": "狂信徒长袍",
+      "english": "Zealot Robes",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.cargohuskeggs",
+      "old": "生化危机",
+      "new": "生物危害",
+      "english": "Biohazard",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.cargoweaponscoalition",
+      "old": "运送武器",
+      "new": "武器运送",
+      "english": "Arms Delivery",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.cargowreckthalamus1",
+      "old": "船骸",
+      "new": "残骸",
+      "english": "Lost vessel",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.coalitionattack1",
+      "old": "联盟伏兵",
+      "new": "联盟伏击",
+      "english": "Coalition Ambush",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort1",
+      "old": "联盟客运",
+      "new": "联盟人员运输",
+      "english": "Coalition Personnel Transport",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort1clowns",
+      "old": "护送小丑",
+      "new": "小丑运输",
+      "english": "Clown Transport",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort1huskcult",
+      "old": "邪教分子护送",
+      "new": "邪教徒运输",
+      "english": "Cultist Transport",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort1separatists",
+      "old": "分离主义分子护送",
+      "new": "分离派运输",
+      "english": "Separatist Transport",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort2",
+      "old": "联盟官员护送",
+      "new": "联盟官员运输",
+      "english": "Coalition Official Transport",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort2separatists",
+      "old": "护送分离主义激进分子",
+      "new": "分离派活动家运输",
+      "english": "Separatist Activist Transport",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort3separatists",
+      "old": "押运俘虏",
+      "new": "囚犯运输",
+      "english": "Captive Transport",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.escort4separatists",
+      "old": "钓出联盟特工",
+      "new": "反监视",
+      "english": "Counter-Stakeout",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.gotoend1",
+      "old": "欧罗巴之眼",
+      "new": "木卫二之眼",
+      "english": "The Eye",
+      "oldSource": "SimplifiedChineseVanillaEndgame.xml",
+      "newSource": "SimplifiedChineseVanillaEndgame.xml"
+    },
+    {
+      "key": "missionname.gotoend2",
+      "old": "欧罗巴之眼",
+      "new": "木卫二之眼",
+      "english": "The Eye",
+      "oldSource": "SimplifiedChineseVanillaEndgame.xml",
+      "newSource": "SimplifiedChineseVanillaEndgame.xml"
+    },
+    {
+      "key": "missionname.killcrawlerswarm1",
+      "old": "猎杀鱼群",
+      "new": "清剿煞群",
+      "english": "Terminate a swarm",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.killcrawlerswarm2",
+      "old": "猎杀鱼群",
+      "new": "清剿煞群",
+      "english": "Terminate a swarm",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.pirate1",
+      "old": "清缴木星分离主义分子",
+      "new": "分离派舰船",
+      "english": "Separatist Vessel",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.pirate1separatists",
+      "old": "联盟船只",
+      "new": "联盟舰船",
+      "english": "Coalition Vessel",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.separatistattack1",
+      "old": "分离主义分子伏兵",
+      "new": "分离派伏击",
+      "english": "Separatist Ambush",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "missionname.tormsdalereport",
+      "old": "托姆斯戴尔报告",
+      "new": "托姆斯代尔报告",
+      "english": "Tormsdale Report",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "ordername.fixleaks",
+      "old": "修复漏洞",
+      "new": "修复破口",
+      "english": "Fix Leaks",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "ordername.refilloxygentanks",
+      "old": "为氧气罐充气",
+      "new": "为氧气罐充氧",
+      "english": "Refill Oxygen Tanks",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.name.dugong_tutorial",
+      "old": "Dugong",
+      "new": "儒艮级",
+      "english": "Dugong",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    }
+  ]
+}

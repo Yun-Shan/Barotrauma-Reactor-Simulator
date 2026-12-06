@@ -1,8 +1,7 @@
-import { basename } from 'node:path';
 import GithubSlugger from 'github-slugger';
 import MarkdownIt from 'markdown-it';
 import { afflictionFilters, afflictionForTerm, afflictionLabel } from './afflictions.mjs';
-import { docsArchive, steamAnnouncement, topics } from './catalog.mjs';
+import { docsArchive, harborAnnouncement, steamAnnouncement, topics } from './catalog.mjs';
 
 const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const escape = (value) => String(value).replace(/[&<>"']/g, (character) => entities[character]);
@@ -63,7 +62,8 @@ export function page({ title, description, active, content, base = './', topicKe
       <span>${icon('sonar')} 潜渊症 · 更新档案</span>
       <nav aria-label="资料链接">
         <a href="${topicUrl('sources', base)}">版本、来源与数据</a>
-        <a href="${steamAnnouncement}">Steam 发布公告</a>
+        <a href="${steamAnnouncement}">免费伙伴更新公告</a>
+        <a href="${harborAnnouncement}">扩展包发售公告</a>
       </nav>
     </div>
   </footer>
@@ -74,19 +74,16 @@ export function page({ title, description, active, content, base = './', topicKe
 
 function linkTarget(href, base) {
   const normalized = decodeURI(href).replace(/^(?:\.\.?\/)+/, '');
-  if (normalized === 'F:/Game/Steam/steamapps/common/Barotrauma/Content/ContentPackages/Vanilla.xml:166') {
-    return { path: 'content-new/ContentPackages/Vanilla.xml#L166' };
-  }
   if (/^(?:content-(?:new|old)\/|[A-Z]:\/)/i.test(normalized)) {
     return { path: normalized };
   }
   const [file, anchor] = normalized.split('#');
-  const topic = topicByFile.get(file);
+  const hotfixFile = file.replace(/^barotrauma-1\.15\.36\.0\//, '');
+  if (file === '01-完整日志.md' || hotfixFile === '01-完整日志.md') return { href: logUrl(base) + '#hotfix-log' };
+  if (file.startsWith('barotrauma-1.15.36.0/data/')) return { href: `${base}assets/${hotfixFile.replace('data/', 'data/hotfix/')}` };
+  const topic = topicByFile.get(`../${file}`) ?? topicByFile.get(file.replace(/^barotrauma-1\.15\.33\.2\//, ''));
   if (topic) return { href: topicUrl(topic.key, base) + (anchor ? `#${encodeURIComponent(anchor)}` : '') };
   if (file.startsWith('data/')) return { href: `${docsArchive}/${href}` };
-  if (file.startsWith('images/exterior-medicinal-growing/')) {
-    return { href: `${base}assets/vessels/${basename(file)}`, diagram: true };
-  }
   return { href };
 }
 
@@ -116,7 +113,6 @@ export function textOf(tokens) {
 // With a page base, render identified game terms for the illustrated topic pages.
 // Headings, source captions and navigation use the same translations as plain text.
 export function localizedText(text, base) {
-  text = text.replaceAll('「搬山/矿骡」(Mule)', '矿骡');
   const asHtml = base !== undefined;
   const literal = asHtml ? escape : String;
   const parts = [];
@@ -125,9 +121,10 @@ export function localizedText(text, base) {
     const [full, term, english] = match;
     const [old, updated] = term.split('/');
     const id = asHtml && afflictionForTerm(english);
+    const current = updated ?? old;
     parts.push(literal(text.slice(cursor, match.index)), id
-      ? afflictionLabel(id, base)
-      : literal(updated ? `${old}(${updated})` : old));
+      ? `${afflictionLabel(id, base)} (${escape(english)})`
+      : literal(asHtml ? `「${current}」(${english})` : updated ? `${old}(${updated})` : old));
     cursor = match.index + full.length;
   }
   return parts.join('') + literal(text.slice(cursor));
@@ -178,7 +175,7 @@ function trailingLinks(children) {
     if (separator?.type !== 'text' || !/^\s*·\s*$/.test(separator.content)) break;
     cursor -= 2;
   }
-  const isEvidence = ({ href }) => /^(?:https?:|(?:\.\.?\/)*content-(?:new|old)\/|[A-Z]:\/|data\/)/i.test(href);
+  const isEvidence = ({ href }) => /^(?:https?:|(?:\.\.?\/)*content-(?:new|old)\/|[A-Z]:\/|(?:\.\.\/barotrauma-1\.15\.36\.0\/)?data\/)/i.test(href);
   if (!links.some(isEvidence)) return null;
   if (links.some(link => !isEvidence(link) && !/\.md(?:#|$)/i.test(link.href))) return null;
   if (start && !/\s$/.test(children[start - 1].content)) return null;

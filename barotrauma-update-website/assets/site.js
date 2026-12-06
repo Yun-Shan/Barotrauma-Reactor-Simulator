@@ -100,7 +100,6 @@ function enableDiagrams(dialog) {
     event.preventDefault();
     opener = link;
     title.textContent = link.closest('figure')?.querySelector('figcaption strong')?.textContent
-      || link.closest('.vessel-card')?.querySelector('h3')?.textContent
       || link.dataset.caption || link.textContent.trim() || '图片预览';
     image.alt = link.dataset.caption || link.textContent.trim();
     image.src = link.href;

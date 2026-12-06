@@ -102,16 +102,6 @@
     update();
   }
 
-  function attachment(root) {
-    const button = root.querySelector('[data-mx-move]');
-    button.addEventListener('click', () => {
-      const moved = root.dataset.moved !== 'true';
-      root.dataset.moved = String(moved);
-      button.textContent = moved ? '回到生成时' : '让潜艇前进';
-      show(root,'position',moved ? '船已右移 200 像素' : '船在生成点');
-    });
-  }
-
   function crop(root) {
     const select = root.querySelector('[data-mx-crop]');
     function update() {
@@ -134,7 +124,7 @@
     update();
   }
 
-  const widgets = {signal,wire,turbine,light,attachment,crop};
+  const widgets = {signal,wire,turbine,light,crop};
   document.querySelectorAll('[data-mx]').forEach(root => {
     widgets[root.dataset.mx](root);
     root.querySelector('[data-mx-controls]').hidden = false;

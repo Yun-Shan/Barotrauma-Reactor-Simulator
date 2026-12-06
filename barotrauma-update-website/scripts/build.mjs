@@ -1,7 +1,7 @@
 import { copyFile, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
-import { basename, join, relative, sep } from 'node:path';
+import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { docsArchive, openingTypes, releaseDate, resourceStates, topicGroups, topics } from './catalog.mjs';
+import { docsArchive, releaseDate, resourceStates, topicGroups, topics } from './catalog.mjs';
 import {
   count, diagramDialog, escape, figures, icon, localizedText, logUrl, page, prepareDocument, renderPassage, sourceLinks, textOf, toolbar, topicUrl,
 } from './render.mjs';
@@ -21,11 +21,13 @@ import { highlights, sectionVisuals, topicVisuals } from './visuals.mjs';
 
 const siteDir = fileURLToPath(new URL('../', import.meta.url));
 const docsDir = fileURLToPath(new URL('../../docs/barotrauma-1.15.33.2/', import.meta.url));
-const readJson = async (file) => JSON.parse(await readFile(join(docsDir, 'data', file), 'utf8'));
-const [release, log, gameplay, resources, stackData, placementData] = await Promise.all([
-  readJson('index.json'), readJson('changelog.json'), readJson('gameplay-values.json'),
-  readJson('resources.json'), readJson('exterior-medicinal-stacks.json'), readJson('exterior-medicinal-growing.json'),
+const hotfixDataDir = fileURLToPath(new URL('../../docs/barotrauma-1.15.36.0/data/', import.meta.url));
+const readJson = async (dir, file) => JSON.parse(await readFile(join(dir, file), 'utf8'));
+const [release, log, gameplay, resources, hotfix, hotfixLog, hotfixResources, hotfixGameplay] = await Promise.all([
+  ...['index.json', 'changelog.json', 'gameplay-values.json', 'resources.json'].map(file => readJson(join(docsDir, 'data'), file)),
+  ...['index.json', 'changelog.json', 'resources.json', 'gameplay-values.json'].map(file => readJson(hotfixDataDir, file)),
 ]);
+const hotfixDataFiles = ['index.json', ...Object.values(hotfix.collections)];
 
 function requireCoverage(condition, message) {
   if (!condition) throw new Error(message);
@@ -35,8 +37,14 @@ const documents = new Map(await Promise.all(topics.map(async (topic) => [
   topic.key, prepareDocument(await readFile(join(docsDir, topic.file), 'utf8')),
 ])));
 const byFile = new Map(topics.map((topic) => [topic.file, topic]));
-const docsFiles = (await readdir(docsDir)).filter((name) => name.endsWith('.md'));
-requireCoverage(docsFiles.length === topics.length && docsFiles.every((name) => byFile.has(name)), '每份更新 Markdown 都需要专题入口。');
+const docsFiles = (await readdir(docsDir)).filter(name => name.endsWith('.md'));
+requireCoverage(docsFiles.length + 1 === topics.length && docsFiles.every(name => byFile.has(name)), '专题目录与现行文档不一致。');
+requireCoverage(hotfix.targetVersion === hotfixLog.targetVersion && hotfix.targetVersion === hotfixResources.targetVersion &&
+  hotfix.targetVersion === hotfixGameplay.targetVersion, '热修资料的版本不一致。');
+requireCoverage(hotfix.changelogEntryCount === hotfixLog.entries.length &&
+  hotfix.resourceChangeCount === hotfixResources.paths.length, '热修日志或资源索引计数不一致。');
+requireCoverage(hotfixLog.entries.every(({ line, text }, i) => text.trim() &&
+  (i === 0 || line > hotfixLog.entries[i - 1].line)), '热修日志含空行、重复行号或行号乱序。');
 requireCoverage(log.entries.length === release.changelogEntryCount && log.entries.length === log.entryCount, '更新日志计数不一致。');
 requireCoverage(log.entries.length === new Set(log.entries.map(({ line }) => line)).size, '更新日志含重复原始行号。');
 requireCoverage(resources.paths.length === release.resourceChangeCount, '资源变更计数不一致。');
@@ -54,59 +62,58 @@ const topicByKey = new Map(topics.map((topic) => [topic.key, topic]));
 const directoryKeys = topicGroups.flatMap(({ keys }) => keys);
 requireCoverage(directoryKeys.length === topics.length && topics.every(({ key }) => directoryKeys.includes(key)), '专题目录必须覆盖所有页面。');
 
-const values = new Map(gameplay.entries.map((entry) => [entry.id, entry]));
-const cropRecords = gameplay.entries.filter((entry) => entry.id.startsWith('plant_') && entry.new?.waterPercent);
-const crops = { records: cropRecords, oldCount: cropRecords.filter((record) => record.old.growable !== false).length };
-
-const galleryDoc = documents.get('vessels');
-const exposedArea = new Map(placementData.submarines.map((ship) => [ship.id, ship.isolation.exposedAreaPercent]));
-const pngByFilename = new Map(stackData.submarines.map((ship) => [basename(ship.reference.annotatedPreview), ship]));
-const shipSections = await Promise.all(galleryDoc.sections.map(async (section, index) => {
-  const end = galleryDoc.sections[index + 1]?.index ?? galleryDoc.tokens.length;
-  const tokens = galleryDoc.tokens.slice(section.index, end);
-  const ships = [];
-  for (const [tokenIndex, token] of tokens.entries()) {
-    if (token.type !== 'heading_open' || token.tag !== 'h3') continue;
-    const image = tokens[tokenIndex + 4]?.children?.find((child) => child.type === 'image');
-    requireCoverage(image, `潜艇小节没有标注图 ${token.attrGet('id')}`);
-    const relativeImage = image.attrGet('src');
-    const filename = basename(relativeImage);
-    const ship = pngByFilename.get(filename);
-    requireCoverage(ship, `潜艇标注图没有配套数据 ${filename}`);
-    requireCoverage(exposedArea.has(ship.id), `缺少选址进水数据 ${ship.id}`);
-    const png = await readFile(join(docsDir, relativeImage));
-    ships.push({
-      anchor: token.attrGet('id'), localizedName: ship.localizedName, originalName: ship.originalName,
-      group: ship.reference.sharedOpening.type, exposedAreaPercent: exposedArea.get(ship.id), marked: ship.markedNozzle.countIncludingReferenceBox,
-      maximum: ship.adjustedNozzleLargestVerifiedGroup.countIncludingReferenceBox, filename,
-      caption: image.content, width: png.readUInt32BE(16), height: png.readUInt32BE(20),
-    });
-  }
-  return { ...section, ships };
+const hotfixValues = new Map(hotfixGameplay.entries.map(entry => [entry.id, entry]));
+const values = new Map(gameplay.entries.map(entry => {
+  const patch = hotfixValues.get(entry.id);
+  if (!entry.id.startsWith('plant_') || !patch || !entry.new?.waterPercent) return [entry.id, entry];
+  const { waterMinimumPercent, overwaterDamagePerGameSecond, ...changed } = patch.new;
+  return [entry.id, {
+    ...entry,
+    new: {
+      ...entry.new,
+      ...changed,
+      maxVineTiles: changed.maxVineTiles ?? entry.new.maxVineTiles ?? entry.new.fullyGrownHealth / entry.new.healthPerVine,
+      waterPercent: [waterMinimumPercent ?? entry.new.waterPercent[0], entry.new.waterPercent[1]],
+      damagePerPlantPerGameSecond: {
+        ...entry.new.damagePerPlantPerGameSecond,
+        OverwaterDamage: overwaterDamagePerGameSecond ?? entry.new.damagePerPlantPerGameSecond.OverwaterDamage,
+      },
+    },
+  }];
 }));
-const ships = shipSections.flatMap((section) => section.ships);
-requireCoverage(ships.length === stackData.submarines.length && new Set(ships.map(({ filename }) => filename)).size === ships.length,
-  '潜艇预览图与选址数据必须一一对应。');
-const model = { crops, resources, ships, topicCounts, values };
+const largePlanter = hotfixValues.get('largeplanter').new;
+const originalPlanter = values.get('large_planter');
+values.set('large_planter', {
+  ...originalPlanter,
+  new: {
+    ...originalPlanter.new,
+    basePrice: largePlanter.basePrice,
+    ingredients: largePlanter.fabricate.materials,
+    returns: largePlanter.deconstruct.materials,
+  },
+});
+const cropRecords = [...values.values()].filter(entry => entry.id.startsWith('plant_') && entry.new?.waterPercent);
+const crops = { records: cropRecords, oldCount: cropRecords.filter(record => record.old.growable !== false).length };
+const model = { crops, resources, topicCounts, values };
 
 function home() {
   const title = '潜渊症 · 免费伙伴更新';
   const content = `<section class="hero" aria-labelledby="hero-title">
     <div class="container hero-inner">
       <h1 id="hero-title">潜渊症 <span>免费伙伴更新</span></h1>
-      <p class="hero-version"><span>${release.targetVersion}</span><span aria-hidden="true">·</span><time datetime="${releaseDate}">${releaseDate}</time></p>
-      <p class="hero-description">加工设备换装、作物养护与四个新义肢槽。</p>
+      <p class="hero-version"><span>${hotfix.targetVersion}</span><span aria-hidden="true">·</span><time datetime="${hotfix.checkDate}">${hotfix.checkDate} 核对</time></p>
+      <p class="hero-description">热修改了门灯、种植与采收，扩展包已正式发售。</p>
       <div class="hero-actions">
-        <a class="button primary" href="${logUrl()}">阅读完整更新</a>
+        <a class="button primary" href="${topicUrl('hotfix')}">查看热修详解</a>
         <a class="button secondary" href="#guide-directory">按玩法查阅</a>
       </div>
     </div>
   </section>
   <div class="container home-main">
     ${figures([
-      { label: '日志条目', value: release.changelogEntryCount, href: logUrl() },
-      { label: '变更资源文件', value: release.resourceChangeCount, href: `${topicUrl('sources')}#resource-index` },
-      { label: '潜艇选址图', value: ships.length, href: topicUrl('vessels') },
+      { label: '热修日志条目', value: hotfix.changelogEntryCount, href: `${logUrl()}#hotfix-log` },
+      { label: '热修变更资源', value: hotfix.resourceChangeCount, href: `${topicUrl('sources')}#hotfix-resources` },
+      { label: '首发日志条目', value: release.changelogEntryCount, href: `${logUrl()}#companion-log` },
     ])}
     <section class="home-section" aria-labelledby="browse-topics">
       <h2 class="section-title" id="browse-topics">游戏画面与参数</h2>
@@ -124,22 +131,34 @@ function home() {
       }).join('')}</ul></section>`).join('')}</div>
     </section>
     <section class="home-section" aria-labelledby="overview-heading">
-      <h2 class="section-title" id="overview-heading">价格变动</h2>
+      <h2 class="section-title" id="overview-heading">首发价格变动</h2>
       ${highlights(model)}
     </section>
   </div>`;
-  return page({ title, description: '潜渊症 1.15.33.2 免费伙伴更新的中文日志、玩法变化与原版参数对照。', active: 'home', content, hero: true });
+  return page({ title, description: `潜渊症 ${hotfix.targetVersion} 热修、免费伙伴更新与「港以为家扩展包」(Home & Harbor Expansion)的中文档案。`, active: 'home', content, hero: true });
 }
 
 function changelog() {
   const entries = plainLogEntries(log.entries);
   requireCoverage(entries.length === log.entries.length && entries.every(({ line, text }, index) =>
     line === log.entries[index].line && text?.trim()), '完整更新译文与原始日志的行序或数量不匹配。');
-  return page({ title: '完整更新 · 潜渊症更新档案', description: '免费伙伴更新的全部中文译文，按原日志顺序排列。', active: 'log', content: `
+  const logList = (rows, prefix = '') => `<ul>${rows.map(({ line, text }) =>
+    `<li id="${prefix}L${line}">${escape(text)}</li>`).join('')}</ul>`;
+  const sections = Map.groupBy(hotfixLog.entries, row => row.section);
+  return page({ title: '完整更新 · 潜渊症更新档案', description: '原版热修和免费伙伴更新的中文日志，保留各自的原文行号。', active: 'log', content: `
     <article class="container plain-log" aria-labelledby="log-heading">
       <header><h1 id="log-heading">完整更新</h1>
-        <p>${releaseDate} · 本机版本 v${release.targetVersion} · ${count(entries.length)} 条</p></header>
-      <ul>${entries.map(({ line, text }) => `<li id="L${line}">${escape(text)}</li>`).join('')}</ul>
+        <p><a href="#hotfix-log">${hotfix.targetVersion} 热修</a> · <a href="#companion-log">免费伙伴更新首发</a></p></header>
+      <section id="hotfix-log" aria-labelledby="hotfix-log-heading">
+        <h2 id="hotfix-log-heading">${hotfix.targetVersion} 热修 · ${count(hotfixLog.entries.length)} 条</h2>
+        <p><a href="${topicUrl('hotfix')}">热修详解与日志以外的变化</a> · 原文行号锚点 <a href="#hotfix-L6">hotfix-L6</a></p>
+        ${Array.from(sections, ([heading, rows]) => `<h3>${escape(heading)}</h3>${logList(rows, 'hotfix-')}`).join('')}
+      </section>
+      <section id="companion-log" aria-labelledby="companion-log-heading">
+        <h2 id="companion-log-heading">免费伙伴更新首发 · ${count(entries.length)} 条</h2>
+        <p>${releaseDate} 发布 · 原归档本机版本 ${release.targetVersion}</p>
+        ${logList(entries)}
+      </section>
     </article>` });
 }
 
@@ -177,11 +196,11 @@ function chapterCredit(title, links, base, note = '') {
 
 function chapterIntro(topic, tokens, base, credits) {
   if (!tokens.length || topic.key === 'wiki') return '';
-  const title = { sites: '原箱选址与 18,870 次产出检查', vessels: '图例、坐标原点与采收范围', sources: '版本记录' }[topic.key];
+  const title = { hotfix: '热修版本记录', harbor: '发售与启用', sources: '版本记录' }[topic.key];
   if (title) {
     const { body, sources } = renderPassage(tokens, base, `intro-${topic.key}`, title, { returnTo: 'main' });
     credits.push(sources);
-    return topic.key === 'sources' ? body : readingNotes(title, body);
+    return body;
   }
   const labels = { overview: '公告、原版清单与日志', circuits: '原版设备数据', power: '船载设备与船体数据',
     farming: '种植资源与版本依据', modding: '程序差异与相关专题', harbor: '扩展包清单、公告与术语来源',
@@ -237,9 +256,8 @@ function renderSections(topic, doc, base, screenshots, credits) {
       const body = tokens.slice(start + 3, headings[n + 1] ?? tokens.length);
       if (topic.key === 'wiki') return headingHtml + `<div class="reference-links">${documentLinks(body).map(({ label, href }) => `<a href="${escape(href)}">${escape(label)}</a>`).join('')}</div>`;
       if (topic.key === 'sources' && label === '更新说明') {
-        credits.push(chapterCredit('逐艇选址数据与叠箱坐标', documentLinks(body).filter(({ href }) => href.startsWith('data/')), base));
         return headingHtml + chapterIntro(topic, doc.tokens.slice(0, section.index), base, credits) +
-          `<p><a href="${logUrl(base)}">完整更新 · ${log.entries.length} 条中文译文</a> · <a href="${base}index.html#guide-directory">按玩法查阅专题</a></p>`;
+          `<p><a href="${logUrl(base)}#hotfix-log">热修日志 · ${hotfixLog.entries.length} 条</a> · <a href="${logUrl(base)}#companion-log">首发日志 · ${log.entries.length} 条</a> · <a href="${base}index.html#guide-directory">按玩法查阅专题</a></p>`;
       }
       const { body: copy, detail: appendix } = sectionReading(topic.key, label, base, body);
       const illustrations = [authored[label], mechanisms[id], existing[id], screenshots[id]]
@@ -256,35 +274,9 @@ function renderSections(topic, doc, base, screenshots, credits) {
   return sections;
 }
 
-function vesselGallery(base) {
-  return `<section class="gallery" data-filter-list aria-label="潜艇预览图">
-    ${toolbar({
-      placeholder: '搜索潜艇', label: '按潜艇中英文名搜索', groupLabel: '按开口类型筛选',
-      groups: [['', '全部潜艇'], ...Object.entries(openingTypes)], param: 'opening', unit: '艘潜艇',
-    })}
-    <p class="gallery-result" role="status" data-result hidden>${count(ships.length)} 艘潜艇</p>
-    <p class="empty-state" data-empty hidden>没有匹配的潜艇。可用中文艇名或英文原名搜索。</p>
-    ${shipSections.map(({ id, label, ships: group }) => `<section class="gallery-section" data-filter-group>
-      <h2 id="${escape(id)}">${escape(label)}</h2>
-      <div class="vessel-gallery">
-        ${group.map((ship) => {
-          const url = `${base}assets/vessels/${ship.filename}`;
-          return `<article class="vessel-card" id="${escape(ship.anchor)}" data-item data-category="${ship.group}" data-search="${escape(ship.originalName)}">
-            <div class="vessel-info"><div><h3>${escape(ship.localizedName)}</h3><p>${escape(ship.originalName)}</p></div><strong>已验证 ${count(ship.maximum)} 箱</strong></div>
-            <a class="vessel-link" href="${url}" data-diagram-link data-caption="${escape(ship.caption)}" aria-label="放大查看${escape(ship.localizedName)}标注图">
-              <span class="vessel-image"><img src="${url}" width="${ship.width}" height="${ship.height}" loading="lazy" decoding="async" alt="${escape(ship.caption)}"></span>
-              <span class="view-diagram">${icon('expand')} 查看完整图</span>
-            </a>
-          </article>`;
-        }).join('')}
-      </div>
-    </section>`).join('')}
-  </section>`;
-}
-
 function resourceIndex() {
   return `<section class="document-section resource-index" id="resource-index" data-filter-list>
-    <h2>资源文件索引</h2>
+    <h2>首发资源索引 · ${release.targetVersion}</h2>
     ${toolbar({
       placeholder: '搜索文件路径', label: '搜索有变化的原版文件',
       groupLabel: '按变更状态筛选', groups: [['', '全部状态'], ...Object.entries(resourceStates)], param: 'state', unit: '个文件',
@@ -304,45 +296,58 @@ function resourceIndex() {
   </section>`;
 }
 
+function hotfixResourceIndex(base) {
+  return `<section id="hotfix-resources" class="document-section">
+    <h2>热修资源索引 · ${hotfix.targetVersion}</h2>
+    <p>原版 ${hotfix.baselineVersion} 与当前安装快照对照。两侧各 ${count(hotfixResources.filesComparedPerSide)} 个文件，其中 ${hotfixResources.paths.length} 个同路径文件的内容发生变化。</p>
+    <div class="reference-links">
+      <a href="${base}assets/data/hotfix/gameplay-values.json">玩法旧值与当前值</a>
+      <a href="${base}assets/data/hotfix/resources.json">文件指纹</a>
+      <a href="${base}assets/data/hotfix/localization.json">简中译名对照</a>
+    </div>
+    <details class="resource-section"><summary>查看 ${hotfixResources.paths.length} 个变更文件 ${icon('chevron')}</summary>
+      <ul>${hotfixResources.paths.map(({ path }) => `<li><code>${escape(path)}</code></li>`).join('')}</ul>
+    </details>
+  </section>`;
+}
+
 function topicPage(topic) {
   const base = '../';
   const doc = documents.get(topic.key);
   const title = topic.name;
-  const isGallery = topic.key === 'vessels';
   const screenshots = screenshotSections(topic.key, base);
   const hasScreenshots = Object.keys(screenshots).length > 0;
-  const diagrams = isGallery || topic.key === 'sites' || hasScreenshots;
   const visual = sectionIllustration(topicVisuals(topic.key, model, base), 1);
   const credits = [];
   const intro = doc.tokens.slice(0, doc.sections[0]?.index ?? doc.tokens.length);
   const lead = topic.key === 'sources' ? '' : chapterIntro(topic, intro, base, credits);
-  const body = lead + (isGallery ? vesselGallery(base) : renderSections(topic, doc, base, screenshots, credits));
+  const body = lead + renderSections(topic, doc, base, screenshots, credits);
   const sources = credits.filter(Boolean).join('');
   const index = doc.headings.flatMap(({ id, label, level }) => {
     const entry = readingSection(localizedText(label));
-    return level === 2 || entry.shortcut ? [{ id, title: entry.indexTitle }] : [];
+    if (level !== 2 && !entry.shortcut) return [];
+    return [{ id, title: entry.indexTitle }];
   });
-  if (topic.key === 'sources') index.push({ id: 'resource-index', title: '变更文件索引' });
+  if (topic.key === 'sources') {
+    index.push({ id: 'hotfix-resources', title: '热修资源索引' }, { id: 'resource-index', title: '首发资源索引' });
+  }
   if (sources) index.push({ id: 'page-sources', title: '出处' });
-  const inPage = !isGallery && index.length > 1
+  const inPage = index.length > 1
     ? `<nav class="section-index" aria-label="本页索引"><strong>本页索引</strong><ul>${index.map(({ id, title }) =>
       `<li><a href="#${encodeURIComponent(id)}">${escape(title)}</a></li>`).join('')}</ul></nav>` : '';
-  const more = {
-    sites: `<a class="text-link" href="${topicUrl('vessels', base)}">查看 ${ships.length} 艘艇的标注图 ${icon('arrow')}</a>`,
-    vessels: `<a class="text-link" href="${topicUrl('sites', base)}">选址与共喷容量 ${icon('arrow')}</a>`,
-  }[topic.key] ?? '';
+  const resourceSections = topic.key === 'sources' ? hotfixResourceIndex(base) + resourceIndex() : '';
   return page({ title: `${title} · 潜渊症更新档案`, description: topic.blurb, active: 'topics', base, topicKey: topic.key, screenshots: hasScreenshots, guideCharts: ['campaign', 'combat', 'harbor'].includes(topic.key), itemTables: ['combat', 'power'].includes(topic.key), mechanics: ['circuits', 'farming', 'power'].includes(topic.key), content: `
   <div class="container topic-layout">
     ${topicNavigation(topic.key, base)}
-    <article class="topic-content${isGallery ? ' gallery-page' : ''}">
-      <header class="topic-heading"><h1>${escape(title)}</h1><p>${escape(topic.blurb)}</p>${more}</header>
+    <article class="topic-content">
+      <header class="topic-heading"><h1>${escape(title)}</h1><p>${escape(topic.blurb)}</p></header>
       ${inPage}
       ${visual}
-      <div class="document">${body}${topic.key === 'sources' ? resourceIndex() : ''}
+      <div class="document">${body}${resourceSections}
         ${sources ? `<details class="page-sources" id="page-sources"><summary>本页出处${icon('chevron')}</summary>${sources}</details>` : ''}</div>
     </article>
   </div>
-  ${diagrams ? diagramDialog() : ''}` });
+  ${hasScreenshots ? diagramDialog() : ''}` });
 }
 
 const pages = new Map([
@@ -361,7 +366,7 @@ for (const file of screenshotAssets) {
   requireCoverage(assets.has(file) && illustratedPages.includes(`src="../${file}"`), `截图缺失或未编入专题 ${file}`);
 }
 
-for (const { filename } of ships) assets.add(`assets/vessels/${filename}`);
+for (const file of hotfixDataFiles) assets.add(`assets/data/hotfix/${file}`);
 for (const [file, html] of pages) {
   requireCoverage(ids.get(file).size === Array.from(html.matchAll(/\sid="([^"]+)"/g)).length, `${file} 含重复锚点`);
   for (const [, href] of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
@@ -375,9 +380,9 @@ for (const [file, html] of pages) {
   }
 }
 
-await Promise.all([mkdir(join(siteDir, 'topics'), { recursive: true }), mkdir(join(siteDir, 'assets', 'vessels'), { recursive: true })]);
+await Promise.all([mkdir(join(siteDir, 'topics'), { recursive: true }), mkdir(join(siteDir, 'assets', 'data', 'hotfix'), { recursive: true })]);
 await Promise.all([
-  ...Array.from(pages, ([file, html]) => writeFile(join(siteDir, file), html)),
-  ...ships.map(({ filename }) => copyFile(join(docsDir, 'images', 'exterior-medicinal-growing', filename), join(siteDir, 'assets', 'vessels', filename))),
+  ...Array.from(pages, ([file, html]) => writeFile(join(siteDir, file), html.replace(/^[ \t]+$/gm, ''))),
+  ...hotfixDataFiles.map(file => copyFile(join(hotfixDataDir, file), join(siteDir, 'assets', 'data', 'hotfix', file))),
 ]);
-console.log(`已生成 ${pages.size} 个静态页面，覆盖 ${log.entries.length} 条日志、${resources.paths.length} 个变更资源文件、${screenshotAssets.length} 张实机截图和 ${ships.length} 张潜艇标注图。`);
+console.log(`已生成 ${pages.size} 个静态页面，覆盖 ${hotfixLog.entries.length} 条热修日志、${log.entries.length} 条首发日志和 ${hotfixResources.paths.length} 个热修变更文件。`);

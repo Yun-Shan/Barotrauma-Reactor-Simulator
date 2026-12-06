@@ -1,0 +1,1867 @@
+{
+  "baselineVersion": "1.15.33.2",
+  "targetVersion": "1.15.36.0",
+  "entries": [
+    {
+      "id": "base_plant_health",
+      "source": "Growable.BaseHealth / Growable.UpdateMaxHealth in installed Barotrauma.dll",
+      "old": {
+        "baseHealthPerPlant": 0,
+        "formula": "HealthPerVine * max(Vines.Count, 1)"
+      },
+      "new": {
+        "baseHealthPerPlant": 100,
+        "minimumMaxHealth": 10,
+        "formula": "max(BaseHealth + HealthPerVine * Vines.Count, 10)"
+      }
+    },
+    {
+      "id": "plant_creepingorangevineseed",
+      "source": "Items/Gardening/growableplants.xml#creepingorangevineseed / Growable.UpdateMaxHealth",
+      "old": {
+        "initialHealth": 21,
+        "fullyGrownHealth": 504
+      },
+      "new": {
+        "initialHealth": 100,
+        "fullyGrownHealth": 604
+      }
+    },
+    {
+      "id": "plant_tobaccovineseed",
+      "source": "Items/Gardening/growableplants.xml#tobaccovineseed / Growable.UpdateMaxHealth",
+      "old": {
+        "flowerTint": "242,183,427,255",
+        "leafTint": "144,243,76,144",
+        "initialHealth": 10,
+        "fullyGrownHealth": 480
+      },
+      "new": {
+        "flowerTint": "242,183,127,255",
+        "leafTint": "144,243,76,255",
+        "initialHealth": 100,
+        "fullyGrownHealth": 580
+      }
+    },
+    {
+      "id": "plant_saltvineseed",
+      "source": "Items/Gardening/growableplants.xml#saltvineseed / Growable.UpdateMaxHealth",
+      "old": {
+        "overwaterDamagePerGameSecond": 0.162,
+        "initialHealth": 21,
+        "fullyGrownHealth": 378
+      },
+      "new": {
+        "overwaterDamagePerGameSecond": 0.081,
+        "initialHealth": 100,
+        "fullyGrownHealth": 478
+      }
+    },
+    {
+      "id": "plant_raptorbaneseed",
+      "source": "Items/Gardening/growableplants.xml#raptorbaneseed / Growable.UpdateMaxHealth",
+      "old": {
+        "initialHealth": 9,
+        "fullyGrownHealth": 324
+      },
+      "new": {
+        "initialHealth": 100,
+        "fullyGrownHealth": 424
+      }
+    },
+    {
+      "id": "plant_banana",
+      "source": "Items/Gardening/growableplants.xml#banana / Growable.UpdateMaxHealth",
+      "old": {
+        "initialHealth": 62,
+        "fullyGrownHealth": 372
+      },
+      "new": {
+        "initialHealth": 100,
+        "fullyGrownHealth": 472
+      }
+    },
+    {
+      "id": "plant_fiberplant",
+      "source": "Items/Materials/medmaterials.xml#fiberplant / Growable.UpdateMaxHealth",
+      "old": {
+        "waterMinimumPercent": 99.0,
+        "initialHealth": 90,
+        "fullyGrownHealth": 180
+      },
+      "new": {
+        "waterMinimumPercent": 95.0,
+        "initialHealth": 100,
+        "fullyGrownHealth": 280
+      }
+    },
+    {
+      "id": "plant_elastinplant",
+      "source": "Items/Materials/medmaterials.xml#elastinplant / Growable.UpdateMaxHealth",
+      "old": {
+        "waterMinimumPercent": 99.0,
+        "initialHealth": 90,
+        "fullyGrownHealth": 180
+      },
+      "new": {
+        "waterMinimumPercent": 95.0,
+        "initialHealth": 100,
+        "fullyGrownHealth": 280
+      }
+    },
+    {
+      "id": "plant_aquaticpoppy",
+      "source": "Items/Materials/medmaterials.xml#aquaticpoppy / Growable.UpdateMaxHealth",
+      "old": {
+        "maxVineTiles": 2,
+        "growthSpeed": 0.0011,
+        "healthPerVine": 90,
+        "waterPerVinePerSecond": 0.9,
+        "waterMinimumPercent": 99.0,
+        "initialHealth": 90,
+        "fullyGrownHealth": 180,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 910,
+        "expectedFullyGrownGameSeconds": 1820,
+        "fullGrowthWaterUsePerSecond": 1.8
+      },
+      "new": {
+        "maxVineTiles": 3,
+        "growthSpeed": 0.00167,
+        "healthPerVine": 60,
+        "waterPerVinePerSecond": 0.3,
+        "waterMinimumPercent": 95.0,
+        "initialHealth": 100,
+        "fullyGrownHealth": 280,
+        "approxDefaultSecondsPerUninterruptedGrowthAttempt": 599,
+        "expectedFullyGrownGameSeconds": 1797,
+        "fullGrowthWaterUsePerSecond": 0.9
+      }
+    },
+    {
+      "id": "plant_yeastshroom",
+      "source": "Items/Materials/medmaterials.xml#yeastshroom / Growable.UpdateMaxHealth",
+      "old": {
+        "waterMinimumPercent": 99.0,
+        "initialHealth": 60,
+        "fullyGrownHealth": 180
+      },
+      "new": {
+        "waterMinimumPercent": 95.0,
+        "initialHealth": 100,
+        "fullyGrownHealth": 280
+      }
+    },
+    {
+      "id": "plant_slimebacteria",
+      "source": "Items/Materials/medmaterials.xml#slimebacteria / Growable.UpdateMaxHealth",
+      "old": {
+        "waterMinimumPercent": 99.0,
+        "initialHealth": 60,
+        "fullyGrownHealth": 180
+      },
+      "new": {
+        "waterMinimumPercent": 95.0,
+        "initialHealth": 100,
+        "fullyGrownHealth": 280
+      }
+    },
+    {
+      "id": "aquaticpoppy_body",
+      "source": "Items/Materials/medmaterials.xml#aquaticpoppy/Body",
+      "old": {
+        "radius": 30,
+        "width": 30
+      },
+      "new": {
+        "radius": 22,
+        "width": 5
+      }
+    },
+    {
+      "id": "growlight_inputs",
+      "source": "Items/Gardening/gardeningtools.xml#growlight",
+      "old": [
+        "power",
+        "toggle",
+        "set_state",
+        "set_color"
+      ],
+      "new": [
+        "power",
+        "toggle",
+        "set_state"
+      ]
+    },
+    {
+      "id": "sootman_retreat",
+      "source": "Events/FactionEvents.xml; NPCFollowAction for playercrew",
+      "old": null,
+      "new": {
+        "targetTag": "commandroom",
+        "priority": 90,
+        "durationSeconds": 120
+      }
+    },
+    {
+      "id": "gardening_medicinal_ai_watering",
+      "source": "medmaterials.xml / AIObjectiveGardening.GetTargetPriority",
+      "old": {
+        "startBelowPercent": 99.5,
+        "completionAbovePercent": 99.75,
+        "highWaterWarningInsteadOfWateringPriority": true
+      },
+      "new": {
+        "startBelowPercent": 97.5,
+        "completionAbovePercent": 98.75,
+        "highWaterWarningInsteadOfWateringPriority": false
+      }
+    },
+    {
+      "id": "smallplanter",
+      "source": "Items/Gardening/gardeningtools.xml#smallplanter",
+      "old": {
+        "spriteSourceRect": [
+          896,
+          384,
+          128,
+          128
+        ],
+        "explicitDeconstructInputMinConditionRatio": {
+          "steel": 0.5,
+          "plastic": 1
+        },
+        "lightPlantCondition": {
+          "targetcontaineditem": true,
+          "condition": "gt 0.0"
+        }
+      },
+      "new": {
+        "spriteSourceRect": [
+          907,
+          406,
+          107,
+          106
+        ],
+        "explicitDeconstructInputMinConditionRatio": null,
+        "lightPlantCondition": {
+          "targetitemcomponent": "Planter",
+          "HasLivingPlant": true
+        }
+      }
+    },
+    {
+      "id": "largeplanter",
+      "source": "Items/Gardening/gardeningtools.xml#largeplanter",
+      "old": {
+        "basePrice": 120,
+        "fabricate": {
+          "seconds": 45,
+          "materials": {
+            "steel": 2,
+            "plastic": 1
+          },
+          "skill": {
+            "mechanical": 20
+          }
+        },
+        "deconstruct": {
+          "seconds": 30,
+          "materials": {
+            "steel": 1,
+            "plastic": 1
+          }
+        },
+        "explicitDeconstructInputMinConditionRatio": {
+          "steel": 0.5,
+          "plastic": 1
+        },
+        "grabWhenSelected": false,
+        "lightPlantCondition": {
+          "targetcontaineditem": true,
+          "condition": "gt 0.0"
+        }
+      },
+      "new": {
+        "basePrice": 180,
+        "fabricate": {
+          "seconds": 45,
+          "materials": {
+            "steel": 3,
+            "plastic": 2
+          },
+          "skill": {
+            "mechanical": 20
+          }
+        },
+        "deconstruct": {
+          "seconds": 30,
+          "materials": {
+            "steel": 2,
+            "plastic": 1
+          }
+        },
+        "explicitDeconstructInputMinConditionRatio": null,
+        "grabWhenSelected": true,
+        "lightPlantCondition": {
+          "targetitemcomponent": "Planter",
+          "HasLivingPlant": true
+        }
+      }
+    },
+    {
+      "id": "woodenleg_recipes",
+      "source": "Items/Jobgear/prosthetics.xml#woodenleg",
+      "old": {
+        "Fabricate": null,
+        "Deconstruct": null
+      },
+      "new": {
+        "Fabricate": {
+          "seconds": 15,
+          "materials": {
+            "steel": 1,
+            "plastic": 1
+          },
+          "skill": {
+            "medical": 30
+          }
+        },
+        "Deconstruct": {
+          "seconds": 10,
+          "materials": {
+            "steel": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "hook_recipes",
+      "source": "Items/Jobgear/prosthetics.xml#hook",
+      "old": {
+        "Fabricate": null,
+        "Deconstruct": null
+      },
+      "new": {
+        "Fabricate": {
+          "seconds": 15,
+          "materials": {
+            "steel": 2
+          },
+          "skill": {
+            "medical": 30
+          }
+        },
+        "Deconstruct": {
+          "seconds": 10,
+          "materials": {
+            "steel": 1
+          }
+        }
+      }
+    },
+    {
+      "id": "button_light",
+      "source": "Items/Button/button.xml#button",
+      "old": {
+        "allowInGameEditing": [
+          false
+        ],
+        "migrationVersions": []
+      },
+      "new": {
+        "allowInGameEditing": [
+          true
+        ],
+        "migrationVersions": [
+          "1.15.34.1"
+        ]
+      }
+    },
+    {
+      "id": "doorwbuttons_light",
+      "source": "Items/Door/doors.xml#doorwbuttons",
+      "old": {
+        "allowInGameEditing": [
+          false,
+          false
+        ],
+        "migrationVersions": []
+      },
+      "new": {
+        "allowInGameEditing": [
+          true,
+          true
+        ],
+        "migrationVersions": [
+          "1.15.34.1"
+        ]
+      }
+    },
+    {
+      "id": "windoweddoorwbuttons_light",
+      "source": "Items/Door/doors.xml#windoweddoorwbuttons",
+      "old": {
+        "allowInGameEditing": [
+          false,
+          false
+        ],
+        "migrationVersions": []
+      },
+      "new": {
+        "allowInGameEditing": [
+          true,
+          true
+        ],
+        "migrationVersions": [
+          "1.15.34.1"
+        ]
+      }
+    },
+    {
+      "id": "hatchwbuttons_light",
+      "source": "Items/Door/doors.xml#hatchwbuttons",
+      "old": {
+        "allowInGameEditing": [
+          false,
+          false
+        ],
+        "migrationVersions": []
+      },
+      "new": {
+        "allowInGameEditing": [
+          true,
+          true
+        ],
+        "migrationVersions": [
+          "1.15.34.1"
+        ]
+      }
+    },
+    {
+      "id": "divingsuitlocker_link_target_filter",
+      "source": "Items/Containers/containers.xml#divingsuitlocker",
+      "old": [
+        "oxygenerator",
+        "intakevent"
+      ],
+      "new": [
+        "oxygengenerator",
+        "intakevent"
+      ]
+    },
+    {
+      "id": "oxygentankshelf2_link_target_filter",
+      "source": "Items/Containers/containers.xml#oxygentankshelf2",
+      "old": [
+        "oxygenerator",
+        "intakevent"
+      ],
+      "new": [
+        "oxygengenerator",
+        "intakevent"
+      ]
+    },
+    {
+      "id": "rum_tags",
+      "source": "Items/Jobgear/Captain/captain_talent_items.xml#rum",
+      "old": {
+        "tags": "rum",
+        "Tags": "smallitem"
+      },
+      "new": {
+        "tags": "rum,smallitem"
+      }
+    },
+    {
+      "id": "opdeco_cabinetsdorm_tags",
+      "source": "Map/Outposts/OutpostItems.xml#opdeco_cabinetsdorm",
+      "old": null,
+      "new": {
+        "tags": "container"
+      }
+    },
+    {
+      "id": "refuelitems_hidden",
+      "source": "Orders.xml#refuelitems",
+      "old": true,
+      "new": false
+    },
+    {
+      "id": "pirate1_team",
+      "source": "Missions.xml#pirate1",
+      "old": null,
+      "new": "Team2"
+    },
+    {
+      "id": "pirate1separatists_team",
+      "source": "Missions.xml#pirate1separatists",
+      "old": null,
+      "new": "Team2"
+    },
+    {
+      "id": "pirate2_team",
+      "source": "Missions.xml#pirate2",
+      "old": null,
+      "new": "Team2"
+    },
+    {
+      "id": "coalitionattack1_team",
+      "source": "Missions.xml#coalitionattack1",
+      "old": null,
+      "new": "Team2"
+    },
+    {
+      "id": "separatistattack1_team",
+      "source": "Missions.xml#separatistattack1",
+      "old": null,
+      "new": "Team2"
+    },
+    {
+      "id": "plateauoutpost_entrance_exit",
+      "source": "Map/Biomes/AphoticPlateau/AphoticPlateau.xml#plateauoutpost",
+      "old": {
+        "startposition": [
+          0.4,
+          0.1
+        ],
+        "endposition": [
+          0.6,
+          0.5
+        ]
+      },
+      "new": {
+        "startposition": [
+          0.5,
+          0.1
+        ],
+        "endposition": [
+          0.5,
+          0.5
+        ]
+      },
+      "unit": "relative level dimensions"
+    },
+    {
+      "id": "coldcavernsoutpost_entrance_exit",
+      "source": "Map/Biomes/ColdCaverns/ColdCaverns.xml#coldcavernsoutpost",
+      "old": {
+        "startposition": [
+          0.4,
+          0.1
+        ],
+        "endposition": [
+          0.6,
+          0.3
+        ]
+      },
+      "new": {
+        "startposition": [
+          0.5,
+          0.1
+        ],
+        "endposition": [
+          0.5,
+          0.3
+        ]
+      },
+      "unit": "relative level dimensions"
+    },
+    {
+      "id": "ridgeoutpost_entrance_exit",
+      "source": "Map/Biomes/EuropanRidge/EuropanRidge.xml#ridgeoutpost",
+      "old": {
+        "startposition": [
+          0.4,
+          0.1
+        ],
+        "endposition": [
+          0.6,
+          0.3
+        ]
+      },
+      "new": {
+        "startposition": [
+          0.5,
+          0.1
+        ],
+        "endposition": [
+          0.5,
+          0.3
+        ]
+      },
+      "unit": "relative level dimensions"
+    },
+    {
+      "id": "wastesoutpost_entrance_exit",
+      "source": "Map/Biomes/HydrothermalWastes/HydrothermalWastes.xml#wastesoutpost",
+      "old": {
+        "startposition": [
+          0.4,
+          0.1
+        ],
+        "endposition": [
+          0.6,
+          0.3
+        ]
+      },
+      "new": {
+        "startposition": [
+          0.5,
+          0.1
+        ],
+        "endposition": [
+          0.5,
+          0.3
+        ]
+      },
+      "unit": "relative level dimensions"
+    },
+    {
+      "id": "greatseaoutpost_entrance_exit",
+      "source": "Map/Biomes/TheGreatSea/TheGreatSea.xml#greatseaoutpost",
+      "old": {
+        "startposition": [
+          0.4,
+          0.1
+        ],
+        "endposition": [
+          0.6,
+          0.3
+        ]
+      },
+      "new": {
+        "startposition": [
+          0.5,
+          0.1
+        ],
+        "endposition": [
+          0.5,
+          0.3
+        ]
+      },
+      "unit": "relative level dimensions"
+    },
+    {
+      "id": "Map/EnemySubmarines/Dugong_NPC.sub",
+      "source": "Map/EnemySubmarines/Dugong_NPC.sub",
+      "changes": [
+        {
+          "element": "Item ID=74 (dockinghatch)/ConnectionPanel[1]",
+          "field": "Locked",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=609 (greatercomponent)/GreaterComponent[1]",
+          "field": "Value1",
+          "old": null,
+          "new": ""
+        },
+        {
+          "element": "Item ID=609 (greatercomponent)/GreaterComponent[1]",
+          "field": "Value2",
+          "old": null,
+          "new": ""
+        }
+      ]
+    },
+    {
+      "id": "Map/EnemySubmarines/Humpback_NPC.sub",
+      "source": "Map/EnemySubmarines/Humpback_NPC.sub",
+      "changes": [
+        {
+          "element": "Item ID=366 (hatchwbuttons)/ConnectionPanel[1]",
+          "field": "Locked",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=416 (dockinghatch)/ConnectionPanel[1]",
+          "field": "Locked",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Hull ID=523",
+          "field": "water",
+          "old": 0,
+          "new": 6666.667
+        }
+      ]
+    },
+    {
+      "id": "Map/EnemySubmarines/Orca_NPC.sub",
+      "source": "Map/EnemySubmarines/Orca_NPC.sub",
+      "changes": [
+        {
+          "element": "Item ID=23 (hatch)/ConnectionPanel[1]",
+          "field": "Locked",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=49 (hatchwbuttons)/ConnectionPanel[1]",
+          "field": "Locked",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=61 (hatch)/ConnectionPanel[1]",
+          "field": "Locked",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Hull ID=487",
+          "field": "water",
+          "old": 0,
+          "new": 6666.667
+        }
+      ]
+    },
+    {
+      "id": "Map/Outposts/FarmingModule_01.sub",
+      "source": "Map/Outposts/FarmingModule_01.sub",
+      "changes": [
+        {
+          "element": "Submarine",
+          "field": "price",
+          "old": 2420,
+          "new": 2421
+        },
+        {
+          "element": "Item ID=117 (smallplanter)",
+          "field": "rect",
+          "old": "427,216,64,64",
+          "new": "429,210,53,53"
+        },
+        {
+          "element": "Item ID=117 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=117 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=117 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=155 (saltvineseed)",
+          "field": "rect",
+          "old": "451,192,16,17",
+          "new": "447,192,16,17"
+        },
+        {
+          "element": "Item ID=155 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=155 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 155,
+          "new": null
+        },
+        {
+          "element": "Item ID=255 (smallplanter)",
+          "field": "rect",
+          "old": "-517,216,64,64",
+          "new": "-515,212,53,53"
+        },
+        {
+          "element": "Item ID=255 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=255 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=255 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=256 (tobaccovineseed)",
+          "field": "rect",
+          "old": "-493,191,15,15",
+          "new": "-496,193,15,15"
+        },
+        {
+          "element": "Item ID=256 (tobaccovineseed)/Growable[1]",
+          "field": "FlowerTint",
+          "old": "242,183,255,255",
+          "new": "242,183,127,255"
+        },
+        {
+          "element": "Item ID=256 (tobaccovineseed)/Growable[1]",
+          "field": "LeafTint",
+          "old": "144,243,76,144",
+          "new": "144,243,76,255"
+        },
+        {
+          "element": "Item ID=256 (tobaccovineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 256,
+          "new": null
+        },
+        {
+          "element": "Item ID=260 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=261 (banana)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 261,
+          "new": null
+        },
+        {
+          "element": "Item ID=361 (farmerworkstation)/WorkstationComponent[1]",
+          "field": "UniqueId",
+          "old": 368,
+          "new": null
+        },
+        {
+          "element": "Item ID=367 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-664;208;-640;208;-640;352;-568.0039;351.99902;-568.0039;144;-488;144;-488;184",
+          "new": "-664;208;-640;208;-640;352;-568.0039;351.99902;-568.0039;144;-488;144;-486;180"
+        },
+        {
+          "element": "Item ID=369 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-664;208;-640;208;-640;352;408;352;408.82812;157.66797;456.52734;157.26758;456;184",
+          "new": "-664;208;-640;208;-640;352;408;352;408.82812;157.66797;456.52734;157.26758;458;178"
+        }
+      ]
+    },
+    {
+      "id": "Map/Outposts/FarmingModule_01_Colony.sub",
+      "source": "Map/Outposts/FarmingModule_01_Colony.sub",
+      "changes": [
+        {
+          "element": "Submarine",
+          "field": "price",
+          "old": 5822,
+          "new": 5823
+        },
+        {
+          "element": "Item ID=42 (op_vendingmachine2)/ConditionalResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 42,
+          "new": null
+        },
+        {
+          "element": "Item ID=203 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=205 (banana)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 205,
+          "new": null
+        },
+        {
+          "element": "Item ID=312 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=313 (banana)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 313,
+          "new": null
+        },
+        {
+          "element": "Item ID=476 (smallplanter)",
+          "field": "rect",
+          "old": "-991,-278,64,64",
+          "new": "-988,-283,53,53"
+        },
+        {
+          "element": "Item ID=476 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=476 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=476 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=477 (saltvineseed)",
+          "field": "rect",
+          "old": "-967,-302,16,17",
+          "new": "-970,-301,16,17"
+        },
+        {
+          "element": "Item ID=477 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=477 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 477,
+          "new": null
+        },
+        {
+          "element": "Item ID=528 (smallplanter)",
+          "field": "rect",
+          "old": "-833,-280,64,64",
+          "new": "-829,-283,53,53"
+        },
+        {
+          "element": "Item ID=528 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=528 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=529 (raptorbaneseed)",
+          "field": "rect",
+          "old": "-809,-304,15,16",
+          "new": "-810,-302,15,16"
+        },
+        {
+          "element": "Item ID=529 (raptorbaneseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 529,
+          "new": null
+        },
+        {
+          "element": "Item ID=535 (smallplanter)",
+          "field": "rect",
+          "old": "-687,-278,64,64",
+          "new": "-680,-282,53,53"
+        },
+        {
+          "element": "Item ID=535 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=535 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=535 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=536 (saltvineseed)",
+          "field": "rect",
+          "old": "-663,-302,16,17",
+          "new": "-662,-300,16,17"
+        },
+        {
+          "element": "Item ID=536 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=536 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 536,
+          "new": null
+        },
+        {
+          "element": "Item ID=647 (farmerworkstation)/WorkstationComponent[1]",
+          "field": "UniqueId",
+          "old": 647,
+          "new": null
+        },
+        {
+          "element": "Item ID=655 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-1768;216;-1760;216;-1760;344;-1752;368;-1440;368;-1440;144;-1704;144;-1704;-112;-552;-112.00098;-552;-352;-656;-352;-656;-312",
+          "new": "-1768;216;-1760;216;-1760;344;-1752;368;-1440;368;-1440;144;-1704;144;-1704;-112;-552;-112.00098;-552;-352;-656;-352;-649;-316"
+        },
+        {
+          "element": "Item ID=656 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-1768;216;-1760;216;-1760;344;-1752;368;-1440;368;-1440;144;-1704;144;-1704;-112;-552;-112.00098;-552;-352;-800;-352;-800;-312",
+          "new": "-1768;216;-1760;216;-1760;344;-1752;368;-1440;368;-1440;144;-1704;144;-1704;-112;-552;-112.00098;-552;-352;-800;-352;-796;-315"
+        },
+        {
+          "element": "Item ID=657 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-960;-312;-960;-352;-552;-352;-552;-112.00098;-1704;-112.00098;-1704;144;-1440.0039;144;-1440.0039;367.99902;-1752;367.99902;-1760;344;-1760;216;-1768;216",
+          "new": "-957;-317;-960;-352;-552;-352;-552;-112.00098;-1704;-112.00098;-1704;144;-1440.0039;144;-1440.0039;367.99902;-1752;367.99902;-1760;344;-1760;216;-1768;216"
+        }
+      ]
+    },
+    {
+      "id": "Map/Outposts/FarmingModule_02.sub",
+      "source": "Map/Outposts/FarmingModule_02.sub",
+      "changes": [
+        {
+          "element": "Item ID=89 (smallplanter)",
+          "field": "rect",
+          "old": "249,-136,64,64",
+          "new": "256,-140,53,53"
+        },
+        {
+          "element": "Item ID=89 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=89 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=90 (smallplanter)",
+          "field": "rect",
+          "old": "-78,-136,64,64",
+          "new": "-72,-141,53,53"
+        },
+        {
+          "element": "Item ID=90 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=90 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=95 (raptorbaneseed)",
+          "field": "rect",
+          "old": "-54,-160,15,16",
+          "new": "-53,-160,15,16"
+        },
+        {
+          "element": "Item ID=96 (raptorbaneseed)",
+          "field": "rect",
+          "old": "273,-160,15,16",
+          "new": "275,-159,15,16"
+        },
+        {
+          "element": "Item ID=167 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=294 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "464;112;472;112;472;231.99902;480;256;408;256;408;-208;280;-208;280;-168",
+          "new": "464;112;472;112;472;231.99902;480;256;408;256;408;-208;280;-208;287;-172"
+        },
+        {
+          "element": "Item ID=296 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-48;-168;-48;-208;408;-208;408;256;480;256;472;232;472;112;464;112",
+          "new": "-42;-173;-48;-208;408;-208;408;256;480;256;472;232;472;112;464;112"
+        }
+      ]
+    },
+    {
+      "id": "Map/Outposts/FarmingModule_02_Colony.sub",
+      "source": "Map/Outposts/FarmingModule_02_Colony.sub",
+      "changes": [
+        {
+          "element": "Item ID=35 (smallplanter)",
+          "field": "rect",
+          "old": "563,-38,64,64",
+          "new": "567,-41,53,53"
+        },
+        {
+          "element": "Item ID=35 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=35 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=35 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=36 (saltvineseed)",
+          "field": "rect",
+          "old": "587,-62,16,17",
+          "new": "585,-59,16,17"
+        },
+        {
+          "element": "Item ID=36 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=36 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 36,
+          "new": null
+        },
+        {
+          "element": "Item ID=42 (smallplanter)",
+          "field": "rect",
+          "old": "723,-38,64,64",
+          "new": "729,-43,53,53"
+        },
+        {
+          "element": "Item ID=42 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=42 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=42 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=43 (saltvineseed)",
+          "field": "rect",
+          "old": "747,-62,16,17",
+          "new": "747,-61,16,17"
+        },
+        {
+          "element": "Item ID=43 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=43 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 43,
+          "new": null
+        },
+        {
+          "element": "Item ID=50 (smallplanter)",
+          "field": "rect",
+          "old": "-189,-294,64,64",
+          "new": "-184,-301,53,53"
+        },
+        {
+          "element": "Item ID=50 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=50 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=50 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=51 (tobaccovineseed)",
+          "field": "rect",
+          "old": "-165,-319,15,15",
+          "new": "-165,-320,15,15"
+        },
+        {
+          "element": "Item ID=51 (tobaccovineseed)/Growable[1]",
+          "field": "FlowerTint",
+          "old": "242,183,255,255",
+          "new": "242,183,127,255"
+        },
+        {
+          "element": "Item ID=51 (tobaccovineseed)/Growable[1]",
+          "field": "LeafTint",
+          "old": "144,243,76,144",
+          "new": "144,243,76,255"
+        },
+        {
+          "element": "Item ID=51 (tobaccovineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 51,
+          "new": null
+        },
+        {
+          "element": "Item ID=59 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=60 (banana)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 60,
+          "new": null
+        },
+        {
+          "element": "Item ID=66 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=68 (banana)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 68,
+          "new": null
+        },
+        {
+          "element": "Item ID=78 (farmerworkstation)/WorkstationComponent[1]",
+          "field": "UniqueId",
+          "old": 78,
+          "new": null
+        },
+        {
+          "element": "Item ID=179 (op_vendingmachine1)/ConditionalResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 179,
+          "new": null
+        },
+        {
+          "element": "Item ID=552 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-920;16;-904;16;-904;72;-896;96;-552;96;-552;-112.00098;592;-112;592;-72",
+          "new": "-920;16;-904;16;-904;72;-896;96;-552;96;-552;-112.00098;592;-112;596;-75"
+        },
+        {
+          "element": "Item ID=553 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "752;-72;752;-112;-552;-112;-552;96;-896;96;-904;72;-904;16;-920;16",
+          "new": "758;-77;752;-112;-552;-112;-552;96;-896;96;-904;72;-904;16;-920;16"
+        },
+        {
+          "element": "Item ID=554 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-160;-328;-160;-368.00098;375.9961;-368.00098;375.9961;-112.00098;-552;-112.00098;-552;95.99902;-896.0039;95.99902;-904;72;-904;16;-920;16",
+          "new": "-155;-335;-160;-368.00098;375.9961;-368.00098;375.9961;-112.00098;-552;-112.00098;-552;95.99902;-896.0039;95.99902;-904;72;-904;16;-920;16"
+        }
+      ]
+    },
+    {
+      "id": "Map/Outposts/FarmingModule_03.sub",
+      "source": "Map/Outposts/FarmingModule_03.sub",
+      "changes": [
+        {
+          "element": "Item ID=25 (smallplanter)",
+          "field": "rect",
+          "old": "-173,58,64,64",
+          "new": "-170,52,53,53"
+        },
+        {
+          "element": "Item ID=25 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=25 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=25 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=26 (saltvineseed)",
+          "field": "rect",
+          "old": "-149,34,16,17",
+          "new": "-152,34,16,17"
+        },
+        {
+          "element": "Item ID=26 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=26 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 26,
+          "new": null
+        },
+        {
+          "element": "Item ID=30 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=31 (banana)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 31,
+          "new": null
+        },
+        {
+          "element": "Item ID=52 (smallplanter)",
+          "field": "rect",
+          "old": "-9,58,64,64",
+          "new": "-4,53,53,53"
+        },
+        {
+          "element": "Item ID=52 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=52 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=52 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=53 (saltvineseed)",
+          "field": "rect",
+          "old": "15,34,16,17",
+          "new": "14,35,16,17"
+        },
+        {
+          "element": "Item ID=53 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=53 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 53,
+          "new": null
+        },
+        {
+          "element": "Item ID=100 (farmerworkstation)/WorkstationComponent[1]",
+          "field": "UniqueId",
+          "old": 100,
+          "new": null
+        },
+        {
+          "element": "Item ID=298 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "24;24;24;-16;296;-16;296;192;664;192;656;168;656;112;648;112",
+          "new": "29;19;24;-16;296;-16;296;192;664;192;656;168;656;112;648;112"
+        },
+        {
+          "element": "Item ID=299 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "-144;24;-144;-16;296;-16;296;192;664;192;656;168;656;112;648;112",
+          "new": "-141;18;-144;-16;296;-16;296;192;664;192;656;168;656;112;648;112"
+        }
+      ]
+    },
+    {
+      "id": "Map/Outposts/FarmingModule_04.sub",
+      "source": "Map/Outposts/FarmingModule_04.sub",
+      "changes": [
+        {
+          "element": "Item ID=40 (farmerworkstation)/WorkstationComponent[1]",
+          "field": "UniqueId",
+          "old": 40,
+          "new": null
+        },
+        {
+          "element": "Item ID=95 (largeplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=96 (banana)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 96,
+          "new": null
+        },
+        {
+          "element": "Item ID=97 (smallplanter)",
+          "field": "rect",
+          "old": "227,-198,64,64",
+          "new": "233,-202,53,53"
+        },
+        {
+          "element": "Item ID=97 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=97 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=97 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=98 (saltvineseed)",
+          "field": "rect",
+          "old": "251,-222,16,17",
+          "new": "251,-220,16,17"
+        },
+        {
+          "element": "Item ID=98 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=98 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 98,
+          "new": null
+        },
+        {
+          "element": "Item ID=99 (smallplanter)",
+          "field": "rect",
+          "old": "583,-198,64,64",
+          "new": "590,-203,53,53"
+        },
+        {
+          "element": "Item ID=99 (smallplanter)/Holdable[1]",
+          "field": "DisallowAttachingOverTags",
+          "old": "",
+          "new": "container,planter"
+        },
+        {
+          "element": "Item ID=99 (smallplanter)/LightComponent[1]",
+          "field": "IsActive",
+          "old": null,
+          "new": true
+        },
+        {
+          "element": "Item ID=99 (smallplanter)/LightComponent[1]",
+          "field": "IsOn",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=100 (saltvineseed)",
+          "field": "rect",
+          "old": "607,-222,16,17",
+          "new": "608,-221,16,17"
+        },
+        {
+          "element": "Item ID=100 (saltvineseed)/Growable[1]",
+          "field": "OverwaterDamage",
+          "old": 0.162,
+          "new": 0.081
+        },
+        {
+          "element": "Item ID=100 (saltvineseed)/GrowableResourceGeneratorComponent[1]",
+          "field": "UniqueId",
+          "old": 100,
+          "new": null
+        },
+        {
+          "element": "Item ID=301 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "520;152;544;151.99902;544;216;552;240;-776;240;-776;-16;768;-16;768;-272;616;-272;616;-232",
+          "new": "520;152;544;151.99902;544;216;552;240;-776;240;-776;-16;768;-16;768;-272;616;-272;623;-237"
+        },
+        {
+          "element": "Item ID=303 (redwire)/Wire[1]",
+          "field": "nodes",
+          "old": "520;152;544;152;544;216;552;240;-776;239.99902;-776;-16;768;-16;768;-272;256;-272;256;-232",
+          "new": "520;152;544;152;544;216;552;240;-776;239.99902;-776;-16;768;-16;768;-272;256;-272;262;-236"
+        }
+      ]
+    },
+    {
+      "id": "Submarines/Orca.sub",
+      "source": "Submarines/Orca.sub",
+      "changes": [
+        {
+          "element": "Item ID=32 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=32 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=43 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=43 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=49 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=49 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=69 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=69 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=82 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=82 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=88 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=88 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=99 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=99 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=127 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=127 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=137 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=137 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=171 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=171 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=194 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=194 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=208 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=208 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=230 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=230 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=240 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=240 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=250 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=250 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=260 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=260 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=287 (doorwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=287 (doorwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=297 (hatchwbuttons)/LightComponent[1]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "Item ID=297 (hatchwbuttons)/LightComponent[2]",
+          "field": "AllowInGameEditing",
+          "old": false,
+          "new": true
+        },
+        {
+          "element": "WayPoint ID=842 (mechanic)",
+          "field": "idcarddesc",
+          "old": "id_mechanic",
+          "new": null
+        },
+        {
+          "element": "WayPoint ID=842 (mechanic)",
+          "field": "idcardtags",
+          "old": null,
+          "new": "id_mechanic"
+        },
+        {
+          "element": "WayPoint ID=843 (mechanic)",
+          "field": "idcarddesc",
+          "old": "id_mechanic",
+          "new": null
+        },
+        {
+          "element": "WayPoint ID=843 (mechanic)",
+          "field": "idcardtags",
+          "old": null,
+          "new": "id_mechanic"
+        }
+      ]
+    },
+    {
+      "id": "has_living_plant",
+      "source": "Planter.HasLivingPlant in installed Barotrauma.dll",
+      "old": null,
+      "new": "Any GrowableSeed exists and is not decayed, with health > 0"
+    },
+    {
+      "id": "shipencounter_connection_lock",
+      "source": "SubmarineEncounterMission.Initialize in installed Barotrauma.dll",
+      "old": {
+        "defaultLockConnectionPanels": null
+      },
+      "new": {
+        "defaultLockConnectionPanels": true,
+        "includesConnectedSubmarines": true
+      }
+    },
+    {
+      "id": "shipencounter_faction_hostility",
+      "source": "SubmarineEncounterMission constructor in installed Barotrauma.dll",
+      "old": null,
+      "new": {
+        "attribute": "IgnoreFactionHostility",
+        "defaultEnabledFor": "FriendlyNPC"
+      }
+    },
+    {
+      "id": "DlcServerColor",
+      "source": "UI/style.xml",
+      "old": null,
+      "new": [
+        126,
+        242,
+        255,
+        255
+      ],
+      "unit": "RGBA"
+    }
+  ],
+  "verification": {
+    "plantRecovery": {
+      "waterPercent": 100,
+      "salinityPercent": 3.5,
+      "initialHealthPercent": 80,
+      "rows": [
+        {
+          "crop": "「爆弹石榴」(Pomegrenade)",
+          "maxHealth": 247,
+          "vines": 7,
+          "healthAt80Percent": 197.6,
+          "minimumHealthApprox": 181.73
+        },
+        {
+          "crop": "「烟草藤」(Tobacco Vine)",
+          "maxHealth": 310,
+          "vines": 21,
+          "healthAt80Percent": 248.0,
+          "minimumHealthApprox": 243.3
+        },
+        {
+          "crop": "「盐藤」(Salt Vine)",
+          "maxHealth": 310,
+          "vines": 10,
+          "healthAt80Percent": 248.0,
+          "minimumHealthApprox": 208.03
+        },
+        {
+          "crop": "「迅猛龙杀手」(Raptor Bane)",
+          "maxHealth": 163,
+          "vines": 7,
+          "healthAt80Percent": 130.4,
+          "minimumHealthApprox": 118.17
+        },
+        {
+          "crop": "「香蕉树」(Banana Tree)",
+          "maxHealth": 410,
+          "vines": 5,
+          "healthAt80Percent": 328.0,
+          "minimumHealthApprox": 288.0
+        }
+      ]
+    }
+  }
+}

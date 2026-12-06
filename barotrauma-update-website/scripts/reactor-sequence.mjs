@@ -30,7 +30,7 @@ const snapshots = {
 };
 const step = (name, note, state, signals = []) => ({ name, note, state, signals });
 const releases = [
-  { version: '1.15.33.2', steps: [
+  { version: '1.15.36.0', steps: [
     step('确定目标', '开启自动控温时先调目标。本例用手动控制，裂变与涡轮目标均保持 60%。', 'initial'),
     step('首次调节', '实际裂变率与涡轮分别向目标靠近一次，都从 30% 到 30.50%。', 'first'),
     step('发功率和燃料', '结算燃料后依次发出四路信号。功率与负载取自电网，剩余耐久取各燃料棒之和。', 'first', gridSignals),
@@ -85,10 +85,10 @@ export function reactorSequence() {
 export function reactorControlsNotes() {
   return `<div class="rs-calculation"><p>目标固定时，每调节一次，剩余差距乘以 <code>1 − Δt</code>。每秒 60 步，旧版每步补上差距的 1.67%，新版涡轮两次合计约 3.31%。两次之间目标改变时，每次按各自的目标计算。</p>
     <details class="reading-notes"><summary>机器人值守与燃料补给</summary><div class="table-scroll" tabindex="0" role="region" aria-label="机器人值守变化"><table>
-      <thead><tr><th scope="col">条件</th><th scope="col">1.15.33.2 的处理</th></tr></thead><tbody>
+      <thead><tr><th scope="col">条件</th><th scope="col">1.15.36.0 的处理</th></tr></thead><tbody>
       <tr><th scope="row">最近操作者是机器人</th><td>自动控温的调节速度计入操作成功度。</td></tr>
       <tr><th scope="row">反应堆已开、裂变率 &gt; 1</th><td>自主开机任务优先级降为 0。旧版还要求自动控温已开。</td></tr>
       <tr><th scope="row">接手反应堆</th><td>保留已开启的自动控温，强制接管才关闭。换下的空棒及多余燃料会尝试收好。</td></tr>
-      <tr><th scope="row">为设备补充燃料</th><td>机器人自主给带 <code>refuelableitem</code> 标签的设备换燃料，酒精发电机也适用。剩余耐久 ≤ 0.1 视为空。</td></tr>
+      <tr><th scope="row">为设备补充燃料</th><td>可经情境指令或由机器人自主给带 <code>refuelableitem</code> 标签的设备换燃料，酒精发电机也适用。剩余耐久 ≤ 0.1 视为空。</td></tr>
       </tbody></table></div></details></div>`;
 }
