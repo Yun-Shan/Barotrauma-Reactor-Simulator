@@ -57,7 +57,7 @@ function circuits() {
   return {
     '等于组件equals-component与大于组件greater-component的固定值': signals(),
     '可写的错误输出假输出false-output': `<p>七种逻辑组件新增 <code>set_falseoutput</code> 端口。写入只改设置。常规判定为假时，填 <code>0</code> 会发出字符 <code>0</code>，留空则不发信号。</p>`,
-    '回收线导线渲染与配电箱circuit-box': `<p>从配电箱回收的导线重新装备后，接好两端就会退出物品栏，放下导线导致连接断开的故障已修复。</p>` + wireViewport(),
+    '回收线导线渲染与配电箱circuit-box': `<p>从「电路盒」(Circuit Box)回收的导线重新装备后，接好两端就会退出物品栏，放下导线导致连接断开的故障已修复。</p>` + wireViewport(),
     '对接反馈与接线权限': `<p>两端导线接通、舱门就绪后，两个对接口才从 <code>on_dock</code> 发出 <code>1</code>。用这个信号立即切换对接，也不会打断本次锁定。</p>`,
     '传感器按钮与信号派发': radioLoss(),
   };
@@ -66,10 +66,10 @@ function circuits() {
 function turbine() {
   const response = (frame, passes) => 100 * (1 - (1 - 1/60) ** (frame * passes));
   const path = passes => Array.from({length:121}, (_,frame) => `${frame ? 'L' : 'M'}${(37 + 327*frame/120).toFixed(2)} ${(116 - 1.06*response(frame, passes)).toFixed(2)}`).join('');
-  const draw = `<path class="mx-old-line" d="${path(1)}"/><path class="mx-new-line" d="${path(2)}"/><g data-mx-marker><path class="mx-guide" d="M200.5 10V116"/><circle class="mx-old-dot" cx="200.5" cy="${116-1.06*response(60,1)}" r="4"/><circle class="mx-new-dot" cx="200.5" cy="${116-1.06*response(60,2)}" r="4"/></g>`;
-  return panel('涡轮目标从 0 调到 100% 后的响应', `<div data-mx="turbine">${legend('旧版 · 每轮调一次','新版 · 每轮调两次')}
-    ${plot(draw,'目标固定在 100%，每秒更新 60 次。一秒后旧版涡轮输出达到 63.5%，新版达到 86.7%。',[[37,'0 秒'],[201,'1 秒'],[364,'2 秒']])}
-    <div class="mx-values"><span>经过 <b data-mx-time>1.00 秒</b></span><span>旧版 <b data-mx-old>63.5%</b></span><span>新版 <b data-mx-new>86.7%</b></span></div>
+  const draw = `<path class="mx-old-line" d="${path(2)}"/><path class="mx-new-line" d="${path(1)}"/><g data-mx-marker><path class="mx-guide" d="M200.5 10V116"/><circle class="mx-old-dot" cx="200.5" cy="${116-1.06*response(60,2)}" r="4"/><circle class="mx-new-dot" cx="200.5" cy="${116-1.06*response(60,1)}" r="4"/></g>`;
+  return panel('涡轮目标从 0 调到 100% 后的响应', `<div data-mx="turbine">${legend('1.15.36.0 · 每轮调两次','1.15.38.1 · 每轮调一次')}
+    ${plot(draw,'目标固定在 100%，每秒更新 60 次。一秒后 1.15.36.0 涡轮输出达到 86.7%，1.15.38.1 达到 63.5%。',[[37,'0 秒'],[201,'1 秒'],[364,'2 秒']])}
+    <div class="mx-values"><span>经过 <b data-mx-time>1.00 秒</b></span><span>1.15.36.0 <b data-mx-old>86.7%</b></span><span>1.15.38.1 <b data-mx-new>63.5%</b></span></div>
     ${controls('<label>观察时刻 <input type="range" min="0" max="120" value="60" step="1" data-mx-range></label><button type="button" data-mx-play>播放 2 秒</button>')}
     ${note('按每游戏秒 60 次更新、目标保持 100% 计算。')}</div>`, 'mx-panel');
 }

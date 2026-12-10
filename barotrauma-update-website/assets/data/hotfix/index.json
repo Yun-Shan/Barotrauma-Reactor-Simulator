@@ -1,18 +1,36 @@
 {
   "baselineVersion": "1.15.33.2",
-  "targetVersion": "1.15.36.0",
-  "installedBuild": 27142816,
-  "checkDate": "2026-12-06",
+  "targetVersion": "1.15.38.1",
+  "installedBuild": 27259409,
+  "releaseDate": "2026-12-09",
+  "checkDate": "2026-12-10",
+  "changelogTitle": "DLC Companion Update Hotfix 1",
+  "publisherAnnouncementVersion": "1.15.38.0",
+  "publisherAnnouncement": "https://steamcommunity.com/app/602960/announcements/",
   "publicRepository": {
-    "commit": "d0f6921309e3e172ca9e6113bea8335d5bd35324",
-    "changelogHeader": "1.15.34.1"
+    "commit": "de22774ea772087b3d97247454d5c374cb83a01f",
+    "masterHead": "7a1781da463d2cb955f56aa212e5ae047459745f",
+    "changelogHeader": "1.15.38.1",
+    "installedChangelogMatches": true
   },
-  "resourceChangeCount": 54,
-  "changelogEntryCount": 60,
+  "resourceChangeCount": 69,
+  "changelogEntryCount": 76,
+  "previousBuild": {
+    "version": "1.15.36.0",
+    "resourcesChanged": 37,
+    "changelogEntryCount": 60
+  },
+  "expansion": {
+    "targetVersion": "1.29.3.1",
+    "requiredGameVersion": "1.15.38.1",
+    "publisherAnnouncementVersion": "1.29.3.0",
+    "installedManifestVerified": false
+  },
   "collections": {
     "resources": "resources.json",
     "gameplayValues": "gameplay-values.json",
     "localization": "localization.json",
-    "changelog": "changelog.json"
+    "changelog": "changelog.json",
+    "interimResources": "resources-from-1.15.36.0.json"
   }
 }

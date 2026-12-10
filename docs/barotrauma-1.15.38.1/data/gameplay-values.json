@@ -1,10 +1,10 @@
 {
   "baselineVersion": "1.15.33.2",
-  "targetVersion": "1.15.36.0",
+  "targetVersion": "1.15.38.1",
   "entries": [
     {
       "id": "base_plant_health",
-      "source": "Growable.BaseHealth / Growable.UpdateMaxHealth in installed Barotrauma.dll",
+      "source": "Growable.BaseHealth / Growable.UpdateMaxHealth in public release source de22774",
       "old": {
         "baseHealthPerPlant": 0,
         "formula": "HealthPerVine * max(Vines.Count, 1)"
@@ -85,12 +85,12 @@
       "id": "plant_fiberplant",
       "source": "Items/Materials/medmaterials.xml#fiberplant / Growable.UpdateMaxHealth",
       "old": {
-        "waterMinimumPercent": 99.0,
+        "waterMinimumPercent": 99,
         "initialHealth": 90,
         "fullyGrownHealth": 180
       },
       "new": {
-        "waterMinimumPercent": 95.0,
+        "waterMinimumPercent": 95,
         "initialHealth": 100,
         "fullyGrownHealth": 280
       }
@@ -99,12 +99,12 @@
       "id": "plant_elastinplant",
       "source": "Items/Materials/medmaterials.xml#elastinplant / Growable.UpdateMaxHealth",
       "old": {
-        "waterMinimumPercent": 99.0,
+        "waterMinimumPercent": 99,
         "initialHealth": 90,
         "fullyGrownHealth": 180
       },
       "new": {
-        "waterMinimumPercent": 95.0,
+        "waterMinimumPercent": 95,
         "initialHealth": 100,
         "fullyGrownHealth": 280
       }
@@ -117,7 +117,7 @@
         "growthSpeed": 0.0011,
         "healthPerVine": 90,
         "waterPerVinePerSecond": 0.9,
-        "waterMinimumPercent": 99.0,
+        "waterMinimumPercent": 99,
         "initialHealth": 90,
         "fullyGrownHealth": 180,
         "approxDefaultSecondsPerUninterruptedGrowthAttempt": 910,
@@ -129,7 +129,7 @@
         "growthSpeed": 0.00167,
         "healthPerVine": 60,
         "waterPerVinePerSecond": 0.3,
-        "waterMinimumPercent": 95.0,
+        "waterMinimumPercent": 95,
         "initialHealth": 100,
         "fullyGrownHealth": 280,
         "approxDefaultSecondsPerUninterruptedGrowthAttempt": 599,
@@ -141,12 +141,12 @@
       "id": "plant_yeastshroom",
       "source": "Items/Materials/medmaterials.xml#yeastshroom / Growable.UpdateMaxHealth",
       "old": {
-        "waterMinimumPercent": 99.0,
+        "waterMinimumPercent": 99,
         "initialHealth": 60,
         "fullyGrownHealth": 180
       },
       "new": {
-        "waterMinimumPercent": 95.0,
+        "waterMinimumPercent": 95,
         "initialHealth": 100,
         "fullyGrownHealth": 280
       }
@@ -155,12 +155,12 @@
       "id": "plant_slimebacteria",
       "source": "Items/Materials/medmaterials.xml#slimebacteria / Growable.UpdateMaxHealth",
       "old": {
-        "waterMinimumPercent": 99.0,
+        "waterMinimumPercent": 99,
         "initialHealth": 60,
         "fullyGrownHealth": 180
       },
       "new": {
-        "waterMinimumPercent": 95.0,
+        "waterMinimumPercent": 95,
         "initialHealth": 100,
         "fullyGrownHealth": 280
       }
@@ -717,7 +717,8 @@
           "old": 0,
           "new": 6666.667
         }
-      ]
+      ],
+      "comparisonTargetVersion": "1.15.36.0"
     },
     {
       "id": "Map/Outposts/FarmingModule_01.sub",
@@ -1783,13 +1784,13 @@
     },
     {
       "id": "has_living_plant",
-      "source": "Planter.HasLivingPlant in installed Barotrauma.dll",
+      "source": "Planter.HasLivingPlant in public release source de22774",
       "old": null,
       "new": "Any GrowableSeed exists and is not decayed, with health > 0"
     },
     {
       "id": "shipencounter_connection_lock",
-      "source": "SubmarineEncounterMission.Initialize in installed Barotrauma.dll",
+      "source": "SubmarineEncounterMission.Initialize in public release source de22774",
       "old": {
         "defaultLockConnectionPanels": null
       },
@@ -1800,7 +1801,7 @@
     },
     {
       "id": "shipencounter_faction_hostility",
-      "source": "SubmarineEncounterMission constructor in installed Barotrauma.dll",
+      "source": "SubmarineEncounterMission constructor in public release source de22774",
       "old": null,
       "new": {
         "attribute": "IgnoreFactionHostility",
@@ -1818,6 +1819,242 @@
         255
       ],
       "unit": "RGBA"
+    },
+    {
+      "id": "reactor_turbine_adjustment",
+      "source": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs and ReactorBase.cs",
+      "old": {
+        "adjustmentsPerUpdate": 2,
+        "interpolationAt60Hz": 0.03305556,
+        "responseAfter1SecondPercent": 86.6927,
+        "wiredTurbineTargetAffectsCurrentUpdate": true
+      },
+      "new": {
+        "adjustmentsPerUpdate": 1,
+        "interpolationAt60Hz": 0.01666667,
+        "responseAfter1SecondPercent": 63.5208,
+        "wiredTurbineTargetAffectsCurrentUpdate": false
+      }
+    },
+    {
+      "id": "server_list_maximum",
+      "source": "Public hotfix changelog L23",
+      "old": {
+        "maximum": 500
+      },
+      "new": {
+        "maximum": 1250,
+        "prioritizesByPlayerCount": true,
+        "excludesServersWithoutOwner": true
+      }
+    },
+    {
+      "id": "event_intensity_min_monster_strength",
+      "source": "Barotrauma/BarotraumaShared/SharedSource/Events/EventManager.cs",
+      "old": null,
+      "new": 20,
+      "unit": "CombatStrength, inclusive minimum"
+    },
+    {
+      "id": "quickfixer_buff",
+      "source": "Talents/Mechanic/AfflictionsMechanic.xml#quickfixer",
+      "old": {
+        "isBuff": false
+      },
+      "new": {
+        "isBuff": true
+      }
+    },
+    {
+      "id": "operate_weapons_controller_tags",
+      "source": "Orders.xml#operateweapons",
+      "old": [
+        "periscope"
+      ],
+      "new": [
+        "periscope",
+        "nonswappableperiscope"
+      ]
+    },
+    {
+      "id": "combatdivingsuit_deconstruct",
+      "source": "Items/Diving/divinggear.xml#combatdivingsuit/Deconstruct",
+      "old": {
+        "titaniumAluminumAlloy": 2
+      },
+      "new": {
+        "titaniumAluminumAlloy": 1
+      },
+      "unit": "items per suit"
+    },
+    {
+      "id": "abyssdivingsuit_deconstruct",
+      "source": "Items/Diving/divinggear.xml#abyssdivingsuit/Deconstruct",
+      "old": {
+        "titaniumAluminumAlloy": 3
+      },
+      "new": {
+        "titaniumAluminumAlloy": 2
+      },
+      "unit": "items per suit"
+    },
+    {
+      "id": "slipsuit_deconstruct",
+      "source": "Items/Jobgear/Security/securityofficer_talent_items.xml#slipsuit/Deconstruct",
+      "old": {
+        "titaniumAluminumAlloy": 2
+      },
+      "new": {
+        "titaniumAluminumAlloy": 1
+      },
+      "unit": "items per suit"
+    },
+    {
+      "id": "mule_devices",
+      "source": "Submarines/Mule.sub",
+      "old": {
+        "maxPowerOutputKW": 3200,
+        "refillVentLockers": [],
+        "refillVentShelves": [],
+        "configurablePortsByComponent": {
+          "orcomponent": [],
+          "andcomponent": [],
+          "searchlight": []
+        }
+      },
+      "new": {
+        "maxPowerOutputKW": 3500,
+        "refillVentLockers": [
+          33,
+          34,
+          42,
+          43
+        ],
+        "refillVentShelves": [
+          35,
+          36,
+          44,
+          45
+        ],
+        "configurablePortsByComponent": {
+          "orcomponent": [
+            26,
+            64,
+            530,
+            536,
+            541
+          ],
+          "andcomponent": [
+            230
+          ],
+          "searchlight": [
+            376
+          ]
+        }
+      }
+    },
+    {
+      "id": "outpost_dockingmodule_01_guardpost",
+      "source": "Map/Outposts/DockingModule_01.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          466
+        ]
+      }
+    },
+    {
+      "id": "outpost_dockingmodule_01_colony_guardpost",
+      "source": "Map/Outposts/DockingModule_01_Colony.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          1000
+        ]
+      }
+    },
+    {
+      "id": "outpost_dockingmodule_02_guardpost",
+      "source": "Map/Outposts/DockingModule_02.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          531
+        ]
+      }
+    },
+    {
+      "id": "outpost_dockingmodule_02_colony_guardpost",
+      "source": "Map/Outposts/DockingModule_02_Colony.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          947
+        ]
+      }
+    },
+    {
+      "id": "outpost_dockingmodule_03_guardpost",
+      "source": "Map/Outposts/DockingModule_03.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          427
+        ]
+      }
+    },
+    {
+      "id": "outpost_docking_c1_guardpost",
+      "source": "Map/Outposts/Docking_C1.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          1051
+        ]
+      }
+    },
+    {
+      "id": "outpost_docking_g1_guardpost",
+      "source": "Map/Outposts/Docking_G1.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          434
+        ]
+      }
+    },
+    {
+      "id": "outpost_docking_g2_guardpost",
+      "source": "Map/Outposts/Docking_G2.sub",
+      "old": {
+        "guardposts": []
+      },
+      "new": {
+        "guardposts": [
+          424
+        ]
+      }
+    },
+    {
+      "id": "minor_injury_report_minimum_round_time",
+      "source": "Barotrauma/BarotraumaShared/SharedSource/Characters/AI/Objectives/AIObjectiveRescueAll.cs",
+      "old": null,
+      "new": 5,
+      "unit": "game seconds, exclusive minimum"
     }
   ],
   "verification": {
@@ -1837,14 +2074,14 @@
           "crop": "「烟草藤」(Tobacco Vine)",
           "maxHealth": 310,
           "vines": 21,
-          "healthAt80Percent": 248.0,
+          "healthAt80Percent": 248,
           "minimumHealthApprox": 243.3
         },
         {
           "crop": "「盐藤」(Salt Vine)",
           "maxHealth": 310,
           "vines": 10,
-          "healthAt80Percent": 248.0,
+          "healthAt80Percent": 248,
           "minimumHealthApprox": 208.03
         },
         {
@@ -1858,10 +2095,362 @@
           "crop": "「香蕉树」(Banana Tree)",
           "maxHealth": 410,
           "vines": 5,
-          "healthAt80Percent": 328.0,
-          "minimumHealthApprox": 288.0
+          "healthAt80Percent": 328,
+          "minimumHealthApprox": 288
         }
       ]
     }
+  },
+  "sincePreviousBuild": {
+    "baselineVersion": "1.15.36.0",
+    "targetVersion": "1.15.38.1",
+    "entries": [
+      {
+        "id": "reactor_turbine_adjustment",
+        "source": "Barotrauma/BarotraumaShared/SharedSource/Items/Components/Machines/Reactor.cs and ReactorBase.cs",
+        "old": {
+          "adjustmentsPerUpdate": 2,
+          "interpolationAt60Hz": 0.03305556,
+          "responseAfter1SecondPercent": 86.6927,
+          "wiredTurbineTargetAffectsCurrentUpdate": true
+        },
+        "new": {
+          "adjustmentsPerUpdate": 1,
+          "interpolationAt60Hz": 0.01666667,
+          "responseAfter1SecondPercent": 63.5208,
+          "wiredTurbineTargetAffectsCurrentUpdate": false
+        }
+      },
+      {
+        "id": "server_list_maximum",
+        "source": "Public hotfix changelog L23",
+        "old": {
+          "maximum": 500
+        },
+        "new": {
+          "maximum": 1250,
+          "prioritizesByPlayerCount": true,
+          "excludesServersWithoutOwner": true
+        }
+      },
+      {
+        "id": "event_intensity_min_monster_strength",
+        "source": "Barotrauma/BarotraumaShared/SharedSource/Events/EventManager.cs",
+        "old": null,
+        "new": 20,
+        "unit": "CombatStrength, inclusive minimum"
+      },
+      {
+        "id": "quickfixer_buff",
+        "source": "Talents/Mechanic/AfflictionsMechanic.xml#quickfixer",
+        "old": {
+          "isBuff": false
+        },
+        "new": {
+          "isBuff": true
+        }
+      },
+      {
+        "id": "operate_weapons_controller_tags",
+        "source": "Orders.xml#operateweapons",
+        "old": [
+          "periscope"
+        ],
+        "new": [
+          "periscope",
+          "nonswappableperiscope"
+        ]
+      },
+      {
+        "id": "combatdivingsuit_deconstruct",
+        "source": "Items/Diving/divinggear.xml#combatdivingsuit/Deconstruct",
+        "old": {
+          "titaniumAluminumAlloy": 2
+        },
+        "new": {
+          "titaniumAluminumAlloy": 1
+        },
+        "unit": "items per suit"
+      },
+      {
+        "id": "abyssdivingsuit_deconstruct",
+        "source": "Items/Diving/divinggear.xml#abyssdivingsuit/Deconstruct",
+        "old": {
+          "titaniumAluminumAlloy": 3
+        },
+        "new": {
+          "titaniumAluminumAlloy": 2
+        },
+        "unit": "items per suit"
+      },
+      {
+        "id": "slipsuit_deconstruct",
+        "source": "Items/Jobgear/Security/securityofficer_talent_items.xml#slipsuit/Deconstruct",
+        "old": {
+          "titaniumAluminumAlloy": 2
+        },
+        "new": {
+          "titaniumAluminumAlloy": 1
+        },
+        "unit": "items per suit"
+      },
+      {
+        "id": "mule_devices",
+        "source": "Submarines/Mule.sub",
+        "old": {
+          "maxPowerOutputKW": 3200,
+          "refillVentLockers": [],
+          "refillVentShelves": [],
+          "configurablePortsByComponent": {
+            "orcomponent": [],
+            "andcomponent": [],
+            "searchlight": []
+          }
+        },
+        "new": {
+          "maxPowerOutputKW": 3500,
+          "refillVentLockers": [
+            33,
+            34,
+            42,
+            43
+          ],
+          "refillVentShelves": [
+            35,
+            36,
+            44,
+            45
+          ],
+          "configurablePortsByComponent": {
+            "orcomponent": [
+              26,
+              64,
+              530,
+              536,
+              541
+            ],
+            "andcomponent": [
+              230
+            ],
+            "searchlight": [
+              376
+            ]
+          }
+        }
+      },
+      {
+        "id": "orca_npc_mechanic_id_and_lights",
+        "source": "Map/EnemySubmarines/Orca_NPC.sub",
+        "old": {
+          "mechanicSpawnpoints": [
+            {
+              "waypoint": 828,
+              "idCardTags": null
+            }
+          ],
+          "editableLightsAmongChangedComponents": 0
+        },
+        "new": {
+          "mechanicSpawnpoints": [
+            {
+              "waypoint": 828,
+              "idCardTags": "id_mechanic_npc"
+            }
+          ],
+          "configuredLightCountsByItemId": {
+            "32": 2,
+            "43": 2,
+            "49": 2,
+            "69": 2,
+            "82": 2,
+            "88": 2,
+            "99": 2,
+            "127": 2,
+            "137": 2,
+            "171": 2,
+            "194": 2,
+            "208": 2,
+            "230": 2,
+            "239": 2,
+            "249": 2,
+            "259": 2,
+            "286": 2,
+            "296": 2,
+            "1144": 1,
+            "1153": 1
+          },
+          "editableLightsAmongChangedComponents": 38
+        }
+      },
+      {
+        "id": "outpost_dockingmodule_01_guardpost",
+        "source": "Map/Outposts/DockingModule_01.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            466
+          ]
+        }
+      },
+      {
+        "id": "outpost_dockingmodule_01_colony_guardpost",
+        "source": "Map/Outposts/DockingModule_01_Colony.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            1000
+          ]
+        }
+      },
+      {
+        "id": "outpost_dockingmodule_02_guardpost",
+        "source": "Map/Outposts/DockingModule_02.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            531
+          ]
+        }
+      },
+      {
+        "id": "outpost_dockingmodule_02_colony_guardpost",
+        "source": "Map/Outposts/DockingModule_02_Colony.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            947
+          ]
+        }
+      },
+      {
+        "id": "outpost_dockingmodule_03_guardpost",
+        "source": "Map/Outposts/DockingModule_03.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            427
+          ]
+        }
+      },
+      {
+        "id": "outpost_docking_c1_guardpost",
+        "source": "Map/Outposts/Docking_C1.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            1051
+          ]
+        }
+      },
+      {
+        "id": "outpost_docking_g1_guardpost",
+        "source": "Map/Outposts/Docking_G1.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            434
+          ]
+        }
+      },
+      {
+        "id": "outpost_docking_g2_guardpost",
+        "source": "Map/Outposts/Docking_G2.sub",
+        "old": {
+          "guardposts": []
+        },
+        "new": {
+          "guardposts": [
+            424
+          ]
+        }
+      },
+      {
+        "id": "planter_empty_tooltip_zh",
+        "source": "Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml → Texts/SimplifiedChinese/SimplifiedChineseVanilla.xml#planter.makeempty.tooltip",
+        "old": "清空种植箱内容物。这将重置水、肥料和盐度水平，但箱内正在生长的任何东西都会浪费。",
+        "new": "清空种植箱里的水、肥料和盐。种植箱里正在生长的任何东西都会留在原处。"
+      },
+      {
+        "id": "minor_injury_report_minimum_round_time",
+        "source": "Barotrauma/BarotraumaShared/SharedSource/Characters/AI/Objectives/AIObjectiveRescueAll.cs",
+        "old": null,
+        "new": 5,
+        "unit": "game seconds, exclusive minimum"
+      }
+    ]
+  },
+  "expansion": {
+    "targetVersion": "1.29.3.1",
+    "baselineVersion": "1.28.1.0",
+    "evidence": "Public Home & Harbor changelog and source at de22774. Installed expansion resources unavailable.",
+    "entries": [
+      {
+        "id": "singularity_reactor_repair_priority",
+        "source": "DLC/Home & Harbor/SharedSource/Items/SingularityReactor.cs / ReactorBase.cs",
+        "old": 0,
+        "new": 10,
+        "unit": "condition % at or below threshold"
+      },
+      {
+        "id": "singularity_reactor_stabilizer_consumption_factor",
+        "source": "DLC/Home & Harbor/SharedSource/Items/SingularityReactor.cs",
+        "old": "TargetContainmentRate",
+        "new": "TargetContainmentRate / 100"
+      },
+      {
+        "id": "singularity_reactor_auto_risky_adjustment_multiplier",
+        "source": "DLC/Home & Harbor/SharedSource/Items/SingularityReactor.cs",
+        "old": 5,
+        "new": 10
+      },
+      {
+        "id": "scurrywag_health",
+        "source": "Public Home & Harbor changelog L25",
+        "old": 25,
+        "new": 12,
+        "unit": "health"
+      },
+      {
+        "id": "research_supplies_genetic_material_condition",
+        "source": "Public Home & Harbor changelog L42",
+        "old": [
+          100,
+          100
+        ],
+        "new": [
+          10,
+          40
+        ],
+        "unit": "condition %"
+      },
+      {
+        "id": "minimum_expedition_difficulty_for_research_supplies",
+        "source": "Public Home & Harbor changelog L40",
+        "old": null,
+        "new": 35,
+        "unit": "level difficulty"
+      },
+      {
+        "id": "mechanic_workstation_automatic_cleaning",
+        "source": "Public Home & Harbor changelog L23",
+        "old": null,
+        "new": 20,
+        "unit": "machines per staffed workstation as described"
+      }
+    ]
   }
 }

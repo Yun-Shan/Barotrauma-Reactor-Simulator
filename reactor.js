@@ -249,7 +249,7 @@ class Reactor {
     this.optimalFissionRate = [Math.min(30, f32(optimalFissionMax - 10)), optimalFissionMax];
     this.allowedFissionRate = [Math.min(20, f32(allHeatPotential - 10)), allHeatPotential];
 
-    // 用第一次插值后的裂变和涡轮值计算温度，再按新目标插值一次涡轮。
+    // 本轮温度使用已经调节的实际值。新线控目标在下一轮参与插值。
     const heatAmount = this.getGeneratedHeat(allHeatPotential);
     // 温度变化量
     const temperatureDiff = f32(f32(heatAmount - this.turbineOutput) - this.temperature);
@@ -261,7 +261,6 @@ class Reactor {
       0, 100
     );
     this.temperatureBoost = adjustValueWithoutOverShooting(f32(this.temperatureBoost), 0, floatStep);
-    this.turbineOutput = clamp(lerp(this.turbineOutput, this.targetTurbineOutput, floatStep), 0, 100);
     emit('temperature', f32(this.temperature * 100));
   }
 

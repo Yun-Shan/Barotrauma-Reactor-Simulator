@@ -20,11 +20,11 @@
 
 ## 植物和种植设备
 
-[「园艺」(Gardening)](https://barotraumagame.com/wiki/Gardening) · [「小号种植箱」(Small Planter Box)](https://barotraumagame.com/wiki/Small_Planter_Box) · [「大型种植箱」(Large Planter Box)](https://barotraumagame.com/wiki/Large_Planter_Box) · [「种植箱护目镜」(Planter Goggles)](https://barotraumagame.com/wiki/Planter_Goggles) · [「生长灯」(Grow Light)](https://barotraumagame.com/wiki/Grow_Light)
+[「园艺」(Gardening)](https://barotraumagame.com/wiki/Gardening) · [「小型种植箱」(Small Planter Box)](https://barotraumagame.com/wiki/Small_Planter_Box) · [「大型种植箱」(Large Planter Box)](https://barotraumagame.com/wiki/Large_Planter_Box) · [「种植箱护目镜」(Planter Goggles)](https://barotraumagame.com/wiki/Planter_Goggles) · [「生长灯」(Grow Light)](https://barotraumagame.com/wiki/Grow_Light)
 
 ## 可培养材料
 
-[「活性纤维植物」(Fiber Plant)](https://barotraumagame.com/wiki/Fiber_Plant) · [「弹性纤维植物」(Elastin Plant)](https://barotraumagame.com/wiki/Elastin_Plant) · [「水培罂粟」(Aquatic Poppy)](https://barotraumagame.com/wiki/Aquatic_Poppy) · [「水生酵母菌」(Sea Yeast Shroom)](https://barotraumagame.com/wiki/Sea_Yeast_Shroom) · [「史莱姆变形细菌」(Slime Bacteria)](https://barotraumagame.com/wiki/Slime_Bacteria)
+[「活性纤维植物」(Fiber Plant)](https://barotraumagame.com/wiki/Fiber_Plant) · [「弹性纤维植物」(Elastin Plant)](https://barotraumagame.com/wiki/Elastin_Plant) · [「水生罂粟」(Aquatic Poppy)](https://barotraumagame.com/wiki/Aquatic_Poppy) · [「水生酵母菌」(Sea Yeast Shroom)](https://barotraumagame.com/wiki/Sea_Yeast_Shroom) · [「史莱姆变形细菌」(Slime Bacteria)](https://barotraumagame.com/wiki/Slime_Bacteria)
 
 ## 装备、加工及义肢
 

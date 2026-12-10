@@ -1,12 +1,14 @@
 export const releaseDate = '2026-11-26';
+export const hotfixVersion = '1.15.38.1';
+export const hotfixDirectory = `barotrauma-${hotfixVersion}`;
 export const steamAnnouncement = 'https://store.steampowered.com/news/app/602960/view/719048701512778979?l=schinese';
 export const harborAnnouncement = 'https://store.steampowered.com/news/group/1738300/view/698783137904197732';
 export const docsArchive = 'https://github.com/Yun-Shan/Barotrauma-Reactor-Simulator/blob/c3f438fdade03d5f2ccf437db88ccb8ba68cda02/docs/barotrauma-1.15.33.2';
 export const gameRepository = 'https://github.com/FakeFishGames/Barotrauma/blob';
 
 export const topics = [
-  { key: 'hotfix', file: '../barotrauma-1.15.36.0/README.md', name: '1.15.36.0 热修详解', blurb: '按钮灯色、NPC 接线锁、种植与采收，以及日志未展开的资源变更。' },
-  { key: 'overview', file: '01-完整更新.md', name: '玩法速览', blurb: '从免费伙伴更新首发到 1.15.36.0 热修。' },
+  { key: 'hotfix', file: `../${hotfixDirectory}/README.md`, name: `${hotfixVersion} 热修详解`, blurb: '反应堆涡轮、按键灯色、种植修复，以及日志未展开的船体变更。' },
+  { key: 'overview', file: '01-完整更新.md', name: '玩法速览', blurb: `从免费伙伴更新首发到 ${hotfixVersion} 热修。` },
   { key: 'circuits', file: '02-电路与信号.md', name: '电路与信号', chart: '电路与信号', blurb: '等于组件和大于组件可预设两路输入。七种元件新增接线端，可改写错误输出(假输出)。' },
   { key: 'power', file: '03-供电与船载设备.md', name: '供电与船载设备', chart: '供电与设备', blurb: '反应堆先发功率、后发温度。柜架给气瓶补氧须有电、有氧流。' },
   { key: 'farming', file: '04-种植与自动监测.md', name: '种植与自动监测', chart: '种植与监测', blurb: '原版十种作物的水肥、光照和健康参数，以及热修后的清空、机器人照料与产出。' },
@@ -15,9 +17,9 @@ export const topics = [
   { key: 'combat', file: '08-战斗医疗与装备.md', name: '战斗、医疗与装备', chart: '战斗与装备', blurb: '重击可能使活着的角色断肢，义肢按左右侧安装。' },
   { key: 'network', file: '09-联机性能与界面.md', name: '联机、性能与界面', chart: '联机与性能', blurb: '中途加入回合可看到已有目的地、任务和买卖队列。远处角色的物理简化改按室内、室外分别判定。' },
   { key: 'modding', file: '05-源码补充与模组接口.md', name: '源码与模组接口', chart: '源码与模组', blurb: '设备替换时的接线顺序、DLL 插件的加载与停用，以及模组可覆盖的物品和事件配置。' },
-  { key: 'harbor', file: '11-港以为家扩展包.md', name: '「港以为家扩展包」(Home & Harbor Expansion)', blurb: '2026 年 12 月 2 日发售。主菜单启用后需开启新战役。' },
+  { key: 'harbor', file: '11-港以为家扩展包.md', name: '「港以为家扩展包」(Home & Harbor Expansion)', blurb: '1.29.3.1 热修涵盖反应堆、哨站管理和水培。主菜单启用后需开启新战役。' },
   { key: 'wiki', file: '10-Wiki查阅索引.md', name: 'Wiki 条目索引', blurb: '按游戏系统查找本次更新涉及的 Wiki 条目。' },
-  { key: 'sources', file: 'README.md', name: '版本、来源与数据', blurb: '查阅 1.15.36.0 的 54 个变更资源文件、机读数据与首发资源档案。' },
+  { key: 'sources', file: 'README.md', name: '版本、来源与数据', blurb: '当前热修的资源指纹、逐项数值、官方译名和首发资料。' },
 ];
 
 export const topicGroups = [
@@ -38,7 +40,7 @@ export const cropNames = {
   plant_banana: '香蕉树',
   plant_fiberplant: '活性纤维植物',
   plant_elastinplant: '弹性纤维植物',
-  plant_aquaticpoppy: '水培罂粟',
+  plant_aquaticpoppy: '水生罂粟',
   plant_yeastshroom: '水生酵母菌',
   plant_slimebacteria: '史莱姆变形细菌',
 };

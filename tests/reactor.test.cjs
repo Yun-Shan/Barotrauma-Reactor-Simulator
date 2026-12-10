@@ -37,6 +37,24 @@ test('power is settled before the current frame changes temperature', () => {
   approximately(reactor.getPowerOutByLoad(3000), 610);
 });
 
+test('a wired turbine target takes effect in the next frame and is applied once', () => {
+  const { ReactorForTest: Reactor } = createContext();
+  const reactor = new Reactor(3000, 0.2);
+  setRates(reactor, 0, 20);
+
+  reactor.update(step, 0, (key) => {
+    if (key === 'fuelRodDurabilityRate') reactor.signal.in.turbineOutput = 100;
+  });
+
+  const target = reactor.targetTurbineOutput;
+  approximately(target, 20 + 5 * step, 1e-6);
+  assert.equal(reactor.turbineOutput, 20);
+
+  reactor.update(step, 0);
+
+  assert.equal(reactor.turbineOutput, Math.fround(20 + (target - 20) * step));
+});
+
 test('power uses the previous frame’s turbine tolerance when load changes', () => {
   const { ReactorForTest: Reactor, FuelRodForTest: FuelRod } = createContext();
   const reactor = new Reactor(3000, 0.2);

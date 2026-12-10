@@ -1,7 +1,7 @@
 import { copyFile, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { docsArchive, releaseDate, resourceStates, topicGroups, topics } from './catalog.mjs';
+import { docsArchive, gameRepository, hotfixDirectory, hotfixVersion, releaseDate, resourceStates, topicGroups, topics } from './catalog.mjs';
 import {
   count, diagramDialog, escape, figures, icon, localizedText, logUrl, page, prepareDocument, renderPassage, sourceLinks, textOf, toolbar, topicUrl,
 } from './render.mjs';
@@ -21,13 +21,15 @@ import { highlights, sectionVisuals, topicVisuals } from './visuals.mjs';
 
 const siteDir = fileURLToPath(new URL('../', import.meta.url));
 const docsDir = fileURLToPath(new URL('../../docs/barotrauma-1.15.33.2/', import.meta.url));
-const hotfixDataDir = fileURLToPath(new URL('../../docs/barotrauma-1.15.36.0/data/', import.meta.url));
+const hotfixDataDir = fileURLToPath(new URL(`../../docs/${hotfixDirectory}/data/`, import.meta.url));
 const readJson = async (dir, file) => JSON.parse(await readFile(join(dir, file), 'utf8'));
 const [release, log, gameplay, resources, hotfix, hotfixLog, hotfixResources, hotfixGameplay] = await Promise.all([
   ...['index.json', 'changelog.json', 'gameplay-values.json', 'resources.json'].map(file => readJson(join(docsDir, 'data'), file)),
   ...['index.json', 'changelog.json', 'resources.json', 'gameplay-values.json'].map(file => readJson(hotfixDataDir, file)),
 ]);
 const hotfixDataFiles = ['index.json', ...Object.values(hotfix.collections)];
+const interimResources = await readJson(hotfixDataDir, hotfix.collections.interimResources);
+const officialHotfixLog = `${gameRepository}/${hotfix.publicRepository.commit}/Barotrauma/BarotraumaShared/changelog.txt#L2-L89`;
 
 function requireCoverage(condition, message) {
   if (!condition) throw new Error(message);
@@ -39,10 +41,11 @@ const documents = new Map(await Promise.all(topics.map(async (topic) => [
 const byFile = new Map(topics.map((topic) => [topic.file, topic]));
 const docsFiles = (await readdir(docsDir)).filter(name => name.endsWith('.md'));
 requireCoverage(docsFiles.length + 1 === topics.length && docsFiles.every(name => byFile.has(name)), '专题目录与现行文档不一致。');
-requireCoverage(hotfix.targetVersion === hotfixLog.targetVersion && hotfix.targetVersion === hotfixResources.targetVersion &&
-  hotfix.targetVersion === hotfixGameplay.targetVersion, '热修资料的版本不一致。');
+requireCoverage([hotfixLog, hotfixResources, hotfixGameplay, interimResources].every(data => data.targetVersion === hotfix.targetVersion) &&
+  hotfix.targetVersion === hotfixVersion && interimResources.baselineVersion === hotfix.previousBuild.version, '热修资料的版本不一致。');
 requireCoverage(hotfix.changelogEntryCount === hotfixLog.entries.length &&
-  hotfix.resourceChangeCount === hotfixResources.paths.length, '热修日志或资源索引计数不一致。');
+  hotfix.resourceChangeCount === hotfixResources.paths.length &&
+  hotfix.previousBuild.resourcesChanged === interimResources.paths.length, '热修日志或资源索引计数不一致。');
 requireCoverage(hotfixLog.entries.every(({ line, text }, i) => text.trim() &&
   (i === 0 || line > hotfixLog.entries[i - 1].line)), '热修日志含空行、重复行号或行号乱序。');
 requireCoverage(log.entries.length === release.changelogEntryCount && log.entries.length === log.entryCount, '更新日志计数不一致。');
@@ -102,7 +105,7 @@ function home() {
     <div class="container hero-inner">
       <h1 id="hero-title">潜渊症 <span>免费伙伴更新</span></h1>
       <p class="hero-version"><span>${hotfix.targetVersion}</span><span aria-hidden="true">·</span><time datetime="${hotfix.checkDate}">${hotfix.checkDate} 核对</time></p>
-      <p class="hero-description">热修改了门灯、种植与采收，扩展包已正式发售。</p>
+      <p class="hero-description">反应堆涡轮恢复单次调节，矿骡补齐供氧设备。扩展包同步更新至 ${hotfix.expansion.targetVersion}。</p>
       <div class="hero-actions">
         <a class="button primary" href="${topicUrl('hotfix')}">查看热修详解</a>
         <a class="button secondary" href="#guide-directory">按玩法查阅</a>
@@ -151,8 +154,8 @@ function changelog() {
         <p><a href="#hotfix-log">${hotfix.targetVersion} 热修</a> · <a href="#companion-log">免费伙伴更新首发</a></p></header>
       <section id="hotfix-log" aria-labelledby="hotfix-log-heading">
         <h2 id="hotfix-log-heading">${hotfix.targetVersion} 热修 · ${count(hotfixLog.entries.length)} 条</h2>
-        <p><a href="${topicUrl('hotfix')}">热修详解与日志以外的变化</a> · 原文行号锚点 <a href="#hotfix-L6">hotfix-L6</a></p>
-        ${Array.from(sections, ([heading, rows]) => `<h3>${escape(heading)}</h3>${logList(rows, 'hotfix-')}`).join('')}
+        <p><a href="${topicUrl('hotfix')}">热修详解与日志以外的变化</a> · <a href="${officialHotfixLog}">${escape(hotfix.changelogTitle)} 原文</a> · 原文行号锚点 <a href="#hotfix-L6">hotfix-L6</a></p>
+        ${Array.from(sections, ([heading, rows]) => `<h3 id="hotfix-${escape(heading)}">${escape(heading)}</h3>${logList(rows, 'hotfix-')}`).join('')}
       </section>
       <section id="companion-log" aria-labelledby="companion-log-heading">
         <h2 id="companion-log-heading">免费伙伴更新首发 · ${count(entries.length)} 条</h2>
@@ -299,10 +302,11 @@ function resourceIndex() {
 function hotfixResourceIndex(base) {
   return `<section id="hotfix-resources" class="document-section">
     <h2>热修资源索引 · ${hotfix.targetVersion}</h2>
-    <p>原版 ${hotfix.baselineVersion} 与当前安装快照对照。两侧各 ${count(hotfixResources.filesComparedPerSide)} 个文件，其中 ${hotfixResources.paths.length} 个同路径文件的内容发生变化。</p>
+    <p>原版 ${hotfix.baselineVersion} 与当前安装快照各有 ${count(hotfixResources.filesComparedPerSide)} 个文件，其中 ${hotfixResources.paths.length} 个同路径文件变化。相对上次核对的 ${interimResources.baselineVersion}，有 ${interimResources.paths.length} 个同路径文件变化。</p>
     <div class="reference-links">
       <a href="${base}assets/data/hotfix/gameplay-values.json">玩法旧值与当前值</a>
-      <a href="${base}assets/data/hotfix/resources.json">文件指纹</a>
+      <a href="${base}assets/data/hotfix/resources.json">与首发的文件指纹对照</a>
+      <a href="${base}assets/data/hotfix/${hotfix.collections.interimResources}">与 ${interimResources.baselineVersion} 的指纹对照</a>
       <a href="${base}assets/data/hotfix/localization.json">简中译名对照</a>
     </div>
     <details class="resource-section"><summary>查看 ${hotfixResources.paths.length} 个变更文件 ${icon('chevron')}</summary>

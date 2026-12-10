@@ -38,8 +38,8 @@
     const marker = root.querySelector('[data-mx-marker]');
     let frameRequest = 0;
     function draw(frame) {
-      const old = 100 * (1 - (1 - 1/60) ** frame);
-      const current = 100 * (1 - (1 - 1/60) ** (2 * frame));
+      const old = 100 * (1 - (1 - 1/60) ** (2 * frame));
+      const current = 100 * (1 - (1 - 1/60) ** frame);
       const x = 37 + 327 * frame / 120;
       slider.value = frame;
       slider.setAttribute('aria-valuetext', (frame/60).toFixed(2) + ' 秒');

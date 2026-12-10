@@ -1,8 +1,8 @@
 {
   "baselineVersion": "1.15.33.2",
-  "targetVersion": "1.15.36.0",
+  "targetVersion": "1.15.38.1",
   "scope": "Changed Simplified Chinese named game entries, matched to English by text tag",
-  "count": 630,
+  "count": 855,
   "entries": [
     {
       "key": "afflictionname.acidreaction",
@@ -29,10 +29,34 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "afflictionname.emergencyresponse",
+      "old": "紧急反应",
+      "new": "应急响应",
+      "english": "Emergency Response",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.evasivemaneuvers",
+      "old": "紧急动作",
+      "new": "紧急机动",
+      "english": "Emergency Maneuvers",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "afflictionname.excellentmorale",
       "old": "亢进士气",
       "new": "士气极佳",
       "english": "Excellent Morale",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.glassjaw",
+      "old": "麻杆体格",
+      "new": "玻璃下巴",
+      "english": "Glass Jaw",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -69,6 +93,38 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "afflictionname.inspirationalleader",
+      "old": "天生领袖",
+      "new": "鼓舞人心的领袖",
+      "english": "Inspirational Leader",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.naturalrangedweapon",
+      "old": "脊刺基因",
+      "new": "棘虫基因",
+      "english": "Spineling Genes",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.pickinguptheslack",
+      "old": "挑起重担",
+      "new": "补上空缺",
+      "english": "Picking Up the Slack",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.pressure",
+      "old": "潜渊症",
+      "new": "气压伤",
+      "english": "Barotrauma",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "afflictionname.pressureresistance",
       "old": "压力适应",
       "new": "压力抗性",
@@ -77,10 +133,130 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "afflictionname.quickdrawing",
+      "old": "快枪手",
+      "new": "蓄势拔枪",
+      "english": "Ready to Draw",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "afflictionname.skillfulmelodies",
       "old": "驾轻就熟",
       "new": "娴熟旋律",
       "english": "Skillful Melodies",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.tandemfire",
+      "old": "交叉火力",
+      "new": "协同火力",
+      "english": "Tandem Fire",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "afflictionname.tunnelvision",
+      "old": "井蛙之见",
+      "new": "视野狭窄",
+      "english": "Tunnel Vision",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.guardianrepairbot",
+      "old": "守卫修复机",
+      "new": "守卫维修机器人",
+      "english": "Guardian Repair Bot",
+      "oldSource": "SimplifiedChineseVanillaEndgame.xml",
+      "newSource": "SimplifiedChineseVanillaEndgame.xml"
+    },
+    {
+      "key": "character.humanhusk",
+      "old": "画皮人骸",
+      "new": "人型画皮",
+      "english": "Human Husk",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.huskcontainer",
+      "old": "画皮寄生虫储存箱",
+      "new": "画皮化仓储箱",
+      "english": "Huskified Storage Container",
+      "oldSource": "SimplifiedChineseVanillaFactions.xml",
+      "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "character.molochbaby",
+      "old": "幼生摩螺克",
+      "new": "摩螺克蛹",
+      "english": "Moloch Pupa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.molochboss",
+      "old": "摩螺克之王",
+      "new": "摩螺克首领",
+      "english": "Moloch Boss",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.mudraptor_pet",
+      "old": "宝石迅猛龙",
+      "new": "宠物迅猛龙",
+      "english": "Petraptor",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.psilotoad",
+      "old": "巨蟾",
+      "new": "迷幻蟾",
+      "english": "Psilotoad",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.spineling",
+      "old": "脊刺",
+      "new": "棘虫",
+      "english": "Spineling",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.spineling_giant",
+      "old": "巨型脊刺",
+      "new": "巨型棘虫",
+      "english": "Giant Spineling",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.spineling_morbusine",
+      "old": "毒棘刺",
+      "new": "蝰虫",
+      "english": "Viperling",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.swarmfeeder",
+      "old": "猎食兽群",
+      "new": "群食者",
+      "english": "Swarm Feeder",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "character.terminalcell",
+      "old": "杀手细胞",
+      "new": "终端细胞",
+      "english": "Terminal Cell",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -117,9 +293,17 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "charactername.securitytrainee",
+      "old": "安保官训练生",
+      "new": "安保训练生",
+      "english": "Security trainee",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "charactername.sootman",
       "old": "烟熏人",
-      "new": "烟鬼",
+      "new": "烟灰人",
       "english": "Sootman",
       "oldSource": "SimplifiedChineseVanillaFactions.xml",
       "newSource": "SimplifiedChineseVanillaFactions.xml"
@@ -157,6 +341,46 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "entityname.alienlightcomponent",
+      "old": "异星光学组件",
+      "new": "异星发光组件",
+      "english": "Alien Light Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.aliensampledisplay",
+      "old": "异星样本展览柜",
+      "new": "异星样本展示装置",
+      "english": "Alien Sample Display",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.aliensleeppod",
+      "old": "异星储囊",
+      "new": "异星舱",
+      "english": "Alien Pod",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.amblygonite",
+      "old": "磷铝石矿",
+      "new": "磷铝锂石矿",
+      "english": "Amblygonite",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.aquaticpoppy",
+      "old": "水培罂粟",
+      "new": "水生罂粟",
+      "english": "Aquatic Poppy",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.arrowdown",
       "old": "向下箭头",
       "new": "下箭头",
@@ -189,6 +413,14 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.artifactholder",
+      "old": "遗物柜",
+      "new": "遗物架",
+      "english": "Artifact Holder",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.asincomponent",
       "old": "角A正弦组件",
       "new": "反正弦组件",
@@ -201,6 +433,38 @@
       "old": "角A正切组件",
       "new": "反正切组件",
       "english": "Atan Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.autoclosinghatch",
+      "old": "自关地板门",
+      "new": "自关舱门",
+      "english": "Auto-Closing Hatch",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.automateddockinghatch",
+      "old": "自动对接舱口",
+      "new": "自动对接口",
+      "english": "Automated Docking Hatch",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.autoopeninghatch",
+      "old": "自启地板门",
+      "new": "自启舱门",
+      "english": "Auto-Opening Hatch",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.barspeaker",
+      "old": "吧台音响",
+      "new": "酒吧音响",
+      "english": "Bar Speaker",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -247,7 +511,7 @@
     {
       "key": "entityname.bilgepump",
       "old": "淤水泵",
-      "new": "舱底水泵",
+      "new": "底舱水泵",
       "english": "Bilge Pump",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
@@ -367,7 +631,7 @@
     {
       "key": "entityname.chemicalcratedamaged",
       "old": "泄露的化学品箱",
-      "new": "泄漏的化学品箱",
+      "new": "泄漏的化学药剂箱",
       "english": "Leaking Chemical Crate",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
@@ -395,6 +659,14 @@
       "english": "Funbringer 3000",
       "oldSource": "SimplifiedChineseVanillaFactions.xml",
       "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.clownsuitunique",
+      "old": "母亲的怀抱",
+      "new": "母亲的眷顾",
+      "english": "Mother's Providence",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.coilgunbolt",
@@ -493,6 +765,22 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.deepdiverduck",
+      "old": "潜水鸭",
+      "new": "深潜鸭",
+      "english": "Deepdiver Duck",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.delayeddockinghatch",
+      "old": "延迟对接舱口",
+      "new": "延迟对接口",
+      "english": "Delayed Docking Hatch",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.deliriumineantidote",
       "old": "谵妄解药",
       "new": "谵妄毒剂解药",
@@ -517,10 +805,34 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "entityname.dockinghatch",
+      "old": "水平对接舱口",
+      "new": "水平对接口",
+      "english": "Horizontal Docking Port",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.dockingport",
+      "old": "垂直对接舱口",
+      "new": "垂直对接口",
+      "english": "Vertical Docking Port",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.door",
       "old": "手动门",
       "new": "自定义门",
       "english": "Custom Door",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.endwormshell",
+      "old": "末日蠕虫甲壳片",
+      "new": "末日蠕虫甲壳碎片",
+      "english": "Endworm Shell Fragment",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -1095,7 +1407,7 @@
     {
       "key": "entityname.finapatch01",
       "old": "尾翼贴片1",
-      "new": "鳍补丁1",
+      "new": "鳍贴片1",
       "english": "Fin Patch 1",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -1103,7 +1415,7 @@
     {
       "key": "entityname.finapatch02",
       "old": "尾翼贴片2",
-      "new": "鳍补丁2",
+      "new": "鳍贴片2",
       "english": "Fin Patch 2",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -1111,7 +1423,7 @@
     {
       "key": "entityname.finapatch03",
       "old": "尾翼贴片3",
-      "new": "鳍补丁3",
+      "new": "鳍贴片3",
       "english": "Fin Patch 3",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -1119,7 +1431,7 @@
     {
       "key": "entityname.finapatch04",
       "old": "尾翼贴片4",
-      "new": "鳍补丁4",
+      "new": "鳍贴片4",
       "english": "Fin Patch 4",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -1127,7 +1439,7 @@
     {
       "key": "entityname.finapatch05",
       "old": "尾翼贴片5",
-      "new": "鳍补丁5",
+      "new": "鳍贴片5",
       "english": "Fin Patch 5",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -1717,6 +2029,22 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.flakboltgravity",
+      "old": "破片重力弹",
+      "new": "重力破片弹",
+      "english": "Gravity Flak Shell",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.flakcannonammoboxgravity",
+      "old": "破片加农炮重力弹箱",
+      "new": "重力破片弹箱",
+      "english": "Gravity Flak Shells Box",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.floorcomponent",
       "old": "下整组件",
       "new": "向下取整组件",
@@ -1757,10 +2085,34 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.guardianpacifier",
+      "old": "守卫者口器",
+      "new": "守卫者安抚器",
+      "english": "Guardian Pacifier",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.hallucinogenicbufotoxin",
+      "old": "致幻性生物毒素",
+      "new": "致幻蟾毒素",
+      "english": "Hallucinogenic Bufotoxin",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.hammerheadribs",
       "old": "锤头煞肋排",
       "new": "锤头煞肋骨",
       "english": "Hammerhead Ribs",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.handheldstatusmonitor",
+      "old": "手持式状态监测器",
+      "new": "手持式状态监控器",
+      "english": "Handheld Status Monitor",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -1807,10 +2159,18 @@
     {
       "key": "entityname.horizontalresizablewindow",
       "old": "可调整的水平窗口",
-      "new": "可缩放水平窗口",
+      "new": "可缩放水平窗户",
       "english": "Window Horizontal Resizable",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.horizontalweakpipe",
+      "old": "水平薄弱管路",
+      "new": "带薄弱处的水平管道",
+      "english": "Horizontal Pipe with Weakpoint",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.hull",
@@ -1821,9 +2181,17 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.humanitems",
+      "old": "带盖板条箱",
+      "new": "覆布板条箱",
+      "english": "Covered Crates",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.huskcontainerspawner",
       "old": "画皮寄生虫储存箱",
-      "new": "画皮化储物容器",
+      "new": "画皮化仓储箱",
       "english": "Huskified Storage Container",
       "oldSource": "SimplifiedChineseVanillaFactions.xml",
       "newSource": "SimplifiedChineseVanillaFactions.xml"
@@ -1835,38 +2203,6 @@
       "english": "Husk Stinger",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
-    },
-    {
-      "key": "entityname.icerock01",
-      "old": "隧道冰岩1",
-      "new": "隧道冰块1",
-      "english": "Tunnel Ice Rock 1",
-      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
-      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
-    },
-    {
-      "key": "entityname.icerock02",
-      "old": "隧道冰岩2",
-      "new": "隧道冰块2",
-      "english": "Tunnel Ice Rock 2",
-      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
-      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
-    },
-    {
-      "key": "entityname.icerock03",
-      "old": "隧道冰岩3",
-      "new": "隧道冰块3",
-      "english": "Tunnel Ice Rock 3",
-      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
-      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
-    },
-    {
-      "key": "entityname.icerock04",
-      "old": "隧道冰岩4",
-      "new": "隧道冰块4",
-      "english": "Tunnel Ice Rock 4",
-      "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
-      "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
       "key": "entityname.icewall90",
@@ -2343,7 +2679,7 @@
     {
       "key": "entityname.labelsiconballast",
       "old": "标签 图标 压舱",
-      "new": "压载图标标签",
+      "new": "压载舱图标标签",
       "english": "Label Icon Ballast",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -2735,7 +3071,7 @@
     {
       "key": "entityname.largehorizontalback",
       "old": "水平背部 大型",
-      "new": "大型水平背景",
+      "new": "大型水平背景墙",
       "english": "Large Horizontal Back",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -2749,9 +3085,17 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.largeturrethardpoint",
+      "old": "大型炮塔底座",
+      "new": "大型炮塔安装点",
+      "english": "Large Turret Hardpoint",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.largeverticalback",
       "old": "垂直背部 大型",
-      "new": "大型垂直背景",
+      "new": "大型垂直背景墙",
       "english": "Large Vertical Back",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -2759,7 +3103,7 @@
     {
       "key": "entityname.largeverticalback2",
       "old": "垂直背部 大型2",
-      "new": "大型垂直背景2",
+      "new": "大型垂直背景墙2",
       "english": "Large Vertical Back 2",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -2779,6 +3123,14 @@
       "english": "Heavy Wall Left",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.lightcomponent",
+      "old": "光学组件",
+      "new": "照明组件",
+      "english": "Light Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.loosepanel",
@@ -2801,6 +3153,14 @@
       "old": "医药存放箱",
       "new": "医药柜",
       "english": "Medicine Cabinet",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.medicalmonitor",
+      "old": "医疗监测",
+      "new": "医疗监护仪",
+      "english": "Medical Monitor",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -2895,7 +3255,7 @@
     {
       "key": "entityname.op_clownfence",
       "old": "剧院栅栏",
-      "new": "剧院围栏",
+      "new": "剧院隔离栏",
       "english": "Theater Fence",
       "oldSource": "SimplifiedChineseVanillaFactions.xml",
       "newSource": "SimplifiedChineseVanillaFactions.xml"
@@ -2911,7 +3271,7 @@
     {
       "key": "entityname.op_clownmarquee",
       "old": "华盖",
-      "new": "招牌",
+      "new": "剧院门头招牌",
       "english": "Marquee",
       "oldSource": "SimplifiedChineseVanillaFactions.xml",
       "newSource": "SimplifiedChineseVanillaFactions.xml"
@@ -2931,6 +3291,14 @@
       "english": "Theater Sign",
       "oldSource": "SimplifiedChineseVanillaFactions.xml",
       "newSource": "SimplifiedChineseVanillaFactions.xml"
+    },
+    {
+      "key": "entityname.op_electricalstoresign",
+      "old": "地下电气招牌",
+      "new": "“地下电气”招牌",
+      "english": "Subsurface Electric Sign",
+      "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
+      "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
     },
     {
       "key": "entityname.op_freezer",
@@ -3055,7 +3423,7 @@
     {
       "key": "entityname.op_raptorhead",
       "old": "迅猛龙头战利品",
-      "new": "迅猛龙头展示",
+      "new": "迅猛龙头展示架",
       "english": "Raptor Head Display",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -3087,7 +3455,7 @@
     {
       "key": "entityname.op_sworddisplay",
       "old": "刀剑展示",
-      "new": "剑展示",
+      "new": "剑展示架",
       "english": "Sword Display",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -3123,6 +3491,14 @@
       "english": "Small Weapons Display Case",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.op_workbenchlamp",
+      "old": "工作台配灯",
+      "new": "工作台灯",
+      "english": "Workbench Lamp",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.opbg_airlock1",
@@ -3255,7 +3631,7 @@
     {
       "key": "entityname.opbg_researchlab1",
       "old": "前哨站研究实验室背景 1",
-      "new": "哨站研究实验室背景1",
+      "new": "哨站研究室背景1",
       "english": "Outpost Research Lab Background 1",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -3263,7 +3639,7 @@
     {
       "key": "entityname.opbg_researchlab2",
       "old": "前哨站研究实验室背景 2",
-      "new": "哨站研究实验室背景2",
+      "new": "哨站研究室背景2",
       "english": "Outpost Research Lab Background 2",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -3447,7 +3823,7 @@
     {
       "key": "entityname.opdeco_hrblinds",
       "old": "办公室百叶窗 高",
-      "new": "高办公室百叶窗",
+      "new": "加高办公室百叶窗",
       "english": "Tall Office Window Blinds",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -3471,7 +3847,7 @@
     {
       "key": "entityname.opdeco_hrwindow2",
       "old": "办公室窗户 高",
-      "new": "高办公室窗户",
+      "new": "加高办公室窗户",
       "english": "Tall Office Window",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -3487,7 +3863,7 @@
     {
       "key": "entityname.opdeco_ladder",
       "old": "梯子",
-      "new": "梯凳",
+      "new": "人字梯",
       "english": "Step Ladder",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -3613,6 +3989,14 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "entityname.petraptoregg",
+      "old": "宝石迅猛龙蛋",
+      "new": "宠物迅猛龙蛋",
+      "english": "Petraptor egg",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.physicoriumbolt",
       "old": "刚素爆矢",
       "new": "刚素弹丸",
@@ -3701,6 +4085,22 @@
       "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
     },
     {
+      "key": "entityname.psychosisartifact",
+      "old": "疯子异星遗物",
+      "new": "精神病异星遗物",
+      "english": "Psychosis Alien Artifact",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.pulselaserammobox",
+      "old": "脉冲激光物资箱",
+      "new": "脉冲激光燃料盒",
+      "english": "Pulse Laser Fuel Box",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.pulselaserammobox_emp_blueprint",
       "old": "制作蓝图：EMP脉冲燃料盒",
       "new": "制造蓝图：EMP脉冲燃料盒",
@@ -3715,6 +4115,14 @@
       "english": "Crafting blueprint: Overcharged Pulse Laser Fuel Box",
       "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
       "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
+    },
+    {
+      "key": "entityname.pulselaserammoboxtrilaser",
+      "old": "三联脉冲激光物资箱",
+      "new": "三联脉冲激光燃料盒",
+      "english": "Pulse Tri-Laser Fuel Box",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.pulselaserbolt",
@@ -3733,10 +4141,34 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "entityname.pylon",
+      "old": "塔台",
+      "new": "塔架",
+      "english": "Pylon",
+      "oldSource": "SimplifiedChineseVanillaEndgame.xml",
+      "newSource": "SimplifiedChineseVanillaEndgame.xml"
+    },
+    {
       "key": "entityname.relaycomponent",
       "old": "继电组件",
       "new": "继电器组件",
       "english": "Relay Component",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.revolverround",
+      "old": "左轮子弹",
+      "new": "左轮手枪子弹",
+      "english": "Revolver Round",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.riflebullet",
+      "old": "步枪子弹",
+      "new": "步枪弹",
+      "english": "Rifle Round",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -3781,6 +4213,14 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.ruindecal1",
+      "old": "遗迹饰物",
+      "new": "遗迹贴花",
+      "english": "Ruin Decal",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.ruinprop",
       "old": "废墟装饰",
       "new": "遗迹道具",
@@ -3813,12 +4253,36 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.ruinwallhorizontalheavyweakened",
+      "old": "弱化遗迹墙重型水平",
+      "new": "弱化遗迹重型水平墙",
+      "english": "Weakened Ruin Wall Heavy Horizontal",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.ruinwallhorizontalsmall",
       "old": "废墟墙 小型 水平",
       "new": "遗迹小型水平墙",
       "english": "Ruin Wall Small Horizontal",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallhorizontalsmallweakened",
+      "old": "弱化遗迹墙小型水平",
+      "new": "弱化遗迹小型水平墙",
+      "english": "Weakened Ruin Wall Small Horizontal",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.ruinwallhorizontalweakened",
+      "old": "弱化遗迹墙水平",
+      "new": "弱化遗迹水平墙",
+      "english": "Weakened Ruin Wall Horizontal",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.ruinwallvertical",
@@ -3829,12 +4293,52 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.ruinwallverticalheavyweakened",
+      "old": "弱化遗迹墙重型垂直",
+      "new": "弱化遗迹重型垂直墙",
+      "english": "Weakened Ruin Wall Heavy Vertical",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.ruinwallverticalsmall",
       "old": "废墟墙 小型 垂直",
       "new": "遗迹小型垂直墙",
       "english": "Ruin Wall Small Vertical",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.ruinwallverticalsmallweakened",
+      "old": "弱化遗迹墙小型垂直",
+      "new": "弱化遗迹小型垂直墙",
+      "english": "Weakened Ruin Wall Small Vertical",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.ruinwallverticalweakened",
+      "old": "弱化遗迹墙垂直",
+      "new": "弱化遗迹垂直墙",
+      "english": "Weakened Ruin Wall Vertical",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.rustdecal",
+      "old": "锈蚀装饰",
+      "new": "锈蚀贴花",
+      "english": "Rust Decal",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.safeandsoundsecurity101",
+      "old": "佩雷兹士官的安保介绍",
+      "new": "佩雷兹军官的安然无恙安保入门",
+      "english": "Officer Pérez's Safe and Sound Security 101",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.saltbulb",
@@ -4005,6 +4509,14 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.simpledockinghatch",
+      "old": "简易对接舱口",
+      "new": "简易对接口",
+      "english": "Simple Docking Hatch",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.slopeback",
       "old": "斜坡 向后",
       "new": "后向斜坡",
@@ -4023,10 +4535,18 @@
     {
       "key": "entityname.smallhorizontalback",
       "old": "水平背部 小型",
-      "new": "小型水平背景",
+      "new": "小型水平背景墙",
       "english": "Small Horizontal Back",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.smallplanter",
+      "old": "小号种植箱",
+      "new": "小型种植箱",
+      "english": "Small Planter Box",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.smallpump",
@@ -4039,7 +4559,7 @@
     {
       "key": "entityname.smallverticalback",
       "old": "垂直背部 小型",
-      "new": "小型垂直背景",
+      "new": "小型垂直背景墙",
       "english": "Small Vertical Back",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
@@ -4047,10 +4567,18 @@
     {
       "key": "entityname.smallverticalback2",
       "old": "垂直背部 小型2",
-      "new": "小型垂直背景2",
+      "new": "小型垂直背景墙2",
       "english": "Small Vertical Back 2",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.spinelingspike",
+      "old": "脊刺的尖刺",
+      "new": "棘虫尖刺",
+      "english": "Spineling's Spike",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.sshellafina",
@@ -4141,6 +4669,14 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "entityname.storageorgan1",
+      "old": "丘脑器官",
+      "new": "器官",
+      "english": "Organ",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.subfrontb",
       "old": "潜艇船首B",
       "new": "潜艇首部件B",
@@ -4225,6 +4761,14 @@
       "old": "升天解药",
       "new": "升天毒剂解药",
       "english": "Sufforin Antidote",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.sulphuriteshard",
+      "old": "硫酸矿碎片",
+      "new": "硫矿碎片",
+      "english": "Sulphurite Shard",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -4433,6 +4977,22 @@
       "old": "毒素排放口",
       "new": "毒素通风口",
       "english": "Toxins Vent",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.traitortimebomb3",
+      "old": "定时炸弹（蓄电池供能）",
+      "new": "定时炸弹（已通电）",
+      "english": "Ticking Time Bomb (Powered)",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.turrethardpoint",
+      "old": "炮塔底座",
+      "new": "炮塔安装点",
+      "english": "Turret Hardpoint",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -4807,10 +5367,18 @@
     {
       "key": "entityname.verticalresizablewindow",
       "old": "可调整的垂直窗口",
-      "new": "可缩放垂直窗口",
+      "new": "可缩放垂直窗户",
       "english": "Window Vertical Resizable",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.verticalweakpipe",
+      "old": "垂直薄弱管路",
+      "new": "带薄弱处的垂直管道",
+      "english": "Vertical Pipe with Weakpoint",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.verticalwindow",
@@ -4819,6 +5387,22 @@
       "english": "Window Vertical",
       "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+    },
+    {
+      "key": "entityname.wallwithpipeweakpoint",
+      "old": "带有壁管薄弱处的墙壁",
+      "new": "带水管薄弱处的墙壁",
+      "english": "Wall With Pipe Weakpoint",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "entityname.watchershell",
+      "old": "独目哨兵甲壳片",
+      "new": "独目哨兵甲壳碎片",
+      "english": "Watcher Shell Fragment",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
       "key": "entityname.weldingfueltank",
@@ -4845,6 +5429,14 @@
       "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
     },
     {
+      "key": "entityname.wiredsurveillancesystem",
+      "old": "监视系统",
+      "new": "通电监视系统",
+      "english": "Wired Surveillance System",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "entityname.wreckdecal",
       "old": "残骸贴纸",
       "new": "残骸贴花",
@@ -4861,10 +5453,434 @@
       "newSource": "SimplifiedChineseVanillaFactions.xml"
     },
     {
+      "key": "locationname.alien.10",
+      "old": "布鲁",
+      "new": "布鲁卢",
+      "english": "Brullu",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.11",
+      "old": "萼形虫窟",
+      "new": "花萼洞",
+      "english": "Calyx Cave",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.14",
+      "old": "克所努斯列那",
+      "new": "克托尼俄斯航路",
+      "english": "Chthonius Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.20",
+      "old": "盖格",
+      "new": "盖吉尔",
+      "english": "Gegir",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.22",
+      "old": "格乌卡拉克",
+      "new": "格利乌卡拉克",
+      "english": "Gleeu Kalach",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.23",
+      "old": "各普",
+      "new": "戈普",
+      "english": "Gope",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.27",
+      "old": "破壳者",
+      "new": "船壳之灾",
+      "english": "Hullsbane",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.31",
+      "old": "玛尔卡姆之炉",
+      "new": "玛尔卡姆坩埚",
+      "english": "Malcam's Cauldron",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.36",
+      "old": "瑙耳",
+      "new": "瑙尔",
+      "english": "Naur",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.38",
+      "old": "欧龙冢",
+      "new": "欧龙之墓",
+      "english": "Orlonsgrave",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.39",
+      "old": "莱耶",
+      "new": "拉莱耶",
+      "english": "R'lyeh",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.4",
+      "old": "阿什维尼二世",
+      "new": "阿什维尼二号",
+      "english": "Ashvini II",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.alien.42",
+      "old": "玛娜曼",
+      "new": "马纳南",
+      "english": "Manannan",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.12",
+      "old": "钱德尔克里瓦斯",
+      "new": "钱德尔裂隙",
+      "english": "Chandelle Crevasse",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.17",
+      "old": "艾朗申",
+      "new": "二郎神",
+      "english": "Erlangshen",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.19",
+      "old": "胡罗尼亚",
+      "new": "休伦尼亚",
+      "english": "Huronia",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.36",
+      "old": "兰德卡夫特",
+      "new": "兰德克卢夫特",
+      "english": "Randkluft",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.38",
+      "old": "萨尔索勒",
+      "new": "索尔特霍尔",
+      "english": "Salthole",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.4",
+      "old": "安索玛",
+      "new": "阿里德特罗马",
+      "english": "Arid Troma",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.41",
+      "old": "塞米利克",
+      "new": "塞尔米利克",
+      "english": "Sermilik",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.45",
+      "old": "斯卡迪熔炉",
+      "new": "斯卡迪坩埚",
+      "english": "Skadi's Cauldron",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.50",
+      "old": "索亚",
+      "new": "塔奥",
+      "english": "Thaw",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.53",
+      "old": "马斯克",
+      "new": "安德莫伊斯特",
+      "english": "Undermoist",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.city.55",
+      "old": "维拉莫之隙",
+      "new": "维拉莫裂隙",
+      "english": "Vellamo's Crevasse",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.12",
+      "old": "安索玛",
+      "new": "阿里德特罗马",
+      "english": "Arid Troma",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.16",
+      "old": "阿斯蒂斯",
+      "new": "阿斯提帕莱亚航路",
+      "english": "Astypalaea Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.21",
+      "old": "贝纳拉格特湾",
+      "new": "贝纳拉格特海沟",
+      "english": "Beenalaght Fossa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.22",
+      "old": "贝勒诺斯门萨",
+      "new": "贝勒诺斯台地",
+      "english": "Belenos Mensa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.25",
+      "old": "博尔沃门萨",
+      "new": "博尔沃台地",
+      "english": "Borvo Mensa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.29",
+      "old": "西里西亚弯道",
+      "new": "奇里乞亚弯道",
+      "english": "Cilicia Flexus",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.34",
+      "old": "细雨梳航路",
+      "new": "德里兹尔科姆航路",
+      "english": "Drizzlecomb Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.35",
+      "old": "鼓皮航路",
+      "new": "德拉姆斯基尼航路",
+      "english": "Drumskinny Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.36",
+      "old": "戴菲尔德",
+      "new": "达费德",
+      "english": "Dyfed",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.38",
+      "old": "埃厄尔库瓦湾",
+      "new": "埃赫特库阿海沟",
+      "english": "Eightercua Fossa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.4",
+      "old": "阿尔卑斯波利亚航路",
+      "new": "阿尔菲西玻亚航路",
+      "english": "Alphesiboea Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.42",
+      "old": "格洛科斯航路",
+      "new": "格劳科斯航路",
+      "english": "Glaukos Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.43",
+      "old": "高提纳弯道",
+      "new": "戈尔廷弯道",
+      "english": "Gortyna Flexus",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.44",
+      "old": "格兰努斯门萨",
+      "new": "格兰努斯台地",
+      "english": "Grannus Mensa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.46",
+      "old": "和谐航路",
+      "new": "哈耳摩尼亚航路",
+      "english": "Harmonia Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.54",
+      "old": "凯尔莱斯坎湾",
+      "new": "凯尔莱斯坎海沟",
+      "english": "Kerlescan Fossa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.55",
+      "old": "凯尔马里奥湾",
+      "new": "凯尔马里奥海沟",
+      "english": "Kermario Fossa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.57",
+      "old": "莫哈纳西利湾",
+      "new": "莫哈纳西利海沟",
+      "english": "Maughanasilly Fossa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.59",
+      "old": "梅里瓦莱航路",
+      "new": "梅里维尔航路",
+      "english": "Merrivale Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.6",
+      "old": "卓吉欧斯",
+      "new": "安德罗吉欧斯航路",
+      "english": "Androgeos Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.62",
+      "old": "莫伊尔卡乌斯",
+      "new": "莫伊尔凹地",
+      "english": "Moyle Cavus",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.64",
+      "old": "梅内克湾",
+      "new": "梅内克海沟",
+      "english": "Menec Fossa",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.65",
+      "old": "快刀谷",
+      "new": "快帆谷",
+      "english": "Clipper Valley",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.66",
+      "old": "诺泰",
+      "new": "诺克泰",
+      "english": "Noctae",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.69",
+      "old": "翁加林纳",
+      "new": "翁加航路",
+      "english": "Onga Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.74",
+      "old": "菲尼斯航路",
+      "new": "菲纽斯航路",
+      "english": "Phineus Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "locationname.generic.90",
+      "old": "塔苏斯纹航路",
+      "new": "塔苏斯航路",
+      "english": "Thasus Linea",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "missionname.cargohuskeggs",
       "old": "生化危机",
       "new": "生物危害",
       "english": "Biohazard",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.cargonitroglycerin2",
+      "old": "小心运输",
+      "new": "谨慎处理",
+      "english": "Handle with extreme care",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.cargovolatilecompoundn",
+      "old": "易爆货物",
+      "new": "不稳定易爆货物",
+      "english": "Volatile explosive cargo",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -4879,7 +5895,7 @@
     {
       "key": "missionname.cargowreckthalamus1",
       "old": "船骸",
-      "new": "残骸",
+      "new": "失落船只",
       "english": "Lost vessel",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
@@ -4975,7 +5991,7 @@
     {
       "key": "missionname.killcrawlerswarm1",
       "old": "猎杀鱼群",
-      "new": "清剿煞群",
+      "new": "清剿兽群",
       "english": "Terminate a swarm",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
@@ -4983,8 +5999,40 @@
     {
       "key": "missionname.killcrawlerswarm2",
       "old": "猎杀鱼群",
-      "new": "清剿煞群",
+      "new": "清剿兽群",
       "english": "Terminate a swarm",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.killgiantspineling1",
+      "old": "巨型脊刺",
+      "new": "巨型棘虫",
+      "english": "Giant Spineling",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.killmatriarch1",
+      "old": "格外活跃的锤头煞",
+      "new": "凶猛的锤头煞",
+      "english": "Aggressive Hammerheads",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.killspinelingswarm1",
+      "old": "消灭一队脊刺",
+      "new": "消灭一队棘虫",
+      "english": "Terminate a squadron of Spinelings",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "missionname.killspinelingswarm2",
+      "old": "消灭一群脊刺与毒棘刺",
+      "new": "消灭一队棘虫与蝰虫",
+      "english": "Terminate a squadron of Spinelings and Viperlings",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
     },
@@ -5037,12 +6085,2723 @@
       "newSource": "SimplifiedChineseVanilla.xml"
     },
     {
+      "key": "submarine.description.azimuth",
+      "old": "卓越的速度、流畅的设计和生活质量系统使这艘潜艇成为富有的联盟舰长的最爱，他们设法活到了退休。",
+      "new": "卓越的速度、流畅的造型和各类舒适性系统，使这艘潜艇成为那些能活到退休的富有的联盟舰长的挚爱。",
+      "english": "Superior speed, sleek design and quality-of-life systems make this submarine a favorite among wealthy Coalition captains who manage to make it to retirement.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.barsuk",
+      "old": "野獾级是新手舰长的最爱。使用被摧毁潜艇（其中许多本来就是野獾级）的回收船体材料制造，使该系列价格低廉。多年来，围绕定制和调校他们的船只，形成了野獾级爱好者亚文化。",
+      "new": "野獾级是新手舰长的最爱。使用被摧毁潜艇（其中许多本来就是野獾级）的回收船体材料制造，使该系列价格低廉。多年来，野獾级爱好者围绕船只的定制与调校形成了自己的亚文化。",
+      "english": "Barsuk is a favorite among beginner captains. Using materials out of recycled hulls of destroyed submarines (many of which were Barsuks anyway) keeps the price of the line down. Over the years, a subculture of Barsuk-enthusiasts has formed around customizing and tuning their vessels.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.berilia",
+      "old": "海鞘级是木卫二最大的货船之一。其两台引擎和四个压载舱需要大量电力才能运行，即使对于规模中等的船员来说，保持机械良好运转也是一项艰巨任务。",
+      "new": "海鞘级是木卫二最大的货船之一。其两台引擎和四个压载舱需要消耗大量电力才能运行，即便对一支规模不小的船员队伍来说，让这些机械保持良好运转也相当棘手。",
+      "english": "Berilia is one of the biggest cargo ships on Europa. Its two engines and four ballasts require a copious amount of power to operate, and keeping the machinery in good working condition is a handful for even a moderately large crew.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.bunyip",
+      "old": "作为人员运输船系列的最新款，沼灵级能够在潜艇与设施之间运送船员。其作业半径比更先进的同类船只要低得多，且船上没有武器，使其容易受到攻击。",
+      "new": "作为人员运输船系列的最新款，沼灵级能够在潜艇与设施之间运送船员。其作业半径比更先进的同类船只要小得多，且船上没有武器，使其容易受到攻击。",
+      "english": "Latest in the line of personnel transports, Bunyip is capable of ferrying crew between submarines and installations. Its operating radius is considerably lower than its more advanced cousins and no weapons on board makes it vulnerable to attacks.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.camel",
+      "old": "因其双驼峰而极易辨认，CML（货运与医疗后勤）潜艇最广为人知的名字是“骆驼级”。骆驼级拥有宽敞的医疗舱和充裕的货舱空间，但应对进水的能力很差。前压载舱是个隐患，一些不太讨喜的船员或许就在那里的一场“事故”中早早丧命。杂谈：任务期间，两个驼峰是焊接在潜艇上的；但当需要向站点运送更重型设备时，它们仍能相对容易地拆卸下来。",
+      "new": "因其双驼峰而极易辨认，CML（货运与医疗后勤）潜艇最广为人知的名字是“骆驼级”。骆驼级拥有宽敞的医疗舱和充裕的货舱空间，但应对进水的能力很差。前压载舱是个隐患，一些不太讨喜的船员或许就在那里的一场“事故”中早早丧命。杂谈：任务期间，两个驼峰是焊接在潜艇上的，但当需要向站点运送更重型设备时，它们仍能相对容易地拆卸下来。",
+      "english": "Easily identified by its two humps, the CML (Cargo & Medical Logistics) submarine is best known as the Camel. The Camel has an extensive medic bay and ample cargo space, but it handles flooding poorly. The front ballast tank is a liability, and some less-liked crewmembers may have found an untimely death in an \"accident\" there. Trivia: The two humps are welded to the submarine during missions, but they can still be detached relatively easily when needed to supply heavier equipment to stations.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.dugong",
+      "old": "与更大的舰船相比，儒艮级在所有方面都相形见绌，只有一点除外：其性价比带来的可靠性是世界级的。它们缺乏火力和速度，因此巧妙的机动是关键。",
+      "new": "与更大的舰船相比，儒艮级在所有方面都相形见绌，只有一点除外：以这个价格来说，其可靠性是世界级的。它们缺乏火力和速度，因此巧妙的机动是关键。",
+      "english": "Compared to larger vessels, the Dugong series is overshadowed in all aspects except one: Their reliability for their price is world class. They're lacking in firepower and speed, so smart maneuvering is key.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.hemulen",
+      "old": "当你需要额外空间伸展双腿，或想与穷人保持距离时，选择希米伦级穿梭艇。",
+      "new": "当你需要额外空间伸展双腿，或想与穷人保持距离时，选择希米伦级摆渡艇。",
+      "english": "For when you need extra room to stretch your legs or want some space between you and the poor, choose Hemulen shuttles.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.herja",
+      "old": "凭借其多样的武器装备，女武神潜艇能够应对与木卫二居民的大多数预期和意外遭遇。是联盟舰队中可靠的主力。如果附近有怪物巢穴被清除，很可能就是女武神干的。",
+      "new": "凭借其多样的武器装备，女武神级潜艇能够应对与木卫二居民的大多数预期和意外遭遇，是联盟舰队中可靠的主力。如果附近有怪物巢穴被清除，很可能就是女武神级干的。",
+      "english": "With its varied weaponry, Herja submarines are equipped for encounters against most expected and unexpected run-ins with the denizens of Europa. A reliable workhorse in the Coalition fleet. If a monster nest has been cleared nearby, chances are high that it was a Herja that did the deed.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.humpback",
+      "old": "前军用舰船WH4-L3“座头鲸”已经过改装，能够抵御木卫二深海的多数危险。其相对较高的速度被低机动性所抵消。由于仍使用较老型号的反应堆，电力需求必须由备用电池阵列补充，否则船员将无法运行所有新设备。",
+      "new": "前军用舰船WH4-L3“座头鲸”已经过改装，能够抵御木卫二深海的多数危险。其相对较高的速度被低机动性所抵消。由于仍使用较老型号的反应堆，电力供应必须由备用蓄电池阵列补充，否则船员将无法运行所有新设备。",
+      "english": "A former military vessel, WH4-L3 \"Humpback\" has been outfitted to withstand most of the dangers in deep Europa. Her relatively high velocity is offset by low maneuverability. As she's still boasting an older model reactor, power needs to be supplemented by a backup battery array or the crew will find themselves unable to run all of the new equipment.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.kastrull",
+      "old": "卡斯特罗级是一种可靠的攻击型潜艇，为任何战斗带来充足火力；虽然它不太灵活，但标配一艘无人机炮艇。请记住，凭借其实验性开放式压载舱、对进水的低耐受性以及众多船员工作站，只有规模大且经验丰富的船员才能充分发挥这艘潜艇的潜力。",
+      "new": "卡斯特罗级是一种可靠的攻击型潜艇，为任何战斗带来充足火力；虽然它不太灵活，但标配一艘无人机炮艇。请记住，鉴于其实验性开放式压载舱、对进水的低耐受性以及众多船员工作站，规模大、经验丰富的船员最能发挥这艘潜艇的潜力。",
+      "english": "The Kastrull is a dependable attack sub class bringing plenty of firepower to any fight, and although it's not very nimble, it does sport a drone gunship as standard. Keep in mind that with its experimental open ballast tanks, low tolerance to flooding and numerous crew stations, a large, experienced crew will get the most out of this sub.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.muikku",
+      "old": "作为殖民地的主力穿梭艇，这种小型穿梭艇具有良好的速度和下潜/上浮特性，但它们脆弱，且低容量蓄电池在一定程度上限制了其航程。",
+      "new": "作为殖民地的主力摆渡艇，这种小型摆渡艇具有良好的速度和下潜/上浮特性，但它们脆弱，且低容量蓄电池在一定程度上限制了其航程。",
+      "english": "The workhorse of the colonies, these little shuttles have good speed and dive/ascent characteristics, but they are fragile and their low-capacity batteries limit their range somewhat.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.mule",
+      "old": "“矿骡”是一种潜艇型挖泥船，用于采矿、建筑和残骸打捞作业。如今，哨站船坞常将“矿骡”改装为轻量运输级船只，适合更广泛用途。",
+      "new": "“矿骡”是一款挖泥船型潜艇，用于采矿、建筑和残骸打捞作业。如今，哨站船坞常将“矿骡”改装为轻量运输级船只，以适应更广泛的用途。",
+      "english": "Mule is a dredger submarine model, utilized in mining, construction, and wreck salvaging operations. These days it is a common practice for outpost shipyards to refit Mules into lightweight Transport class vessels, suitable for broader applications.",
+      "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
+      "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
+    },
+    {
+      "key": "submarine.description.orca2",
+      "old": "经典逆戟鲸系列的继承者，这艘潜艇拥有相同的三压载舱设置，使其能瞬间上浮和下潜。作为侦察船，逆戟鲸级II型装备精良，除了木卫二最危险的居民外，其他对手都难从它这里讨到好处。",
+      "new": "经典逆戟鲸系列的继承者，这艘潜艇拥有同样的三压载舱配置，只需片刻就能上浮或下潜。作为侦察船，逆戟鲸级II型火力与装备都算精良，除了木卫二上最危险的居民，其他对手它都能应付。",
+      "english": "Successor for the classic Orca series, this submarine boasts the same three-ballast setup which allows it to ascend and descend with only a moment's notice. Well armed and equipped for a scout vessel, Orca2 is capable of taking on all but the most dangerous denizens of Europa.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.pvp_kattenbergoutpost",
+      "old": "一座中型哨站，战斗激烈，两派将在此一决高下，争夺楼梯上方的中央区域。",
+      "new": "一座中型哨站，战斗激烈，两派在此一决高下，争夺楼梯顶部的中央区域。",
+      "english": "An action-packed medium-sized outpost, where the two factions are duking it out to see who can control the middle areas on top of the stairs.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.r-29",
+      "old": "R-29是一艘重型运输船。虽然不太能对抗木卫二的水下居民，但它已改装了两个强大的放电线圈。原设计由rav2n制作。",
+      "new": "R-29是一艘重型运输船。虽然对付木卫二水下居民的武装不算强，但它已加装了两个强大的放电线圈。原设计者：rav2n。",
+      "english": "R-29 is a heavyweight transport ship. While not terribly well armed against Europa's underwater denizens, it has been retrofitted with two powerful electric discharge coils. Original design by rav2n.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.selkie",
+      "old": "作为殖民地的主力穿梭艇，这种小型穿梭艇具有良好的速度和下潜/上浮特性，但它们脆弱，且低容量蓄电池在一定程度上限制了其航程。",
+      "new": "作为殖民地的主力摆渡艇，这种小型摆渡艇具有良好的速度和下潜/上浮特性，但它们脆弱，且低容量蓄电池在一定程度上限制了其航程。",
+      "english": "The workhorse of the colonies, these little shuttles have good speed and dive/ascent characteristics, but they are fragile and their low-capacity batteries limit their range somewhat.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.typhon",
+      "old": "提丰级潜艇以其粗犷的外观、合理的轻重火力配置和总体可靠性而闻名。任何舰长都应注意到其糟糕的下潜速度和不起眼的最高速度。",
+      "new": "提丰级潜艇以其粗犷的外观、合理的轻重火力配置和总体可靠性而闻名。任何舰长都应留意它下潜缓慢、最高速度平平。",
+      "english": "Typhon class subs are known for their brutish appearance, reasonable array of light and heavy firepower, and their general dependability. Any captain should be aware of their poor rate of descent and unimpressive top speed.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.venture",
+      "old": "冒险级穿梭艇最初打算用作研究船，现已被改装为在哨站与潜艇之间往来的更坚固替代选择。",
+      "new": "冒险级摆渡艇最初打算用作研究船，后来被改用作往返于哨站与潜艇之间的一种更坚固的替代交通工具。",
+      "english": "Originally intended as research vessels, Venture shuttles have been co-opted as a more robust alternative for travel between outposts and submarines.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "submarine.description.wallaby",
+      "old": "袋鼠级是一种紧凑的攻击型潜艇，其火力密度出人意料地高，同时还提供全套加工设施。将所有设备塞进小框架的决定是有代价的：在狭窄的维护舱中管理混乱的电源线和管道可能很困难。",
+      "new": "袋鼠级是一种紧凑的攻击型潜艇，对于其体型来说火力强得出人意料，同时还提供全套加工设施。将所有设备塞进小框架的决定是有代价的：在狭窄的维护舱里梳理纠缠杂乱的电源线和水管可能很费劲。",
+      "english": "Wallaby is a compact Attack class submarine, which boasts an unexpectedly high amount of firepower for its size, while also providing a full set of fabrication facilities. The decision to fit all that equipment into a small frame comes at a cost: managing the awkward tangle of power wires and water pipes in tight maintenance compartments can be a struggle.",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
       "key": "submarine.name.dugong_tutorial",
       "old": "Dugong",
       "new": "儒艮级",
       "english": "Dugong",
       "oldSource": "SimplifiedChineseVanilla.xml",
       "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.affiliation",
+      "old": "盟约",
+      "new": "结盟",
+      "english": "Affiliation",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.alienhoarder",
+      "old": "异星收藏",
+      "new": "异星囤积者",
+      "english": "Alien Hoarder",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.anappleaday",
+      "old": "一天一个苹果",
+      "new": "每天一苹果",
+      "english": "An Apple A Day",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.apprenticeship",
+      "old": "虚心好学",
+      "new": "学徒期",
+      "english": "Apprenticeship",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.atmosmachine",
+      "old": "气压机械",
+      "new": "大气机械",
+      "english": "Atmos Machine",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.ballastdenizen",
+      "old": "压舱怪人",
+      "new": "压载舱居民",
+      "english": "Ballast Denizen",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.buccaneer",
+      "old": "铁斧海盗",
+      "new": "海盗",
+      "english": "Buccaneer",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.bythebook",
+      "old": "赏罚分明",
+      "new": "照章办事",
+      "english": "By the Book",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.campaigning",
+      "old": "鼓舞",
+      "new": "竞选宣传",
+      "english": "Campaigning",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.castledoctrine",
+      "old": "城堡学说",
+      "new": "城堡法",
+      "english": "Castle Doctrine",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.crustyseaman",
+      "old": "老练水鬼",
+      "new": "老练海员",
+      "english": "Crusty Seaman",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.curiosity",
+      "old": "奇思妙想",
+      "new": "好奇心",
+      "english": "Curiosity",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.deepseaslayer",
+      "old": "深海猎手",
+      "new": "深海杀手",
+      "english": "Deep Sea Slayer",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.deliverysystem",
+      "old": "运输系统",
+      "new": "给药系统",
+      "english": "Delivery System",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.dontpushit",
+      "old": "见好就收",
+      "new": "别得寸进尺",
+      "english": "Don't Push It",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.downwiththeship",
+      "old": "与舰休戚",
+      "new": "与舰共存亡",
+      "english": "Down with the Ship",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.dualspecops",
+      "old": "双重动力",
+      "new": "双重特战",
+      "english": "Dual Spec-Ops",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.easyturtle",
+      "old": "随和海龟",
+      "new": "悠闲海龟",
+      "english": "Easy Turtle",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.emergencymaneuvers",
+      "old": "紧急动作",
+      "new": "紧急机动",
+      "english": "Emergency Maneuvers",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.emergencyresponse",
+      "old": "紧急反应",
+      "new": "应急响应",
+      "english": "Emergency Response",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.firemanscarry",
+      "old": "消防搬运",
+      "new": "消防员背负",
+      "english": "Fireman's Carry",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.genetherapist",
+      "old": "基因治疗",
+      "new": "基因治疗师",
+      "english": "Gene Therapist",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.grounded",
+      "old": "入土为安",
+      "new": "接地",
+      "english": "Grounded",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.gunrunner",
+      "old": "刀锋枪手",
+      "new": "军火走私者",
+      "english": "Gun Runner",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.gunsmith",
+      "old": "玩枪妙手",
+      "new": "枪匠",
+      "english": "Gunsmith",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.heavylifting",
+      "old": "举重选手",
+      "new": "重物搬运",
+      "english": "Heavy Lifting",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.iamthatguy",
+      "old": "那个人",
+      "new": "我就是那个人",
+      "english": "I Am That Guy",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.implacable",
+      "old": "破釜沉舟",
+      "new": "不屈不挠",
+      "english": "Implacable",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.inspirationalleader",
+      "old": "天生领袖",
+      "new": "鼓舞人心的领袖",
+      "english": "Inspirational Leader",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.inspiringpresence",
+      "old": "鼓舞人心",
+      "new": "鼓舞人心的气场",
+      "english": "Inspiring Presence",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.insurancepolicy",
+      "old": "保险政策",
+      "new": "保险单",
+      "english": "Insurance Policy",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.macrodosing",
+      "old": "大力出奇迹",
+      "new": "大剂量用药",
+      "english": "Macrodosing",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.mechanicscourse",
+      "old": "机修方针",
+      "new": "机修课程",
+      "english": "Mechanics Course",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.medicalexpertise",
+      "old": "医学专家",
+      "new": "医学专长",
+      "english": "Medical Expertise",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.miner",
+      "old": "挖矿专家",
+      "new": "矿工",
+      "english": "Miner",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.minorinmechanics",
+      "old": "兼修力学",
+      "new": "辅修机械",
+      "english": "Minor in Mechanics",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.navydiver",
+      "old": "专业鱼人",
+      "new": "海军潜水员",
+      "english": "Navy Diver",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.nobodyimportantdies",
+      "old": "炮灰",
+      "new": "要人无恙",
+      "english": "Nobody Important Dies",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.nopressure",
+      "old": "放轻松",
+      "new": "无压力",
+      "english": "No Pressure",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.olympian",
+      "old": "奥林匹克",
+      "new": "奥运选手",
+      "english": "Olympian",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.optimizedpowerflow",
+      "old": "能量优化",
+      "new": "功率流优化",
+      "english": "Optimized Power-Flow",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.powerarmor",
+      "old": "机·械·师",
+      "new": "机甲师",
+      "english": "MECHanic",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.researchersintuition",
+      "old": "研发灵感",
+      "new": "研究直觉",
+      "english": "Researcher's Intuition",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.scavenger",
+      "old": "三光政策",
+      "new": "拾荒者",
+      "english": "Scavenger",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.stayinalive",
+      "old": "求生意志",
+      "new": "活下去",
+      "english": "Stayin' Alive",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.steadytune",
+      "old": "稳稳当当",
+      "new": "稳健曲调",
+      "english": "Steady Tune",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.stillkicking",
+      "old": "死而不僵",
+      "new": "还有一口气",
+      "english": "Still Kicking",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.submarineofthings",
+      "old": "潜水之艇",
+      "new": "潜艇物联网",
+      "english": "Submarine Of Things",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.survivalpackage",
+      "old": "道友先死",
+      "new": "求生套装",
+      "english": "Survival Package",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.tandemfire",
+      "old": "交叉火力",
+      "new": "协同火力",
+      "english": "Tandem Fire",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.thefriendswemade",
+      "old": "交个朋友",
+      "new": "我们结交的朋友",
+      "english": "The Friends We Made",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.tinkerer",
+      "old": "超频工匠",
+      "new": "修补匠",
+      "english": "Tinkerer",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.trickledown",
+      "old": "涓涓细流",
+      "new": "涓滴效应",
+      "english": "Trickle Down",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.trucker",
+      "old": "任务达人",
+      "new": "货运司机",
+      "english": "Trucker",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.tumble",
+      "old": "枪神再世",
+      "new": "翻滚",
+      "english": "Tumble",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.unlimitedpower",
+      "old": "无限力量",
+      "new": "无限电力",
+      "english": "Unlimited Power",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.veteran",
+      "old": "老手",
+      "new": "老兵",
+      "english": "Veteran",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.warlord",
+      "old": "暴力军阀",
+      "new": "军阀",
+      "english": "Warlord",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "talentname.warriorpoet",
+      "old": "弃笔从戎",
+      "new": "战士诗人",
+      "english": "Warrior Poet",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.decreasedeconstructiontime",
+      "old": "快速解构",
+      "new": "加速分解",
+      "english": "Quicker Deconstruction",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.decreasefabricationskillrequirement",
+      "old": "简易合成",
+      "new": "简易制造",
+      "english": "Simplified Fabrication",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.decreaserequiredskilllevel",
+      "old": "简易修复",
+      "new": "简易维修",
+      "english": "Simplified Repairs",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasebatteryrechargespeed",
+      "old": "加速充电",
+      "new": "蓄电池充电强化",
+      "english": "Enhanced Battery Charging",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increaseenginemaxforce",
+      "old": "增强引擎",
+      "new": "引擎功率",
+      "english": "Engine Power",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasefabricationspeed",
+      "old": "高效合成",
+      "new": "加速制造",
+      "english": "Quicker Fabrication",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasemeltdowndelay",
+      "old": "耐热反应堆",
+      "new": "热耐受性",
+      "english": "Thermal Tolerance",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increaseovervoltageresistance",
+      "old": "过电保护改造",
+      "new": "强化电阻器",
+      "english": "Enhanced Resistors",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increaseoxygengeneration",
+      "old": "高效制氧",
+      "new": "制氧机效率",
+      "english": "Oxygen Generator Efficiency",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasereactoroutput",
+      "old": "高效反应堆",
+      "new": "反应堆效率",
+      "english": "Reactor Efficiency",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasesupercapacitorcapacity",
+      "old": "蓄能超级电容器",
+      "new": "超级电容器扩容",
+      "english": "Enhanced Supercapacitor Capacity",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasesupercapacitorrechargespeed",
+      "old": "超级电容器充能强化",
+      "new": "超级电容器充电强化",
+      "english": "Enhanced Supercapacitor Charging",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasewallhealth",
+      "old": "强化船壳",
+      "new": "船体加固",
+      "english": "Hull Reinforcements",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasewallhealth2",
+      "old": "钛铝合金船壳加固",
+      "new": "钛铝合金船体加固",
+      "english": "Titanium-Aluminum Hull Reinforcements",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.increasewallhealth3",
+      "old": "刚素船壳加固",
+      "new": "刚素船体加固",
+      "english": "Physicorium Hull Reinforcements",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
+    },
+    {
+      "key": "upgradename.turretincreaserotationlowskill",
+      "old": "炮台加速",
+      "new": "加速炮塔",
+      "english": "Quicker Guns",
+      "oldSource": "SimplifiedChineseVanilla.xml",
+      "newSource": "SimplifiedChineseVanilla.xml"
     }
-  ]
+  ],
+  "sincePreviousBuild": {
+    "baselineVersion": "1.15.36.0",
+    "count": 242,
+    "entries": [
+      {
+        "key": "afflictionname.emergencyresponse",
+        "old": "紧急反应",
+        "new": "应急响应",
+        "english": "Emergency Response",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.evasivemaneuvers",
+        "old": "紧急动作",
+        "new": "紧急机动",
+        "english": "Emergency Maneuvers",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.glassjaw",
+        "old": "麻杆体格",
+        "new": "玻璃下巴",
+        "english": "Glass Jaw",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.inspirationalleader",
+        "old": "天生领袖",
+        "new": "鼓舞人心的领袖",
+        "english": "Inspirational Leader",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.naturalrangedweapon",
+        "old": "脊刺基因",
+        "new": "棘虫基因",
+        "english": "Spineling Genes",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.pickinguptheslack",
+        "old": "挑起重担",
+        "new": "补上空缺",
+        "english": "Picking Up the Slack",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.pressure",
+        "old": "潜渊症",
+        "new": "气压伤",
+        "english": "Barotrauma",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.quickdrawing",
+        "old": "快枪手",
+        "new": "蓄势拔枪",
+        "english": "Ready to Draw",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.tandemfire",
+        "old": "交叉火力",
+        "new": "协同火力",
+        "english": "Tandem Fire",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "afflictionname.tunnelvision",
+        "old": "井蛙之见",
+        "new": "视野狭窄",
+        "english": "Tunnel Vision",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.humanhusk",
+        "old": "画皮人骸",
+        "new": "人型画皮",
+        "english": "Human Husk",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.huskcontainer",
+        "old": "画皮化储物容器",
+        "new": "画皮化仓储箱",
+        "english": "Huskified Storage Container",
+        "oldSource": "SimplifiedChineseVanillaFactions.xml",
+        "newSource": "SimplifiedChineseVanillaFactions.xml"
+      },
+      {
+        "key": "character.molochbaby",
+        "old": "幼生摩螺克",
+        "new": "摩螺克蛹",
+        "english": "Moloch Pupa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.molochboss",
+        "old": "摩螺克之王",
+        "new": "摩螺克首领",
+        "english": "Moloch Boss",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.mudraptor_pet",
+        "old": "宝石迅猛龙",
+        "new": "宠物迅猛龙",
+        "english": "Petraptor",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.psilotoad",
+        "old": "巨蟾",
+        "new": "迷幻蟾",
+        "english": "Psilotoad",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.spineling",
+        "old": "脊刺",
+        "new": "棘虫",
+        "english": "Spineling",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.spineling_giant",
+        "old": "巨型脊刺",
+        "new": "巨型棘虫",
+        "english": "Giant Spineling",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.spineling_morbusine",
+        "old": "毒棘刺",
+        "new": "蝰虫",
+        "english": "Viperling",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.swarmfeeder",
+        "old": "猎食兽群",
+        "new": "群食者",
+        "english": "Swarm Feeder",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "character.terminalcell",
+        "old": "杀手细胞",
+        "new": "终端细胞",
+        "english": "Terminal Cell",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "charactername.securitytrainee",
+        "old": "安保官训练生",
+        "new": "安保训练生",
+        "english": "Security trainee",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "charactername.sootman",
+        "old": "烟鬼",
+        "new": "烟灰人",
+        "english": "Sootman",
+        "oldSource": "SimplifiedChineseVanillaFactions.xml",
+        "newSource": "SimplifiedChineseVanillaFactions.xml"
+      },
+      {
+        "key": "entityname.alienlightcomponent",
+        "old": "异星光学组件",
+        "new": "异星发光组件",
+        "english": "Alien Light Component",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.aliensampledisplay",
+        "old": "异星样本展览柜",
+        "new": "异星样本展示装置",
+        "english": "Alien Sample Display",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.aliensleeppod",
+        "old": "异星储囊",
+        "new": "异星舱",
+        "english": "Alien Pod",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.amblygonite",
+        "old": "磷铝石矿",
+        "new": "磷铝锂石矿",
+        "english": "Amblygonite",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.aquaticpoppy",
+        "old": "水培罂粟",
+        "new": "水生罂粟",
+        "english": "Aquatic Poppy",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.artifactholder",
+        "old": "遗物柜",
+        "new": "遗物架",
+        "english": "Artifact Holder",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.autoclosinghatch",
+        "old": "自关地板门",
+        "new": "自关舱门",
+        "english": "Auto-Closing Hatch",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.automateddockinghatch",
+        "old": "自动对接舱口",
+        "new": "自动对接口",
+        "english": "Automated Docking Hatch",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.autoopeninghatch",
+        "old": "自启地板门",
+        "new": "自启舱门",
+        "english": "Auto-Opening Hatch",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.barspeaker",
+        "old": "吧台音响",
+        "new": "酒吧音响",
+        "english": "Bar Speaker",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.bilgepump",
+        "old": "舱底水泵",
+        "new": "底舱水泵",
+        "english": "Bilge Pump",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.chemicalcratedamaged",
+        "old": "泄漏的化学品箱",
+        "new": "泄漏的化学药剂箱",
+        "english": "Leaking Chemical Crate",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.clownsuitunique",
+        "old": "母亲的怀抱",
+        "new": "母亲的眷顾",
+        "english": "Mother's Providence",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.deepdiverduck",
+        "old": "潜水鸭",
+        "new": "深潜鸭",
+        "english": "Deepdiver Duck",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.delayeddockinghatch",
+        "old": "延迟对接舱口",
+        "new": "延迟对接口",
+        "english": "Delayed Docking Hatch",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.dockinghatch",
+        "old": "水平对接舱口",
+        "new": "水平对接口",
+        "english": "Horizontal Docking Port",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.dockingport",
+        "old": "垂直对接舱口",
+        "new": "垂直对接口",
+        "english": "Vertical Docking Port",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.endwormshell",
+        "old": "末日蠕虫甲壳片",
+        "new": "末日蠕虫甲壳碎片",
+        "english": "Endworm Shell Fragment",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.finapatch01",
+        "old": "鳍补丁1",
+        "new": "鳍贴片1",
+        "english": "Fin Patch 1",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.finapatch02",
+        "old": "鳍补丁2",
+        "new": "鳍贴片2",
+        "english": "Fin Patch 2",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.finapatch03",
+        "old": "鳍补丁3",
+        "new": "鳍贴片3",
+        "english": "Fin Patch 3",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.finapatch04",
+        "old": "鳍补丁4",
+        "new": "鳍贴片4",
+        "english": "Fin Patch 4",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.finapatch05",
+        "old": "鳍补丁5",
+        "new": "鳍贴片5",
+        "english": "Fin Patch 5",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.flakboltgravity",
+        "old": "破片重力弹",
+        "new": "重力破片弹",
+        "english": "Gravity Flak Shell",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.flakcannonammoboxgravity",
+        "old": "破片加农炮重力弹箱",
+        "new": "重力破片弹箱",
+        "english": "Gravity Flak Shells Box",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.guardianpacifier",
+        "old": "守卫者口器",
+        "new": "守卫者安抚器",
+        "english": "Guardian Pacifier",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.hallucinogenicbufotoxin",
+        "old": "致幻性生物毒素",
+        "new": "致幻蟾毒素",
+        "english": "Hallucinogenic Bufotoxin",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.handheldstatusmonitor",
+        "old": "手持式状态监测器",
+        "new": "手持式状态监控器",
+        "english": "Handheld Status Monitor",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.horizontalresizablewindow",
+        "old": "可缩放水平窗口",
+        "new": "可缩放水平窗户",
+        "english": "Window Horizontal Resizable",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.horizontalweakpipe",
+        "old": "水平薄弱管路",
+        "new": "带薄弱处的水平管道",
+        "english": "Horizontal Pipe with Weakpoint",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.humanitems",
+        "old": "带盖板条箱",
+        "new": "覆布板条箱",
+        "english": "Covered Crates",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.huskcontainerspawner",
+        "old": "画皮化储物容器",
+        "new": "画皮化仓储箱",
+        "english": "Huskified Storage Container",
+        "oldSource": "SimplifiedChineseVanillaFactions.xml",
+        "newSource": "SimplifiedChineseVanillaFactions.xml"
+      },
+      {
+        "key": "entityname.icerock01",
+        "old": "隧道冰块1",
+        "new": "隧道冰岩1",
+        "english": "Tunnel Ice Rock 1",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.icerock02",
+        "old": "隧道冰块2",
+        "new": "隧道冰岩2",
+        "english": "Tunnel Ice Rock 2",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.icerock03",
+        "old": "隧道冰块3",
+        "new": "隧道冰岩3",
+        "english": "Tunnel Ice Rock 3",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.icerock04",
+        "old": "隧道冰块4",
+        "new": "隧道冰岩4",
+        "english": "Tunnel Ice Rock 4",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.labelsiconballast",
+        "old": "压载图标标签",
+        "new": "压载舱图标标签",
+        "english": "Label Icon Ballast",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.largehorizontalback",
+        "old": "大型水平背景",
+        "new": "大型水平背景墙",
+        "english": "Large Horizontal Back",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.largeturrethardpoint",
+        "old": "大型炮塔底座",
+        "new": "大型炮塔安装点",
+        "english": "Large Turret Hardpoint",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.largeverticalback",
+        "old": "大型垂直背景",
+        "new": "大型垂直背景墙",
+        "english": "Large Vertical Back",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.largeverticalback2",
+        "old": "大型垂直背景2",
+        "new": "大型垂直背景墙2",
+        "english": "Large Vertical Back 2",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.lightcomponent",
+        "old": "光学组件",
+        "new": "照明组件",
+        "english": "Light Component",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.medicalmonitor",
+        "old": "医疗监测",
+        "new": "医疗监护仪",
+        "english": "Medical Monitor",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.op_clownfence",
+        "old": "剧院围栏",
+        "new": "剧院隔离栏",
+        "english": "Theater Fence",
+        "oldSource": "SimplifiedChineseVanillaFactions.xml",
+        "newSource": "SimplifiedChineseVanillaFactions.xml"
+      },
+      {
+        "key": "entityname.op_clownmarquee",
+        "old": "招牌",
+        "new": "剧院门头招牌",
+        "english": "Marquee",
+        "oldSource": "SimplifiedChineseVanillaFactions.xml",
+        "newSource": "SimplifiedChineseVanillaFactions.xml"
+      },
+      {
+        "key": "entityname.op_electricalstoresign",
+        "old": "地下电气招牌",
+        "new": "“地下电气”招牌",
+        "english": "Subsurface Electric Sign",
+        "oldSource": "SimplifiedChineseDLCCompanionUpdate.xml",
+        "newSource": "SimplifiedChineseDLCCompanionUpdate.xml"
+      },
+      {
+        "key": "entityname.op_raptorhead",
+        "old": "迅猛龙头展示",
+        "new": "迅猛龙头展示架",
+        "english": "Raptor Head Display",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.op_sworddisplay",
+        "old": "剑展示",
+        "new": "剑展示架",
+        "english": "Sword Display",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.op_workbenchlamp",
+        "old": "工作台配灯",
+        "new": "工作台灯",
+        "english": "Workbench Lamp",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.opbg_researchlab1",
+        "old": "哨站研究实验室背景1",
+        "new": "哨站研究室背景1",
+        "english": "Outpost Research Lab Background 1",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.opbg_researchlab2",
+        "old": "哨站研究实验室背景2",
+        "new": "哨站研究室背景2",
+        "english": "Outpost Research Lab Background 2",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.opdeco_hrblinds",
+        "old": "高办公室百叶窗",
+        "new": "加高办公室百叶窗",
+        "english": "Tall Office Window Blinds",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.opdeco_hrwindow2",
+        "old": "高办公室窗户",
+        "new": "加高办公室窗户",
+        "english": "Tall Office Window",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.opdeco_ladder",
+        "old": "梯凳",
+        "new": "人字梯",
+        "english": "Step Ladder",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.petraptoregg",
+        "old": "宝石迅猛龙蛋",
+        "new": "宠物迅猛龙蛋",
+        "english": "Petraptor egg",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.psychosisartifact",
+        "old": "疯子异星遗物",
+        "new": "精神病异星遗物",
+        "english": "Psychosis Alien Artifact",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.pulselaserammobox",
+        "old": "脉冲激光物资箱",
+        "new": "脉冲激光燃料盒",
+        "english": "Pulse Laser Fuel Box",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.pulselaserammoboxtrilaser",
+        "old": "三联脉冲激光物资箱",
+        "new": "三联脉冲激光燃料盒",
+        "english": "Pulse Tri-Laser Fuel Box",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.pylon",
+        "old": "塔台",
+        "new": "塔架",
+        "english": "Pylon",
+        "oldSource": "SimplifiedChineseVanillaEndgame.xml",
+        "newSource": "SimplifiedChineseVanillaEndgame.xml"
+      },
+      {
+        "key": "entityname.revolverround",
+        "old": "左轮子弹",
+        "new": "左轮手枪子弹",
+        "english": "Revolver Round",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.riflebullet",
+        "old": "步枪子弹",
+        "new": "步枪弹",
+        "english": "Rifle Round",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.ruindecal1",
+        "old": "遗迹饰物",
+        "new": "遗迹贴花",
+        "english": "Ruin Decal",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.ruinwallhorizontalheavyweakened",
+        "old": "弱化遗迹墙重型水平",
+        "new": "弱化遗迹重型水平墙",
+        "english": "Weakened Ruin Wall Heavy Horizontal",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.ruinwallhorizontalsmallweakened",
+        "old": "弱化遗迹墙小型水平",
+        "new": "弱化遗迹小型水平墙",
+        "english": "Weakened Ruin Wall Small Horizontal",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.ruinwallhorizontalweakened",
+        "old": "弱化遗迹墙水平",
+        "new": "弱化遗迹水平墙",
+        "english": "Weakened Ruin Wall Horizontal",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.ruinwallverticalheavyweakened",
+        "old": "弱化遗迹墙重型垂直",
+        "new": "弱化遗迹重型垂直墙",
+        "english": "Weakened Ruin Wall Heavy Vertical",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.ruinwallverticalsmallweakened",
+        "old": "弱化遗迹墙小型垂直",
+        "new": "弱化遗迹小型垂直墙",
+        "english": "Weakened Ruin Wall Small Vertical",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.ruinwallverticalweakened",
+        "old": "弱化遗迹墙垂直",
+        "new": "弱化遗迹垂直墙",
+        "english": "Weakened Ruin Wall Vertical",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.rustdecal",
+        "old": "锈蚀装饰",
+        "new": "锈蚀贴花",
+        "english": "Rust Decal",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.safeandsoundsecurity101",
+        "old": "佩雷兹士官的安保介绍",
+        "new": "佩雷兹军官的安然无恙安保入门",
+        "english": "Officer Pérez's Safe and Sound Security 101",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.simpledockinghatch",
+        "old": "简易对接舱口",
+        "new": "简易对接口",
+        "english": "Simple Docking Hatch",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.smallhorizontalback",
+        "old": "小型水平背景",
+        "new": "小型水平背景墙",
+        "english": "Small Horizontal Back",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.smallplanter",
+        "old": "小号种植箱",
+        "new": "小型种植箱",
+        "english": "Small Planter Box",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.smallverticalback",
+        "old": "小型垂直背景",
+        "new": "小型垂直背景墙",
+        "english": "Small Vertical Back",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.smallverticalback2",
+        "old": "小型垂直背景2",
+        "new": "小型垂直背景墙2",
+        "english": "Small Vertical Back 2",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.spinelingspike",
+        "old": "脊刺的尖刺",
+        "new": "棘虫尖刺",
+        "english": "Spineling's Spike",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.storageorgan1",
+        "old": "丘脑器官",
+        "new": "器官",
+        "english": "Organ",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.sulphuriteshard",
+        "old": "硫酸矿碎片",
+        "new": "硫矿碎片",
+        "english": "Sulphurite Shard",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.traitortimebomb3",
+        "old": "定时炸弹（蓄电池供能）",
+        "new": "定时炸弹（已通电）",
+        "english": "Ticking Time Bomb (Powered)",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.turrethardpoint",
+        "old": "炮塔底座",
+        "new": "炮塔安装点",
+        "english": "Turret Hardpoint",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.verticalresizablewindow",
+        "old": "可缩放垂直窗口",
+        "new": "可缩放垂直窗户",
+        "english": "Window Vertical Resizable",
+        "oldSource": "SimplifiedChineseVanillaEditorTexts.xml",
+        "newSource": "SimplifiedChineseVanillaEditorTexts.xml"
+      },
+      {
+        "key": "entityname.verticalweakpipe",
+        "old": "垂直薄弱管路",
+        "new": "带薄弱处的垂直管道",
+        "english": "Vertical Pipe with Weakpoint",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.wallwithpipeweakpoint",
+        "old": "带有壁管薄弱处的墙壁",
+        "new": "带水管薄弱处的墙壁",
+        "english": "Wall With Pipe Weakpoint",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.watchershell",
+        "old": "独目哨兵甲壳片",
+        "new": "独目哨兵甲壳碎片",
+        "english": "Watcher Shell Fragment",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "entityname.wiredsurveillancesystem",
+        "old": "监视系统",
+        "new": "通电监视系统",
+        "english": "Wired Surveillance System",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.10",
+        "old": "布鲁",
+        "new": "布鲁卢",
+        "english": "Brullu",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.11",
+        "old": "萼形虫窟",
+        "new": "花萼洞",
+        "english": "Calyx Cave",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.14",
+        "old": "克所努斯航路",
+        "new": "克托尼俄斯航路",
+        "english": "Chthonius Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.20",
+        "old": "盖格",
+        "new": "盖吉尔",
+        "english": "Gegir",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.22",
+        "old": "格乌卡拉克",
+        "new": "格利乌卡拉克",
+        "english": "Gleeu Kalach",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.23",
+        "old": "各普",
+        "new": "戈普",
+        "english": "Gope",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.27",
+        "old": "破壳者",
+        "new": "船壳之灾",
+        "english": "Hullsbane",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.31",
+        "old": "玛尔卡姆之炉",
+        "new": "玛尔卡姆坩埚",
+        "english": "Malcam's Cauldron",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.36",
+        "old": "瑙耳",
+        "new": "瑙尔",
+        "english": "Naur",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.38",
+        "old": "欧龙冢",
+        "new": "欧龙之墓",
+        "english": "Orlonsgrave",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.39",
+        "old": "莱耶",
+        "new": "拉莱耶",
+        "english": "R'lyeh",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.4",
+        "old": "阿什维尼二世",
+        "new": "阿什维尼二号",
+        "english": "Ashvini II",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.alien.42",
+        "old": "玛娜曼",
+        "new": "马纳南",
+        "english": "Manannan",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.city.19",
+        "old": "胡罗尼亚",
+        "new": "休伦尼亚",
+        "english": "Huronia",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.city.36",
+        "old": "兰德卡夫特",
+        "new": "兰德克卢夫特",
+        "english": "Randkluft",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.city.38",
+        "old": "萨尔索勒",
+        "new": "索尔特霍尔",
+        "english": "Salthole",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.city.4",
+        "old": "安索玛",
+        "new": "阿里德特罗马",
+        "english": "Arid Troma",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.city.41",
+        "old": "塞米利克",
+        "new": "塞尔米利克",
+        "english": "Sermilik",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.city.45",
+        "old": "斯卡迪熔炉",
+        "new": "斯卡迪坩埚",
+        "english": "Skadi's Cauldron",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.city.55",
+        "old": "维拉莫之隙",
+        "new": "维拉莫裂隙",
+        "english": "Vellamo's Crevasse",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.12",
+        "old": "安索玛",
+        "new": "阿里德特罗马",
+        "english": "Arid Troma",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.16",
+        "old": "阿斯蒂斯航路",
+        "new": "阿斯提帕莱亚航路",
+        "english": "Astypalaea Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.21",
+        "old": "贝纳拉格特湾",
+        "new": "贝纳拉格特海沟",
+        "english": "Beenalaght Fossa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.22",
+        "old": "贝勒诺斯门萨",
+        "new": "贝勒诺斯台地",
+        "english": "Belenos Mensa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.25",
+        "old": "博尔沃门萨",
+        "new": "博尔沃台地",
+        "english": "Borvo Mensa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.29",
+        "old": "西里西亚弯道",
+        "new": "奇里乞亚弯道",
+        "english": "Cilicia Flexus",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.34",
+        "old": "细雨梳航路",
+        "new": "德里兹尔科姆航路",
+        "english": "Drizzlecomb Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.35",
+        "old": "鼓皮航路",
+        "new": "德拉姆斯基尼航路",
+        "english": "Drumskinny Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.36",
+        "old": "戴菲尔德",
+        "new": "达费德",
+        "english": "Dyfed",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.38",
+        "old": "埃厄尔库瓦湾",
+        "new": "埃赫特库阿海沟",
+        "english": "Eightercua Fossa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.4",
+        "old": "阿尔卑斯波利亚航路",
+        "new": "阿尔菲西玻亚航路",
+        "english": "Alphesiboea Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.42",
+        "old": "格洛科斯航路",
+        "new": "格劳科斯航路",
+        "english": "Glaukos Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.43",
+        "old": "高提纳弯道",
+        "new": "戈尔廷弯道",
+        "english": "Gortyna Flexus",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.44",
+        "old": "格兰努斯门萨",
+        "new": "格兰努斯台地",
+        "english": "Grannus Mensa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.46",
+        "old": "和谐航路",
+        "new": "哈耳摩尼亚航路",
+        "english": "Harmonia Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.54",
+        "old": "凯尔莱斯坎湾",
+        "new": "凯尔莱斯坎海沟",
+        "english": "Kerlescan Fossa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.55",
+        "old": "凯尔马里奥湾",
+        "new": "凯尔马里奥海沟",
+        "english": "Kermario Fossa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.57",
+        "old": "莫哈纳西利湾",
+        "new": "莫哈纳西利海沟",
+        "english": "Maughanasilly Fossa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.59",
+        "old": "梅里瓦莱航路",
+        "new": "梅里维尔航路",
+        "english": "Merrivale Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.6",
+        "old": "卓吉欧斯航路",
+        "new": "安德罗吉欧斯航路",
+        "english": "Androgeos Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.62",
+        "old": "莫伊尔卡乌斯",
+        "new": "莫伊尔凹地",
+        "english": "Moyle Cavus",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.64",
+        "old": "梅内克湾",
+        "new": "梅内克海沟",
+        "english": "Menec Fossa",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.66",
+        "old": "诺泰",
+        "new": "诺克泰",
+        "english": "Noctae",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.69",
+        "old": "翁加林纳航路",
+        "new": "翁加航路",
+        "english": "Onga Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "locationname.generic.74",
+        "old": "菲尼斯航路",
+        "new": "菲纽斯航路",
+        "english": "Phineus Linea",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.cargonitroglycerin2",
+        "old": "小心运输",
+        "new": "谨慎处理",
+        "english": "Handle with extreme care",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.cargovolatilecompoundn",
+        "old": "易爆货物",
+        "new": "不稳定易爆货物",
+        "english": "Volatile explosive cargo",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.cargowreckthalamus1",
+        "old": "残骸",
+        "new": "失落船只",
+        "english": "Lost vessel",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.killcrawlerswarm1",
+        "old": "清剿煞群",
+        "new": "清剿兽群",
+        "english": "Terminate a swarm",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.killcrawlerswarm2",
+        "old": "清剿煞群",
+        "new": "清剿兽群",
+        "english": "Terminate a swarm",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.killgiantspineling1",
+        "old": "巨型脊刺",
+        "new": "巨型棘虫",
+        "english": "Giant Spineling",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.killmatriarch1",
+        "old": "格外活跃的锤头煞",
+        "new": "凶猛的锤头煞",
+        "english": "Aggressive Hammerheads",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.killspinelingswarm1",
+        "old": "消灭一队脊刺",
+        "new": "消灭一队棘虫",
+        "english": "Terminate a squadron of Spinelings",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "missionname.killspinelingswarm2",
+        "old": "消灭一群脊刺与毒棘刺",
+        "new": "消灭一队棘虫与蝰虫",
+        "english": "Terminate a squadron of Spinelings and Viperlings",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.azimuth",
+        "old": "卓越的速度、流畅的设计和生活质量系统使这艘潜艇成为富有的联盟舰长的最爱，他们设法活到了退休。",
+        "new": "卓越的速度、流畅的造型和各类舒适性系统，使这艘潜艇成为那些能活到退休的富有的联盟舰长的挚爱。",
+        "english": "Superior speed, sleek design and quality-of-life systems make this submarine a favorite among wealthy Coalition captains who manage to make it to retirement.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.barsuk",
+        "old": "野獾级是新手舰长的最爱。使用被摧毁潜艇（其中许多本来就是野獾级）的回收船体材料制造，使该系列价格低廉。多年来，围绕定制和调校他们的船只，形成了野獾级爱好者亚文化。",
+        "new": "野獾级是新手舰长的最爱。使用被摧毁潜艇（其中许多本来就是野獾级）的回收船体材料制造，使该系列价格低廉。多年来，野獾级爱好者围绕船只的定制与调校形成了自己的亚文化。",
+        "english": "Barsuk is a favorite among beginner captains. Using materials out of recycled hulls of destroyed submarines (many of which were Barsuks anyway) keeps the price of the line down. Over the years, a subculture of Barsuk-enthusiasts has formed around customizing and tuning their vessels.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.berilia",
+        "old": "海鞘级是木卫二最大的货船之一。其两台引擎和四个压载舱需要大量电力才能运行，即使对于规模中等的船员来说，保持机械良好运转也是一项艰巨任务。",
+        "new": "海鞘级是木卫二最大的货船之一。其两台引擎和四个压载舱需要消耗大量电力才能运行，即便对一支规模不小的船员队伍来说，让这些机械保持良好运转也相当棘手。",
+        "english": "Berilia is one of the biggest cargo ships on Europa. Its two engines and four ballasts require a copious amount of power to operate, and keeping the machinery in good working condition is a handful for even a moderately large crew.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.camel",
+        "old": "因其双驼峰而极易辨认，CML（货运与医疗后勤）潜艇最广为人知的名字是“骆驼级”。骆驼级拥有宽敞的医疗舱和充裕的货舱空间，但应对进水的能力很差。前压载舱是个隐患，一些不太讨喜的船员或许就在那里的一场“事故”中早早丧命。杂谈：任务期间，两个驼峰是焊接在潜艇上的；但当需要向站点运送更重型设备时，它们仍能相对容易地拆卸下来。",
+        "new": "因其双驼峰而极易辨认，CML（货运与医疗后勤）潜艇最广为人知的名字是“骆驼级”。骆驼级拥有宽敞的医疗舱和充裕的货舱空间，但应对进水的能力很差。前压载舱是个隐患，一些不太讨喜的船员或许就在那里的一场“事故”中早早丧命。杂谈：任务期间，两个驼峰是焊接在潜艇上的，但当需要向站点运送更重型设备时，它们仍能相对容易地拆卸下来。",
+        "english": "Easily identified by its two humps, the CML (Cargo & Medical Logistics) submarine is best known as the Camel. The Camel has an extensive medic bay and ample cargo space, but it handles flooding poorly. The front ballast tank is a liability, and some less-liked crewmembers may have found an untimely death in an \"accident\" there. Trivia: The two humps are welded to the submarine during missions, but they can still be detached relatively easily when needed to supply heavier equipment to stations.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.dugong",
+        "old": "与更大的舰船相比，儒艮级在所有方面都相形见绌，只有一点除外：其性价比带来的可靠性是世界级的。它们缺乏火力和速度，因此巧妙的机动是关键。",
+        "new": "与更大的舰船相比，儒艮级在所有方面都相形见绌，只有一点除外：以这个价格来说，其可靠性是世界级的。它们缺乏火力和速度，因此巧妙的机动是关键。",
+        "english": "Compared to larger vessels, the Dugong series is overshadowed in all aspects except one: Their reliability for their price is world class. They're lacking in firepower and speed, so smart maneuvering is key.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.herja",
+        "old": "凭借其多样的武器装备，女武神潜艇能够应对与木卫二居民的大多数预期和意外遭遇。是联盟舰队中可靠的主力。如果附近有怪物巢穴被清除，很可能就是女武神干的。",
+        "new": "凭借其多样的武器装备，女武神级潜艇能够应对与木卫二居民的大多数预期和意外遭遇，是联盟舰队中可靠的主力。如果附近有怪物巢穴被清除，很可能就是女武神级干的。",
+        "english": "With its varied weaponry, Herja submarines are equipped for encounters against most expected and unexpected run-ins with the denizens of Europa. A reliable workhorse in the Coalition fleet. If a monster nest has been cleared nearby, chances are high that it was a Herja that did the deed.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.humpback",
+        "old": "前军用舰船WH4-L3“座头鲸”已经过改装，能够抵御木卫二深海的多数危险。其相对较高的速度被低机动性所抵消。由于仍使用较老型号的反应堆，电力需求必须由备用蓄电池阵列补充，否则船员将无法运行所有新设备。",
+        "new": "前军用舰船WH4-L3“座头鲸”已经过改装，能够抵御木卫二深海的多数危险。其相对较高的速度被低机动性所抵消。由于仍使用较老型号的反应堆，电力供应必须由备用蓄电池阵列补充，否则船员将无法运行所有新设备。",
+        "english": "A former military vessel, WH4-L3 \"Humpback\" has been outfitted to withstand most of the dangers in deep Europa. Her relatively high velocity is offset by low maneuverability. As she's still boasting an older model reactor, power needs to be supplemented by a backup battery array or the crew will find themselves unable to run all of the new equipment.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.kastrull",
+        "old": "卡斯特罗级是一种可靠的攻击型潜艇，为任何战斗带来充足火力；虽然它不太灵活，但标配一艘无人机炮艇。请记住，凭借其实验性开放式压载舱、对进水的低耐受性以及众多船员工作站，只有规模大且经验丰富的船员才能充分发挥这艘潜艇的潜力。",
+        "new": "卡斯特罗级是一种可靠的攻击型潜艇，为任何战斗带来充足火力；虽然它不太灵活，但标配一艘无人机炮艇。请记住，鉴于其实验性开放式压载舱、对进水的低耐受性以及众多船员工作站，规模大、经验丰富的船员最能发挥这艘潜艇的潜力。",
+        "english": "The Kastrull is a dependable attack sub class bringing plenty of firepower to any fight, and although it's not very nimble, it does sport a drone gunship as standard. Keep in mind that with its experimental open ballast tanks, low tolerance to flooding and numerous crew stations, a large, experienced crew will get the most out of this sub.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.orca2",
+        "old": "经典逆戟鲸系列的继承者，这艘潜艇拥有相同的三压载舱设置，使其能瞬间上浮和下潜。作为侦察船，逆戟鲸级II型装备精良，除了木卫二最危险的居民外，其他对手都难从它这里讨到好处。",
+        "new": "经典逆戟鲸系列的继承者，这艘潜艇拥有同样的三压载舱配置，只需片刻就能上浮或下潜。作为侦察船，逆戟鲸级II型火力与装备都算精良，除了木卫二上最危险的居民，其他对手它都能应付。",
+        "english": "Successor for the classic Orca series, this submarine boasts the same three-ballast setup which allows it to ascend and descend with only a moment's notice. Well armed and equipped for a scout vessel, Orca2 is capable of taking on all but the most dangerous denizens of Europa.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.pvp_kattenbergoutpost",
+        "old": "一座中型哨站，战斗激烈，两派将在此一决高下，争夺楼梯上方的中央区域。",
+        "new": "一座中型哨站，战斗激烈，两派在此一决高下，争夺楼梯顶部的中央区域。",
+        "english": "An action-packed medium-sized outpost, where the two factions are duking it out to see who can control the middle areas on top of the stairs.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.r-29",
+        "old": "R-29是一艘重型运输船。虽然不太能对抗木卫二的水下居民，但它已加装了两个强大的放电线圈。原设计由rav2n制作。",
+        "new": "R-29是一艘重型运输船。虽然对付木卫二水下居民的武装不算强，但它已加装了两个强大的放电线圈。原设计者：rav2n。",
+        "english": "R-29 is a heavyweight transport ship. While not terribly well armed against Europa's underwater denizens, it has been retrofitted with two powerful electric discharge coils. Original design by rav2n.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.typhon",
+        "old": "提丰级潜艇以其粗犷的外观、合理的轻重火力配置和总体可靠性而闻名。任何舰长都应注意到其糟糕的下潜速度和不起眼的最高速度。",
+        "new": "提丰级潜艇以其粗犷的外观、合理的轻重火力配置和总体可靠性而闻名。任何舰长都应留意它下潜缓慢、最高速度平平。",
+        "english": "Typhon class subs are known for their brutish appearance, reasonable array of light and heavy firepower, and their general dependability. Any captain should be aware of their poor rate of descent and unimpressive top speed.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.venture",
+        "old": "冒险级摆渡艇最初打算用作研究船，现已被改装为在哨站与潜艇之间往来的更坚固替代选择。",
+        "new": "冒险级摆渡艇最初打算用作研究船，后来被改用作往返于哨站与潜艇之间的一种更坚固的替代交通工具。",
+        "english": "Originally intended as research vessels, Venture shuttles have been co-opted as a more robust alternative for travel between outposts and submarines.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "submarine.description.wallaby",
+        "old": "袋鼠级是一种紧凑的攻击型潜艇，其火力密度出人意料地高，同时还提供全套加工设施。将所有设备塞进小框架的决定是有代价的：在狭窄的维护舱中管理混乱的电源线和管道可能很困难。",
+        "new": "袋鼠级是一种紧凑的攻击型潜艇，对于其体型来说火力强得出人意料，同时还提供全套加工设施。将所有设备塞进小框架的决定是有代价的：在狭窄的维护舱里梳理纠缠杂乱的电源线和水管可能很费劲。",
+        "english": "Wallaby is a compact Attack class submarine, which boasts an unexpectedly high amount of firepower for its size, while also providing a full set of fabrication facilities. The decision to fit all that equipment into a small frame comes at a cost: managing the awkward tangle of power wires and water pipes in tight maintenance compartments can be a struggle.",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.affiliation",
+        "old": "盟约",
+        "new": "结盟",
+        "english": "Affiliation",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.alienhoarder",
+        "old": "异星收藏",
+        "new": "异星囤积者",
+        "english": "Alien Hoarder",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.apprenticeship",
+        "old": "虚心好学",
+        "new": "学徒期",
+        "english": "Apprenticeship",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.atmosmachine",
+        "old": "气压机械",
+        "new": "大气机械",
+        "english": "Atmos Machine",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.ballastdenizen",
+        "old": "压载怪人",
+        "new": "压载舱居民",
+        "english": "Ballast Denizen",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.buccaneer",
+        "old": "铁斧海盗",
+        "new": "海盗",
+        "english": "Buccaneer",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.bythebook",
+        "old": "赏罚分明",
+        "new": "照章办事",
+        "english": "By the Book",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.campaigning",
+        "old": "鼓舞",
+        "new": "竞选宣传",
+        "english": "Campaigning",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.castledoctrine",
+        "old": "城堡学说",
+        "new": "城堡法",
+        "english": "Castle Doctrine",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.crustyseaman",
+        "old": "老练水鬼",
+        "new": "老练海员",
+        "english": "Crusty Seaman",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.curiosity",
+        "old": "奇思妙想",
+        "new": "好奇心",
+        "english": "Curiosity",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.deepseaslayer",
+        "old": "深海猎手",
+        "new": "深海杀手",
+        "english": "Deep Sea Slayer",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.deliverysystem",
+        "old": "运输系统",
+        "new": "给药系统",
+        "english": "Delivery System",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.dontpushit",
+        "old": "见好就收",
+        "new": "别得寸进尺",
+        "english": "Don't Push It",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.downwiththeship",
+        "old": "与舰休戚",
+        "new": "与舰共存亡",
+        "english": "Down with the Ship",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.dualspecops",
+        "old": "双重动力",
+        "new": "双重特战",
+        "english": "Dual Spec-Ops",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.easyturtle",
+        "old": "随和海龟",
+        "new": "悠闲海龟",
+        "english": "Easy Turtle",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.emergencymaneuvers",
+        "old": "紧急动作",
+        "new": "紧急机动",
+        "english": "Emergency Maneuvers",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.emergencyresponse",
+        "old": "紧急反应",
+        "new": "应急响应",
+        "english": "Emergency Response",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.firemanscarry",
+        "old": "消防搬运",
+        "new": "消防员背负",
+        "english": "Fireman's Carry",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.genetherapist",
+        "old": "基因治疗",
+        "new": "基因治疗师",
+        "english": "Gene Therapist",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.grounded",
+        "old": "入土为安",
+        "new": "接地",
+        "english": "Grounded",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.gunrunner",
+        "old": "刀锋枪手",
+        "new": "军火走私者",
+        "english": "Gun Runner",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.gunsmith",
+        "old": "玩枪妙手",
+        "new": "枪匠",
+        "english": "Gunsmith",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.heavylifting",
+        "old": "举重选手",
+        "new": "重物搬运",
+        "english": "Heavy Lifting",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.iamthatguy",
+        "old": "那个人",
+        "new": "我就是那个人",
+        "english": "I Am That Guy",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.implacable",
+        "old": "破釜沉舟",
+        "new": "不屈不挠",
+        "english": "Implacable",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.inspirationalleader",
+        "old": "天生领袖",
+        "new": "鼓舞人心的领袖",
+        "english": "Inspirational Leader",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.inspiringpresence",
+        "old": "鼓舞人心",
+        "new": "鼓舞人心的气场",
+        "english": "Inspiring Presence",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.insurancepolicy",
+        "old": "保险政策",
+        "new": "保险单",
+        "english": "Insurance Policy",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.macrodosing",
+        "old": "大力出奇迹",
+        "new": "大剂量用药",
+        "english": "Macrodosing",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.medicalexpertise",
+        "old": "医学专家",
+        "new": "医学专长",
+        "english": "Medical Expertise",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.miner",
+        "old": "挖矿专家",
+        "new": "矿工",
+        "english": "Miner",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.nobodyimportantdies",
+        "old": "炮灰",
+        "new": "要人无恙",
+        "english": "Nobody Important Dies",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.nopressure",
+        "old": "放轻松",
+        "new": "无压力",
+        "english": "No Pressure",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.olympian",
+        "old": "奥林匹克",
+        "new": "奥运选手",
+        "english": "Olympian",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.optimizedpowerflow",
+        "old": "能量优化",
+        "new": "功率流优化",
+        "english": "Optimized Power-Flow",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.powerarmor",
+        "old": "机·械·师",
+        "new": "机甲师",
+        "english": "MECHanic",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.researchersintuition",
+        "old": "研发灵感",
+        "new": "研究直觉",
+        "english": "Researcher's Intuition",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.stayinalive",
+        "old": "求生意志",
+        "new": "活下去",
+        "english": "Stayin' Alive",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.steadytune",
+        "old": "稳稳当当",
+        "new": "稳健曲调",
+        "english": "Steady Tune",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.submarineofthings",
+        "old": "潜水之艇",
+        "new": "潜艇物联网",
+        "english": "Submarine Of Things",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.survivalpackage",
+        "old": "道友先死",
+        "new": "求生套装",
+        "english": "Survival Package",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.tandemfire",
+        "old": "交叉火力",
+        "new": "协同火力",
+        "english": "Tandem Fire",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.thefriendswemade",
+        "old": "交个朋友",
+        "new": "我们结交的朋友",
+        "english": "The Friends We Made",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.tinkerer",
+        "old": "超频工匠",
+        "new": "修补匠",
+        "english": "Tinkerer",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.trickledown",
+        "old": "涓涓细流",
+        "new": "涓滴效应",
+        "english": "Trickle Down",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.unlimitedpower",
+        "old": "无限力量",
+        "new": "无限电力",
+        "english": "Unlimited Power",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.warlord",
+        "old": "暴力军阀",
+        "new": "军阀",
+        "english": "Warlord",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "talentname.warriorpoet",
+        "old": "弃笔从戎",
+        "new": "战士诗人",
+        "english": "Warrior Poet",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.decreasedeconstructiontime",
+        "old": "快速分解",
+        "new": "加速分解",
+        "english": "Quicker Deconstruction",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.decreasefabricationskillrequirement",
+        "old": "简易合成",
+        "new": "简易制造",
+        "english": "Simplified Fabrication",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.decreaserequiredskilllevel",
+        "old": "简易修复",
+        "new": "简易维修",
+        "english": "Simplified Repairs",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasebatteryrechargespeed",
+        "old": "加速充电",
+        "new": "蓄电池充电强化",
+        "english": "Enhanced Battery Charging",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increaseenginemaxforce",
+        "old": "增强引擎",
+        "new": "引擎功率",
+        "english": "Engine Power",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasefabricationspeed",
+        "old": "高效合成",
+        "new": "加速制造",
+        "english": "Quicker Fabrication",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasemeltdowndelay",
+        "old": "耐热反应堆",
+        "new": "热耐受性",
+        "english": "Thermal Tolerance",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increaseovervoltageresistance",
+        "old": "过电保护改造",
+        "new": "强化电阻器",
+        "english": "Enhanced Resistors",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increaseoxygengeneration",
+        "old": "高效制氧",
+        "new": "制氧机效率",
+        "english": "Oxygen Generator Efficiency",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasereactoroutput",
+        "old": "高效反应堆",
+        "new": "反应堆效率",
+        "english": "Reactor Efficiency",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasesupercapacitorcapacity",
+        "old": "蓄能超级电容器",
+        "new": "超级电容器扩容",
+        "english": "Enhanced Supercapacitor Capacity",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasesupercapacitorrechargespeed",
+        "old": "超级电容器充能强化",
+        "new": "超级电容器充电强化",
+        "english": "Enhanced Supercapacitor Charging",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasewallhealth",
+        "old": "强化船壳",
+        "new": "船体加固",
+        "english": "Hull Reinforcements",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasewallhealth2",
+        "old": "钛铝合金船壳加固",
+        "new": "钛铝合金船体加固",
+        "english": "Titanium-Aluminum Hull Reinforcements",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.increasewallhealth3",
+        "old": "刚素船壳加固",
+        "new": "刚素船体加固",
+        "english": "Physicorium Hull Reinforcements",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      },
+      {
+        "key": "upgradename.turretincreaserotationlowskill",
+        "old": "炮台加速",
+        "new": "加速炮塔",
+        "english": "Quicker Guns",
+        "oldSource": "SimplifiedChineseVanilla.xml",
+        "newSource": "SimplifiedChineseVanilla.xml"
+      }
+    ],
+    "selectedUiStrings": {
+      "dlcdescription.homeandharbor": {
+        "old": null,
+        "new": "《港以为家》扩展引入了哨站所有权、建造与管理，以及一个神秘的新派系：嫡裔。他们将撼动木卫二上快活水手们的世界。",
+        "english": "Home & Harbor is an expansion that introduces outpost ownership, building and management and a mysterious new faction: The Descendants, which will shake up the world of Europa's merry sailors."
+      },
+      "planter.makeempty.tooltip": {
+        "old": "清空种植箱内容物。这将重置水、肥料和盐度水平，但箱内正在生长的任何东西都会浪费。",
+        "new": "清空种植箱里的水、肥料和盐。种植箱里正在生长的任何东西都会留在原处。",
+        "english": "Empty the water, fertilizer, and salt from the planter. Whatever is growing in the planter stays in place."
+      },
+      "hint.onapproachingcheckpoint": {
+        "old": null,
+        "new": null,
+        "english": "You're approaching an outpost checkpoint. You can enter the outpost area either by docking with the checkpoint, or by swimming inside it."
+      }
+    }
+  }
 }

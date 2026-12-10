@@ -47,8 +47,8 @@ function intake(values) {
       <p class="chart-note">每条进气来源的流量上限为 ${count(flow)}。制氧机也可以直接供给排放口和柜架。</p>
     </figure>` +
       dataTable('柜架给气瓶补氧的门槛', ['柜架', '旧版', '新版'], [
-        ['潜水服锁柜(潜水服柜)', `潜水服检测柜体电压 > ${refill.old.locker.voltageMustExceed}`, `柜体电压 > ${refill.new.locker.voltageMustExceed} 且有氧流，能补到潜水服内的气瓶`],
-        ['三槽氧气罐置物架', '架体电压 > 0.1', '架体电压 > 0.1 且有氧流，只补有可补氧标签的物品，同架的焊接油箱不再误充'],
+        ['「潜水服柜」(Diving Suit Locker)', `潜水服检测柜体电压 > ${refill.old.locker.voltageMustExceed}`, `柜体电压 > ${refill.new.locker.voltageMustExceed} 且有氧流，能补到潜水服内的气瓶`],
+        ['三槽「氧气罐置物架」(Oxygen Tank Shelf)', '架体电压 > 0.1', '架体电压 > 0.1 且有氧流，只补有可补氧标签的物品，同架的焊接油箱不再误充'],
       ]) +
       disclosure('旧船自动关联、风口反馈与 R-29 供氧', `<p>进气通风口按物品 ID 或标签搜索本艇及相连潜艇。柜架的 1.15.19.0 迁移项按 <code>oxygengenerator</code> 自动双向关联制氧机。设有自动关联的通风口会在运行时重建关联，手动关联可能被替换。</p>
         <p>氧气排放口和松动的通风口按平滑总氧流播放动画和通风声，停供满 ${values.get('vent_animation_and_audio_flow').new.decayDelaySeconds} 秒才开始回落。前哨站型制氧机的氧气罐槽位图标由 0 个增至 5 个。</p>
@@ -61,10 +61,10 @@ function electrical(values) {
   const smoke = values.get('damaged_electrical_devices_smoke_rate');
   return {
     body: dataTable('电力设备的升级、磨损与故障表现', ['设备', '变化'], [
-      ['电力分配器', `过电保护改造原先只作用于 PowerTransfer，现在也覆盖分配器。每级起火概率降低 ${Math.abs(upgrade.fireProbabilityPercentPerLevel)}%，过载电压提高 ${upgrade.overloadVoltagePercentPerLevel}%`],
+      ['电力分配器', `「强化电阻器」(Enhanced Resistors)原先只作用于 PowerTransfer，现在也覆盖分配器。每级起火概率降低 ${Math.abs(upgrade.fireProbabilityPercentPerLevel)}%，过载电压提高 ${upgrade.overloadVoltagePercentPerLevel}%`],
       ['制氧机、灯', '制氧机在氧流 > 0.1 时触发运行磨损，灯排除通用的有电磨损。部件触发后，活跃磨损会持续约 1 秒'],
       ['接线盒及教程变体、电力分配器、电池(蓄电池)、超级电容器、充电坞站', `故障烟雾由每秒 ${smoke.old} 个粒子降至 ${smoke.new} 个`],
-    ]) + '<p>电池现在在每次更新开始时同步电荷。过压提示音可由 <code>ZapSoundTag</code> 指定。</p>',
+    ]) + '<p>电池现在在每次更新开始时同步电荷。过压提示音可由 <code>ZapSoundTag</code> 指定。</p><p>1.15.38.1 的「矿骡」(Mule)反应堆由 <strong>3,200 → 3,500 kW</strong>。船上各四个「潜水服柜」(Diving Suit Locker)和「氧气罐置物架」(Oxygen Tank Shelf)实例补上供氧组件。</p>',
   };
 }
 
@@ -78,7 +78,7 @@ function ammunition(values, base) {
       dataTable('完整制作与补装（均需解锁）', ['做法', '额外材料', '武器操作', '耗时'], [
         ['完整制作', '铝 × 1', emp.fullRecipe.weaponsSkill, `${emp.fullRecipe.seconds} 秒`],
         ['补装', `耐久 ${condition}% 的旧弹盒 × 1`, emp.recycleRecipe.weaponsSkill, `${emp.recycleRecipe.seconds} 秒`],
-      ]) + `<p class="chart-note">补装接受带 <code>${emp.recycleRecipe.with.tag}</code> 标签的弹盒，默认材料是脉冲激光物资箱。</p>` +
+      ]) + `<p class="chart-note">补装接受带 <code>${emp.recycleRecipe.with.tag}</code> 标签的弹盒，默认材料是「脉冲激光燃料盒」(Pulse Laser Fuel Box)。</p>` +
       disclosure('低强度电磁脉冲的眩晕与放电音效', `
         <p>${afflictionLabel('emp', base)} 在两个低强度区间改为每 ${stun.new.intervalSeconds} 秒施加一次${afflictionLabel('stun', base)}，并按最大生命力缩放。</p>
         ${dataTable('低强度电磁脉冲的眩晕基础值', ['EMP 强度区间', '旧版持续施加', `新版每 ${stun.new.intervalSeconds} 秒施加`], [

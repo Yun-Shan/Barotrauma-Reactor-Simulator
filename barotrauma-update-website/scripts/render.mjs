@@ -1,7 +1,7 @@
 import GithubSlugger from 'github-slugger';
 import MarkdownIt from 'markdown-it';
 import { afflictionFilters, afflictionForTerm, afflictionLabel } from './afflictions.mjs';
-import { docsArchive, harborAnnouncement, steamAnnouncement, topics } from './catalog.mjs';
+import { docsArchive, harborAnnouncement, hotfixDirectory, steamAnnouncement, topics } from './catalog.mjs';
 
 const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const escape = (value) => String(value).replace(/[&<>"']/g, (character) => entities[character]);
@@ -78,9 +78,12 @@ function linkTarget(href, base) {
     return { path: normalized };
   }
   const [file, anchor] = normalized.split('#');
-  const hotfixFile = file.replace(/^barotrauma-1\.15\.36\.0\//, '');
-  if (file === '01-完整日志.md' || hotfixFile === '01-完整日志.md') return { href: logUrl(base) + '#hotfix-log' };
-  if (file.startsWith('barotrauma-1.15.36.0/data/')) return { href: `${base}assets/${hotfixFile.replace('data/', 'data/hotfix/')}` };
+  const hotfixPath = `${hotfixDirectory}/`;
+  const hotfixFile = file.startsWith(hotfixPath) ? file.slice(hotfixPath.length) : '';
+  if (file === '01-完整日志.md' || hotfixFile === '01-完整日志.md') {
+    return { href: logUrl(base) + (anchor ? `#hotfix-${encodeURIComponent(anchor)}` : '#hotfix-log') };
+  }
+  if (hotfixFile.startsWith('data/')) return { href: `${base}assets/data/hotfix/${hotfixFile.slice('data/'.length)}` };
   const topic = topicByFile.get(`../${file}`) ?? topicByFile.get(file.replace(/^barotrauma-1\.15\.33\.2\//, ''));
   if (topic) return { href: topicUrl(topic.key, base) + (anchor ? `#${encodeURIComponent(anchor)}` : '') };
   if (file.startsWith('data/')) return { href: `${docsArchive}/${href}` };
@@ -175,7 +178,8 @@ function trailingLinks(children) {
     if (separator?.type !== 'text' || !/^\s*·\s*$/.test(separator.content)) break;
     cursor -= 2;
   }
-  const isEvidence = ({ href }) => /^(?:https?:|(?:\.\.?\/)*content-(?:new|old)\/|[A-Z]:\/|(?:\.\.\/barotrauma-1\.15\.36\.0\/)?data\/)/i.test(href);
+  const isEvidence = ({ href }) => /^(?:https?:|(?:\.\.?\/)*content-(?:new|old)\/|[A-Z]:\/|data\/)/i.test(href) ||
+    href.startsWith(`../${hotfixDirectory}/data/`);
   if (!links.some(isEvidence)) return null;
   if (links.some(link => !isEvidence(link) && !/\.md(?:#|$)/i.test(link.href))) return null;
   if (start && !/\s$/.test(children[start - 1].content)) return null;
@@ -197,7 +201,9 @@ export function prepareDocument(source) {
       start = index + 3;
       continue;
     }
-    const id = slugger.slug(label);
+    const anchorLabel = label === '回收线、导线渲染与「电路盒」(Circuit Box)'
+      ? '回收线、导线渲染与「配电箱」(Circuit Box)' : label;
+    const id = slugger.slug(anchorLabel);
     token.attrSet('id', id);
     const level = Number(token.tag.slice(1));
     headings.push({ id, label, level });

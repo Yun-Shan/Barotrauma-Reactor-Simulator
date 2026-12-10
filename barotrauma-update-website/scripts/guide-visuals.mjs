@@ -16,7 +16,7 @@ function medicalStatuses(base) {
     <dl class="resistance-targets">
       <div><dt>原有</dt><dd>${afflictionLabel('psychosis', base)}</dd></div>
       <div><dt>新增</dt><dd>${afflictionLabel('hallucinating', base)}${afflictionLabel('watchersgaze', base)}</dd></div>
-    </dl><p>“稳稳当当”天赋的免疫范围也扩大到这三种状态。</p>`);
+    </dl><p>「稳健曲调」(Steady Tune)天赋的免疫范围也扩大到这三种状态。</p>`);
   const revisions = panel('麻痹与麻痹抗性更换图标', `<table class="status-icon-revisions">
     <thead><tr><th scope="col">更新前</th><th scope="col">更新后</th></tr></thead>
     <tbody>${['paralysis', 'paralysisresistance'].map((id) => `<tr><td>${afflictionLabel(id, base, { version: 'old' })}</td><td>${afflictionLabel(id, base)}</td></tr>`).join('')}</tbody>

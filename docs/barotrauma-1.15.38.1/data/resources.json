@@ -1,10 +1,10 @@
 {
   "baselineVersion": "1.15.33.2",
-  "targetVersion": "1.15.36.0",
+  "targetVersion": "1.15.38.1",
   "filesComparedPerSide": 2889,
   "counts": {
     "added": 0,
-    "modified": 54,
+    "modified": 69,
     "removed": 0
   },
   "paths": [
@@ -12,7 +12,7 @@
       "path": "ContentPackages/Vanilla.xml",
       "state": "modified",
       "oldSha256": "3f944e48baaa5ef74bf5bb0ad68f6dcaa3dd5afad80b4af44e06699dd11cb1b2",
-      "newSha256": "3d984f86a4012660ebde8d221eb36af660ed521e4972745aa2a39b7c559b056d"
+      "newSha256": "6df8d0f49d554a4cf1f4af53b279b0a980b55d60f1a112a1835bd1c6e2614d82"
     },
     {
       "path": "Events/FactionEvents.xml",
@@ -51,6 +51,12 @@
       "newSha256": "6c75123c3ca5f7bed94f220ca5c4fed2880cbde47fafd6a1c7884ea0bc6232ef"
     },
     {
+      "path": "Items/Diving/divinggear.xml",
+      "state": "modified",
+      "oldSha256": "3274cf054d693928d273cb7f99503a83f6ddd0b4292ceb32df895784c4ab30be",
+      "newSha256": "400cd97adbce828e67c5d55afdefb8e6d664d19569f61e59f6a54bef964e4ddc"
+    },
+    {
       "path": "Items/Door/doors.xml",
       "state": "modified",
       "oldSha256": "7c60e9718ec5cfb5d1dbf11f67a4db4f92039a52a82d7c53bb59925848a783bb",
@@ -75,6 +81,12 @@
       "newSha256": "13aa8488b467ea443356c722daa040350e6b8056f5a75d3eebedc7cdde7fe3ec"
     },
     {
+      "path": "Items/Jobgear/Security/securityofficer_talent_items.xml",
+      "state": "modified",
+      "oldSha256": "11c696cef092b5a726efef66874d1b25700fc2851a8968ae4a24113a5d7364cb",
+      "newSha256": "6196292194e73fa3f3502b4b183add67c9f150621dfb5afb442dcf4794e3367d"
+    },
+    {
       "path": "Items/Jobgear/prosthetics.xml",
       "state": "modified",
       "oldSha256": "81ea9fba6c91163eb94690943f5f646e709599243b4c11a8d4fb9642675611a9",
@@ -84,7 +96,7 @@
       "path": "Items/Materials/medmaterials.xml",
       "state": "modified",
       "oldSha256": "93e347a92abdf97048bebab529bfd282683119d929d82a024ee9be76c730fc1a",
-      "newSha256": "f4dc75748a26b84991e6d148c11fea1f52978546ab745fe5bd50ff1b917b0832"
+      "newSha256": "a2e6ff4576dd0e7a51d2da13f5a6a40c3ab1480ef4eb7bc413a72ce174a7b7da"
     },
     {
       "path": "Items/Misc/traitor_items.xml",
@@ -138,7 +150,61 @@
       "path": "Map/EnemySubmarines/Orca_NPC.sub",
       "state": "modified",
       "oldSha256": "b9306e055c984c738713f007d6b4a89c6295d4c72e66e032bbed5a505c7ab54d",
-      "newSha256": "c6c880b358e088dd4bda6e7062f691d24a838b74900e7ffb8c5c6c2990495d75"
+      "newSha256": "182202366ff440b232d43053526065074b0b745a481ed756b5d60c0755de6850"
+    },
+    {
+      "path": "Map/Outposts/BathhouseModule_01.sub",
+      "state": "modified",
+      "oldSha256": "421ab2108a3e15081ac2d0fb2b92fc74a84443e27d363deab52faf5df92858bf",
+      "newSha256": "863b5d94086381c5583cc507804298c3106f9d0bf9132e1b17a3ffd8c7dc6d94"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_01.sub",
+      "state": "modified",
+      "oldSha256": "ea0c3aef8bb57a3d665d2c258a0706956787620a42a74b1df8130fa92f446809",
+      "newSha256": "1ceb3b2b58379256bcd366c4fae1497ee9a4de09fad0a08046b73c6b170669f9"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_01_Colony.sub",
+      "state": "modified",
+      "oldSha256": "aad6dc9cf6c1af8330b37e354fb73f4d99ef74249208468036fdc6163f3720f5",
+      "newSha256": "28d505ee1679f17b1ae09bf1e201b377d1ca06768e9d8f5df827f540468698cf"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_02.sub",
+      "state": "modified",
+      "oldSha256": "3fba07ec200674affbc73f28545b8df3ffda2faa68bcf0abf9f26eac292d79be",
+      "newSha256": "2e53df9c6bd600b2841738890d627a8f3e4fcfaa065c0f93fb5229db5352fda4"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_02_Colony.sub",
+      "state": "modified",
+      "oldSha256": "6d416625f106be492fee2fa2897447a5a6cd388ee3f816f65c5ba1f0bb6a4298",
+      "newSha256": "54a6bf7793ddf4d14884995ecc2df8af664f4d3e8c68d22f5a1b52690c4dcd52"
+    },
+    {
+      "path": "Map/Outposts/DockingModule_03.sub",
+      "state": "modified",
+      "oldSha256": "8acbb913a22b19d6ab4af995091eb8575a82f287d76227c8f2b5d662307046d9",
+      "newSha256": "d3e5ca330450b9ac3c9244649d282212dafc5276aeffcaf0feeda201bb50bdc7"
+    },
+    {
+      "path": "Map/Outposts/Docking_C1.sub",
+      "state": "modified",
+      "oldSha256": "af5656a45a453ae5546335527aefdcdca7accbd3c4db4fa196689059a4cf187d",
+      "newSha256": "077e6475bf8a6c151d42b327a104eec36f8d726a43c260649d523c3a06e24216"
+    },
+    {
+      "path": "Map/Outposts/Docking_G1.sub",
+      "state": "modified",
+      "oldSha256": "d6f5b47537e1bc7f989674e1b6dbb2417884f395c6734423933b502b2587f6b6",
+      "newSha256": "b4940d8dd14e3f61ba79326e81b249c0c649eb820f01ae84ba6b786c5dddf587"
+    },
+    {
+      "path": "Map/Outposts/Docking_G2.sub",
+      "state": "modified",
+      "oldSha256": "c2d050937eac7e8427760d532f85825b551f6968114882e73bb0640b110af2b5",
+      "newSha256": "ad27f1aee069fd66e9d5064c8f378db3dae9758470b8bfea6da2beeb707a5d8f"
     },
     {
       "path": "Map/Outposts/FarmingModule_01.sub",
@@ -192,7 +258,13 @@
       "path": "Orders.xml",
       "state": "modified",
       "oldSha256": "dbc737fd3146191d3c3287711a9b247a9c811b232dcd4454d96c979a741ac000",
-      "newSha256": "a47b6e7d51cdbf4b92c4f005a3f92a8c0d3bf93ce12faa3f8a815f4485a5ff21"
+      "newSha256": "5861433164f999ee3b4219bb0f0f110ffb3aca72f53b64ed0ac3dc3276971f63"
+    },
+    {
+      "path": "Submarines/Mule.sub",
+      "state": "modified",
+      "oldSha256": "d3ab6c06dcccf5a7d9e053b829e60def2980e3fc52e6c6e4063da6446bc5262a",
+      "newSha256": "680253fd9b47e19526310b2cc721a6fd680ae633aebb889c4b5b8f507713094a"
     },
     {
       "path": "Submarines/Orca.sub",
@@ -201,16 +273,22 @@
       "newSha256": "274c6d894c711c06c42d204ff9afc2de9eab82d507e5ac3a1ed6c7f8ea201bca"
     },
     {
+      "path": "Talents/Mechanic/AfflictionsMechanic.xml",
+      "state": "modified",
+      "oldSha256": "87dd3a7818397da7edffb50bee9199bb25c31962d28eccf75bf11324d074eba3",
+      "newSha256": "1120cc34125e65589979e5dd5a9e3c2e497a9bf7c942f8ab5036d2c4dadd668a"
+    },
+    {
       "path": "Texts/BrazilianPortuguese/BrazilianPortugueseVanilla.xml",
       "state": "modified",
       "oldSha256": "4b75e57c63c424e879d402b8b50b84cb560b0429486d7d31b210cff01d0180a7",
-      "newSha256": "c380d38db2d1bbd34337118f9da4ca42a752f01d2afe50d7f1ebc08a9fd9facb"
+      "newSha256": "78b96ba774ca591d4408af7d953f527c3b224e4babff734ff0ede0cf31e78945"
     },
     {
       "path": "Texts/CastilianSpanish/CastilianSpanishVanilla.xml",
       "state": "modified",
       "oldSha256": "2dc564e1f81423684a3a7b606d44983224017d6ba17cf82f00d041b53838744e",
-      "newSha256": "2fb750551f17531573c7768a72b05dfc659c76e198d43bdb746c0bc42cb840a9"
+      "newSha256": "795efa770850c3efb1099a01e97f5916fa31cfd201756b6c8983955c5e869537"
     },
     {
       "path": "Texts/English/EnglishDLCCompanionUpdateFinal.xml",
@@ -222,7 +300,7 @@
       "path": "Texts/English/EnglishVanilla.xml",
       "state": "modified",
       "oldSha256": "610c6d735929a3a21d95a4c130b58487749e8192020c6f1eacc39a06d398b08d",
-      "newSha256": "feb93b01d3974bc197ee4365b859a3049324af79f4f35172c0af577a06dd3554"
+      "newSha256": "6a28d3d657b94a0cae56bbcd4d5ab2283a161d071247f81794abf9e799f21086"
     },
     {
       "path": "Texts/English/EnglishVanillaFactions.xml",
@@ -234,85 +312,85 @@
       "path": "Texts/English/EnglishVanillaNew.xml",
       "state": "modified",
       "oldSha256": "6abfcad30ff94f8522b00b3bb9a3588d810304489df78ea033ddb291362245e8",
-      "newSha256": "6df0d60e6bf54c61169beb01f27855869980feb6d68618e7d0cef53330c1b563"
+      "newSha256": "99420e11d5f54c21763ce8f425fa7e8e9b852af8d071e63f40c7094642632473"
     },
     {
       "path": "Texts/French/FrenchVanilla.xml",
       "state": "modified",
       "oldSha256": "8d4df38ae068356f1cf07264b292c84c88ad16a03c092d2c5693f1dd0af2eace",
-      "newSha256": "8ded229340e70cec7dcfc53f6cf5466da256cdd67e14a8061c34f7453faedac7"
+      "newSha256": "b289b647f50e88ebbba0421b9a69180e9d26c10a9f6f63e306081b05642bebb1"
     },
     {
       "path": "Texts/German/GermanVanilla.xml",
       "state": "modified",
       "oldSha256": "15b20fa42ff2977cec9cefe0a024d372b2f42c0028a4c57a43adff56d0ca6b6b",
-      "newSha256": "96d23755775dab4e73145fe4cf88ec4e5cf61d16d7a32bae3745bf50c7a255c5"
+      "newSha256": "704b2cbbd7690d65ecadcc0d6f84ad92c311d29f5118b7957be2b1210b127e69"
     },
     {
       "path": "Texts/Japanese/JapaneseVanilla.xml",
       "state": "modified",
       "oldSha256": "c03147701af1afefeba46cc5e2b439d29f17bb5be767df5f3942609fa9c0b457",
-      "newSha256": "461c8cbf2c6b5efdff1295e83152a72ce537fa929a5dffb784d2358352d817d6"
+      "newSha256": "6b3be6d38eab0d2096b27a0685804c9ef5bc5bbb0c563b6d8ac1f2a494b6c423"
     },
     {
       "path": "Texts/Korean/KoreanVanilla.xml",
       "state": "modified",
       "oldSha256": "88a1bc570842fb0c847dc905e22c10d793819620f3369d4319e3f78293219abb",
-      "newSha256": "ab2f650e687b0ec1a6347b91bb849bdb68063e95e784e38d23e5c758e536bc0c"
+      "newSha256": "4e4921a95b4a6f3ca4ff291eb19750b4693e9015b0080e517886f851286f9998"
     },
     {
       "path": "Texts/LatinamericanSpanish/LatinamericanSpanishVanilla.xml",
       "state": "modified",
       "oldSha256": "9b746183534c23eeae9b146a51440798d8785294d38809ceabe281f0b3459d5f",
-      "newSha256": "c5188832db37a13cedf119ba85a3d2c172b6ca6c1588201bbfbbdd93a76f2da1"
+      "newSha256": "b308e3da365c87082ad965e8b600d1cb8b1275e09c5f77994daf402c24652c78"
     },
     {
       "path": "Texts/Polish/PolishVanilla.xml",
       "state": "modified",
       "oldSha256": "62d2bdec1f59bd169a66ba5372177023a2bed579c2ef464ca27708abf745e683",
-      "newSha256": "c7b46b519aed5e032dfae30ca400d262ad8ec3270ee812d884b5d41a5eb9ca15"
+      "newSha256": "2265f1b8c594c06e1eab061129b2eb4d5ac01918a8a3739e91ceed45836452aa"
     },
     {
       "path": "Texts/Russian/RussianVanilla.xml",
       "state": "modified",
       "oldSha256": "078a52f0405144c91138e03226cbd64e1345dbeb0ff24d2dbf7913730d483531",
-      "newSha256": "1ba261a3d0b476028522464878c403c85daa6e2f9932e07707050706ae4f5b73"
+      "newSha256": "e55dcab33e0e37fe0c950c4e9ac3a9658f1ac732978833b19e2309df9566ef5a"
     },
     {
       "path": "Texts/SimplifiedChinese/SimplifiedChineseDLCCompanionUpdate.xml",
       "state": "modified",
       "oldSha256": "26fbc78ea002850bcb77229c2846ff49774e87c705420b0342dd2021b04edac6",
-      "newSha256": "d7f25867da25166542cc0fc4e57fdb6af32ff96680a53875bf52257f6c253efc"
+      "newSha256": "f7a032e506e25aa1ccd8c07d184d19d823eab7c081e87ed11e3edb8e9401d4b5"
     },
     {
       "path": "Texts/SimplifiedChinese/SimplifiedChineseVanilla.xml",
       "state": "modified",
       "oldSha256": "5550efde1aee57586268da2c238059802ba1736051ea4ac7c52b50c8c47b0f2f",
-      "newSha256": "df769f88470b1debac38957e258323ed4b11a5196ce5402e890e830909fa1d8c"
+      "newSha256": "56a6d16870a96cf8d0a2b7f7b3a4cfc90774d768faea2e2d0044d3d47cd55f03"
     },
     {
       "path": "Texts/SimplifiedChinese/SimplifiedChineseVanillaEditorTexts.xml",
       "state": "modified",
       "oldSha256": "8547ccff5037948972fd00596cbf6b14bdd93c9305c0b549ee3eaebd1c735526",
-      "newSha256": "db8b8ac824ab0a62cb79ca160673f44eddea37131df31fe457afe43ea06fabb9"
+      "newSha256": "0b0d0e92f8d306764f93e39af06e6ad311b4ee14ebd3ac2b04c6093a478744e5"
     },
     {
       "path": "Texts/SimplifiedChinese/SimplifiedChineseVanillaEndgame.xml",
       "state": "modified",
       "oldSha256": "f938135d6a93483d5acded1e859d3862aef828e51661672f1325d1401da9bc4a",
-      "newSha256": "0d1756d114e6ba79cacf7ebafb5d5cb11f5d20e185ab783ba32d73fec5fbe85e"
+      "newSha256": "f990665491450ed11e43bf7137198e41c366d19d19258d419c75145d72c7fb7f"
     },
     {
       "path": "Texts/SimplifiedChinese/SimplifiedChineseVanillaFactions.xml",
       "state": "modified",
       "oldSha256": "b32b25e65c64ed3dc290aceccbed4909ef6bbcf735e12400075129ef38845a1b",
-      "newSha256": "791fa9afaa4ac23c747aba6635be7f525fefcee59da541e688eb04ebbdff1eb5"
+      "newSha256": "518fe359ca9ff5077b5ff570669963e64d5432c1e022826b0cb3b1bc12f94d48"
     },
     {
       "path": "Texts/TraditionalChinese/TraditionalChineseVanilla.xml",
       "state": "modified",
       "oldSha256": "a174135231bd094d029f23c57634f242b11ec782d8de4b134f6ad826c3dae4a8",
-      "newSha256": "f0ecea137e920332df8c88dccb9af8903b180fee18a312c79aafe0d882a0b12b"
+      "newSha256": "645f7bc963223853200a621e506dd5bea16c320ae24143a061dc51860d3fda7f"
     },
     {
       "path": "Texts/TraditionalChinese/TraditionalChineseVanillaEditorTexts.xml",
@@ -321,10 +399,22 @@
       "newSha256": "0e44d4d1e0b0c6021b35e82abf4ab402cc0d9509f545e81145c1346b061bddb1"
     },
     {
+      "path": "Texts/TraditionalChinese/TraditionalChineseVanillaFactions.xml",
+      "state": "modified",
+      "oldSha256": "1b856cb44164cd7a2ca15d3c22dc646cf8b0726844c8b131863153e51812f33d",
+      "newSha256": "d52bcd0468fe0c6902154c6f860baaa54a297d39cf90813f981a121b799073d6"
+    },
+    {
       "path": "Texts/Turkish/TurkishVanilla.xml",
       "state": "modified",
       "oldSha256": "37cced2e1dccba13c082336a89af00d66ce41ccce072461e80cffd2f7b046e5a",
-      "newSha256": "dea756b854228d30635ba5840d7543e2d576483acdb94b91023e65f151f2dff8"
+      "newSha256": "ae6717dcd9a6fd041c202832c446ddd0d8529eff22014dd585c2263d4a39a519"
+    },
+    {
+      "path": "UI/WeaponUI.png",
+      "state": "modified",
+      "oldSha256": "65d88fd9b50b90c39fe416d40d7ceca380a4b53beb2fc4802eb1fa8fd5aa840a",
+      "newSha256": "c76b1faea38935318589b66bb5d6cb7d47ec6e486222f80f192017d257bf9bbd"
     },
     {
       "path": "UI/style.xml",
