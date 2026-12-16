@@ -1,0 +1,145 @@
+{
+  "baselineVersion": "1.15.38.1",
+  "targetVersion": "1.15.40.0",
+  "filesComparedPerSide": 2889,
+  "baselineSource": "1.15.33.2 Content + 1.15.38.1/data/resources.json newSha256",
+  "counts": {
+    "added": 0,
+    "modified": 22,
+    "removed": 0
+  },
+  "paths": [
+    {
+      "path": "Characters/Variants/Fractalguardian3.xml",
+      "state": "modified",
+      "oldSha256": "aef9fddadb2f181733f8223edcc32443ef7e4403daf2758a711dba3f5fb22de8",
+      "newSha256": "d7c4987d18f3c49e142801c3a8e3330988e646be120a8dd984ecff9d42c29838"
+    },
+    {
+      "path": "ContentPackages/Vanilla.xml",
+      "state": "modified",
+      "oldSha256": "6df8d0f49d554a4cf1f4af53b279b0a980b55d60f1a112a1835bd1c6e2614d82",
+      "newSha256": "905fc03be3bf5abd88a42df3334df61d0f039659702926dbf22d8ecde3b9aa00"
+    },
+    {
+      "path": "Items/Containers/containers.xml",
+      "state": "modified",
+      "oldSha256": "fb2bd71063bf08422bbcd60c8b4eff886ae06afe03f1884d6343f32913636b51",
+      "newSha256": "8d32e53c1e61f20e91c93f1950f6d831b7d1c013e3f9e77b83afe90d0e99a961"
+    },
+    {
+      "path": "Items/Jobgear/prosthetics.xml",
+      "state": "modified",
+      "oldSha256": "9fd49fd2fdb5dcdcce9555f6be965c52cf9d995a16496fa6d94c1a12e8de2505",
+      "newSha256": "45fb42ebb72784a413a0a23a421348bef8a8e50d8a083f1c7419ae90905cb9ec"
+    },
+    {
+      "path": "Map/Outposts/Docking_A1.sub",
+      "state": "modified",
+      "oldSha256": "55f1accbc314ee00be214ea4941847a92f1984fd931a4c4088fe608ad565d02f",
+      "newSha256": "3dfde2e764f226f15fc0fde82f65bd6db192f8ba941ac4827c7f0317ef001972"
+    },
+    {
+      "path": "Map/Outposts/Docking_A2.sub",
+      "state": "modified",
+      "oldSha256": "bd4250e9deda80830a3810ef359642bfba2e3f4b0705ad9d36b1598f01ece97a",
+      "newSha256": "4d425272c8444c33a006afe302595b2bda7e41adeda077abd7afb18454a0b265"
+    },
+    {
+      "path": "Map/Outposts/Docking_A3.sub",
+      "state": "modified",
+      "oldSha256": "1ae5bf1d909f3c424b188e423d6031e50cf35285e39a63670a9eb8f854f769da",
+      "newSha256": "75bd0b8dba8376860f022c9da17114905ecb251888749da0cf4162409577cdd9"
+    },
+    {
+      "path": "Map/Outposts/Docking_A4.sub",
+      "state": "modified",
+      "oldSha256": "0590a02219c3ceabb904e4c3090849132b55dc4ace63e6350b8e0eea29e41676",
+      "newSha256": "d2ef4c69566b1ce928f6a2930f22068b13ec32692391502b4ed9b1a729a2192c"
+    },
+    {
+      "path": "SkillSettings.xml",
+      "state": "modified",
+      "oldSha256": "ee296e0cd6b3105a1dac70c952b1f05b4833982d1fb72681cbf8364a031c8cbd",
+      "newSha256": "117605c44d03b8a2be87496e25b00b8723c7393de8afcdb3b092312c5bbf0986"
+    },
+    {
+      "path": "Texts/BrazilianPortuguese/BrazilianPortugueseVanilla.xml",
+      "state": "modified",
+      "oldSha256": "78b96ba774ca591d4408af7d953f527c3b224e4babff734ff0ede0cf31e78945",
+      "newSha256": "cb7ac2bfb26d956cac436089ec12e58c1fd148e4be8c03c496907de9d5094322"
+    },
+    {
+      "path": "Texts/CastilianSpanish/CastilianSpanishVanilla.xml",
+      "state": "modified",
+      "oldSha256": "795efa770850c3efb1099a01e97f5916fa31cfd201756b6c8983955c5e869537",
+      "newSha256": "e5690f57ee7f6789c7b0f3b79871b331f7ef8c72a2513b9b78cd3d2bec0f2520"
+    },
+    {
+      "path": "Texts/English/EnglishVanillaNew.xml",
+      "state": "modified",
+      "oldSha256": "99420e11d5f54c21763ce8f425fa7e8e9b852af8d071e63f40c7094642632473",
+      "newSha256": "acf823e07537c6a3424ef28af59464434f07c3432e9aac6b18c42897be6fe12c"
+    },
+    {
+      "path": "Texts/French/FrenchVanilla.xml",
+      "state": "modified",
+      "oldSha256": "b289b647f50e88ebbba0421b9a69180e9d26c10a9f6f63e306081b05642bebb1",
+      "newSha256": "b3f169f641c4d3de801d91bcacceed880d47866182b0f3bd54b8bc8c209e7a13"
+    },
+    {
+      "path": "Texts/German/GermanVanilla.xml",
+      "state": "modified",
+      "oldSha256": "704b2cbbd7690d65ecadcc0d6f84ad92c311d29f5118b7957be2b1210b127e69",
+      "newSha256": "3da6a7ca30b307eee3a2d1e0abae9aa65cfb80081ec211f30986db80357b2f3d"
+    },
+    {
+      "path": "Texts/Japanese/JapaneseVanilla.xml",
+      "state": "modified",
+      "oldSha256": "6b3be6d38eab0d2096b27a0685804c9ef5bc5bbb0c563b6d8ac1f2a494b6c423",
+      "newSha256": "da41261899377f21fa7ba751cb6f252bd705fca86c4d171478ace04c34cdd792"
+    },
+    {
+      "path": "Texts/Korean/KoreanVanilla.xml",
+      "state": "modified",
+      "oldSha256": "4e4921a95b4a6f3ca4ff291eb19750b4693e9015b0080e517886f851286f9998",
+      "newSha256": "edc741b71b9b0be6616ce57317807fb6af966640b143ebe651ef819b0a8447ab"
+    },
+    {
+      "path": "Texts/LatinamericanSpanish/LatinamericanSpanishVanilla.xml",
+      "state": "modified",
+      "oldSha256": "b308e3da365c87082ad965e8b600d1cb8b1275e09c5f77994daf402c24652c78",
+      "newSha256": "65626f8fbf39d75c21e66e84b3fcd9bb9f4c2c3c7545b32f7db302bdacc07666"
+    },
+    {
+      "path": "Texts/Polish/PolishVanilla.xml",
+      "state": "modified",
+      "oldSha256": "2265f1b8c594c06e1eab061129b2eb4d5ac01918a8a3739e91ceed45836452aa",
+      "newSha256": "8bcd8e42c6dad37f051a41b4641eeae1e39157ad4cdf1a8ea520458249b8a30a"
+    },
+    {
+      "path": "Texts/Russian/RussianVanilla.xml",
+      "state": "modified",
+      "oldSha256": "e55dcab33e0e37fe0c950c4e9ac3a9658f1ac732978833b19e2309df9566ef5a",
+      "newSha256": "f2ac1494a50943280dd791aa3e54536f90712c048dd41273f1b2fe43a50ec7c1"
+    },
+    {
+      "path": "Texts/SimplifiedChinese/SimplifiedChineseVanilla.xml",
+      "state": "modified",
+      "oldSha256": "56a6d16870a96cf8d0a2b7f7b3a4cfc90774d768faea2e2d0044d3d47cd55f03",
+      "newSha256": "caabbcd18b1e65a3930c8f8b608e175d30c7c3b75f77d87127ad83a544862f7f"
+    },
+    {
+      "path": "Texts/TraditionalChinese/TraditionalChineseVanilla.xml",
+      "state": "modified",
+      "oldSha256": "645f7bc963223853200a621e506dd5bea16c320ae24143a061dc51860d3fda7f",
+      "newSha256": "78e6c5c36363f39fb3ebe377890898acb3f1be274f2d32b769021480241b318a"
+    },
+    {
+      "path": "Texts/Turkish/TurkishVanilla.xml",
+      "state": "modified",
+      "oldSha256": "ae6717dcd9a6fd041c202832c446ddd0d8529eff22014dd585c2263d4a39a519",
+      "newSha256": "e852da89f3e43d7baac4e431c5183f7e96570a357805ec905d36ead6cb731b12"
+    }
+  ]
+}

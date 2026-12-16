@@ -1,0 +1,137 @@
+{
+  "baselineVersion": "1.15.38.1",
+  "targetVersion": "1.15.40.0",
+  "modules": [
+    {
+      "path": "Map/Outposts/Docking_A1.sub",
+      "oldHuman": [
+        445
+      ],
+      "newHuman": [
+        445,
+        498,
+        499
+      ],
+      "oldPathCount": 53,
+      "newPathCount": 53,
+      "dockingHatchRect": [
+        "-144,-536,128,112",
+        "-144,-536,128,112"
+      ]
+    },
+    {
+      "path": "Map/Outposts/Docking_A2.sub",
+      "oldHuman": [
+        125
+      ],
+      "newHuman": [
+        125,
+        375,
+        376
+      ],
+      "oldPathCount": 44,
+      "newPathCount": 44,
+      "dockingHatchRect": [
+        "-288,-408,128,112",
+        "-288,-408,128,112"
+      ]
+    },
+    {
+      "path": "Map/Outposts/Docking_A3.sub",
+      "oldHuman": [
+        25
+      ],
+      "newHuman": [
+        25,
+        424
+      ],
+      "oldPathCount": 51,
+      "newPathCount": 51,
+      "dockingHatchRect": [
+        "0,-536,128,112",
+        "0,-536,128,112"
+      ]
+    },
+    {
+      "path": "Map/Outposts/Docking_A4.sub",
+      "oldHuman": [
+        91
+      ],
+      "newHuman": [
+        91,
+        534,
+        535
+      ],
+      "oldPathCount": 63,
+      "newPathCount": 63,
+      "dockingHatchRect": [
+        "-96,-536,128,112",
+        "-96,-536,128,112"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "path": "Items/Containers/containers.xml",
+      "id": "coilgunammoshelf",
+      "old": {
+        "capacity": 3,
+        "slotsPerRow": null,
+        "relativeSize": [
+          0.2,
+          0.2
+        ]
+      },
+      "new": {
+        "capacity": 3,
+        "slotsPerRow": 1,
+        "relativeSize": [
+          0.14,
+          0.45
+        ]
+      }
+    },
+    {
+      "path": "Items/Jobgear/prosthetics.xml",
+      "id": "bonesaw",
+      "old": {
+        "medical40": "MeleeWeapon",
+        "ignoreFriendlyFireRestrictions": 0
+      },
+      "new": {
+        "medical40": "ItemComponent",
+        "ignoreFriendlyFireRestrictions": 10
+      }
+    },
+    {
+      "path": "Characters/Variants/Fractalguardian3.xml",
+      "targets": [
+        "room",
+        "door",
+        "wall"
+      ],
+      "field": "ignoreinside",
+      "old": null,
+      "new": true
+    },
+    {
+      "path": "SkillSettings.xml",
+      "field": "OutpostSkills",
+      "old": "farming,hospitality",
+      "new": "farming;hospitality"
+    }
+  ],
+  "clientChecks": {
+    "HumanAIController.NeedsDivingGear": {
+      "minGapOpennessExclusive": 0.55,
+      "searchDepth": 5,
+      "includingThis": true,
+      "ignoreClosedGaps": true
+    },
+    "Hull.GetAdjacentHulls": "shared step counter",
+    "AIObjectiveRepairItems.IsValidTarget": "allowInFriendlySubs=false",
+    "AIObjectiveFixLeaks.IsValidTarget": "allowInFriendlySubs=false",
+    "UpgradeManager.GetLinkedItemsToSwap": "ConnectedItemsToSwap, HasTag, CanBeSwappedTo",
+    "CheckLocationAction": "RequiredLocationType.Contains"
+  }
+}

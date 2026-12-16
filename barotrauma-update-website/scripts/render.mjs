@@ -1,7 +1,7 @@
 import GithubSlugger from 'github-slugger';
 import MarkdownIt from 'markdown-it';
 import { afflictionFilters, afflictionForTerm, afflictionLabel } from './afflictions.mjs';
-import { docsArchive, harborAnnouncement, hotfixDirectory, steamAnnouncement, topics } from './catalog.mjs';
+import { docsArchive, harborAnnouncement, hotfixDirectory, previewDirectory, steamAnnouncement, topics } from './catalog.mjs';
 
 const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const escape = (value) => String(value).replace(/[&<>"']/g, (character) => entities[character]);
@@ -78,6 +78,11 @@ function linkTarget(href, base) {
     return { path: normalized };
   }
   const [file, anchor] = normalized.split('#');
+  if (file.startsWith(`${previewDirectory}/`)) {
+    const name = file.slice(previewDirectory.length + 1);
+    if (name === '01-完整日志.md') return { href: `${logUrl(base)}#hotfix2-${encodeURIComponent(anchor || 'log')}` };
+    if (name.startsWith('data/')) return { href: `${base}assets/data/hotfix2/${name.slice(5)}` };
+  }
   const hotfixPath = `${hotfixDirectory}/`;
   const hotfixFile = file.startsWith(hotfixPath) ? file.slice(hotfixPath.length) : '';
   if (file === '01-完整日志.md' || hotfixFile === '01-完整日志.md') {
@@ -179,7 +184,7 @@ function trailingLinks(children) {
     cursor -= 2;
   }
   const isEvidence = ({ href }) => /^(?:https?:|(?:\.\.?\/)*content-(?:new|old)\/|[A-Z]:\/|data\/)/i.test(href) ||
-    href.startsWith(`../${hotfixDirectory}/data/`);
+    href.startsWith(`../${hotfixDirectory}/data/`) || href.startsWith(`../${previewDirectory}/data/`);
   if (!links.some(isEvidence)) return null;
   if (links.some(link => !isEvidence(link) && !/\.md(?:#|$)/i.test(link.href))) return null;
   if (start && !/\s$/.test(children[start - 1].content)) return null;

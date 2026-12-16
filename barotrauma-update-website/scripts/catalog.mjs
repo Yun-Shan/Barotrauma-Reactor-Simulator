@@ -1,4 +1,6 @@
 export const releaseDate = '2026-11-26';
+export const previewVersion = '1.15.40.0';
+export const previewDirectory = `barotrauma-${previewVersion}`;
 export const hotfixVersion = '1.15.38.1';
 export const hotfixDirectory = `barotrauma-${hotfixVersion}`;
 export const steamAnnouncement = 'https://store.steampowered.com/news/app/602960/view/719048701512778979?l=schinese';
@@ -7,8 +9,9 @@ export const docsArchive = 'https://github.com/Yun-Shan/Barotrauma-Reactor-Simul
 export const gameRepository = 'https://github.com/FakeFishGames/Barotrauma/blob';
 
 export const topics = [
-  { key: 'hotfix', file: `../${hotfixDirectory}/README.md`, name: `${hotfixVersion} 热修详解`, blurb: '反应堆涡轮、按键灯色、种植修复，以及日志未展开的船体变更。' },
-  { key: 'overview', file: '01-完整更新.md', name: '玩法速览', blurb: `从免费伙伴更新首发到 ${hotfixVersion} 热修。` },
+  { key: 'hotfix2', file: `../${previewDirectory}/README.md`, name: `${previewVersion} 热修 2 测试版`, blurb: '船员会在舱压升高前穿上潜水服。与中立艇对接后，船员也不再擅自登艇维修。' },
+  { key: 'hotfix', file: `../${hotfixDirectory}/README.md`, name: `${hotfixVersion} 热修 1`, blurb: '反应堆涡轮、按键灯色、种植修复，以及日志未展开的船体变更。' },
+  { key: 'overview', file: '01-完整更新.md', name: '玩法速览', blurb: `免费伙伴更新、热修 1 和 ${previewVersion} 测试版的玩法变化。` },
   { key: 'circuits', file: '02-电路与信号.md', name: '电路与信号', chart: '电路与信号', blurb: '等于组件和大于组件可预设两路输入。七种元件新增接线端，可改写错误输出(假输出)。' },
   { key: 'power', file: '03-供电与船载设备.md', name: '供电与船载设备', chart: '供电与设备', blurb: '反应堆先发功率、后发温度。柜架给气瓶补氧须有电、有氧流。' },
   { key: 'farming', file: '04-种植与自动监测.md', name: '种植与自动监测', chart: '种植与监测', blurb: '原版十种作物的水肥、光照和健康参数，以及热修后的清空、机器人照料与产出。' },
@@ -19,11 +22,11 @@ export const topics = [
   { key: 'modding', file: '05-源码补充与模组接口.md', name: '源码与模组接口', chart: '源码与模组', blurb: '设备替换时的接线顺序、DLL 插件的加载与停用，以及模组可覆盖的物品和事件配置。' },
   { key: 'harbor', file: '11-港以为家扩展包.md', name: '「港以为家扩展包」(Home & Harbor Expansion)', blurb: '1.29.3.1 热修涵盖反应堆、哨站管理和水培。主菜单启用后需开启新战役。' },
   { key: 'wiki', file: '10-Wiki查阅索引.md', name: 'Wiki 条目索引', blurb: '按游戏系统查找本次更新涉及的 Wiki 条目。' },
-  { key: 'sources', file: 'README.md', name: '版本、来源与数据', blurb: '当前热修的资源指纹、逐项数值、官方译名和首发资料。' },
+  { key: 'sources', file: 'README.md', name: '版本、来源与数据', blurb: '测试分支与公开补丁的版本、资源指纹、数值和译名。' },
 ];
 
 export const topicGroups = [
-  { name: '出航与整备', keys: ['hotfix', 'overview', 'campaign', 'equipment', 'combat'] },
+  { name: '出航与整备', keys: ['hotfix2', 'hotfix', 'overview', 'campaign', 'equipment', 'combat'] },
   { name: '船上工程', keys: ['circuits', 'power'] },
   { name: '种植与采收', keys: ['farming'] },
   { name: '扩展与联机', keys: ['harbor', 'network', 'modding'] },

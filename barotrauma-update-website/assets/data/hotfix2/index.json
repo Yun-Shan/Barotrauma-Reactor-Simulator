@@ -1,0 +1,26 @@
+{
+  "baselineVersion": "1.15.38.1",
+  "targetVersion": "1.15.40.0",
+  "branch": "unstable",
+  "installedBuild": 27422236,
+  "checkDate": "2026-12-16",
+  "changelogTitle": "DLC Companion Update Hotfix 2",
+  "changelogEntryCount": 26,
+  "resourceChangeCount": 22,
+  "productRevision": "dc101808c1bbce82853923526cc07d75bcb49563",
+  "sha256": {
+    "Barotrauma.exe": "8b3ff94c79100194c556a8d66b21dfdc648da18488c9b1dc918b8283ae5bb141",
+    "DedicatedServer.exe": "835c3c94dc9a0f0e492d464e1007105696cbbf7ba9c3c01b0ee91285b20ef484",
+    "Barotrauma.dll": "fb00fe349b4d9ccf9cb2cdba8515e1be6fe80ee8eaf1452ab2018dca71b20b4e",
+    "changelog.txt": "b7e9d42127aebe40efe9fa73dd37dd40cda0eba5b6228be9e8c096492540689a"
+  },
+  "announcements": {
+    "baseGame": "https://store.steampowered.com/news/app/602960/view/677391697473175591",
+    "expansion": "https://store.steampowered.com/news/app/602960/view/677391697473175587"
+  },
+  "collections": {
+    "resources": "resources.json",
+    "changelog": "changelog.json",
+    "gameplayValues": "gameplay-values.json"
+  }
+}

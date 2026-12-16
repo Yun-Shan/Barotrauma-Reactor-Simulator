@@ -1,0 +1,138 @@
+{
+  "targetVersion": "1.15.40.0",
+  "title": "DLC Companion Update Hotfix 2",
+  "source": "Steam unstable build 27422236, changelog.txt L2–37",
+  "entryCount": 26,
+  "entries": [
+    {
+      "line": 6,
+      "section": "改动",
+      "text": "船员进入有开口直通艇外的舱室，或进入与严重漏水处相通的舱室时，也会穿上潜水服。即使舱压尚未升高也会检查。"
+    },
+    {
+      "line": 7,
+      "section": "改动",
+      "text": "弹药架各变体的物品栏改为纵向排列。"
+    },
+    {
+      "line": 10,
+      "section": "多人游戏",
+      "text": "修复语音聊天可能引发的崩溃。"
+    },
+    {
+      "line": 13,
+      "section": "修复",
+      "text": "关闭友军伤害后，仍可给队友截肢。"
+    },
+    {
+      "line": 14,
+      "section": "修复",
+      "text": "AI 船员不能再从未装上的义肢里取出并装备武器，例如从 Blade Arm 中取出刀刃。"
+    },
+    {
+      "line": 15,
+      "section": "修复",
+      "text": "哨站与你敌对时，烟灰人和其他哨站营救任务中的获救者不会再跟着敌对。"
+    },
+    {
+      "line": 16,
+      "section": "修复",
+      "text": "宠物和防御机器人不再攻击戴着手铐的敌人。"
+    },
+    {
+      "line": 17,
+      "section": "修复",
+      "text": "修复加工台、解构仪和医药加工台关联同一个柜子时，在潜艇自定义菜单里被分为一组、换一台就会一起更换的问题。"
+    },
+    {
+      "line": 18,
+      "section": "修复",
+      "text": "修复虾脊螳螂还没生成，隐蔽效果就已失效的问题。"
+    },
+    {
+      "line": 19,
+      "section": "修复",
+      "text": "修复一种分形守卫者攻击异星遗迹门和墙壁的问题。"
+    },
+    {
+      "line": 20,
+      "section": "修复",
+      "text": "地点变更类型后，如果从这里接取的某个任务失去了有效目的地，游戏不再因此报错。"
+    },
+    {
+      "line": 21,
+      "section": "修复",
+      "text": "修复 AI 船员跑到其他队伍的潜艇上维修设备或堵漏的问题。例如，与中立艇对接后，船员可能登上对方的艇，遭到对方船员攻击。"
+    },
+    {
+      "line": 22,
+      "section": "修复",
+      "text": "废弃哨站任务中，已经移除的生物（例如已被解构的生物）不再留有任务标记。"
+    },
+    {
+      "line": 23,
+      "section": "修复",
+      "text": "修复指挥界面的提示无法关闭的问题。"
+    },
+    {
+      "line": 24,
+      "section": "修复",
+      "text": "AI 船员现在可以从被水淹没的舱室为潜水服取氧气罐。"
+    },
+    {
+      "line": 25,
+      "section": "修复",
+      "text": "修复 AI 船员在艇外耗尽氧气后难以返回艇内的问题。"
+    },
+    {
+      "line": 28,
+      "section": "模组制作",
+      "text": "修复在 Linux 上通过 Flatpak 安装游戏时，插件（代码模组）无法加载依赖项的问题。"
+    },
+    {
+      "line": 29,
+      "section": "模组制作",
+      "text": "状态效果可用 IgnoreFriendlyFireRestrictions 忽略友军伤害限制。骨锯的截肢效果使用了这一设置。"
+    },
+    {
+      "line": 30,
+      "section": "模组制作",
+      "text": "新增 IsLoadedFromSave 属性，状态效果可据此判断角色是否从存档载入。"
+    },
+    {
+      "line": 31,
+      "section": "模组制作",
+      "text": "职业配置中指定多件相同义肢时，角色现在能按配置装上多件。"
+    },
+    {
+      "line": 32,
+      "section": "模组制作",
+      "text": "修复保存既无职业又无特征标签的角色信息时发生的崩溃。"
+    },
+    {
+      "line": 33,
+      "section": "模组制作",
+      "text": "修复在角色编辑器中载入骨尾煞时报错的问题。"
+    },
+    {
+      "line": 34,
+      "section": "模组制作",
+      "text": "状态效果的 SpawnCharacter 启用 TransferInventory 后，若新旧角色的物品栏槽位数不同，现在只跳过物品转移并记录警告。旧角色仍会移除，状态、增益和控制权仍会转移。"
+    },
+    {
+      "line": 35,
+      "section": "模组制作",
+      "text": "CheckLocationAction 的 RequiredLocationType 现在支持多个值。"
+    },
+    {
+      "line": 36,
+      "section": "模组制作",
+      "text": "showitemxml 命令现在也会显示由 ItemExtensions 添加的 ItemComponent。"
+    },
+    {
+      "line": 37,
+      "section": "模组制作",
+      "text": "近战武器新增 UsableWhenEmpty 属性。即使未装入 PreferredContainedItems 中的任何物品，AI 船员也能识别仍可使用的装备，例如 Kinetic Hammer。"
+    }
+  ]
+}

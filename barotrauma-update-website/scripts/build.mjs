@@ -1,7 +1,7 @@
 import { copyFile, mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { docsArchive, gameRepository, hotfixDirectory, hotfixVersion, releaseDate, resourceStates, topicGroups, topics } from './catalog.mjs';
+import { docsArchive, gameRepository, hotfixDirectory, hotfixVersion, previewDirectory, previewVersion, releaseDate, resourceStates, topicGroups, topics } from './catalog.mjs';
 import {
   count, diagramDialog, escape, figures, icon, localizedText, logUrl, page, prepareDocument, renderPassage, sourceLinks, textOf, toolbar, topicUrl,
 } from './render.mjs';
@@ -27,6 +27,11 @@ const [release, log, gameplay, resources, hotfix, hotfixLog, hotfixResources, ho
   ...['index.json', 'changelog.json', 'gameplay-values.json', 'resources.json'].map(file => readJson(join(docsDir, 'data'), file)),
   ...['index.json', 'changelog.json', 'resources.json', 'gameplay-values.json'].map(file => readJson(hotfixDataDir, file)),
 ]);
+const previewDataDir = join(docsDir, '..', previewDirectory, 'data');
+const preview = await readJson(previewDataDir, 'index.json');
+const previewFiles = ['index.json', ...Object.values(preview.collections)];
+const [previewLog, previewResources, previewValues] = await Promise.all(
+  ['changelog', 'resources', 'gameplayValues'].map(key => readJson(previewDataDir, preview.collections[key])));
 const hotfixDataFiles = ['index.json', ...Object.values(hotfix.collections)];
 const interimResources = await readJson(hotfixDataDir, hotfix.collections.interimResources);
 const officialHotfixLog = `${gameRepository}/${hotfix.publicRepository.commit}/Barotrauma/BarotraumaShared/changelog.txt#L2-L89`;
@@ -40,7 +45,7 @@ const documents = new Map(await Promise.all(topics.map(async (topic) => [
 ])));
 const byFile = new Map(topics.map((topic) => [topic.file, topic]));
 const docsFiles = (await readdir(docsDir)).filter(name => name.endsWith('.md'));
-requireCoverage(docsFiles.length + 1 === topics.length && docsFiles.every(name => byFile.has(name)), '专题目录与现行文档不一致。');
+requireCoverage(docsFiles.length === topics.filter(topic => !topic.file.startsWith('../')).length && docsFiles.every(name => byFile.has(name)), '专题目录与现行文档不一致。');
 requireCoverage([hotfixLog, hotfixResources, hotfixGameplay, interimResources].every(data => data.targetVersion === hotfix.targetVersion) &&
   hotfix.targetVersion === hotfixVersion && interimResources.baselineVersion === hotfix.previousBuild.version, '热修资料的版本不一致。');
 requireCoverage(hotfix.changelogEntryCount === hotfixLog.entries.length &&
@@ -54,6 +59,20 @@ requireCoverage(resources.paths.length === release.resourceChangeCount, '资源�
 for (const state of Object.keys(resourceStates)) {
   requireCoverage(resources.paths.filter((row) => row.state === state).length === resources.counts[state], `资源状态计数不一致 ${state}`);
 }
+
+requireCoverage([preview, previewLog, previewResources, previewValues].every(data => data.targetVersion === previewVersion) &&
+  [preview, previewResources, previewValues].every(data => data.baselineVersion === hotfixVersion) &&
+  preview.branch === 'unstable', '测试版版本或分支不匹配。');
+const previewLines = [[6, 7], [10, 10], [13, 25], [28, 37]].flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i));
+requireCoverage([preview.changelogEntryCount, previewLog.entryCount, previewLog.entries.length].every(n => n === previewLines.length) &&
+  previewLog.entries.every(({ line, text, section }, i) => line === previewLines[i] && section && text.trim()), '热修 2 日志不完整或行序有误。');
+const previewMarkdown = await readFile(join(previewDataDir, '..', '01-完整日志.md'), 'utf8');
+const translatedRows = previewMarkdown.split(/\r?\n/).filter(row => row.startsWith('- L'));
+requireCoverage(translatedRows.length === previewLines.length &&
+  previewLog.entries.every(({ line, text }, i) => translatedRows[i] === `- L${line} ${text}`), '热修 2 译文与机读日志不一致。');
+const previewPaths = new Set(previewResources.paths.map(item => item.path));
+requireCoverage(previewPaths.size === preview.resourceChangeCount && previewPaths.size === previewResources.paths.length &&
+  [...previewValues.modules, ...previewValues.changes].every(item => previewPaths.has(item.path)), '热修 2 资源索引不一致。');
 
 const topicCounts = new Map();
 for (const entry of log.entries) {
@@ -100,22 +119,23 @@ const crops = { records: cropRecords, oldCount: cropRecords.filter(record => rec
 const model = { crops, resources, topicCounts, values };
 
 function home() {
-  const title = '潜渊症 · 免费伙伴更新';
+  const title = `潜渊症 · 免费伙伴更新 · ${previewVersion} 测试版`;
   const content = `<section class="hero" aria-labelledby="hero-title">
     <div class="container hero-inner">
       <h1 id="hero-title">潜渊症 <span>免费伙伴更新</span></h1>
-      <p class="hero-version"><span>${hotfix.targetVersion}</span><span aria-hidden="true">·</span><time datetime="${hotfix.checkDate}">${hotfix.checkDate} 核对</time></p>
-      <p class="hero-description">反应堆涡轮恢复单次调节，矿骡补齐供氧设备。扩展包同步更新至 ${hotfix.expansion.targetVersion}。</p>
+      <p class="hero-version"><span>${preview.targetVersion} 测试版</span><time datetime="${preview.checkDate}">${preview.checkDate} 核对</time></p>
+      <p class="hero-description">船员会提前穿潜水服，不再登上中立艇维修。共用储物柜的加工设备可以单独换装。</p>
       <div class="hero-actions">
-        <a class="button primary" href="${topicUrl('hotfix')}">查看热修详解</a>
+        <a class="button primary" href="${topicUrl('hotfix2')}">热修 2 测试版</a>
+        <a class="button secondary" href="${topicUrl('hotfix')}">${hotfixVersion} 热修 1</a>
         <a class="button secondary" href="#guide-directory">按玩法查阅</a>
       </div>
     </div>
   </section>
   <div class="container home-main">
     ${figures([
-      { label: '热修日志条目', value: hotfix.changelogEntryCount, href: `${logUrl()}#hotfix-log` },
-      { label: '热修变更资源', value: hotfix.resourceChangeCount, href: `${topicUrl('sources')}#hotfix-resources` },
+      { label: '测试版日志条目', value: preview.changelogEntryCount, href: `${logUrl()}#hotfix2-log` },
+      { label: '测试版变更文件', value: preview.resourceChangeCount, href: `${topicUrl('sources')}#hotfix2-resources` },
       { label: '首发日志条目', value: release.changelogEntryCount, href: `${logUrl()}#companion-log` },
     ])}
     <section class="home-section" aria-labelledby="browse-topics">
@@ -138,7 +158,7 @@ function home() {
       ${highlights(model)}
     </section>
   </div>`;
-  return page({ title, description: `潜渊症 ${hotfix.targetVersion} 热修、免费伙伴更新与「港以为家扩展包」(Home & Harbor Expansion)的中文档案。`, active: 'home', content, hero: true });
+  return page({ title, description: `潜渊症 ${previewVersion} 测试版、${hotfix.targetVersion} 热修、免费伙伴更新与「港以为家扩展包」(Home & Harbor Expansion)的中文档案。`, active: 'home', content, hero: true });
 }
 
 function changelog() {
@@ -147,15 +167,21 @@ function changelog() {
     line === log.entries[index].line && text?.trim()), '完整更新译文与原始日志的行序或数量不匹配。');
   const logList = (rows, prefix = '') => `<ul>${rows.map(({ line, text }) =>
     `<li id="${prefix}L${line}">${escape(text)}</li>`).join('')}</ul>`;
-  const sections = Map.groupBy(hotfixLog.entries, row => row.section);
+  const logSections = (rows, prefix) => Array.from(Map.groupBy(rows, row => row.section), ([heading, entries]) =>
+    `<h3 id="${prefix}${escape(heading)}">${escape(heading)}</h3>${logList(entries, prefix)}`).join('');
   return page({ title: '完整更新 · 潜渊症更新档案', description: '原版热修和免费伙伴更新的中文日志，保留各自的原文行号。', active: 'log', content: `
     <article class="container plain-log" aria-labelledby="log-heading">
       <header><h1 id="log-heading">完整更新</h1>
-        <p><a href="#hotfix-log">${hotfix.targetVersion} 热修</a> · <a href="#companion-log">免费伙伴更新首发</a></p></header>
+        <p><a href="#hotfix2-log">${previewVersion} 测试版</a> · <a href="#hotfix-log">${hotfix.targetVersion} 热修 1</a> · <a href="#companion-log">免费伙伴更新首发</a></p></header>
+      <section id="hotfix2-log" aria-labelledby="hotfix2-heading">
+        <h2 id="hotfix2-heading">${previewVersion} 热修 2 测试版 · ${previewLog.entryCount} 条</h2>
+        <p><a href="${topicUrl('hotfix2')}">船员、换装与哨站详解</a> · Steam ${preview.branch} 构建 ${preview.installedBuild} · 行号对应本版 changelog.txt，首条为 <a href="#hotfix2-L6">hotfix2-L6</a>。</p>
+        ${logSections(previewLog.entries, 'hotfix2-')}
+      </section>
       <section id="hotfix-log" aria-labelledby="hotfix-log-heading">
-        <h2 id="hotfix-log-heading">${hotfix.targetVersion} 热修 · ${count(hotfixLog.entries.length)} 条</h2>
+        <h2 id="hotfix-log-heading">${hotfix.targetVersion} 热修 1 · ${count(hotfixLog.entries.length)} 条</h2>
         <p><a href="${topicUrl('hotfix')}">热修详解与日志以外的变化</a> · <a href="${officialHotfixLog}">${escape(hotfix.changelogTitle)} 原文</a> · 原文行号锚点 <a href="#hotfix-L6">hotfix-L6</a></p>
-        ${Array.from(sections, ([heading, rows]) => `<h3 id="hotfix-${escape(heading)}">${escape(heading)}</h3>${logList(rows, 'hotfix-')}`).join('')}
+        ${logSections(hotfixLog.entries, 'hotfix-')}
       </section>
       <section id="companion-log" aria-labelledby="companion-log-heading">
         <h2 id="companion-log-heading">免费伙伴更新首发 · ${count(entries.length)} 条</h2>
@@ -199,7 +225,7 @@ function chapterCredit(title, links, base, note = '') {
 
 function chapterIntro(topic, tokens, base, credits) {
   if (!tokens.length || topic.key === 'wiki') return '';
-  const title = { hotfix: '热修版本记录', harbor: '发售与启用', sources: '版本记录' }[topic.key];
+  const title = { hotfix2: '测试分支与公开公告', hotfix: '热修版本记录', harbor: '发售与启用', sources: '版本记录' }[topic.key];
   if (title) {
     const { body, sources } = renderPassage(tokens, base, `intro-${topic.key}`, title, { returnTo: 'main' });
     credits.push(sources);
@@ -260,7 +286,7 @@ function renderSections(topic, doc, base, screenshots, credits) {
       if (topic.key === 'wiki') return headingHtml + `<div class="reference-links">${documentLinks(body).map(({ label, href }) => `<a href="${escape(href)}">${escape(label)}</a>`).join('')}</div>`;
       if (topic.key === 'sources' && label === '更新说明') {
         return headingHtml + chapterIntro(topic, doc.tokens.slice(0, section.index), base, credits) +
-          `<p><a href="${logUrl(base)}#hotfix-log">热修日志 · ${hotfixLog.entries.length} 条</a> · <a href="${logUrl(base)}#companion-log">首发日志 · ${log.entries.length} 条</a> · <a href="${base}index.html#guide-directory">按玩法查阅专题</a></p>`;
+          `<p><a href="${logUrl(base)}#hotfix2-log">热修 2 测试版 · ${previewLog.entryCount} 条</a> · <a href="${logUrl(base)}#hotfix-log">热修 1 日志 · ${hotfixLog.entries.length} 条</a> · <a href="${logUrl(base)}#companion-log">首发日志 · ${log.entries.length} 条</a> · <a href="${base}index.html#guide-directory">按玩法查阅专题</a></p>`;
       }
       const { body: copy, detail: appendix } = sectionReading(topic.key, label, base, body);
       const illustrations = [authored[label], mechanisms[id], existing[id], screenshots[id]]
@@ -299,12 +325,28 @@ function resourceIndex() {
   </section>`;
 }
 
+function previewResourceIndex(base) {
+  const dir = `${base}assets/data/hotfix2/`;
+  return `<section id="hotfix2-resources" class="document-section">
+    <h2>热修 2 测试版 · ${previewVersion}</h2>
+    <p>Steam ${preview.branch} 构建 ${preview.installedBuild}。与 ${hotfixVersion} 相比，${count(previewResources.filesComparedPerSide)} 个原版文件中有 ${previewPaths.size} 个内容变化。
+    <a href="hotfix2.html#版本与核对范围">比对方法和核对范围</a></p>
+    <div class="reference-links">
+      <a href="${dir}index.json">本机构建记录</a><a href="${dir}changelog.json">测试版日志</a>
+      <a href="${dir}gameplay-values.json">船员判断与资源字段</a><a href="${dir}resources.json">文件指纹对照</a>
+    </div>
+    <details class="resource-section"><summary>查看 ${previewPaths.size} 个变更文件 ${icon('chevron')}</summary>
+      <ul>${Array.from(previewPaths, path => `<li><code>${escape(path)}</code></li>`).join('')}</ul>
+    </details>
+  </section>`;
+}
+
 function hotfixResourceIndex(base) {
   return `<section id="hotfix-resources" class="document-section">
-    <h2>热修资源索引 · ${hotfix.targetVersion}</h2>
-    <p>原版 ${hotfix.baselineVersion} 与当前安装快照各有 ${count(hotfixResources.filesComparedPerSide)} 个文件，其中 ${hotfixResources.paths.length} 个同路径文件变化。相对上次核对的 ${interimResources.baselineVersion}，有 ${interimResources.paths.length} 个同路径文件变化。</p>
+    <h2>热修 1 资源索引 · ${hotfix.targetVersion}</h2>
+    <p>原版 ${hotfix.baselineVersion} 与 ${hotfixVersion} 快照各有 ${count(hotfixResources.filesComparedPerSide)} 个文件，其中 ${hotfixResources.paths.length} 个同路径文件变化。相对上次核对的 ${interimResources.baselineVersion}，有 ${interimResources.paths.length} 个同路径文件变化。</p>
     <div class="reference-links">
-      <a href="${base}assets/data/hotfix/gameplay-values.json">玩法旧值与当前值</a>
+      <a href="${base}assets/data/hotfix/gameplay-values.json">首发与热修 1 玩法数值</a>
       <a href="${base}assets/data/hotfix/resources.json">与首发的文件指纹对照</a>
       <a href="${base}assets/data/hotfix/${hotfix.collections.interimResources}">与 ${interimResources.baselineVersion} 的指纹对照</a>
       <a href="${base}assets/data/hotfix/localization.json">简中译名对照</a>
@@ -315,10 +357,23 @@ function hotfixResourceIndex(base) {
   </section>`;
 }
 
+const previewLinks = {
+  overview: '船员穿潜水服的条件',
+  campaign: '哨站救援与生物',
+  equipment: '共用储物柜的加工设备',
+  combat: '友军伤害与义肢',
+  network: '联机与模组接口',
+  modding: '联机与模组接口',
+  hotfix: '对接后的维修与堵漏',
+};
+
 function topicPage(topic) {
   const base = '../';
   const doc = documents.get(topic.key);
   const title = topic.name;
+  const link = previewLinks[topic.key];
+  const previewLink = link
+    ? `<a class="text-link" href="hotfix2.html#${encodeURIComponent(link)}">${previewVersion} 测试版 · ${escape(link)}${icon('arrow')}</a>` : '';
   const screenshots = screenshotSections(topic.key, base);
   const hasScreenshots = Object.keys(screenshots).length > 0;
   const visual = sectionIllustration(topicVisuals(topic.key, model, base), 1);
@@ -333,18 +388,18 @@ function topicPage(topic) {
     return [{ id, title: entry.indexTitle }];
   });
   if (topic.key === 'sources') {
-    index.push({ id: 'hotfix-resources', title: '热修资源索引' }, { id: 'resource-index', title: '首发资源索引' });
+    index.push({ id: 'hotfix2-resources', title: '测试版资源' }, { id: 'hotfix-resources', title: '热修 1 资源' }, { id: 'resource-index', title: '首发资源索引' });
   }
   if (sources) index.push({ id: 'page-sources', title: '出处' });
   const inPage = index.length > 1
     ? `<nav class="section-index" aria-label="本页索引"><strong>本页索引</strong><ul>${index.map(({ id, title }) =>
       `<li><a href="#${encodeURIComponent(id)}">${escape(title)}</a></li>`).join('')}</ul></nav>` : '';
-  const resourceSections = topic.key === 'sources' ? hotfixResourceIndex(base) + resourceIndex() : '';
+  const resourceSections = topic.key === 'sources' ? previewResourceIndex(base) + hotfixResourceIndex(base) + resourceIndex() : '';
   return page({ title: `${title} · 潜渊症更新档案`, description: topic.blurb, active: 'topics', base, topicKey: topic.key, screenshots: hasScreenshots, guideCharts: ['campaign', 'combat', 'harbor'].includes(topic.key), itemTables: ['combat', 'power'].includes(topic.key), mechanics: ['circuits', 'farming', 'power'].includes(topic.key), content: `
   <div class="container topic-layout">
     ${topicNavigation(topic.key, base)}
     <article class="topic-content">
-      <header class="topic-heading"><h1>${escape(title)}</h1><p>${escape(topic.blurb)}</p></header>
+      <header class="topic-heading"><h1>${escape(title)}</h1><p>${escape(topic.blurb)}</p>${previewLink}</header>
       ${inPage}
       ${visual}
       <div class="document">${body}${resourceSections}
@@ -370,6 +425,7 @@ for (const file of screenshotAssets) {
   requireCoverage(assets.has(file) && illustratedPages.includes(`src="../${file}"`), `截图缺失或未编入专题 ${file}`);
 }
 
+for (const file of previewFiles) assets.add(`assets/data/hotfix2/${file}`);
 for (const file of hotfixDataFiles) assets.add(`assets/data/hotfix/${file}`);
 for (const [file, html] of pages) {
   requireCoverage(ids.get(file).size === Array.from(html.matchAll(/\sid="([^"]+)"/g)).length, `${file} 含重复锚点`);
@@ -384,9 +440,10 @@ for (const [file, html] of pages) {
   }
 }
 
-await Promise.all([mkdir(join(siteDir, 'topics'), { recursive: true }), mkdir(join(siteDir, 'assets', 'data', 'hotfix'), { recursive: true })]);
+await Promise.all(['topics', 'assets/data/hotfix', 'assets/data/hotfix2'].map(path => mkdir(join(siteDir, path), { recursive: true })));
 await Promise.all([
   ...Array.from(pages, ([file, html]) => writeFile(join(siteDir, file), html.replace(/^[ \t]+$/gm, ''))),
+  ...previewFiles.map(file => copyFile(join(previewDataDir, file), join(siteDir, 'assets', 'data', 'hotfix2', file))),
   ...hotfixDataFiles.map(file => copyFile(join(hotfixDataDir, file), join(siteDir, 'assets', 'data', 'hotfix', file))),
 ]);
-console.log(`已生成 ${pages.size} 个静态页面，覆盖 ${hotfixLog.entries.length} 条热修日志、${log.entries.length} 条首发日志和 ${hotfixResources.paths.length} 个热修变更文件。`);
+console.log(`已生成 ${pages.size} 个静态页面，覆盖 ${previewLog.entryCount} 条测试版日志、${previewPaths.size} 个测试版变更文件、${hotfixLog.entries.length} 条热修 1 日志、${log.entries.length} 条首发日志和 ${hotfixResources.paths.length} 个热修 1 变更文件。`);

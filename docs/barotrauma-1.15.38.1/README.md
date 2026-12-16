@@ -1,6 +1,6 @@
 # 「潜渊症」(Barotrauma) 1.15.38.1 热修详解
 
-2026 年 12 月 10 日核对的本机 Steam 构建为 **27259409**，客户端、专用服务器和原版清单均为 **1.15.38.1**。本机日志与公开发布提交 `de22774` 全文一致，仍使用 `DLC Companion Update Hotfix 1`，共 **76 条**。Steam 新闻的标题为 **1.15.38.0**，下文采用本机可执行文件的数字版本。此前记录的 **1.15.36.0** 属于同名热修，最新版把日志重排为改动、种植、多人游戏、修复、模组制作五部分，并增加 **16 条**。 [完整热修日志](../barotrauma-1.15.38.1/01-完整日志.md) · [官方发布提交](https://github.com/FakeFishGames/Barotrauma/commit/de22774ea772087b3d97247454d5c374cb83a01f) · [Steam 公告](https://steamcommunity.com/app/602960/announcements/)
+2026 年 12 月 10 日核对的本机 Steam 构建为 **27259409**，客户端、专用服务器和原版清单均为 **1.15.38.1**。本机日志与公开发布提交 `de22774` 全文一致，仍使用 `DLC Companion Update Hotfix 1`，共 **76 条**。Steam 新闻的标题为 **1.15.38.0**，下文采用本机可执行文件的数字版本。此前记录的 **1.15.36.0** 属于同名热修，1.15.38.1 把日志重排为改动、种植、多人游戏、修复、模组制作五部分，并增加 **16 条**。 [完整热修日志](../barotrauma-1.15.38.1/01-完整日志.md) · [官方发布提交](https://github.com/FakeFishGames/Barotrauma/commit/de22774ea772087b3d97247454d5c374cb83a01f) · [Steam 公告](https://store.steampowered.com/news/app/602960/view/677391697473175591)
 
 ## 电路、灯光与设备
 
